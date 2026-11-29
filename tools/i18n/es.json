@@ -168,5 +168,7 @@
 "nyaec1913_p": "YAEC 1.9.13: en la pestaña Polarización sobre el mundo se elige la banda (144, 432, 1296 MHz). Hasta 432 MHz los colores muestran el riesgo de que con Faraday falle uno de los dos sentidos (MNR); en 1296 MHz la pérdida directa. Los puntos son las estaciones con la puntuación del día de Estaciones para probar: al pasar el ratón un globo muestra indicativo, puntuación, mejor ventana y S/R; con un clic la estación pasa a ser el DX. Hasta 432 MHz el Dpol cuenta allí solo como riesgo, ya no dos veces.",
 "nyaec1913_w": "Novedades",
 "nyaec1914_p": "YAEC 1.9.14: corrección para macOS. Con Mono 6.12 y XQuartz YAEC podía pararse enseguida porque no encontraba la biblioteca libX11.dylib: ahora el lanzador la busca solo en /opt/X11/lib. Si tu Mac tiene una versión que no arranca, descarga a mano una vez el .dmg de la última versión; en el README están los avisos para Mac.",
-"nyaec1914_w": "Novedades"
+"nyaec1914_w": "Novedades",
+"nyaecdgrd_p": "Nuevo vídeo en YouTube: la Dgrd explicada. Con animaciones se ve cómo la distancia Tierra-Luna y el ruido de cielo detrás de la Luna degradan el enlace EME, cómo se calcula la Dgrd (la misma fórmula de WSJT-X), un mes de Dgrd en 144 y 1296 MHz y dónde encontrarla en YAEC. Al final, las fuentes.",
+"nyaecdgrd_w": "Ver el vídeo"
 }
