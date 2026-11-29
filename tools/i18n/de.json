@@ -166,5 +166,7 @@
 "nyaec1912_p": "YAEC 1.9.12: weniger CPU und weniger Speicher bei gleichen Berechnungen. Die Seite Live wird nur neu gezeichnet, wenn sich ein sichtbarer Wert ändert, und nur die verwendete Sprache wird geladen: unter Windows gemessen sinkt die CPU der Seite Live um etwa 60 % und die Speicherspitze beim Start von etwa 350 auf etwa 155 MB. Mit der stillen Aktualisierung der 1.9.11 kommt sie von selbst.",
 "nyaec1912_w": "Neuerungen",
 "nyaec1913_p": "YAEC 1.9.13: im Reiter Polarisation über der Welt wählt man das Band (144, 432, 1296 MHz). Bis 432 MHz zeigen die Farben das Risiko, dass mit Faraday eine der beiden Richtungen ausfällt (MNR), bei 1296 MHz den direkten Verlust. Die Punkte sind die Stationen mit der Tagesbewertung aus Stationen zum Ausprobieren: beim Überfahren zeigt ein Tooltip Rufzeichen, Bewertung, bestes Fenster und S/N; ein Klick macht die Station zum DX. Bis 432 MHz zählt Dpol dort nur noch als Risiko, nicht mehr doppelt.",
-"nyaec1913_w": "Neuerungen"
+"nyaec1913_w": "Neuerungen",
+"nyaec1914_p": "YAEC 1.9.14: Korrektur für macOS. Mit Mono 6.12 und XQuartz konnte YAEC sofort anhalten, weil die Bibliothek libX11.dylib nicht gefunden wurde: der Starter sucht sie jetzt selbst in /opt/X11/lib. Wer auf dem Mac eine Version hat, die nicht startet, lädt einmal von Hand die .dmg der letzten Version; im README stehen die Hinweise für den Mac.",
+"nyaec1914_w": "Neuerungen"
 }

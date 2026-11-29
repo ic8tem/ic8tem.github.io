@@ -166,5 +166,7 @@
 "nyaec1912_p": "YAEC 1.9.12: CPU dan memori lebih sedikit, dengan perhitungan yang sama. Halaman Langsung hanya digambar ulang saat nilai yang terlihat berubah dan hanya bahasa yang dipakai yang dimuat: diukur di Windows, CPU halaman Langsung turun sekitar 60% dan puncak memori saat mulai dari sekitar 350 menjadi sekitar 155 MB. Dengan pembaruan senyap 1.9.11 versi ini datang sendiri.",
 "nyaec1912_w": "Yang baru",
 "nyaec1913_p": "YAEC 1.9.13: di tab Polarisasi di seluruh dunia pita dapat dipilih (144, 432, 1296 MHz). Hingga 432 MHz warna menunjukkan risiko salah satu dari dua arah gagal karena Faraday (MNR), di 1296 MHz rugi langsung. Titik-titik adalah stasiun dengan skor hari itu dari Stasiun untuk dicoba: saat mouse diarahkan tampil callsign, skor, jendela terbaik dan S/N; klik menjadikan stasiun itu DX. Hingga 432 MHz Dpol kini hanya dihitung sebagai risiko, tidak dua kali.",
-"nyaec1913_w": "Yang baru"
+"nyaec1913_w": "Yang baru",
+"nyaec1914_p": "YAEC 1.9.14: perbaikan untuk macOS. Dengan Mono 6.12 dan XQuartz, YAEC bisa langsung berhenti karena tidak menemukan pustaka libX11.dylib: kini peluncur mencarinya sendiri di /opt/X11/lib. Jika Mac-mu punya versi yang tidak mau mulai, unduh sekali secara manual .dmg rilis terbaru; README berisi peringatan untuk Mac.",
+"nyaec1914_w": "Yang baru"
 }

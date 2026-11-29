@@ -117,9 +117,17 @@
 
  It asks for your Mac password, which is not shown while you type. Then start YAEC again.
 </code></pre>
-<ul>
+<ol start="4">
+<li><strong>Warnings for Mac users</strong><ul>
+<li>Log out and back in (or restart the Mac) after installing XQuartz: before that, X11 windows cannot open.</li>
+<li>Up to 1.9.13 YAEC could stop at once with <em>"DllNotFoundException: libX11.dylib"</em> in <code>mono-log.txt</code> (Mono 6.12 with XQuartz). From <strong>1.9.14</strong> the launcher finds the XQuartz libraries in <code>/opt/X11/lib</code> by itself. If you have an older version that does not start, download the <code>.dmg</code> of the latest release by hand once: automatic updates cannot reach a program that does not start.</li>
+<li>If XQuartz is incomplete, YAEC says so with a message: reinstall it from <a href="https://www.xquartz.org">xquartz.org</a>.</li>
+<li>The window is drawn by Mono's own Windows Forms through XQuartz, so it looks a little different from Windows.</li>
+<li>If YAEC still does not start, send the author the file <code>~/Library/Application Support/YAEC/data/mono-log.txt</code>.</li>
 <li><strong>Updates</strong> – from 1.9.11 YAEC updates itself silently (Windows, AppImage, <code>.tar.gz</code>, macOS app): it checks GitHub at start-up and every 30 minutes, downloads in the background and checks SHA-256; on Windows the new version installs when you close YAEC, elsewhere it starts at the next launch; <code>.deb</code>, <code>.rpm</code>, Arch and Slackware packages are updated with the package manager.</li>
 </ul>
+</li>
+</ol>
 <p><strong>Italiano</strong>
 - <strong>Windows</strong> – avvia <code>YAEC-x.y-windows-x64-setup.exe</code>: installa in <em>Documenti\YAEC</em> senza diritti di amministratore. SmartScreen: <em>Ulteriori informazioni</em> → <em>Esegui comunque</em>. Senza installare: estrai il <code>-portatile.zip</code> e avvia <code>YAEC.exe</code>.
 - <strong>Debian, Ubuntu, Mint, Raspberry Pi</strong> – <code>sudo apt install ./yaec_x.y_amd64.deb</code> (installa anche Mono), poi avvia <code>yaec</code>.
@@ -134,9 +142,17 @@
 
  Chiede la password del Mac, che non si vede mentre la scrivi. Poi riavvia YAEC.
 </code></pre>
-<ul>
+<ol start="4">
+<li><strong>Avvertenze per chi usa il Mac</strong><ul>
+<li>Dopo aver installato XQuartz esci e rientra nella sessione (o riavvia il Mac): prima le finestre X11 non si possono aprire.</li>
+<li>Fino alla 1.9.13 YAEC poteva fermarsi subito con <em>«DllNotFoundException: libX11.dylib»</em> in <code>mono-log.txt</code> (Mono 6.12 con XQuartz). Dalla <strong>1.9.14</strong> il lanciatore trova da solo le librerie di XQuartz in <code>/opt/X11/lib</code>. Se hai una versione precedente che non parte, scarica a mano una volta il <code>.dmg</code> dell'ultima release: l'aggiornamento automatico non può arrivare a un programma che non si avvia.</li>
+<li>Se XQuartz è incompleto, YAEC lo dice con un avviso: reinstallalo da <a href="https://www.xquartz.org">xquartz.org</a>.</li>
+<li>La finestra è disegnata dal Windows Forms di Mono attraverso XQuartz, quindi è un po' diversa da quella di Windows.</li>
+<li>Se YAEC continua a non partire, manda all'autore il file <code>~/Library/Application Support/YAEC/data/mono-log.txt</code>.</li>
 <li><strong>Aggiornamenti</strong> – dalla 1.9.11 YAEC si aggiorna da solo in silenzio (Windows, AppImage, <code>.tar.gz</code>, app per macOS): controlla GitHub all'avvio e ogni 30 minuti, scarica in background e controlla lo SHA-256; su Windows la nuova versione si installa quando chiudi YAEC, altrove parte al prossimo avvio; i pacchetti <code>.deb</code>, <code>.rpm</code>, Arch e Slackware si aggiornano con il gestore dei pacchetti.</li>
 </ul>
+</li>
+</ol>
 <p>Other languages: the README of each language in the <a href="https://github.com/ic8tem/YAEC/blob/main/lingue"><code>lingue</code></a> folder (links above).</p>
 <h2>Features</h2>
 <table><tr><td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg"><img src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg" alt="Live position and +- 24h"></a><br><sub>Live position and +- 24h</sub></td><td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg"><img src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg" alt="EME budget Yagi"></a><br><sub>EME budget Yagi</sub></td><td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg"><img src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg" alt="Distance and Dgrd"></a><br><sub>Distance and Dgrd</sub></td></tr></table>
@@ -159,13 +175,13 @@
 </ul>
 <h2>Latest versions</h2>
 <p><strong>English</strong>
+- <strong>1.9.14</strong> – macOS: YAEC did not start because «libX11.dylib» was not found (Mono 6.12 with XQuartz, also on Apple Silicon): the launcher now tells Mono where the XQuartz libraries are (/opt/X11/lib) and starts the Mono binary directly; if XQuartz is incomplete a message says so.
 - <strong>1.9.13</strong> – Stations to try: up to 432 MHz Dpol no longer subtracts from the S/N a loss computed as if Faraday rotation were zero (in reality it is unknown) and counts only as polarization risk, so it does not weigh twice on the index; at 1296 MHz it stays as before, because there Faraday is negligible. PA0PLY list: if the site answers with an incomplete page it retries and reads from its API. Polarization over the world: you choose the band (144, 432 or 1296 MHz, the same as Stations to try); up to 432 MHz the colours show the risk that one of the two directions fails (MNR, worst with Dpol at 45°), at 1296 MHz the direct loss (worst at 90°); the dots are the stations with the score of the day: hovering shows a tooltip with callsign, score, best window and S/N, and a click makes the station the DX.
-- <strong>1.9.12</strong> – Less CPU and less memory, with the same calculations: on the Live page the top cards and the large panel are redrawn only when a visible value changes (the UTC clock every second), and only the language in use is loaded into memory; on Windows the CPU of the Live page drops by about 60% and the memory peak at start-up from about 350 to about 155 MB.
-- <strong>1.9.11</strong> – Silent automatic update, as in YA-NEC: YAEC checks GitHub at start-up and every 30 minutes, downloads the package in the background and checks its SHA-256 fingerprint; on Windows it installs itself when you close the program, on Linux, BSD and macOS the new version starts at the next launch, and a message tells you which version it was updated from (.deb, .rpm, Arch and Slackware packages stay with the package manager). My horizon: the violet box of the pointable area has a stepped minimum, degree by degree of azimuth (the higher of the antenna limit and the terrain), for your station and for the DX.</p>
+- <strong>1.9.12</strong> – Less CPU and less memory, with the same calculations: on the Live page the top cards and the large panel are redrawn only when a visible value changes (the UTC clock every second), and only the language in use is loaded into memory; on Windows the CPU of the Live page drops by about 60% and the memory peak at start-up from about 350 to about 155 MB.</p>
 <p><strong>Italiano</strong>
+- <strong>1.9.14</strong> – macOS: YAEC non partiva per «libX11.dylib» non trovata (Mono 6.12 con XQuartz, anche su Apple Silicon): il lanciatore ora indica a Mono dove sono le librerie di XQuartz (/opt/X11/lib) e avvia direttamente il binario di Mono; se XQuartz è incompleto lo dice con un avviso.
 - <strong>1.9.13</strong> – Stazioni da provare: fino a 432 MHz il Dpol non toglie più dall'S/N una perdita calcolata come se la rotazione di Faraday fosse zero (in realtà non si conosce) e conta solo come rischio di polarizzazione, così non pesa due volte sull'indice; a 1296 MHz resta come prima, perché lì Faraday è trascurabile. Elenco di PA0PLY: se il sito risponde con una pagina incompleta si riprova e si legge dalle sue API. Polarizzazione sul mondo: si sceglie la banda (144, 432 o 1296 MHz, la stessa di Stazioni da provare); fino a 432 MHz i colori mostrano il rischio che manchi uno dei due sensi (MNR, peggiore con Dpol a 45°), a 1296 MHz la perdita diretta (peggiore a 90°); i pallini sono le stazioni con il punteggio del giorno: passandoci sopra un fumetto mostra nominativo, punteggio, finestra migliore e S/N, con un clic la stazione diventa il DX.
-- <strong>1.9.12</strong> – Meno CPU e meno memoria, con gli stessi calcoli: nella pagina In diretta le schede in alto e il pannello grande si ridisegnano solo quando cambia un valore visibile (l'orologio UTC ogni secondo), e in memoria si carica solo la lingua in uso; su Windows la CPU della pagina In diretta scende di circa il 60% e il picco di memoria all'avvio da circa 350 a circa 155 MB.
-- <strong>1.9.11</strong> – Aggiornamento automatico silenzioso, come in YA-NEC: YAEC controlla GitHub all'avvio e ogni 30 minuti, scarica il pacchetto in background e ne controlla l'impronta SHA-256; su Windows si installa da solo quando chiudi il programma, su Linux, BSD e macOS la nuova versione parte al prossimo avvio, e un avviso dice da quale versione è stato aggiornato (i pacchetti .deb, .rpm, Arch e Slackware restano al gestore dei pacchetti). Il mio orizzonte: il riquadro viola della zona puntabile ha il minimo a scalini, grado per grado di azimut (il più alto fra il limite dell'antenna e il terreno), per la tua stazione e per il DX.</p>
+- <strong>1.9.12</strong> – Meno CPU e meno memoria, con gli stessi calcoli: nella pagina In diretta le schede in alto e il pannello grande si ridisegnano solo quando cambia un valore visibile (l'orologio UTC ogni secondo), e in memoria si carica solo la lingua in uso; su Windows la CPU della pagina In diretta scende di circa il 60% e il picco di memoria all'avvio da circa 350 a circa 155 MB.</p>
 <p>Full history in every README language: <a href="https://github.com/ic8tem/YAEC/blob/main/CHANGELOG.md">CHANGELOG.md</a>; in the program: <em>Help and tools</em>.</p>
 <h2>For developers</h2>
 <p>You do not need to compile anything to use YAEC: the installer and the packages above are built automatically. If you want to build it yourself on Windows, <code>compila.bat</code> compiles <code>YAEC.cs</code> with the C# compiler included in Windows (.NET Framework 4, C# 5). Every push is compiled by GitHub Actions on Windows and started on Linux with Mono; when the <code>VERSION</code> file on <code>main</code> holds a new version, the workflow publishes the release with the Windows installer (Inno Setup) and the Linux and macOS packages (<code>.github/workflows/build.yml</code>).</p>

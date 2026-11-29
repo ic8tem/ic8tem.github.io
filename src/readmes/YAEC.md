@@ -52,6 +52,12 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      ```
 
      It asks for your Mac password, which is not shown while you type. Then start YAEC again.
+  4. **Warnings for Mac users**
+     - Log out and back in (or restart the Mac) after installing XQuartz: before that, X11 windows cannot open.
+     - Up to 1.9.13 YAEC could stop at once with *"DllNotFoundException: libX11.dylib"* in `mono-log.txt` (Mono 6.12 with XQuartz). From **1.9.14** the launcher finds the XQuartz libraries in `/opt/X11/lib` by itself. If you have an older version that does not start, download the `.dmg` of the latest release by hand once: automatic updates cannot reach a program that does not start.
+     - If XQuartz is incomplete, YAEC says so with a message: reinstall it from [xquartz.org](https://www.xquartz.org).
+     - The window is drawn by Mono's own Windows Forms through XQuartz, so it looks a little different from Windows.
+     - If YAEC still does not start, send the author the file `~/Library/Application Support/YAEC/data/mono-log.txt`.
 - **Updates** – from 1.9.11 YAEC updates itself silently (Windows, AppImage, `.tar.gz`, macOS app): it checks GitHub at start-up and every 30 minutes, downloads in the background and checks SHA-256; on Windows the new version installs when you close YAEC, elsewhere it starts at the next launch; `.deb`, `.rpm`, Arch and Slackware packages are updated with the package manager.
 
 **Italiano**
@@ -68,6 +74,12 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      ```
 
      Chiede la password del Mac, che non si vede mentre la scrivi. Poi riavvia YAEC.
+  4. **Avvertenze per chi usa il Mac**
+     - Dopo aver installato XQuartz esci e rientra nella sessione (o riavvia il Mac): prima le finestre X11 non si possono aprire.
+     - Fino alla 1.9.13 YAEC poteva fermarsi subito con *«DllNotFoundException: libX11.dylib»* in `mono-log.txt` (Mono 6.12 con XQuartz). Dalla **1.9.14** il lanciatore trova da solo le librerie di XQuartz in `/opt/X11/lib`. Se hai una versione precedente che non parte, scarica a mano una volta il `.dmg` dell'ultima release: l'aggiornamento automatico non può arrivare a un programma che non si avvia.
+     - Se XQuartz è incompleto, YAEC lo dice con un avviso: reinstallalo da [xquartz.org](https://www.xquartz.org).
+     - La finestra è disegnata dal Windows Forms di Mono attraverso XQuartz, quindi è un po' diversa da quella di Windows.
+     - Se YAEC continua a non partire, manda all'autore il file `~/Library/Application Support/YAEC/data/mono-log.txt`.
 - **Aggiornamenti** – dalla 1.9.11 YAEC si aggiorna da solo in silenzio (Windows, AppImage, `.tar.gz`, app per macOS): controlla GitHub all'avvio e ogni 30 minuti, scarica in background e controlla lo SHA-256; su Windows la nuova versione si installa quando chiudi YAEC, altrove parte al prossimo avvio; i pacchetti `.deb`, `.rpm`, Arch e Slackware si aggiornano con il gestore dei pacchetti.
 
 Other languages: the README of each language in the [`lingue`](lingue) folder (links above).
@@ -93,14 +105,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.14** – macOS: YAEC did not start because «libX11.dylib» was not found (Mono 6.12 with XQuartz, also on Apple Silicon): the launcher now tells Mono where the XQuartz libraries are (/opt/X11/lib) and starts the Mono binary directly; if XQuartz is incomplete a message says so.
 - **1.9.13** – Stations to try: up to 432 MHz Dpol no longer subtracts from the S/N a loss computed as if Faraday rotation were zero (in reality it is unknown) and counts only as polarization risk, so it does not weigh twice on the index; at 1296 MHz it stays as before, because there Faraday is negligible. PA0PLY list: if the site answers with an incomplete page it retries and reads from its API. Polarization over the world: you choose the band (144, 432 or 1296 MHz, the same as Stations to try); up to 432 MHz the colours show the risk that one of the two directions fails (MNR, worst with Dpol at 45°), at 1296 MHz the direct loss (worst at 90°); the dots are the stations with the score of the day: hovering shows a tooltip with callsign, score, best window and S/N, and a click makes the station the DX.
 - **1.9.12** – Less CPU and less memory, with the same calculations: on the Live page the top cards and the large panel are redrawn only when a visible value changes (the UTC clock every second), and only the language in use is loaded into memory; on Windows the CPU of the Live page drops by about 60% and the memory peak at start-up from about 350 to about 155 MB.
-- **1.9.11** – Silent automatic update, as in YA-NEC: YAEC checks GitHub at start-up and every 30 minutes, downloads the package in the background and checks its SHA-256 fingerprint; on Windows it installs itself when you close the program, on Linux, BSD and macOS the new version starts at the next launch, and a message tells you which version it was updated from (.deb, .rpm, Arch and Slackware packages stay with the package manager). My horizon: the violet box of the pointable area has a stepped minimum, degree by degree of azimuth (the higher of the antenna limit and the terrain), for your station and for the DX.
 
 **Italiano**
+- **1.9.14** – macOS: YAEC non partiva per «libX11.dylib» non trovata (Mono 6.12 con XQuartz, anche su Apple Silicon): il lanciatore ora indica a Mono dove sono le librerie di XQuartz (/opt/X11/lib) e avvia direttamente il binario di Mono; se XQuartz è incompleto lo dice con un avviso.
 - **1.9.13** – Stazioni da provare: fino a 432 MHz il Dpol non toglie più dall'S/N una perdita calcolata come se la rotazione di Faraday fosse zero (in realtà non si conosce) e conta solo come rischio di polarizzazione, così non pesa due volte sull'indice; a 1296 MHz resta come prima, perché lì Faraday è trascurabile. Elenco di PA0PLY: se il sito risponde con una pagina incompleta si riprova e si legge dalle sue API. Polarizzazione sul mondo: si sceglie la banda (144, 432 o 1296 MHz, la stessa di Stazioni da provare); fino a 432 MHz i colori mostrano il rischio che manchi uno dei due sensi (MNR, peggiore con Dpol a 45°), a 1296 MHz la perdita diretta (peggiore a 90°); i pallini sono le stazioni con il punteggio del giorno: passandoci sopra un fumetto mostra nominativo, punteggio, finestra migliore e S/N, con un clic la stazione diventa il DX.
 - **1.9.12** – Meno CPU e meno memoria, con gli stessi calcoli: nella pagina In diretta le schede in alto e il pannello grande si ridisegnano solo quando cambia un valore visibile (l'orologio UTC ogni secondo), e in memoria si carica solo la lingua in uso; su Windows la CPU della pagina In diretta scende di circa il 60% e il picco di memoria all'avvio da circa 350 a circa 155 MB.
-- **1.9.11** – Aggiornamento automatico silenzioso, come in YA-NEC: YAEC controlla GitHub all'avvio e ogni 30 minuti, scarica il pacchetto in background e ne controlla l'impronta SHA-256; su Windows si installa da solo quando chiudi il programma, su Linux, BSD e macOS la nuova versione parte al prossimo avvio, e un avviso dice da quale versione è stato aggiornato (i pacchetti .deb, .rpm, Arch e Slackware restano al gestore dei pacchetti). Il mio orizzonte: il riquadro viola della zona puntabile ha il minimo a scalini, grado per grado di azimut (il più alto fra il limite dell'antenna e il terreno), per la tua stazione e per il DX.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 

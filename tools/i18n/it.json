@@ -166,5 +166,7 @@
 "nyaec1912_p": "YAEC 1.9.12: meno CPU e meno memoria, con gli stessi calcoli. La pagina In diretta si ridisegna solo quando cambia un valore visibile e in memoria si carica solo la lingua in uso: misurato su Windows, la CPU della pagina In diretta scende di circa il 60% e il picco di memoria all'avvio da circa 350 a circa 155 MB. Con l'aggiornamento silenzioso della 1.9.11 arriva da sola.",
 "nyaec1912_w": "Novità della versione",
 "nyaec1913_p": "YAEC 1.9.13: nella linguetta Polarizzazione sul mondo si sceglie la banda (144, 432, 1296 MHz). Fino a 432 MHz i colori mostrano il rischio che con Faraday manchi uno dei due sensi (MNR), a 1296 MHz la perdita diretta. I pallini sono le stazioni con il punteggio del giorno di Stazioni da provare: passandoci sopra un fumetto mostra nominativo, punteggio, finestra migliore e S/N; con un clic la stazione diventa il DX. In Stazioni da provare, fino a 432 MHz il Dpol conta solo come rischio, non più due volte.",
-"nyaec1913_w": "Novità della versione"
+"nyaec1913_w": "Novità della versione",
+"nyaec1914_p": "YAEC 1.9.14: correzione per macOS. Con Mono 6.12 e XQuartz YAEC poteva fermarsi subito perché non trovava la libreria libX11.dylib: ora il lanciatore la cerca da solo in /opt/X11/lib. Chi ha sul Mac una versione che non parte deve scaricare una volta a mano il .dmg dell'ultima release; nel README ci sono le avvertenze per il Mac.",
+"nyaec1914_w": "Novità della versione"
 }
