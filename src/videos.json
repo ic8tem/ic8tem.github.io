@@ -2,6 +2,12 @@
  "_note": "Video del sito. 'manual': scritti a mano (i {segnaposto} vengono da tools/i18n). 'auto': aggiunti da tools/update.py dal canale YouTube. Per nascondere un video aggiungere il suo ID a 'ignore'.",
  "auto": [
   {
+   "id": "3TuX5ko8owE",
+   "title": "YAEC – La Dgrd spiegata: come degrada l'EME e come si calcola / Dgrd explained",
+   "sub": "Italiano · 2026-11-29",
+   "published": "2026-11-29T16:12:11+00:00"
+  },
+  {
    "id": "J3N5HvMeeSc",
    "title": "Perché la Luna è inclinata diversamente? Polarizzazione spaziale EME · YAEC 1.9.9",
    "sub": "2026-11-27",
