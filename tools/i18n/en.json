@@ -164,5 +164,7 @@
 "nyaec1911_p": "YAEC 1.9.11: silent automatic update, as in YA-NEC. YAEC checks GitHub at start-up and every 30 minutes, downloads the new version in the background and checks its SHA-256 fingerprint: on Windows it installs when you close the program, on Linux, BSD and macOS it starts at the next launch. In My horizon the pointable-area box now has a stepped minimum, degree by degree of azimuth, for you and for the DX.",
 "nyaec1911_w": "What's new",
 "nyaec1912_p": "YAEC 1.9.12: less CPU and less memory, with the same calculations. The Live page is redrawn only when a visible value changes and only the language in use is loaded into memory: measured on Windows, the CPU of the Live page drops by about 60% and the memory peak at start-up from about 350 to about 155 MB. With the silent update of 1.9.11 it arrives on its own.",
-"nyaec1912_w": "What's new"
+"nyaec1912_w": "What's new",
+"nyaec1913_p": "YAEC 1.9.13: in the Polarization over the world tab you choose the band (144, 432, 1296 MHz). Up to 432 MHz the colours show the risk that, with Faraday rotation, one of the two directions fails (MNR); at 1296 MHz the direct loss. The dots are the stations with the day's score from Stations to try: hovering shows callsign, score, best window and S/N; a click makes the station the DX. In Stations to try, up to 432 MHz Dpol now counts only as risk, no longer twice.",
+"nyaec1913_w": "What's new"
 }
