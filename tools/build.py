@@ -148,6 +148,16 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "@tag_ip", "d_ip", []),
     ("LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropo", "d_ltv", [("https://www.youtube.com/playlist?list=PLbNitGQIwVXQ", "ltv_course")]),
 ]
+# band plan: columns and, for every program card, first and last column, colour, label key and badge
+BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
+BANDPLAN = {  # repo: (from, to, colour, label key, badge)
+    "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
+    "YA-MS": (3, 7, "#0e9f74", "w_yams", "50 → 432 MHz"),
+    "YAEC": (3, 12, "#7b52e0", "w_yaec", "50 MHz → 24 GHz"),
+    "E-LAYER-ANALYZER": (1, 5, "#d4601c", "w_ela", "28 → 144 MHz"),
+    "LIVETROPOVHF": (5, 11, "#0a8aa8", "w_ltv", "144 MHz → 10 GHz"),
+    "IP-TRX-CTRL": (0, 8, "#4b5d78", "w_ip", "0 → 1296 MHz"),
+}
 VID = json.load(open("src/videos.json", encoding="utf-8"))
 VIDS = ([(f"https://youtu.be/{v['id']}", v["id"], v["title"].replace("{", "{{").replace("}", "}}"), v.get("sub", "").replace("{", "{{").replace("}", "}}"))
          for v in VID["auto"] if v["id"] not in VID["ignore"]]
@@ -165,19 +175,26 @@ for l in LANGS:
         links = (f'<a href="{root}programs/{slug}.html">{e("full_desc")}</a><a href="?p={repo}#download">{e("all_files")}</a><a href="https://github.com/ic8tem/{repo}">GitHub</a>'
                  + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
         img = f'<img loading="lazy" src="{root}assets/shots/{slug}.jpg" alt="{name}">'
-        cards.append(f'    <article class="show" id="p-{slug}">\n      <figure class="screen">{img}</figure>\n      <div class="txt">\n'
-                     f'        <h3 class="pname">{name}</h3>\n        <div class="tag">{tg} <span class="ver">{rtag.lstrip("v")}</span></div>\n'
+        b0, b1, _, _, badge = BANDPLAN[repo]
+        cards.append(f'    <article class="show" id="p-{slug}" data-b0="{b0}" data-b1="{b1}">\n      <figure class="screen">{img}</figure>\n      <div class="txt">\n'
+                     f'        <h3 class="pname">{name}</h3>\n        <div class="tag">{tg} <span class="ver">{rtag.lstrip("v")}</span> <span class="bbadge">{badge}</span></div>\n'
                      f'        <p>{e(dk)}</p>\n        <div class="dl">{dl}<a class="all" href="?p={repo}#download">{allsys}</a></div>\n        <div class="links">{links}</div>\n      </div>\n    </article>')
+    bandbtns = "".join(f'<button type="button" class="bp-b" data-i="{i}">{b}</button>' for i, b in enumerate(BANDS))
+    rows = []
+    for repo, slug, name, *_ in CARDS:
+        b0, b1, col, wk, _ = BANDPLAN[repo]
+        rows.append(f'    <div class="bp-row bp-prog" data-b0="{b0}" data-b1="{b1}"><a class="bp-lab" href="#p-{slug}">{name}</a>'
+                    f'<span class="bp-bar" style="grid-column:{b0 + 2}/{b1 + 3};background:{col}">{e(wk)}</span></div>')
     vids = "\n".join(f'    <a class="vid" href="{u}"><img loading="lazy" src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt=""><div>{html.escape(a.format(**t))}<small>{html.escape(b.format(**t))}</small></div></a>' for u, vid, a, b in VIDS)
     opts = "".join(f'<option value="{x}"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
     alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}">' for x in LANGS)
     jsT = json.dumps({"js": t["js"], "sys": t["sys"], "kind": t["kind"]}, ensure_ascii=False)
     out = TPL
-    fam = "family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400"
+    fam = "family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600"
     fam += {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700"}.get(l, "")
     fontlink = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                 f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fam}&display=swap">')
-    rep = {"fontlink": fontlink, "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "alternates": alts, "jsT": jsT}
+    rep = {"fontlink": fontlink, "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT}
     for k, v in rep.items(): out = out.replace("{{" + k + "}}", v)
     def sub(m):
         k = m.group(1)

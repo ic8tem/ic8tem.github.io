@@ -47,3 +47,18 @@ function pickLang(l){ try{ localStorage.setItem('lang', l); }catch(e){} location
   var pp = new URLSearchParams(location.search).get('p'); if (pp) q.value = pp.replace('E-LAYER-ANALYZER', 'E-LAYER ANALYZER');
   show(); table(); sel.onchange = show; q.oninput = table;
 })();
+
+// 2.0: band plan – a click on a band highlights the programs (rows and cards) that cover it
+(function(){
+  var btns = document.querySelectorAll('.bp-b'); if (!btns.length) return;
+  var st = document.getElementById('bp-state'), cur = -1;
+  function apply(){
+    btns.forEach(function(b){ b.classList.toggle('on', +b.dataset.i === cur); b.setAttribute('aria-pressed', +b.dataset.i === cur); });
+    document.querySelectorAll('.bp-prog, .show[data-b0]').forEach(function(el){
+      var on = cur < 0 || (cur >= +el.dataset.b0 && cur <= +el.dataset.b1);
+      el.classList.toggle('dim', !on);
+    });
+    if (st) st.textContent = cur < 0 ? st.dataset.none : st.dataset.sel + ' ' + btns[cur].textContent;
+  }
+  btns.forEach(function(b){ b.addEventListener('click', function(){ var i = +b.dataset.i; cur = cur === i ? -1 : i; apply(); }); });
+})();

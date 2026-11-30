@@ -23,14 +23,15 @@
 <link rel="alternate" hreflang="id" href="https://ic8tem.github.io/id/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=12">
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <a class="brand" href="../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
   <nav>
+    <a href="#bande">Nach Band</a>
     <a href="#programmi">Programme</a>
     <a href="#news">Neuigkeiten</a>
     <a href="#download">Download</a>
@@ -56,65 +57,81 @@
 
 <main class="wrap">
 
+<section id="bande">
+  <div class="kicker">0 MHz → µW</div>
+  <h2 class="big">Auf welchem Band arbeitest du?</h2>
+  <p class="sub">Wähle das Band: Die Programme, die es abdecken, leuchten auf.</p>
+  <div class="bandplan"><div class="bp-in">
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">Antennen, alle Bänder</span></div>
+    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">Meteorscatter</span></div>
+    <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">E-Schicht</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">Funkgerät aus der Ferne (höher mit Transverter)</span></div>
+    <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">troposphärisch</span></div>
+    <div class="bp-hint">Klick auf ein Band hebt die passenden Programme hervor; ein zweiter Klick hebt die Wahl auf. · <span id="bp-state" data-none="kein Band gewählt" data-sel="Band">kein Band gewählt</span></div>
+  </div></div>
+</section>
+
 <section id="programmi">
   <h2>Programme</h2>
   <p class="sub">Alle kostenlos. Für andere Systeme (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) nutzen Sie unten die Dateisuche für Ihr System.</p>
   <div class="shows">
-    <article class="show" id="p-ya-nec">
+    <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
         <h3 class="pname">YA-NEC</h3>
-        <div class="tag">Yet Another NEC <span class="ver">1.10.0</span></div>
+        <div class="tag">Yet Another NEC <span class="ver">1.10.0</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>NEC-2-Antennensimulator für Funkamateure: Drahtantennen, Dipole und Traps, KW-Richtantennen, Empfangsantennen, VHF/UHF-Yagis, Gruppen und G/T, Optimierer, reales Gelände. Öffnet NEC2-, MMANA-, AutoEZ/MultiNEC- und EZNEC-Dateien. Videokurs mit 32 Lektionen.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.10.0/YA-NEC-1.10.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.10.0/YA-NEC-1.10.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.10.0/YA-NEC-1.10.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.10.0/YA-NEC-1.10.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">Alle Systeme</a></div>
         <div class="links"><a href="../programs/ya-nec.html">Vollständige Beschreibung (Englisch)</a><a href="?p=YA-NEC#download">Alle Dateien</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">Videokurs (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">Videokurs (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms">
+    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.8.28</span></div>
+        <div class="tag">Yet Another MS <span class="ver">1.8.28</span> <span class="bbadge">50 → 432 MHz</span></div>
         <p>Meteorscatter von 50 bis 432 MHz: Vorhersage und Live-Effizienz der Meteorschauer auf Ihrer Strecke, welcher Schauer gerade funktioniert, beste Richtungen (Hot A / Hot B), Streckengeometrie und -verluste, Live-Daten der Meteorradare, MS-Spots von PSKReporter, Locator-Karte, technische Dokumente.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.8.28/YA-MS-1.8.28-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.8.28/YA-MS-1.8.28-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.8.28/YA-MS-1.8.28-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.8.28/YA-MS-1.8.28-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Alle Systeme</a></div>
         <div class="links"><a href="../programs/ya-ms.html">Vollständige Beschreibung (Englisch)</a><a href="?p=YA-MS#download">Alle Dateien</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-yaec">
+    <article class="show" id="p-yaec" data-b0="3" data-b1="12">
       <figure class="screen"><img loading="lazy" src="../assets/shots/yaec.jpg" alt="YAEC"></figure>
       <div class="txt">
         <h3 class="pname">YAEC</h3>
-        <div class="tag">Yet Another EME Calc <span class="ver">1.9.15</span></div>
+        <div class="tag">Yet Another EME Calc <span class="ver">1.9.15</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
         <p>Zur Vorbereitung von EME-Verbindungen: Mondposition aus Ihrem Locator und gemeinsame Fenster mit der Gegenstation, Doppler und Frequenzkorrektur, Degradation (DGRD), Linkbudget für Yagis und Spiegel, Himmels- und Sonnenrauschen. „Mein Horizont“: Ihr reales Geländeprofil aus Höhendaten, mit der Mondbahn und den genauen Auf- und Untergangszeiten hinter Ihren Hindernissen. In 37 Sprachen.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">Alle Systeme</a></div>
         <div class="links"><a href="../programs/yaec.html">Vollständige Beschreibung (Englisch)</a><a href="?p=YAEC#download">Alle Dateien</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">Handbücher und Tipps</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-e-layer-analyzer">
+    <article class="show" id="p-e-layer-analyzer" data-b0="1" data-b1="5">
       <figure class="screen"><img loading="lazy" src="../assets/shots/e-layer-analyzer.jpg" alt="E-LAYER ANALYZER"></figure>
       <div class="txt">
         <h3 class="pname">E-LAYER ANALYZER</h3>
-        <div class="tag">VHF-Ausbreitung über die E-Schicht <span class="ver">0.7.1</span></div>
+        <div class="tag">VHF-Ausbreitung über die E-Schicht <span class="ver">0.7.1</span> <span class="bbadge">28 → 144 MHz</span></div>
         <p>Sporadic-E (auch Mehrfachsprung und interkontinental), FAI, Meteorscatter (mit integriertem YA-MS) und Radio-Aurora; GIRO-Ionosonden live und Es-Wolken im zeitlichen Verlauf. In 35 Sprachen, aktualisiert sich selbst.</p>
         <div class="dl"><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.7.1/E-LAYER-ANALYZER-0.7.1-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.7.1/E-LAYER-ANALYZER-0.7.1-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.7.1/E-LAYER-ANALYZER-0.7.1-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.7.1/E-LAYER-ANALYZER-0.7.1-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=E-LAYER-ANALYZER#download">Alle Systeme (auch FreeBSD, experimentell)</a></div>
         <div class="links"><a href="../programs/e-layer-analyzer.html">Vollständige Beschreibung (Englisch)</a><a href="?p=E-LAYER-ANALYZER#download">Alle Dateien</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">Fernsteuerung des KW-Funkgeräts <span class="ver">0.3.8</span></div>
+        <div class="tag">Fernsteuerung des KW-Funkgeräts <span class="ver">0.3.8</span> <span class="bbadge">0 → 1296 MHz</span></div>
         <p>Fernsteuerung Ihres KW-Funkgeräts über das Internet: AES-256-verschlüsseltes Audio in beide Richtungen, CAT mit Hamlib oder TCI, PTT, CW-Keyer und -Decoder, Digitalbetrieb auf dem Client, Zugriff auch über den Browser des Telefons. Ein Programm für beide PCs: Server (am Funkgerät) und Client (der Operator).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.3.8/IP-TRX-CTRL-0.3.8-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.3.8/IP-TRX-CTRL-0.3.8-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.3.8/IP-TRX-CTRL-0.3.8-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.3.8/IP-TRX-CTRL-0.3.8-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Alle Systeme</a></div>
         <div class="links"><a href="../programs/ip-trx-ctrl.html">Vollständige Beschreibung (Englisch)</a><a href="?p=IP-TRX-CTRL#download">Alle Dateien</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-livetropovhf">
+    <article class="show" id="p-livetropovhf" data-b0="5" data-b1="11">
       <figure class="screen"><img loading="lazy" src="../assets/shots/livetropovhf.jpg" alt="LIVETROPOVHF"></figure>
       <div class="txt">
         <h3 class="pname">LIVETROPOVHF</h3>
-        <div class="tag">Live VHF/UHF tropo <span class="ver">1.4.0</span></div>
+        <div class="tag">Live VHF/UHF tropo <span class="ver">1.4.0</span> <span class="bbadge">144 MHz → 10 GHz</span></div>
         <p>Troposphärische VHF/UHF-Ausbreitung live ab 144 MHz: Vorhersagekarten von Hepburn und F5LEN, Live-Spots aus DX-Clustern, RBN, PSKReporter und deinen eigenen WSJT-X/JTDX/MSHV-Dekodierungen, eigene Vorhersage mit Linkbudget zwischen zwei Stationen (Gelände, Beugung, Troposcatter, Ducts, Rauschen, Digitalmodi). Auch für Windows 7.</p>
         <div class="dl"><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.4.0/LIVETROPOVHF-1.4.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.4.0/LIVETROPOVHF-1.4.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.4.0/LIVETROPOVHF-1.4.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.4.0/LIVETROPOVHF-1.4.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=LIVETROPOVHF#download">Alle Systeme</a></div>
         <div class="links"><a href="../programs/livetropovhf.html">Vollständige Beschreibung (Englisch)</a><a href="?p=LIVETROPOVHF#download">Alle Dateien</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videolektionen</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -407,6 +424,6 @@
 
 <script>window.T={"js": {"yes": "ja", "no": "nein, weist darauf hin", "auto": "aktualisiert sich selbst: ", "na": "Für dieses System nicht verfügbar: siehe die Hinweise unter „Für jedes System“.", "of": " von "}, "sys": {"win64": "Windows 10/11 64 Bit", "win32": "Windows 10/11 32 Bit", "winarm": "Windows auf ARM (Snapdragon-PCs)", "win7_64": "Windows 7 SP1, 8, 8.1 64 Bit", "win7_32": "Windows 7 SP1, 8, 8.1 32 Bit", "mac_arm": "macOS Apple Silicon (M1–M4)", "mac_intel": "macOS Intel", "deb64": "Debian, Ubuntu, Mint (x86_64)", "rpm64": "Fedora, openSUSE (x86_64)", "arch64": "Arch, Manjaro, EndeavourOS (x86_64)", "slack64": "Slackware (x86_64)", "alpine64": "Alpine Linux (x86_64)", "lin64": "Jedes Linux x86_64 (AppImage, portabel)", "lin32": "32-Bit-PC-Linux (i686)", "rpi64": "Raspberry Pi OS 64 Bit", "rpi32": "Raspberry Pi OS 32 Bit", "linarm64": "Jedes Linux ARM64 (AppImage, portabel)", "rpmarm": "Fedora, openSUSE auf ARM", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Linux-armv7l-Boards (32-Bit-ARM)", "freebsd": "FreeBSD (experimentell)", "openbsd": "OpenBSD (nicht getestet)", "other": "Sonstiges (Quellen, Paketmanager)"}, "kind": {"setup": "Installer", "portable": "portabel", "dmg": ".dmg-Abbild", "app": "nur App (.zip)", "appimage": "AppImage", "deb": ".deb-Paket", "rpm": ".rpm-Paket", "arch": "Arch-Paket", "txz": "Slackware-Paket", "zip": "Zip-Archiv", "src": "Quellen", "mgr": "Manifeste für winget/scoop/chocolatey"}};window.LANG="de";</script>
 <script src="../assets/downloads.js?v=5"></script>
-<script src="../assets/site.js?v=5"></script>
+<script src="../assets/site.js?v=6"></script>
 </body>
 </html>

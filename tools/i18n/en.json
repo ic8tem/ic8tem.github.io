@@ -170,5 +170,19 @@
 "nyaec1914_p": "YAEC 1.9.14: macOS fix. With Mono 6.12 and XQuartz YAEC could stop at once because it did not find the libX11.dylib library: the launcher now finds it by itself in /opt/X11/lib. If your Mac has a version that does not start, download the .dmg of the latest release by hand once; the README has the Mac warnings.",
 "nyaec1914_w": "What's new",
 "nyaecdgrd_p": "New video on YouTube: Dgrd explained. Animations show how the Earth-Moon distance and the sky noise behind the Moon degrade the EME path, how Dgrd is computed (the same formula as WSJT-X), one month of Dgrd at 144 and 1296 MHz and where to find it in YAEC. The sources are shown at the end.",
-"nyaecdgrd_w": "Watch the video"
+"nyaecdgrd_w": "Watch the video",
+"nav_bands": "By band",
+"bands_h": "Which band do you work?",
+"bands_p": "Pick a band: the programs that cover it light up.",
+"bands_hint": "Click a band to highlight the programs that cover it; click again to clear.",
+"bands_none": "no band selected",
+"bands_sel": "band",
+"w_yanec": "antennas, all bands",
+"w_yams": "meteor scatter",
+"w_yaec": "EME",
+"w_ela": "E layer",
+"w_ltv": "tropospheric",
+"w_ip": "remote radio (higher with transverters)",
+"nltv140_w": "What's new (CHANGELOG)",
+"nltv140_p": "1.4.0 is out: live confirmations also from FM-DX (public webservers) and AIS, from your own receiver or from the Norwegian coastal stations, direct shore reception only; GFS checked against the nearest radiosonde station (NOAA IGRA); new \"Confidence\" line (high/medium/low) for each path forecast; full ITU-R P.452-18, checked against the 194 official ITU test cases (mean deviation 0.06 dB), ITM matches the NTIA cases; lighter with identical results (callsign database from 110 to 12 MB, memory-mapped terrain, no useless map redraws); single instance, mouse wheel on the panel, guides in 36 languages. Updates install automatically."
 }

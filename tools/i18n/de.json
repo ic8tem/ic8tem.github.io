@@ -170,5 +170,19 @@
 "nyaec1914_p": "YAEC 1.9.14: Korrektur für macOS. Mit Mono 6.12 und XQuartz konnte YAEC sofort anhalten, weil die Bibliothek libX11.dylib nicht gefunden wurde: der Starter sucht sie jetzt selbst in /opt/X11/lib. Wer auf dem Mac eine Version hat, die nicht startet, lädt einmal von Hand die .dmg der letzten Version; im README stehen die Hinweise für den Mac.",
 "nyaec1914_w": "Neuerungen",
 "nyaecdgrd_p": "Neues Video auf YouTube: Dgrd erklärt. Animationen zeigen, wie die Entfernung Erde-Mond und das Himmelsrauschen hinter dem Mond die EME-Strecke verschlechtern, wie Dgrd berechnet wird (dieselbe Formel wie in WSJT-X), einen Monat Dgrd auf 144 und 1296 MHz und wo man sie in YAEC findet. Am Ende die Quellen.",
-"nyaecdgrd_w": "Video ansehen"
+"nyaecdgrd_w": "Video ansehen",
+"nav_bands": "Nach Band",
+"bands_h": "Auf welchem Band arbeitest du?",
+"bands_p": "Wähle das Band: Die Programme, die es abdecken, leuchten auf.",
+"bands_hint": "Klick auf ein Band hebt die passenden Programme hervor; ein zweiter Klick hebt die Wahl auf.",
+"bands_none": "kein Band gewählt",
+"bands_sel": "Band",
+"w_yanec": "Antennen, alle Bänder",
+"w_yams": "Meteorscatter",
+"w_yaec": "EME",
+"w_ela": "E-Schicht",
+"w_ltv": "troposphärisch",
+"w_ip": "Funkgerät aus der Ferne (höher mit Transverter)",
+"nltv140_w": "Neuerungen (CHANGELOG)",
+"nltv140_p": "1.4.0 ist da: Live-Bestätigungen auch aus FM-DX (öffentliche Webserver) und AIS, vom eigenen Empfänger oder von den norwegischen Küstenstationen, nur direkte Empfänge an Land; GFS-Prüfung mit der nächsten Radiosondenstation (NOAA IGRA); neue Zeile „Zuverlässigkeit“ (hoch/mittel/niedrig) für jede Streckenvorhersage; vollständige ITU-R P.452-18, geprüft mit den 194 offiziellen ITU-Testfällen (mittlere Abweichung 0,06 dB), ITM gleich den NTIA-Fällen; leichter bei gleichen Ergebnissen (Rufzeichendatenbank von 110 auf 12 MB, Gelände aus Memory-Mapped-Datei, keine unnötigen Neuberechnungen der Karte); nur eine Instanz, Mausrad im Seitenbereich, Anleitungen in 36 Sprachen. Updates kommen automatisch."
 }

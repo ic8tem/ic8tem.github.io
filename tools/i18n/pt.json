@@ -170,5 +170,19 @@
 "nyaec1914_p": "YAEC 1.9.14: correção para macOS. Com o Mono 6.12 e o XQuartz o YAEC podia parar logo por não encontrar a biblioteca libX11.dylib: agora o lançador procura-a sozinho em /opt/X11/lib. Se o teu Mac tem uma versão que não arranca, descarrega uma vez à mão o .dmg da última versão; no README estão os avisos para Mac.",
 "nyaec1914_w": "Novidades",
 "nyaecdgrd_p": "Novo vídeo no YouTube: a Dgrd explicada. Com animações vê-se como a distância Terra-Lua e o ruído de céu atrás da Lua degradam a ligação EME, como se calcula a Dgrd (a mesma fórmula do WSJT-X), um mês de Dgrd em 144 e 1296 MHz e onde encontrá-la no YAEC. No fim, as fontes.",
-"nyaecdgrd_w": "Ver o vídeo"
+"nyaecdgrd_w": "Ver o vídeo",
+"nav_bands": "Por banda",
+"bands_h": "Em que banda trabalha?",
+"bands_p": "Escolha a banda: acendem-se os programas que a cobrem.",
+"bands_hint": "Clique numa banda para destacar os programas que a cobrem; um segundo clique tira a escolha.",
+"bands_none": "nenhuma banda escolhida",
+"bands_sel": "banda",
+"w_yanec": "antenas, todas as bandas",
+"w_yams": "meteor scatter",
+"w_yaec": "EME",
+"w_ela": "camada E",
+"w_ltv": "troposférica",
+"w_ip": "rádio à distância (acima com transverter)",
+"nltv140_w": "Novidades (CHANGELOG)",
+"nltv140_p": "Saiu a 1.4.0: confirmações ao vivo também de FM-DX (servidores web públicos) e AIS, do próprio receptor ou das estações costeiras norueguesas, só recepções diretas em terra; GFS verificado com a estação de radiossondagem mais próxima (NOAA IGRA); nova linha «Fiabilidade» (alta/média/baixa) para cada previsão de percurso; ITU-R P.452-18 completo, verificado com os 194 casos oficiais da UIT (desvio médio 0,06 dB), ITM igual aos casos NTIA; mais leve com os mesmos resultados (base de indicativos de 110 para 12 MB, terreno em ficheiro mapeado, mapa sem recálculos inúteis); uma só cópia aberta, roda do rato no painel, guias em 36 línguas. As atualizações chegam sozinhas."
 }
