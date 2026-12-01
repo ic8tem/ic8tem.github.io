@@ -2,6 +2,8 @@
 
 *a cura di Costantino IC8TEM*
 
+🍎 **Thanks to Randolf DL6KAI** for his help in developing the macOS version. · **Grazie a Randolf DL6KAI** per l'aiuto nello sviluppo della versione per macOS.
+
 Moon position, pointing windows, EME link budget, sky and solar noise calculator for radio amateurs, in 37 languages. Windows, Linux and macOS (Linux and macOS with Mono).
 
 Posizione della Luna, finestre di puntamento, budget del collegamento EME, rumore del cielo e del Sole per radioamatori, in 37 lingue. Windows, Linux e macOS (Linux e macOS con Mono).
@@ -105,14 +107,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.17** – Thanks to Randolf DL6KAI for his help in developing the macOS version, in the AUTHOR CONTACTS AND ACKNOWLEDGEMENTS tab.
 - **1.9.16** – macOS: YAEC stopped at once with «GdipCreateFromXDrawable_linux», because Mono's libgdiplus for the Mac cannot draw in XQuartz windows: YAEC.app now contains its own libgdiplus with X11, for Intel and for Apple Silicon (also with Mono under Rosetta), and the launcher uses it instead of Mono's.
 - **1.9.15** – Tsky along the ecliptic now comes from the 408 MHz Haslam (1982) map, averaged over a 15° beam, with the extragalactic background of Lawson (1987), instead of the WSJT-X table; Dgrd is referred to the minimum perigee (356 400 km) and to the coldest sky on the ecliptic: average difference from WSJT-X about 0.2 dB, at most about 1 dB near the galactic centre; polarization angle from Meeus's parallactic angle (identical values). YAEC no longer contains WSJT-X code.
-- **1.9.14** – macOS: YAEC did not start because «libX11.dylib» was not found (Mono 6.12 with XQuartz, also on Apple Silicon): the launcher now tells Mono where the XQuartz libraries are (/opt/X11/lib) and starts the Mono binary directly; if XQuartz is incomplete a message says so.
 
 **Italiano**
+- **1.9.17** – Ringraziamenti a Randolf DL6KAI per l'aiuto nello sviluppo della versione per macOS, nella linguetta CONTATTI DELL'AUTORE E RINGRAZIAMENTI.
 - **1.9.16** – macOS: YAEC si fermava subito con «GdipCreateFromXDrawable_linux», perché la libgdiplus di Mono per il Mac non sa disegnare nelle finestre di XQuartz: YAEC.app ora contiene una sua libgdiplus con X11, per Intel e per Apple Silicon (anche con Mono sotto Rosetta), e il lanciatore la usa al posto di quella di Mono.
 - **1.9.15** – Tsky lungo l'eclittica ricavata dalla mappa a 408 MHz di Haslam (1982), mediata su un fascio di 15°, con il fondo extragalattico di Lawson (1987), al posto della tabella di WSJT-X; Dgrd riferita al perigeo minimo (356 400 km) e al cielo più freddo dell'eclittica: scarto medio dai valori di WSJT-X circa 0,2 dB, al massimo circa 1 dB vicino al centro galattico; angolo di polarizzazione dall'angolo parallattico di Meeus (valori identici). YAEC non contiene più codice di WSJT-X.
-- **1.9.14** – macOS: YAEC non partiva per «libX11.dylib» non trovata (Mono 6.12 con XQuartz, anche su Apple Silicon): il lanciatore ora indica a Mono dove sono le librerie di XQuartz (/opt/X11/lib) e avvia direttamente il binario di Mono; se XQuartz è incompleto lo dice con un avviso.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 
