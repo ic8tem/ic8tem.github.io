@@ -188,5 +188,6 @@
 "nyaec1916_p": "YAEC 1.9.16：macOS 修复。1.9.14 之后 YAEC 能找到 libX11，但会因「GdipCreateFromXDrawable_linux」而停止，因为 Mono 为 Mac 提供的 libgdiplus 无法在 XQuartz 窗口中绘图。现在 YAEC.app 自带支持 X11 的 libgdiplus，适用于 Intel 和 Apple Silicon（包括在 Rosetta 下运行的 Mono），已在 Mono 6.12 和 XQuartz 上测试。如果您 Mac 上的版本无法启动，请手动下载一次 .dmg。",
 "nyaec1916_w": "新内容",
 "nltv141_p": "重要修复：电台在短波（例如 21 MHz）时通过 UDP 从 WSJT-X、JTDX、MSHV 收到的解码，曾被当作 2 米记入地图和存档。现在只收集电台在 144 MHz 及以上的解码；使用变频器时，请在数字模式软件中设置偏移。更新自动安装。",
-"nltv141_w": "更新内容 (CHANGELOG)"
+"nltv141_w": "更新内容 (CHANGELOG)",
+"v_ltv_140": "预报的新功能"
 }

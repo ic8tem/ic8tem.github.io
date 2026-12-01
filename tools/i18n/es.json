@@ -188,5 +188,6 @@
 "nyaec1916_p": "YAEC 1.9.16: corrección para macOS. Tras la 1.9.14 YAEC encontraba libX11 pero se detenía con «GdipCreateFromXDrawable_linux», porque la libgdiplus de Mono para Mac no sabe dibujar en las ventanas de XQuartz. Ahora YAEC.app contiene su propia libgdiplus con X11, para Intel y Apple Silicon (también con Mono bajo Rosetta): probada con Mono 6.12 y XQuartz. Si tu Mac tiene una versión que no arranca, descarga una vez a mano el .dmg.",
 "nyaec1916_w": "Novedades",
 "nltv141_p": "Corrección importante: las decodificaciones UDP (WSJT-X, JTDX, MSHV) hechas con la radio en HF, por ejemplo en 21 MHz, acababan en el mapa y en el archivo como si fueran de 2 m. Ahora solo se recogen las hechas con la radio desde 144 MHz; con un transverter, configura el desplazamiento en el programa digital. La actualización llega sola.",
-"nltv141_w": "Novedades (CHANGELOG)"
+"nltv141_w": "Novedades (CHANGELOG)",
+"v_ltv_140": "novedades de la previsión"
 }

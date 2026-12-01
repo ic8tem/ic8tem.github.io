@@ -188,5 +188,6 @@
 "nyaec1916_p": "YAEC 1.9.16：macOS 向けの修正。1.9.14 以降、YAEC は libX11 を見つけられるようになりましたが、Mac 用の Mono の libgdiplus が XQuartz のウィンドウに描画できないため「GdipCreateFromXDrawable_linux」で停止していました。YAEC.app に X11 対応の独自の libgdiplus（Intel 用と Apple Silicon 用、Rosetta 上の Mono にも対応）を同梱しました。Mono 6.12 と XQuartz で動作を確認済みです。起動しないバージョンが Mac に入っている場合は、一度だけ .dmg を手動でダウンロードしてください。",
 "nyaec1916_w": "新機能",
 "nltv141_p": "重要な修正：無線機が HF（例 21 MHz）のときに WSJT-X、JTDX、MSHV から UDP で届いたデコードが、2 m のものとして地図と記録に入っていました。今後は 144 MHz 以上のデコードだけを集めます。トランスバーター使用時はデジタルモードのソフトでオフセットを設定してください。更新は自動です。",
-"nltv141_w": "新機能 (CHANGELOG)"
+"nltv141_w": "新機能 (CHANGELOG)",
+"v_ltv_140": "予報の新機能"
 }
