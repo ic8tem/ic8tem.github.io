@@ -101,9 +101,9 @@
       <figure class="screen"><img loading="lazy" src="../assets/shots/yaec.jpg" alt="YAEC"></figure>
       <div class="txt">
         <h3 class="pname">YAEC</h3>
-        <div class="tag">Yet Another EME Calc <span class="ver">1.9.15</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
+        <div class="tag">Yet Another EME Calc <span class="ver">1.9.16</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
         <p>为 EME 通信做准备：根据你的网格定位计算月球位置及与对方电台的共同窗口、多普勒与频率修正、劣化（DGRD）、八木和抛物面天线的链路预算、天空与太阳噪声。「我的地平线」：根据高程数据绘制真实地形轮廓，显示月球轨迹以及它在障碍物后升起和落下的准确时间。支持 37 种语言。</p>
-        <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.15/YAEC-1.9.15-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">所有系统</a></div>
+        <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.16/YAEC-1.9.16-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.16/YAEC-1.9.16-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.16/YAEC-1.9.16-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.16/YAEC-1.9.16-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">所有系统</a></div>
         <div class="links"><a href="../programs/yaec.html">完整介绍（英文）</a><a href="?p=YAEC#download">所有文件</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">手册与技巧</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
@@ -144,6 +144,12 @@
   <h2>动态</h2>
   <p class="sub">最新动态，与 Facebook 群组和主页相同。</p>
   <div class="news">
+    <article class="item">
+      <time>01/12/2026</time>
+      <h3>🍎 YAEC 1.9.16</h3>
+      <p>YAEC 1.9.16：macOS 修复。1.9.14 之后 YAEC 能找到 libX11，但会因「GdipCreateFromXDrawable_linux」而停止，因为 Mono 为 Mac 提供的 libgdiplus 无法在 XQuartz 窗口中绘图。现在 YAEC.app 自带支持 X11 的 libgdiplus，适用于 Intel 和 Apple Silicon（包括在 Rosetta 下运行的 Mono），已在 Mono 6.12 和 XQuartz 上测试。如果您 Mac 上的版本无法启动，请手动下载一次 .dmg。</p>
+      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.16">新内容</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC 1.9.16</a></div>
+    </article>
     <article class="item">
       <time>30/11/2026</time>
       <h3>📡 LIVETROPOVHF 1.4.0</h3>
