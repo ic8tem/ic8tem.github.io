@@ -191,5 +191,7 @@
 "nltv141_w": "Novedades (CHANGELOG)",
 "v_ltv_140": "novedades de la previsión",
 "nyaec1917_p": "YAEC 1.9.17: agradecimiento a Randolf DL6KAI por su ayuda en el desarrollo de la versión para macOS. Con sus pruebas y registros en el Mac se encontraron y corrigieron la ruta de las bibliotecas de XQuartz (1.9.14) y la libgdiplus sin X11 (1.9.16). El agradecimiento está en la pestaña CONTACTOS DEL AUTOR Y AGRADECIMIENTOS, al principio del README y en la wiki.",
-"nyaec1917_w": "Novedades"
+"nyaec1917_w": "Novedades",
+"nyaec1918_p": "YAEC 1.9.18 para macOS: instalación con un solo comando en el Terminal (curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash), que instala también Mono, XQuartz y, si hace falta, Rosetta. A partir de ahí el lanzador actualiza YAEC por sí solo, aunque una versión no arranque, y si YAEC se detiene al iniciar, un clic envía al autor un informe de error (en GitHub o por correo), que se lee antes de enviarlo y no contiene el nombre de usuario. Probado en los Mac Intel y Apple Silicon de GitHub.",
+"nyaec1918_w": "Novedades"
 }

@@ -45,6 +45,14 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
 - **Debian, Ubuntu, Mint, Raspberry Pi** – `sudo apt install ./yaec_x.y_amd64.deb` (Mono is installed too), then start `yaec`.
 - **Other Linux and BSD** – install Mono (`mono-complete`), extract the `.tar.gz` and run `./install.sh`; or use the AppImage.
 - **macOS (experimental)**
+  - **Easiest way (from 1.9.18): one Terminal command.** Open *Terminal*, paste this line and press Enter:
+
+     ```
+     curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash
+     ```
+
+     It installs Mono, XQuartz and, if needed, Rosetta (it asks for your Mac password, which is not shown while you type), downloads the latest YAEC, checks its SHA-256, puts it in *Applications* without the Gatekeeper block and starts it. From then on the launcher updates YAEC by itself, even if an installed version does not start, and if YAEC stops at startup it offers to send the author an error report (on GitHub or by e-mail), which you read before sending; your user name is removed.
+  - **By hand:**
   1. Install [Mono for macOS](https://www.mono-project.com/download/stable/) and [XQuartz](https://www.xquartz.org).
   2. Open the `.dmg` and drag YAEC into *Applications*; the first time, right-click YAEC → *Open* (the app is not signed by Apple).
   3. **Mac with an Apple processor (M1–M4):** Mono runs through **Rosetta 2**. If YAEC does not start (*"Bad CPU type in executable"* in `~/Library/Application Support/YAEC/data/mono-log.txt`), open *Terminal* and run
@@ -59,7 +67,7 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      - Up to 1.9.13 YAEC could stop at once with *"DllNotFoundException: libX11.dylib"* in `mono-log.txt` (Mono 6.12 with XQuartz). From **1.9.14** the launcher finds the XQuartz libraries in `/opt/X11/lib` by itself. Up to 1.9.15 it could then stop with *"EntryPointNotFoundException: GdipCreateFromXDrawable_linux"*: Mono's libgdiplus for the Mac cannot draw in XQuartz windows, so from **1.9.16** YAEC.app contains its own libgdiplus with X11 (Intel and Apple Silicon, also with Mono under Rosetta). If you have an older version that does not start, download the `.dmg` of the latest release by hand once: automatic updates cannot reach a program that does not start.
      - If XQuartz is incomplete, YAEC says so with a message: reinstall it from [xquartz.org](https://www.xquartz.org).
      - The window is drawn by Mono's own Windows Forms through XQuartz, so it looks a little different from Windows.
-     - If YAEC still does not start, send the author the file `~/Library/Application Support/YAEC/data/mono-log.txt`.
+     - If YAEC still does not start, use the *Send on GitHub* / *Send by e-mail* buttons that appear (from 1.9.18), or send the author the file `~/Library/Application Support/YAEC/data/mono-log.txt`.
 - **Updates** – from 1.9.11 YAEC updates itself silently (Windows, AppImage, `.tar.gz`, macOS app): it checks GitHub at start-up and every 30 minutes, downloads in the background and checks SHA-256; on Windows the new version installs when you close YAEC, elsewhere it starts at the next launch; `.deb`, `.rpm`, Arch and Slackware packages are updated with the package manager.
 
 **Italiano**
@@ -67,6 +75,14 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
 - **Debian, Ubuntu, Mint, Raspberry Pi** – `sudo apt install ./yaec_x.y_amd64.deb` (installa anche Mono), poi avvia `yaec`.
 - **Altri Linux e BSD** – installa Mono (`mono-complete`), estrai il `.tar.gz` e lancia `./install.sh`; oppure usa l'AppImage.
 - **macOS (sperimentale)**
+  - **Il modo più semplice (dalla 1.9.18): un solo comando nel Terminale.** Apri *Terminale*, incolla questa riga e premi Invio:
+
+     ```
+     curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash
+     ```
+
+     Installa Mono, XQuartz e, se serve, Rosetta (chiede la password del Mac, che non si vede mentre la scrivi), scarica l'ultima YAEC, ne controlla lo SHA-256, la mette in *Applicazioni* senza il blocco di Gatekeeper e la avvia. Da lì in poi il lanciatore aggiorna YAEC da solo, anche se una versione installata non partisse, e se YAEC si ferma all'avvio propone di mandare all'autore un rapporto d'errore (su GitHub o per e-mail), che leggi prima dell'invio; il nome utente viene tolto.
+  - **A mano:**
   1. Installa [Mono per macOS](https://www.mono-project.com/download/stable/) e [XQuartz](https://www.xquartz.org).
   2. Apri il `.dmg` e trascina YAEC in *Applicazioni*; la prima volta clic destro su YAEC → *Apri* (l'app non è firmata da Apple).
   3. **Mac con processore Apple (M1–M4):** Mono funziona tramite **Rosetta 2**. Se YAEC non parte (*«Bad CPU type in executable»* in `~/Library/Application Support/YAEC/data/mono-log.txt`), apri *Terminale* e scrivi
@@ -81,7 +97,7 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      - Fino alla 1.9.13 YAEC poteva fermarsi subito con *«DllNotFoundException: libX11.dylib»* in `mono-log.txt` (Mono 6.12 con XQuartz). Dalla **1.9.14** il lanciatore trova da solo le librerie di XQuartz in `/opt/X11/lib`. Fino alla 1.9.15 poteva poi fermarsi con *«EntryPointNotFoundException: GdipCreateFromXDrawable_linux»*: la libgdiplus di Mono per il Mac non sa disegnare nelle finestre di XQuartz, quindi dalla **1.9.16** YAEC.app contiene una sua libgdiplus con X11 (Intel e Apple Silicon, anche con Mono sotto Rosetta). Se hai una versione precedente che non parte, scarica a mano una volta il `.dmg` dell'ultima release: l'aggiornamento automatico non può arrivare a un programma che non si avvia.
      - Se XQuartz è incompleto, YAEC lo dice con un avviso: reinstallalo da [xquartz.org](https://www.xquartz.org).
      - La finestra è disegnata dal Windows Forms di Mono attraverso XQuartz, quindi è un po' diversa da quella di Windows.
-     - Se YAEC continua a non partire, manda all'autore il file `~/Library/Application Support/YAEC/data/mono-log.txt`.
+     - Se YAEC continua a non partire, usa i pulsanti *Send on GitHub* / *Send by e-mail* che compaiono (dalla 1.9.18), oppure manda all'autore il file `~/Library/Application Support/YAEC/data/mono-log.txt`.
 - **Aggiornamenti** – dalla 1.9.11 YAEC si aggiorna da solo in silenzio (Windows, AppImage, `.tar.gz`, app per macOS): controlla GitHub all'avvio e ogni 30 minuti, scarica in background e controlla lo SHA-256; su Windows la nuova versione si installa quando chiudi YAEC, altrove parte al prossimo avvio; i pacchetti `.deb`, `.rpm`, Arch e Slackware si aggiornano con il gestore dei pacchetti.
 
 Other languages: the README of each language in the [`lingue`](lingue) folder (links above).
@@ -107,14 +123,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.18** – macOS: installation with a single Terminal command (it also installs Mono, XQuartz and, if needed, Rosetta); the YAEC.app launcher looks for updates and installs them before starting Mono, even when the installed version does not start; if YAEC stops at startup, one click sends the author an error report (on GitHub or by e-mail), which you read before sending and which does not contain your user name.
 - **1.9.17** – Thanks to Randolf DL6KAI for his help in developing the macOS version, in the AUTHOR CONTACTS AND ACKNOWLEDGEMENTS tab.
 - **1.9.16** – macOS: YAEC stopped at once with «GdipCreateFromXDrawable_linux», because Mono's libgdiplus for the Mac cannot draw in XQuartz windows: YAEC.app now contains its own libgdiplus with X11, for Intel and for Apple Silicon (also with Mono under Rosetta), and the launcher uses it instead of Mono's.
-- **1.9.15** – Tsky along the ecliptic now comes from the 408 MHz Haslam (1982) map, averaged over a 15° beam, with the extragalactic background of Lawson (1987), instead of the WSJT-X table; Dgrd is referred to the minimum perigee (356 400 km) and to the coldest sky on the ecliptic: average difference from WSJT-X about 0.2 dB, at most about 1 dB near the galactic centre; polarization angle from Meeus's parallactic angle (identical values). YAEC no longer contains WSJT-X code.
 
 **Italiano**
+- **1.9.18** – macOS: installazione con un solo comando nel Terminale (installa anche Mono, XQuartz e, se serve, Rosetta); il lanciatore di YAEC.app cerca gli aggiornamenti e li installa prima di avviare Mono, anche quando la versione installata non parte; se YAEC si ferma all'avvio, un clic manda all'autore un rapporto d'errore (su GitHub o per e-mail), che si legge prima dell'invio e non contiene il nome utente.
 - **1.9.17** – Ringraziamenti a Randolf DL6KAI per l'aiuto nello sviluppo della versione per macOS, nella linguetta CONTATTI DELL'AUTORE E RINGRAZIAMENTI.
 - **1.9.16** – macOS: YAEC si fermava subito con «GdipCreateFromXDrawable_linux», perché la libgdiplus di Mono per il Mac non sa disegnare nelle finestre di XQuartz: YAEC.app ora contiene una sua libgdiplus con X11, per Intel e per Apple Silicon (anche con Mono sotto Rosetta), e il lanciatore la usa al posto di quella di Mono.
-- **1.9.15** – Tsky lungo l'eclittica ricavata dalla mappa a 408 MHz di Haslam (1982), mediata su un fascio di 15°, con il fondo extragalattico di Lawson (1987), al posto della tabella di WSJT-X; Dgrd riferita al perigeo minimo (356 400 km) e al cielo più freddo dell'eclittica: scarto medio dai valori di WSJT-X circa 0,2 dB, al massimo circa 1 dB vicino al centro galattico; angolo di polarizzazione dall'angolo parallattico di Meeus (valori identici). YAEC non contiene più codice di WSJT-X.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 

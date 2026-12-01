@@ -191,5 +191,7 @@
 "nltv141_w": "更新内容 (CHANGELOG)",
 "v_ltv_140": "预报的新功能",
 "nyaec1917_p": "YAEC 1.9.17：感谢 Randolf DL6KAI 协助开发 macOS 版本。借助他在 Mac 上的测试和日志，找到并修复了 XQuartz 库路径（1.9.14）和不带 X11 的 libgdiplus（1.9.16）问题。致谢位于“作者联系方式与致谢”标签页、README 开头和 wiki 中。",
-"nyaec1917_w": "新内容"
+"nyaec1917_w": "新内容",
+"nyaec1918_p": "YAEC 1.9.18（macOS）：只需在“终端”中运行一条命令即可安装（curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash），同时安装 Mono、XQuartz，必要时安装 Rosetta。此后启动器会自动更新 YAEC，即使某个版本无法启动；如果 YAEC 在启动时停止，点击一下即可向作者发送错误报告（通过 GitHub 或电子邮件），发送前可先阅读，报告中不含用户名。已在 GitHub 的 Intel 和 Apple Silicon Mac 上测试。",
+"nyaec1918_w": "新内容"
 }
