@@ -189,5 +189,7 @@
 "nyaec1916_w": "Novedades",
 "nltv141_p": "Corrección importante: las decodificaciones UDP (WSJT-X, JTDX, MSHV) hechas con la radio en HF, por ejemplo en 21 MHz, acababan en el mapa y en el archivo como si fueran de 2 m. Ahora solo se recogen las hechas con la radio desde 144 MHz; con un transverter, configura el desplazamiento en el programa digital. La actualización llega sola.",
 "nltv141_w": "Novedades (CHANGELOG)",
-"v_ltv_140": "novedades de la previsión"
+"v_ltv_140": "novedades de la previsión",
+"nyaec1917_p": "YAEC 1.9.17: agradecimiento a Randolf DL6KAI por su ayuda en el desarrollo de la versión para macOS. Con sus pruebas y registros en el Mac se encontraron y corrigieron la ruta de las bibliotecas de XQuartz (1.9.14) y la libgdiplus sin X11 (1.9.16). El agradecimiento está en la pestaña CONTACTOS DEL AUTOR Y AGRADECIMIENTOS, al principio del README y en la wiki.",
+"nyaec1917_w": "Novedades"
 }

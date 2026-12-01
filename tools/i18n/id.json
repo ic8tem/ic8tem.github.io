@@ -189,5 +189,7 @@
 "nyaec1916_w": "Yang baru",
 "nltv141_p": "Perbaikan penting: dekode UDP (WSJT-X, JTDX, MSHV) saat radio di HF, misalnya 21 MHz, masuk ke peta dan arsip seolah-olah 2 m. Sekarang hanya dekode dengan radio di 144 MHz ke atas yang dikumpulkan; dengan transverter, atur offset di program mode digital. Pembaruan datang otomatis.",
 "nltv141_w": "Yang baru (CHANGELOG)",
-"v_ltv_140": "yang baru di prakiraan"
+"v_ltv_140": "yang baru di prakiraan",
+"nyaec1917_p": "YAEC 1.9.17: terima kasih kepada Randolf DL6KAI atas bantuannya dalam pengembangan versi macOS. Dengan uji coba dan log-nya di Mac, jalur pustaka XQuartz (1.9.14) dan libgdiplus tanpa X11 (1.9.16) berhasil ditemukan dan diperbaiki. Ucapan terima kasih ada di tab KONTAK PENULIS DAN UCAPAN TERIMA KASIH, di awal README, dan di wiki.",
+"nyaec1917_w": "Yang baru"
 }
