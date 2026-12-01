@@ -186,5 +186,7 @@
 "nltv140_w": "Novità (CHANGELOG)",
 "nltv140_p": "Uscita la 1.4.0: conferme dal vivo anche da FM-DX (webserver pubblici) e AIS, dal proprio ricevitore o dalle stazioni costiere norvegesi, solo ricezioni dirette da terra; verifica del GFS con le radiosonde della stazione più vicina (NOAA IGRA); nuova riga «Affidabilità» (alta/media/bassa) per ogni previsione di tratta; P.452-18 completo, verificato con i 194 casi ufficiali ITU (scarto medio 0,06 dB), ITM identico ai casi NTIA; più leggero a parità di risultati (database dei nominativi da 110 a 12 MB, terreno da file mappato, mappa senza ricalcoli inutili); una sola copia aperta, rotella del mouse sul pannello, guide in 36 lingue. Gli aggiornamenti arrivano da soli.",
 "nyaec1916_p": "YAEC 1.9.16: correzione per macOS. Dopo la 1.9.14 YAEC trovava libX11 ma si fermava con «GdipCreateFromXDrawable_linux», perché la libgdiplus di Mono per il Mac non sa disegnare nelle finestre di XQuartz. Ora YAEC.app contiene una sua libgdiplus con X11, per Intel e Apple Silicon (anche con Mono sotto Rosetta): provata con Mono 6.12 e XQuartz. Chi ha sul Mac una versione che non parte deve scaricare una volta a mano il .dmg.",
-"nyaec1916_w": "Novità della versione"
+"nyaec1916_w": "Novità della versione",
+"nltv141_p": "Correzione importante: le decodifiche UDP (WSJT-X, JTDX, MSHV) fatte con la radio in HF, per esempio a 21 MHz, finivano sulla mappa e negli archivi come se fossero dei 2 m. Ora si raccolgono solo quelle con la radio da 144 MHz in su; con un transverter si imposta lo scostamento nel programma digitale. L'aggiornamento arriva da solo.",
+"nltv141_w": "Novità (CHANGELOG)"
 }
