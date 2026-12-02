@@ -193,5 +193,8 @@
 "nyaec1917_p": "YAEC 1.9.17: Dank an Randolf DL6KAI für die Hilfe bei der Entwicklung der macOS-Version. Mit seinen Tests und Protokollen auf dem Mac wurden der Pfad der XQuartz-Bibliotheken (1.9.14) und die libgdiplus ohne X11 (1.9.16) gefunden und korrigiert. Der Dank steht im Reiter KONTAKT ZUM AUTOR UND DANK, oben im README und im Wiki.",
 "nyaec1917_w": "Neuerungen",
 "nyaec1918_p": "YAEC 1.9.18 für macOS: Installation mit einem einzigen Terminal-Befehl (curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash), der auch Mono, XQuartz und bei Bedarf Rosetta installiert. Danach aktualisiert der Starter YAEC selbst, auch wenn eine Version nicht startet, und bricht YAEC beim Start ab, sendet ein Klick dem Autor einen Fehlerbericht (auf GitHub oder per E-Mail), den man vor dem Senden liest und der den Benutzernamen nicht enthält. Getestet auf den Intel- und Apple-Silicon-Macs von GitHub.",
-"nyaec1918_w": "Neuerungen"
+"nyaec1918_w": "Neuerungen",
+"nip039_p": "IP-TRX-CTRL 0.3.9 dekodiert CW mit dem neuronalen Netz DeepCW (das Modell deepcw-engine von e04, in C# neu geschrieben): Es liest auch Signale unter dem Rauschen, mit automatischer Feinabstimmung; der klassische Decoder bleibt wählbar. Der CW-Wasserfall übernimmt den Stil von SkyRoof von VE3NEA: gleichmäßiger Hintergrund auch mit AGC, Kontrast, die SkyRoof-Paletten (auch für den Panadapter) und schmale Signale, die nicht verschwinden. Dazu 26-40 MB weniger RAM und keine verschwendete CPU bei der Routersuche (UPnP).",
+"nip039_w": "Neu in 0.3.9 (Hinweise)",
+"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/DE-Neu-in-0.3.9"
 }

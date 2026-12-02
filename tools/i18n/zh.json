@@ -193,5 +193,8 @@
 "nyaec1917_p": "YAEC 1.9.17：感谢 Randolf DL6KAI 协助开发 macOS 版本。借助他在 Mac 上的测试和日志，找到并修复了 XQuartz 库路径（1.9.14）和不带 X11 的 libgdiplus（1.9.16）问题。致谢位于“作者联系方式与致谢”标签页、README 开头和 wiki 中。",
 "nyaec1917_w": "新内容",
 "nyaec1918_p": "YAEC 1.9.18（macOS）：只需在“终端”中运行一条命令即可安装（curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash），同时安装 Mono、XQuartz，必要时安装 Rosetta。此后启动器会自动更新 YAEC，即使某个版本无法启动；如果 YAEC 在启动时停止，点击一下即可向作者发送错误报告（通过 GitHub 或电子邮件），发送前可先阅读，报告中不含用户名。已在 GitHub 的 Intel 和 Apple Silicon Mac 上测试。",
-"nyaec1918_w": "新内容"
+"nyaec1918_w": "新内容",
+"nip039_p": "IP-TRX-CTRL 0.3.9 使用 DeepCW 神经网络解码 CW（e04 的 deepcw-engine 模型，用 C# 重写）：即使信号低于噪声也能读出，并带自动微调；仍可选用经典解码器。CW 瀑布图采用 VE3NEA 的 SkyRoof 风格：即使有 AGC 背景也均匀、可调对比度、SkyRoof 调色板（也用于全景显示），窄信号不会消失。此外内存减少 26-40 MB，搜索路由器（UPnP）时不再浪费 CPU。",
+"nip039_w": "0.3.9 新功能（说明）",
+"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9"
 }
