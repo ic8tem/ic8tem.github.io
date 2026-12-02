@@ -196,5 +196,17 @@
 "nyaec1918_w": "Novità della versione",
 "nip039_p": "IP-TRX-CTRL 0.3.9 decodifica il CW con la rete neurale DeepCW (il modello di deepcw-engine di e04, riscritto in C#): legge anche i segnali sotto il rumore, con la sintonia fine automatica; il decodificatore classico resta a scelta. La cascata CW prende lo stile di SkyRoof di VE3NEA: fondo uniforme anche con l'AGC, contrasto, le tavolozze di SkyRoof (anche per il panadapter) e segnali stretti che non spariscono. In più 26-40 MB di RAM in meno e niente CPU sprecata nella ricerca del router (UPnP).",
 "nip039_w": "Novità della 0.3.9 (note)",
-"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Funzioni-nuove-della-0.3.9"
+"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Funzioni-nuove-della-0.3.9",
+"nipd0541_p": "IP-DESK-CTRL 0.5.41 (dalla 0.5.33): i file trascinati sul PC remoto finiscono dove li lasci e quelli trascinati fuori dalla sua finestra arrivano sul tuo PC proprio dove li rilasci; più sicurezza (PC fidati legati alla loro chiave, blocco delle richieste ripetute, broker MQTT cifrati con TLS, controllo del codice su GitHub); porte del router aperte da sole anche con IPv6 e PCP; meno processore e memoria a parità di qualità.",
+"nipd0541_w": "Novità",
+"nyanec1100_p": "YA-NEC 1.10.0 (dalla 1.7.3): dipolo trappolato multibanda da 2 a 5 bande con trappole, balun e ROS calcolati con il NEC (idea di SP3RL); tabelle delle misure importate da immagine o PDF con l'OCR e lettura dei progetti dei costruttori; misure di partenza della sonda per trombe e illuminatori da W1GHZ; meno RAM dopo i calcoli grandi, a risultati identici.",
+"nyanec1100_w": "Novità",
+"nyams1829_p": "YA-MS 1.8.29 (dalla 1.8.27): calcolo più leggero con risultati identici (traffico −82% di tempo, PSKReporter −65%, nominativi −78% di memoria), interfaccia anche in slovacco (37 lingue), aggiornamenti verificati con l'impronta SHA-256, scambio tra utenti su broker cifrati TLS, contatti dell'autore nei Crediti. Nuova licenza PolyForm Noncommercial: resta gratuito per ogni uso non commerciale.",
+"nyams1829_w": "Novità",
+"nela071_p": "E-LAYER ANALYZER 0.7.1 (dalla 0.6.7): nuova PREVISIONE in SPORADIC-E che riconosce le nubi Es in formazione (spot 28-144 MHz e ionosonde GIRO) e verifica dal proprio QTH primo salto, doppio salto Es e misto tropo + Es; METEOR SCATTER allineato a YA-MS 1.8.28; aggiornamenti firmati e orologio controllato con due server NTP. Nuova licenza PolyForm Noncommercial: resta gratuito per ogni uso non commerciale.",
+"nela071_w": "Novità",
+"nltv160_p": "LIVETROPOVHF 1.6.0 (con la 1.5.0): meteo approfondito nel calcolo di tratta con i modelli a maglia fine (AROME HD, ICON-2I, ICON-EU) e il METAR dell'aeroporto più vicino, per vedere l'aria fredda al suolo intorno alle antenne; aggancio agli strati in quota con l'angolo critico; previsioni anche per 222 MHz e 2320 MHz, con PSKReporter su 23 e 13 cm.",
+"nltv160_w": "Novità",
+"nyagt130_p": "YA-GT 1.3.0 (dalla 1.0.2): nuova linguetta Propagazione con la previsione VOACAP verso la stazione cliccata o un locatore (24 ore × bande 160-10 m, SNR, MUF, confronto con gli spot ascoltati) e antenne pronte, anche sul terreno vero di Copernicus; via corta e lunga cliccando un fumetto, greyline, lettura di tanti log di stazione, aggiornamento firmato, 37 lingue.",
+"nyagt130_w": "Novità"
 }

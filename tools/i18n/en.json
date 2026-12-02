@@ -196,5 +196,17 @@
 "nyaec1918_w": "What's new",
 "nip039_p": "IP-TRX-CTRL 0.3.9 decodes CW with the DeepCW neural network (the deepcw-engine model by e04, rewritten in C#): it copies signals even below the noise, with automatic fine tuning; the classic decoder is still available. The CW waterfall takes the style of SkyRoof by VE3NEA: an even background even with AGC, contrast, the SkyRoof palettes (also for the panadapter) and narrow signals that do not disappear. Plus 26-40 MB less RAM and no CPU wasted searching for the router (UPnP).",
 "nip039_w": "What's new in 0.3.9 (notes)",
-"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9"
+"nip039_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9",
+"nipd0541_p": "IP-DESK-CTRL 0.5.41 (since 0.5.33): files dropped on the remote PC land where you drop them, and files dragged out of its window arrive on your PC right where you release them; more security (trusted PCs bound to their key, repeated requests blocked, MQTT brokers encrypted with TLS, code scanning on GitHub); router ports opened automatically also with IPv6 and PCP; less CPU and memory with the same quality.",
+"nipd0541_w": "What's new",
+"nyanec1100_p": "YA-NEC 1.10.0 (since 1.7.3): multiband trap dipole from 2 to 5 bands with traps, balun and SWR computed with NEC (idea by SP3RL); dimension tables imported from images or PDFs with OCR and reading of makers' designs; starting probe dimensions for horns and feeds from W1GHZ; less RAM after large runs, with identical results.",
+"nyanec1100_w": "What's new",
+"nyams1829_p": "YA-MS 1.8.29 (since 1.8.27): lighter calculation with identical results (traffic −82% time, PSKReporter −65%, callsigns −78% memory), interface also in Slovak (37 languages), updates verified with the SHA-256 fingerprint, user exchange over TLS-encrypted brokers, author contacts in the Credits. New PolyForm Noncommercial license: still free for any non-commercial use.",
+"nyams1829_w": "What's new",
+"nela071_p": "E-LAYER ANALYZER 0.7.1 (since 0.6.7): new FORECAST in SPORADIC-E that spots Es clouds as they form (28-144 MHz spots and GIRO ionosondes) and checks from your own QTH single hop, double-hop Es and mixed tropo + Es; METEOR SCATTER aligned with YA-MS 1.8.28; signed updates and PC clock checked against two NTP servers. New PolyForm Noncommercial license: still free for any non-commercial use.",
+"nela071_w": "What's new",
+"nltv160_p": "LIVETROPOVHF 1.6.0 (with 1.5.0): in-depth weather in the path calculation with fine-mesh models (AROME HD, ICON-2I, ICON-EU) and the nearest airport's METAR, to see cold air on the ground around the antennas; coupling to elevated layers with the critical angle; forecasts also for 222 MHz and 2320 MHz, with PSKReporter on 23 and 13 cm.",
+"nltv160_w": "What's new",
+"nyagt130_p": "YA-GT 1.3.0 (since 1.0.2): new Propagation tab with the VOACAP forecast towards the clicked station or a locator (24 hours × 160-10 m bands, SNR, MUF, check against heard spots) and ready-made antennas, also on real Copernicus terrain; short and long path by clicking a bubble, greyline, many station logs read together, signed updates, 37 languages.",
+"nyagt130_w": "What's new"
 }
