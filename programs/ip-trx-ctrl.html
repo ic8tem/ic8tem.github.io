@@ -155,6 +155,13 @@
 </tr>
 </tbody>
 </table>
+<h3>Install with a package manager</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<pre><code class="language-sh">brew tap ic8tem/tap
+brew trust --cask ic8tem/tap/ip-trx-ctrl
+brew install --cask ic8tem/tap/ip-trx-ctrl
+</code></pre>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
 <h2>Automatic updates</h2>
 <p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
 <p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>

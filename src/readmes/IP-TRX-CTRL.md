@@ -30,6 +30,18 @@ The files are on the **Releases** page; at the top of every release there is the
 | **FreeBSD amd64** | — | — | not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter) |
 | **macOS** | `…-osx-arm64.dmg` (Apple Silicon) or `…-osx-x64.dmg` (Intel); app only: `…-app.zip` | yes, if the app is in Applications or another writable folder | Hamlib with `brew install hamlib`; at first start right-click the app › Open |
 
+### Install with a package manager
+
+**macOS — Homebrew** (Apple Silicon and Intel, [ic8tem/homebrew-tap](https://github.com/ic8tem/homebrew-tap)):
+
+```sh
+brew tap ic8tem/tap
+brew trust --cask ic8tem/tap/ip-trx-ctrl
+brew install --cask ic8tem/tap/ip-trx-ctrl
+```
+
+**Windows — winget**: `winget install ic8tem.IP-TRX-CTRL` (x64, x86 and ARM64), as soon as Microsoft accepts the package ([request](https://github.com/microsoft/winget-pkgs/pull/494933)).
+
 ## Automatic updates
 
 From **0.3.2** the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so **only when no session is running and nothing is being transmitted**: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.
