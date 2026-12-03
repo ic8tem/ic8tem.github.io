@@ -58,10 +58,13 @@ By Costantino Cerrotta IC8TEM. Free, for Windows, Linux, Raspberry Pi and Mac. I
 - <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>);
 - <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>);
 - <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>;
+- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; update by installing the new package);
+- <strong>FreeBSD amd64</strong> (experimental, untested): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (see <code>LEGGIMI-FREEBSD.txt</code>);
 - <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>;
 - <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> or the 64- and 32-bit tar.gz;
 - <strong>Linux ARM</strong> (e.g. Slackware ARM64, armv7l boards): <code>...-linux-arm64.tar.gz</code> or <code>...-linux-armv7l.tar.gz</code>;
-- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip).</p>
+- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip). If macOS blocks the first launch: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>.
+- <strong>Mac with Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (installs to Applications/YA-MS);</p>
 <p>Data stay in the <code>data</code> folder next to the program. Full instructions in the <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> and in <code>LEGGIMI.txt</code>.</p>
 <p>From 1.8.0 YA-MS checks GitHub for a new version by itself and updates with one click (<strong>Updates</strong> button at the bottom), keeping the <code>data</code> folder; if program files are missing it offers to download them again.</p>
 <h2>Main source</h2>
