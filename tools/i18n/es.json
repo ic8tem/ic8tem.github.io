@@ -208,5 +208,7 @@
 "nltv160_p": "LIVETROPOVHF 1.6.0 (con la 1.5.0): meteorología detallada en el cálculo de trayecto con modelos de malla fina (AROME HD, ICON-2I, ICON-EU) y el METAR del aeropuerto más cercano, para ver el aire frío junto al suelo alrededor de las antenas; acoplamiento a capas elevadas con el ángulo crítico; previsiones también para 222 MHz y 2320 MHz, con PSKReporter en 23 y 13 cm.",
 "nltv160_w": "Novedades",
 "nyagt130_p": "YA-GT 1.3.0 (desde la 1.0.2): nueva pestaña Propagación con la previsión VOACAP hacia la estación pulsada o un localizador (24 horas × bandas de 160-10 m, SNR, MUF, comparación con los spots oídos) y antenas listas, también sobre el terreno real de Copernicus; camino corto y largo pulsando un globo, línea gris, lectura de muchos logs de estación, actualización firmada, 37 idiomas.",
-"nyagt130_w": "Novedades"
+"nyagt130_w": "Novedades",
+"nyaec1919_p": "YAEC 1.9.19 para macOS: también se instala con Homebrew (brew install --cask ic8tem/tap/yaec, con Mono y XQuartz). Con el Mono nativo para Apple Silicon, como el de Homebrew, YAEC se cerraba en cuanto aparecía la ventana por un error de Mono en XGetIMValues: el lanzador ahora desactiva el método de entrada XIM, que no hace falta para el alfabeto latino. Probado en los Mac Intel y Apple Silicon de GitHub.",
+"nyaec1919_w": "Novedades"
 }

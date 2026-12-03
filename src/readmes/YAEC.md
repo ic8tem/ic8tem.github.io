@@ -52,6 +52,7 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      ```
 
      It installs Mono, XQuartz and, if needed, Rosetta (it asks for your Mac password, which is not shown while you type), downloads the latest YAEC, checks its SHA-256, puts it in *Applications* without the Gatekeeper block and starts it. From then on the launcher updates YAEC by itself, even if an installed version does not start, and if YAEC stops at startup it offers to send the author an error report (on GitHub or by e-mail), which you read before sending; your user name is removed.
+  - **With Homebrew (from 1.9.19):** `brew tap ic8tem/tap`, then `brew install --cask ic8tem/tap/yaec` (Mono and XQuartz are installed too).
   - **By hand:**
   1. Install [Mono for macOS](https://www.mono-project.com/download/stable/) and [XQuartz](https://www.xquartz.org).
   2. Open the `.dmg` and drag YAEC into *Applications*; the first time, right-click YAEC → *Open* (the app is not signed by Apple).
@@ -82,6 +83,7 @@ Windows 7, ARM64, i686, Slackware, AppImage, Alpine, FreeBSD and OpenBSD are not
      ```
 
      Installa Mono, XQuartz e, se serve, Rosetta (chiede la password del Mac, che non si vede mentre la scrivi), scarica l'ultima YAEC, ne controlla lo SHA-256, la mette in *Applicazioni* senza il blocco di Gatekeeper e la avvia. Da lì in poi il lanciatore aggiorna YAEC da solo, anche se una versione installata non partisse, e se YAEC si ferma all'avvio propone di mandare all'autore un rapporto d'errore (su GitHub o per e-mail), che leggi prima dell'invio; il nome utente viene tolto.
+  - **Con Homebrew (dalla 1.9.19):** `brew tap ic8tem/tap`, poi `brew install --cask ic8tem/tap/yaec` (installa anche Mono e XQuartz).
   - **A mano:**
   1. Installa [Mono per macOS](https://www.mono-project.com/download/stable/) e [XQuartz](https://www.xquartz.org).
   2. Apri il `.dmg` e trascina YAEC in *Applicazioni*; la prima volta clic destro su YAEC → *Apri* (l'app non è firmata da Apple).
@@ -123,14 +125,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.19** – macOS: YAEC can also be installed with Homebrew (brew install --cask ic8tem/tap/yaec, with Mono and XQuartz); with the native Apple Silicon Mono, such as Homebrew's, YAEC closed as soon as its window appeared (Mono error in XGetIMValues): the launcher now turns off the XIM input method, which Latin-script languages do not need.
 - **1.9.18** – macOS: installation with a single Terminal command (it also installs Mono, XQuartz and, if needed, Rosetta); the YAEC.app launcher looks for updates and installs them before starting Mono, even when the installed version does not start; if YAEC stops at startup, one click sends the author an error report (on GitHub or by e-mail), which you read before sending and which does not contain your user name.
 - **1.9.17** – Thanks to Randolf DL6KAI for his help in developing the macOS version, in the AUTHOR CONTACTS AND ACKNOWLEDGEMENTS tab.
-- **1.9.16** – macOS: YAEC stopped at once with «GdipCreateFromXDrawable_linux», because Mono's libgdiplus for the Mac cannot draw in XQuartz windows: YAEC.app now contains its own libgdiplus with X11, for Intel and for Apple Silicon (also with Mono under Rosetta), and the launcher uses it instead of Mono's.
 
 **Italiano**
+- **1.9.19** – macOS: YAEC si installa anche con Homebrew (brew install --cask ic8tem/tap/yaec, con Mono e XQuartz); con il Mono nativo per Apple Silicon, come quello di Homebrew, YAEC si chiudeva appena compariva la finestra (errore di Mono in XGetIMValues): il lanciatore ora spegne il metodo di input XIM, che per le lingue latine non serve.
 - **1.9.18** – macOS: installazione con un solo comando nel Terminale (installa anche Mono, XQuartz e, se serve, Rosetta); il lanciatore di YAEC.app cerca gli aggiornamenti e li installa prima di avviare Mono, anche quando la versione installata non parte; se YAEC si ferma all'avvio, un clic manda all'autore un rapporto d'errore (su GitHub o per e-mail), che si legge prima dell'invio e non contiene il nome utente.
 - **1.9.17** – Ringraziamenti a Randolf DL6KAI per l'aiuto nello sviluppo della versione per macOS, nella linguetta CONTATTI DELL'AUTORE E RINGRAZIAMENTI.
-- **1.9.16** – macOS: YAEC si fermava subito con «GdipCreateFromXDrawable_linux», perché la libgdiplus di Mono per il Mac non sa disegnare nelle finestre di XQuartz: YAEC.app ora contiene una sua libgdiplus con X11, per Intel e per Apple Silicon (anche con Mono sotto Rosetta), e il lanciatore la usa al posto di quella di Mono.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 
