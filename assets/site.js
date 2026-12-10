@@ -8,7 +8,8 @@ function pickLang(l){ try{ localStorage.setItem('lang', l); }catch(e){} location
   if (window.LANG === 'it' && location.pathname === '/') {
     var saved = null; try{ saved = localStorage.getItem('lang'); }catch(e){}
     var want = saved || (navigator.language || 'it').slice(0,2).toLowerCase();
-    if (want !== 'it' && LANGS.indexOf(want) >= 0 && !/[?&]lang=it/.test(location.search)) { location.replace(langPath(want) + location.search + location.hash); return; }
+    if (LANGS.indexOf(want) < 0) want = 'en';  // lingua che il sito non ha (russo, polacco…): meglio l'inglese dell'italiano
+    if (want !== 'it' && !/[?&]lang=it/.test(location.search)) { location.replace(langPath(want) + location.search + location.hash); return; }
   }
   var T = window.T, sel = document.getElementById('f-sys'); if (!sel || !window.DL) return;
   var res = document.getElementById('f-res'), tab = document.getElementById('f-tab'), q = document.getElementById('f-q'), cnt = document.getElementById('f-cnt');
