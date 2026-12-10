@@ -137,9 +137,13 @@
 "txz": "paquet Slackware",
 "zip": "archive zip",
 "src": "sources",
-"mgr": "manifestes winget/scoop/chocolatey"
+"mgr": "manifestes winget/scoop/chocolatey",
+"flatpak": "paquet Flatpak"
 },
 "d_ltv": "Propagation troposphérique VHF/UHF en direct à partir de 144 MHz : cartes de prévision Hepburn et F5LEN, spots en direct des DX clusters, du RBN, de PSKReporter et de vos décodages WSJT-X/JTDX/MSHV, prévision propre avec bilan de liaison entre deux stations (relief, diffraction, troposcatter, conduits, bruit, modes numériques). Aussi pour Windows 7.",
+"tag_yagt": "Spots, logs et propagation sur la carte",
+"d_yagt": "Qui entend votre indicatif et qui vous entendez sur une carte du monde (Mercator ou azimutale), avec une bulle SNR pour chaque station : PSKReporter, Reverse Beacon Network, clusters DM4X et DXMAPS, vos décodages WSJT-X/JTDX/MSHV par UDP. Chaque fonction est une couche : carrés LoTW, QSO de QLog et d'autres logs, ligne grise, propagation KC2G, aurore NOAA, couverture et prévision VOACAP avec antennes prêtes à l'emploi. Aussi pour Windows 7.",
+"w_yagt": "spots et carte",
 "v_ltv_call3": "base d'indicatifs CALL3",
 "v_ltv_fc": "utiliser la prévision",
 "ltv_course": "Leçons vidéo",

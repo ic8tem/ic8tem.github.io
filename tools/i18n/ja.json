@@ -137,9 +137,13 @@
 "txz": "Slackware パッケージ",
 "zip": "zip アーカイブ",
 "src": "ソースコード",
-"mgr": "winget/scoop/chocolatey のマニフェスト"
+"mgr": "winget/scoop/chocolatey のマニフェスト",
+"flatpak": "Flatpak パッケージ"
 },
 "d_ltv": "144 MHz 以上の VHF/UHF 対流圏伝搬をリアルタイムで：Hepburn と F5LEN の予報マップ、DX クラスター・RBN・PSKReporter・あなたの WSJT-X/JTDX/MSHV のデコードからのライブスポット、2 局間の回線計算付きの独自予報（地形、回折、対流圏散乱、ダクト、雑音、デジタルモード）。Windows 7 にも対応。",
+"tag_yagt": "スポット・ログ・伝搬を地図上に",
+"d_yagt": "あなたのコールサインを受信している局と、あなたが受信している局を世界地図（メルカトルまたは正距方位）に表示し、各局に SNR の吹き出しを付けます：PSKReporter、Reverse Beacon Network、DM4X と DXMAPS のクラスター、UDP 経由の WSJT-X/JTDX/MSHV のデコード。すべての機能はレイヤー：LoTW のグリッド、QLog などのログの QSO、グレイライン、KC2G の伝搬、NOAA のオーロラ、既製アンテナ付きの VOACAP カバレッジと予報。Windows 7 にも対応。",
+"w_yagt": "スポットと地図",
 "v_ltv_call3": "CALL3 コールサインデータベース",
 "v_ltv_fc": "予報の使い方",
 "ltv_course": "ビデオレッスン",

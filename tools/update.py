@@ -46,8 +46,10 @@ rel = load("src/releases.json")
 for repo, pc in cfg["programs"].items():
     try:
         r = json.loads(get(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest", api=True))
-        tag, names = r["tag_name"], [a["name"] for a in r.get("assets", [])]
-        missing = [p for p in MAIN if not any(re.search(p, n) for n in names)]
+        # "exclude" in auto.json: file da non mettere nella tabella dei download (per YA-GT impronte, firme e copie senza versione)
+        skip = re.compile(pc["exclude"]) if pc.get("exclude") else None
+        tag, names = r["tag_name"], [a["name"] for a in r.get("assets", []) if not (skip and skip.search(a["name"]))]
+        missing = [p for p in pc.get("main", MAIN) if not any(re.search(p, n) for n in names)]
         if missing:  # release ancora in caricamento o incompleta: si tiene la precedente
             print(f"{repo} {tag}: mancano i file principali {missing}, resta {rel.get(repo, ['?'])[0]}")
         elif rel.get(repo) != [tag, names]:
@@ -58,7 +60,13 @@ for repo, pc in cfg["programs"].items():
         print(f"{repo}: release non letta ({e})")
     if pc.get("readme"):
         try:
-            md = get(f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/{pc['readme']}")
+            path, _, part = pc["readme"].partition("#")
+            md = get(f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/{path}")
+            if part:  # README bilingue: si prende solo la parte dopo <a id="english"></a>
+                i = md.find(f'<a id="{part}"></a>')
+                if i < 0: raise ValueError(f"sezione #{part} non trovata")
+                md = md[i + len(f'<a id="{part}"></a>'):].lstrip()
+                md = pc.get("readme_head", "") + re.sub(r"^##\s*English\s*\n+", "", md)  # titolo e immagine al posto di "## English"
             dest = f"src/readmes/{repo}.md"
             if md.strip() and md != open(dest, encoding="utf-8").read():
                 open(dest, "w", encoding="utf-8").write(md); changes.append(f"{repo}: README aggiornato")

@@ -137,9 +137,13 @@
 "txz": "Slackware-Paket",
 "zip": "Zip-Archiv",
 "src": "Quellen",
-"mgr": "Manifeste für winget/scoop/chocolatey"
+"mgr": "Manifeste für winget/scoop/chocolatey",
+"flatpak": "Flatpak-Paket"
 },
 "d_ltv": "Troposphärische VHF/UHF-Ausbreitung live ab 144 MHz: Vorhersagekarten von Hepburn und F5LEN, Live-Spots aus DX-Clustern, RBN, PSKReporter und deinen eigenen WSJT-X/JTDX/MSHV-Dekodierungen, eigene Vorhersage mit Linkbudget zwischen zwei Stationen (Gelände, Beugung, Troposcatter, Ducts, Rauschen, Digitalmodi). Auch für Windows 7.",
+"tag_yagt": "Spots, Logs und Ausbreitung auf der Karte",
+"d_yagt": "Wer dein Rufzeichen hört und wen du hörst, auf einer Weltkarte (Mercator oder azimutal), mit einer SNR-Sprechblase für jede Station: PSKReporter, Reverse Beacon Network, DM4X- und DXMAPS-Cluster, deine WSJT-X/JTDX/MSHV-Dekodierungen über UDP. Jede Funktion ist eine Ebene: LoTW-Felder, QSOs aus QLog und anderen Logs, Greyline, KC2G-Ausbreitung, NOAA-Polarlicht, VOACAP-Abdeckung und -Vorhersage mit fertigen Antennen. Auch für Windows 7.",
+"w_yagt": "Spots und Karte",
 "v_ltv_call3": "Rufzeichen-Datenbank CALL3",
 "v_ltv_fc": "Vorhersage nutzen",
 "ltv_course": "Videolektionen",

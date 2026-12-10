@@ -1,5 +1,5 @@
 {
- "_note": "Configurazione dell'aggiornamento automatico (tools/update.py, lanciato da .github/workflows/aggiorna-link.yml). readme: file del README inglese da copiare nel sito (null = README tradotto a mano, non si tocca).",
+ "_note": "Configurazione dell'aggiornamento automatico (tools/update.py, lanciato da .github/workflows/aggiorna-link.yml). readme: file del README inglese da copiare nel sito (null = README tradotto a mano, non si tocca). main: espressioni dei file principali, se diverse da quelle predefinite (YA-GT non ha AppImage: per Linux il tar.gz). exclude: file da non mettere nei download. readme \"README.md#english\": solo la parte inglese di un README bilingue.",
  "programs": {
   "YA-NEC": {
    "readme": "README.en.md"
@@ -18,6 +18,17 @@
   },
   "LIVETROPOVHF": {
    "readme": "README.md"
+  },
+  "ya-gt": {
+   "readme": "README.md#english",
+   "main": [
+    "-win(dows)?-x64-setup\\.exe$",
+    "-linux-x64\\.tar\\.gz$",
+    "(apple-silicon|osx-arm64)\\.dmg$",
+    "(mac-intel|osx-x64)\\.dmg$"
+   ],
+   "exclude": "\\.(sha256|sig)$|^YA-GT-mac-",
+   "readme_head": "# YA-GT\n\n![YA-GT](assets/screenshot-linux.jpg)\n\n"
   }
  },
  "youtube": {

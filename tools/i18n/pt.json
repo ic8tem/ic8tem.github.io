@@ -137,9 +137,13 @@
 "txz": "pacote Slackware",
 "zip": "arquivo zip",
 "src": "fontes",
-"mgr": "manifestos winget/scoop/chocolatey"
+"mgr": "manifestos winget/scoop/chocolatey",
+"flatpak": "pacote Flatpak"
 },
 "d_ltv": "Propagação troposférica VHF/UHF ao vivo a partir de 144 MHz: mapas de previsão de Hepburn e F5LEN, spots ao vivo de DX clusters, RBN, PSKReporter e das tuas próprias descodificações WSJT-X/JTDX/MSHV, previsão própria com balanço de ligação entre duas estações (terreno, difração, troposcatter, condutas, ruído, modos digitais). Também para Windows 7.",
+"tag_yagt": "Spots, logs e propagação no mapa",
+"d_yagt": "Quem ouve o teu indicativo e quem tu ouves num mapa do mundo (Mercator ou azimutal), com um balão de SNR para cada estação: PSKReporter, Reverse Beacon Network, clusters DM4X e DXMAPS, as tuas descodificações WSJT-X/JTDX/MSHV por UDP. Cada função é uma camada: quadrículas LoTW, QSO do QLog e de outros logs, linha cinzenta, propagação KC2G, aurora NOAA, cobertura e previsão VOACAP com antenas prontas. Também para Windows 7.",
+"w_yagt": "spots e mapa",
 "v_ltv_call3": "base de indicativos CALL3",
 "v_ltv_fc": "como usar a previsão",
 "ltv_course": "Videoaulas",

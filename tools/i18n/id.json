@@ -137,9 +137,13 @@
 "txz": "paket Slackware",
 "zip": "arsip zip",
 "src": "kode sumber",
-"mgr": "manifes winget/scoop/chocolatey"
+"mgr": "manifes winget/scoop/chocolatey",
+"flatpak": "paket Flatpak"
 },
 "d_ltv": "Propagasi troposfer VHF/UHF secara langsung mulai 144 MHz: peta prakiraan Hepburn dan F5LEN, spot langsung dari DX cluster, RBN, PSKReporter dan dekode WSJT-X/JTDX/MSHV milik Anda, prakiraan sendiri dengan anggaran tautan antara dua stasiun (medan, difraksi, troposcatter, duct, derau, mode digital). Juga untuk Windows 7.",
+"tag_yagt": "Spot, log, dan propagasi di peta",
+"d_yagt": "Siapa yang mendengar callsign Anda dan siapa yang Anda dengar di peta dunia (Mercator atau azimut), dengan gelembung SNR untuk setiap stasiun: PSKReporter, Reverse Beacon Network, kluster DM4X dan DXMAPS, decode WSJT-X/JTDX/MSHV Anda lewat UDP. Setiap fitur adalah lapisan: kotak LoTW, QSO dari QLog dan log lain, greyline, propagasi KC2G, aurora NOAA, cakupan dan prakiraan VOACAP dengan antena siap pakai. Juga untuk Windows 7.",
+"w_yagt": "spot dan peta",
 "v_ltv_call3": "basis data callsign CALL3",
 "v_ltv_fc": "cara memakai prakiraan",
 "ltv_course": "Pelajaran video",

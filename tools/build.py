@@ -14,6 +14,7 @@ PROGS = [  # file, repo, slug, title, tagline
     ("E-LAYER-ANALYZER", "E-LAYER-ANALYZER", "e-layer-analyzer", "E-LAYER ANALYZER", "VHF propagation via the E layer"),
     ("IP-TRX-CTRL", "IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "Remote control of your HF radio"),
     ("LIVETROPOVHF", "LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropospheric propagation"),
+    ("ya-gt", "ya-gt", "ya-gt", "YA-GT", "Spots of your callsign, LoTW and logs on a layered map"),
 ]
 TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL"}
 
@@ -77,7 +78,7 @@ KIND = {"setup": ("installatore", "installer", True), "portable": ("portatile", 
         "appimage": ("AppImage", "AppImage", True), "deb": ("pacchetto .deb", ".deb package", False),
         "rpm": ("pacchetto .rpm", ".rpm package", False), "arch": ("pacchetto Arch", "Arch package", False),
         "txz": ("pacchetto Slackware", "Slackware package", False), "zip": ("archivio zip", "zip archive", True),
-        "src": ("sorgenti", "sources", False), "mgr": ("manifesti winget/scoop/chocolatey", "winget/scoop/chocolatey manifests", False)}
+        "src": ("sorgenti", "sources", False), "flatpak": ("pacchetto Flatpak", "Flatpak bundle", False), "mgr": ("manifesti winget/scoop/chocolatey", "winget/scoop/chocolatey manifests", False)}
 
 def classify(n):
     s = n.lower()
@@ -97,6 +98,7 @@ def classify(n):
     if s.endswith("_amd64.deb"): return ["deb64"], kind
     if s.endswith("_arm64.deb"): return ["rpi64"], kind
     if s.endswith("_armhf.deb"): return ["rpi32", "armv7"], kind
+    if s.endswith(".flatpak"): return (["linarm64"] if "aarch64" in s else ["lin64"]), "flatpak"
     if s.endswith(".x86_64.rpm"): return ["rpm64"], kind
     if s.endswith(".aarch64.rpm") or s.endswith(".armv7hl.rpm"): return (["rpmarm", "armv7"] if "armv7" in s else ["rpmarm"]), kind
     if kind == "arch": return (["archarm"] if "aarch64" in s else ["arch64"]), kind
@@ -116,11 +118,12 @@ def classify(n):
     return ["other"], kind
 
 rel = json.load(open("src/releases.json", encoding="utf-8"))
+NAME = {"E-LAYER-ANALYZER": "E-LAYER ANALYZER", "ya-gt": "YA-GT"}  # nome mostrato, se diverso dal repository
 rows = []
 for prog, (tag, names) in rel.items():
     for n in names:
         systems, kind = classify(n)
-        rows.append({"p": prog.replace("E-LAYER-ANALYZER", "E-LAYER ANALYZER"), "v": tag.lstrip("v"), "s": systems, "k": kind, "f": n,
+        rows.append({"p": NAME.get(prog, prog), "v": tag.lstrip("v"), "s": systems, "k": kind, "f": n,
                      "e": " ".join(dict((x[0], x[2] + " " + x[1]) for x in SYS)[k] for k in systems),
                      "u": f"https://github.com/ic8tem/{prog}/releases/download/{tag}/{n}"})
 unk = [r["f"] for r in rows if r["s"] == ["other"] and r["k"] not in ("src", "mgr")]
@@ -134,12 +137,13 @@ print("assets/downloads.js", len(rows), "files")
 # ---------- home page in every language ----------
 LANGS = ["it", "en", "fr", "de", "es", "pt", "hi", "ja", "zh", "id"]
 I = {l: json.load(open(f"tools/i18n/{l}.json", encoding="utf-8")) for l in LANGS}
-ver = {p.replace("E-LAYER-ANALYZER", "E-LAYER ANALYZER"): t.lstrip("v") for p, (t, _) in rel.items()}
+ver = {NAME.get(p, p): t.lstrip("v") for p, (t, _) in rel.items()}
+AUTO = json.load(open("src/auto.json", encoding="utf-8"))["programs"]
 def main_files(repo):
     tag, names = rel[repo]
     pick = lambda pat: next(n for n in names if re.search(pat, n))
-    return [("Windows", pick(r"-win(dows)?-x64-setup\.exe$")), ("Linux", pick(r"-x86_64\.AppImage$")),
-            ("macOS Apple Silicon", pick(r"(apple-silicon|osx-arm64)\.dmg$")), ("macOS Intel", pick(r"(mac-intel|osx-x64)\.dmg$"))], tag
+    pats = AUTO.get(repo, {}).get("main") or [r"-win(dows)?-x64-setup\.exe$", r"-x86_64\.AppImage$", r"(apple-silicon|osx-arm64)\.dmg$", r"(mac-intel|osx-x64)\.dmg$"]
+    return [(lab, pick(p)) for lab, p in zip(("Windows", "Linux", "macOS Apple Silicon", "macOS Intel"), pats)], tag
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
@@ -147,6 +151,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("E-LAYER-ANALYZER", "e-layer-analyzer", "E-LAYER ANALYZER", "@tag_ela", "d_ela", []),
     ("IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "@tag_ip", "d_ip", []),
     ("LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropo", "d_ltv", [("https://www.youtube.com/playlist?list=PLbNitGQIwVXQ", "ltv_course")]),
+    ("ya-gt", "ya-gt", "YA-GT", "@tag_yagt", "d_yagt", []),
 ]
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
@@ -157,6 +162,7 @@ BANDPLAN = {  # repo: (from, to, colour, label key, badge)
     "E-LAYER-ANALYZER": (1, 5, "#d4601c", "w_ela", "28 → 144 MHz"),
     "LIVETROPOVHF": (5, 11, "#0a8aa8", "w_ltv", "144 MHz → 10 GHz"),
     "IP-TRX-CTRL": (0, 8, "#4b5d78", "w_ip", "0 → 1296 MHz"),
+    "ya-gt": (0, 8, "#b8456b", "w_yagt", "HF → 1296 MHz"),
 }
 VID = json.load(open("src/videos.json", encoding="utf-8"))
 VIDS = ([(f"https://youtu.be/{v['id']}", v["id"], v["title"].replace("{", "{{").replace("}", "}}"), v.get("sub", "").replace("{", "{{").replace("}", "}}"))
