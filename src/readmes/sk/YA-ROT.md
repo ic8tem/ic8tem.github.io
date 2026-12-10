@@ -1,0 +1,51 @@
+<!-- src: 4fe8c9bdfcce -->
+# YA-ROT
+
+![YA-ROT, kontinentálna mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
+
+Ovládanie anténneho rotátora s azimutálnou mapou, pre Windows (aj 7), Linux, Raspberry Pi a Mac.
+Autor: Costantino Cerrotta IC8TEM, licencia GPL-3.0-or-later. Prvá verejná verzia 0.1.0, **experimentálna**.
+
+## Čo robí
+
+- **Azimutálna ekvidištantná mapa** so stredom vo vašom lokátore, v dvoch základných zobrazeniach: **kontinentálnom** (polomer podľa vlastného výberu, zoom kolieskom myši, štvorce lokátora) a **celosvetovom**. Zobrazuje pevninu, pobrežia a hranice (Natural Earth), kružnice vzdialenosti, greyline, Slnko a Mesiac, lalok antény so zvolenou šírkou zväzku a zadaný smer. Kliknutie na bod zobrazí jeho lokátor, vzdialenosť a azimut; dvojklik natočí anténu.
+- **Rotátory**: Prosistel (D a Combi-Track), Yaesu GS-232A/B (aj k3ng, ERC a podobné), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ a akýkoľvek rotátor Hamlib cez **rotctld**. Protokoly sú prepísané z ovládačov Hamlib.
+- **Rozsah otáčania a prekrytie (overlap)**: predvolený rozsah je podľa ovládača (0–360°, 0–450°, −180…540°); pri rotctld sa načíta z nakonfigurovaného rotátora. Dá sa zadať aj ručne (450, 500, 540°…). Pri prekrytí program zvolí najkratšie otočenie a keď je rotátor za 360°, zobrazí varovanie **OVERLAP**.
+- **Zakázané sektory**: anténa do nich nikdy nesmeruje ani cez ne neprechádza. Príkaz, ktorý by ich vyžadoval, sa odmietne s varovaním.
+- **Horizont terénu** (voliteľný, iba informatívny). Používa výšky Copernicus DEM GLO-90 cez Open-Meteo. Upozorní vás, keď smerujete tam, kde je horizont zakrytý, ale nezabráni vám v tom.
+- **Sledovanie** Mesiaca (efemeridy YAEC), Slnka, satelitov a rádiových zdrojov (tabuľka YAEC).
+  - Satelity používajú SGP4 (SGP.NET), s Keplerovými prvkami CelesTrak aktualizovanými automaticky a frekvenciami SatNOGS korigovanými o Dopplerov posun.
+  - Bez elevačného rotátora sa sleduje iba v azimute.
+- **Príkazy z iných programov**:
+  - PstRotator UDP (port 12000)
+  - N1MM Logger+ (12040)
+  - Win-Test (9871)
+  - AirScout (9872): sledovanie lietadiel funguje aj bez elevácie
+  - WSJT-X/JTDX/MSHV cez UDP (2237)
+  - stavové súbory `wsjtx_status.txt` (WSJT-X, JTDX, NBMODES-IC8TEM) a `mshv_status.txt` (MSHV): keď vo svojom FT8 programe vyberiete stanicu, anténa sa k nej natočí, ak to limity dovolia.
+- **CALL3.TXT**: vyhľadávanie značka → lokátor, aktualizované z rovnakých zdrojov ako LIVETROPOVHF. Ručne zadané záznamy zostávajú navrchu.
+
+![YA-ROT, celosvetová mapa so sledovaním Mesiaca](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png)
+
+## Príručka
+
+Príručka (po taliansky) je vo [wiki](https://github.com/ic8tem/YA-ROT/wiki): inštalácia, prvé spustenie, rotátory, limity a prekrytie, mapa, sledovanie, iné programy, CALL3.TXT, údaje a súbory.
+
+## Zostavenie
+
+Potrebujete [.NET 8 SDK](https://dotnet.microsoft.com/download).
+
+- Windows 10/11: `compila.bat` (alebo `avvia.bat`, ktorý program zostaví pri prvom spustení)
+- Windows 7/8: `compila_win7.bat`
+- Linux, Raspberry Pi, Mac: `./compila.sh`
+
+Všetky údaje (nastavenia, mapy, CALL3.TXT, TLE, horizont, záznam) sú v priečinku `Dati` vedľa programu, nikdy v AppData.
+
+## Poďakovanie
+
+- Protokoly rotátorov: [Hamlib](https://github.com/Hamlib/Hamlib) (ovládač Prosistel od IZ7CRX, gs232a, spid, easycomm, rotorez).
+- Satelity: [SGP.NET](https://github.com/parzivail/SGP.NET) (MIT), [CelesTrak](https://celestrak.org), [SatNOGS DB](https://db.satnogs.org).
+- Mapy: [Natural Earth](https://www.naturalearthdata.com) (public domain).
+- Výšky: Copernicus DEM GLO-90 (© DLR a Airbus, poskytnuté v rámci Copernicus) cez [Open-Meteo](https://open-meteo.com).
+- Správy Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) od DL2ALF.
+- Mesiac, Slnko a rádiové zdroje: YAEC od IC8TEM.
