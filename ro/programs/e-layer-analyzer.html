@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Această pagină nu este încă tradusă în limba ta: iată README-ul în engleză.</p>
-  <article class="md" lang="en">
+  <p class="note">Această pagină este traducerea README-ului programului de pe GitHub.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – analiza modurilor de propagare VHF care implică stratul E: E sporadic (inclusiv multi-hop și intercontinental), FAI, meteor scatter (cu programul YA-MS integrat) și aurora radio.
+De Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, același aspect ca YA-MS.
+Fără date în AppData: totul rămâne în folderul <code>data</code> de lângă program.</p>
+<h2>Distribuții și actualizări</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Sistem</th>
+<th>Pachet (pagina Releases)</th>
+<th>Actualizare automată</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 și 11: 64 de biți, 32 de biți, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> sau zip-urile portabile</td>
+<td>da</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 și 8.1 (64 și 32 de biți, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> sau zip-urile portabile <code>-win7-...</code></td>
+<td>da</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon și Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> sau <code>-app.zip</code></td>
+<td>da</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Orice Linux x86_64 și aarch64</td>
+<td><code>.AppImage</code> sau <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>da</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 și 32 de biți, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>da</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 și aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>da</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>nu</strong>: instalați noul <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>nu</strong>: instalați noul <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>nu</strong>: instalați noul pachet</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 și ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>nu</strong>: <code>upgradepkg</code> cu noul pachet</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, netestat</strong>)</td>
+<td>da, dacă programul pornește</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Actualizările automate, silențioase, funcționează cu toate pachetele <strong>cu excepția celor ale managerilor de pachete de sistem</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): acolo programul anunță noua versiune, pe care o instalați cu noul pachet, ca prima dată.
+Nu există versiuni pentru Linux i686 (PC-uri pe 32 de biți) și OpenBSD, deoarece .NET nu există pentru aceste sisteme.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>Filă</th>
+<th>Conținut</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>hartă azimutală (salt unic sau distanță maximă) sau hartă dreptunghiulară, spoturi cu primele salturi ale ambelor stații, nori Es pe pătratele Maidenhead, tabelul de salturi al lui IK3XTV, regula de 144 MHz</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>un log ADIF întreg (și al altor stații): QSO-uri pe zile și ore, skip pe sectoare, foEs, verificare multi-hop, deplasarea norilor</td>
 </tr>
 <tr>
-<td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>IONOSONDE</td>
+<td>foEs, foF2 și MUF(D) în timp real de la ionosondele GIRO (la fiecare 15 minute), grafic pe 24 de ore, MUF pentru E sporadic la 1000-2400 km cu benzile care se deschid, comparație cu foEs derivat din spoturi</td>
 </tr>
 <tr>
-<td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>NORI Es ÎN TIMP</td>
+<td>nori Es pas cu pas (5-15 minute) pe celule de 1-4°, foEs minim și NmE cu metoda Chartier 2022, din spoturile sesiunii, un log ADIF sau spoturi CSV</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>Lanțuri multi-hop 50 MHz</td>
+<td>în SPORADIC-E, Precursori multi-hop: primul și ultimul salt scurt cu o MUF în jur de 50 MHz și salturi centrale (condițiile lui IC8TEM), lanțuri de la QTH-ul vostru, coridoare în toată lumea și «găsește norul» (doar unde există stații), proiecția propriului semnal (puncte roz), avertizare în partea de sus, verificare în BENCHMARK 50 MHz cu spoturi CSV; salt dublu egal până la aproximativ 4700 km (salturi «2 =», ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>urma de scatter a punctelor de împrăștiere pentru o pereche de stații și curbe de izo-reflexie (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>YA-MS complet (ultima versiune)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>ovalul OVATION, Kp, vântul solar (NOAA SWPC), urma de scatter auroral și izo-reflexie, spoturi <AU>/<AUR> cu calculul</td>
 </tr>
 <tr>
-<td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>COLECTARE DATE</td>
+<td>3 sesiuni telnet (cluster la alegere, RBN, cluster DM4X cu PSKReporter), PSKReporter MQTT, WSJT-X UDP, spoturi colectate, arhiva CALL3</td>
 </tr>
 <tr>
-<td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>SETĂRI</td>
+<td>opțiuni generale (stație, limbă, culori, font, continent, oră, actualizări) și repartizarea spoturilor între file, cu filtrele și un test pe un rând</td>
 </tr>
 <tr>
-<td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>LOG ADIF</td>
+<td>pătrate lucrate și confirmate, bandă cu bandă de la 28 MHz în sus</td>
 </tr>
 <tr>
-<td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>SURSE</td>
+<td>sursele citate de program</td>
 </tr>
 <tr>
-<td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>REZUMATUL OPȚIUNILOR DE CALCUL / MANUAL DE UTILIZARE / RAPORT TEHNIC</td>
+<td>formule și opțiuni de calcul, manual de utilizare detaliat, raport tehnic despre opțiuni (exportabil în Word)</td>
 </tr>
 <tr>
-<td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>TABEL DE SALTURI</td>
+<td>câte salturi sunt necesare pe 50 MHz de la 500 la 12000 km (pași de 100 km), cu foEs-ul fiecărui salt și sursele (exportabil în Word)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Surse principale: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; tabelul de salturi Es al lui F. Egano IK3XTV.</p>
+<h2>Compilare</h2>
+<p>Programele de instalare sunt produse de GitHub Actions (<code>.github/workflows/build.yml</code>) la fiecare actualizare a ramurii <code>release</code>
+(versiunea din fișierul <code>VERSION</code>). La fiecare push pe <code>main</code>: compilare de verificare pe Linux, log pe ramura <code>ci-log</code>
+și capturi de ecran ale filelor pe ramura <code>ci-screenshots</code>.
+Local: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; pachetele Linux cu <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Documente Word: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Mulțumiri</h2>
+<p>Pentru dezvoltarea E sporadic pe 50 MHz: Johan IW2DNI și Fabio IZ7NLJ.</p>
+<h2>Licență</h2>
+<p>E-LAYER ANALYZER este software liber: îl puteți redistribui și modifica în condițiile GNU General Public License versiunea 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), aceeași ca YA-MS, pe care programul îl conține. Este distribuit fără nicio garanție. Datele surselor externe rămân proprietatea organismelor respective, în condițiile lor (de exemplu datele ionosondelor GIRO, CC BY-NC-SA 4.0, doar uz necomercial); lista se află în fila SURSE.</p>
+<h3>Verificarea licenței (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Cod</strong>: GNU GPL-3.0; <code>COPYING</code> este textul oficial, nemodificat, al Free Software Foundation, iar GitHub recunoaște licența.</li>
+<li><strong>Biblioteci incluse</strong>: Avalonia 11.2.3 (MIT), fontul Inter (SIL Open Font License 1.1), runtime-ul .NET (MIT): toate compatibile cu GPL-3.0.</li>
+<li><strong>Date incluse în pachet</strong>: coeficienții IGRF-14 (IAGA, distribuiți de NOAA NCEI ca material guvernamental nesupus drepturilor de autor); <code>call3.txt</code> din JTDX (arhivă indicativ → locator, sursa [21]).</li>
+<li><strong>Date descărcate în timpul funcționării programului</strong> (neincluse în pachet): Natural Earth (domeniu public); NOAA SWPC (date ale guvernului SUA, domeniu public); ionosondele GIRO (CC BY-NC-SA 4.0, doar uz necomercial); APRS-IS doar în citire, fără parolă și fără trimitere de pachete; spoturi publice DX cluster, RBN și PSKReporter. Arhiva de spoturi rămâne pe calculatorul utilizatorului.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Susțineți proiectul</h2>
+<p>E-LAYER ANALYZER este gratuit. Dacă vi se pare util, îmi puteți oferi o cafea pe <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupul de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

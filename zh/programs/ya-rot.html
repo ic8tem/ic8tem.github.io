@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本页尚未翻译成你的语言：以下为英文 README。</p>
-  <article class="md" lang="en">
+  <p class="note">本页是 GitHub 上该程序 README 的译文。</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT，洲际地图" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>带方位地图的天线旋转器控制程序，适用于 Windows（包括 Windows 7）、Linux、Raspberry Pi 和 Mac。
+作者：Costantino Cerrotta IC8TEM，许可证 GPL-3.0-or-later。首个公开版本 0.1.0，<strong>实验性</strong>。</p>
+<h2>功能</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
-<li>N1MM Logger+ (12040)</li>
-<li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li><strong>方位等距地图</strong>，以你的网格定位为中心，有两种总体布局：<strong>洲际</strong>（半径自选，鼠标滚轮缩放，网格方块）和<strong>全球</strong>。它显示陆地、海岸线和国界（Natural Earth）、距离圈、晨昏线、太阳和月亮、按你选择的波束宽度绘制的天线波瓣以及指令方向。单击某点可得到其网格定位、距离和方位；双击可转动天线。</li>
+<li><strong>旋转器</strong>：Prosistel（D 和 Combi-Track）、Yaesu GS-232A/B（以及 k3ng、ERC 和类似型号）、SPID Rot1Prog/Rot2Prog、EasyComm I/II、Hy-Gain DCU-1 / Rotor-EZ，以及通过 <strong>rotctld</strong> 支持任何 Hamlib 旋转器。协议根据 Hamlib 驱动程序重写。</li>
+<li><strong>转动范围与重叠</strong>：默认转动范围取自驱动程序（0–360°、0–450°、−180…540°）；使用 rotctld 时从所配置的旋转器读取。也可手动输入（450、500、540°…）。有重叠区时，程序会选择最短的转动路径，并在旋转器超过 360° 时显示 <strong>OVERLAP</strong> 警告。</li>
+<li><strong>禁止扇区</strong>：天线绝不会指向或经过这些扇区。需要经过它们的指令会被拒绝并给出警告。</li>
+<li><strong>地形视界</strong>（可选，仅供参考）。它通过 Open-Meteo 使用 Copernicus DEM GLO-90 高程数据。当你指向视界被遮挡的方向时会发出警告，但不会阻止你。</li>
+<li><strong>跟踪</strong>月亮（YAEC 星历）、太阳、卫星和射电源（YAEC 表）。</li>
+<li>卫星使用 SGP4（SGP.NET），CelesTrak 开普勒根数自动更新，SatNOGS 频率经多普勒修正。</li>
+<li>没有仰角旋转器时，仅在方位上进行跟踪。</li>
+<li><strong>来自其他程序的指令</strong>：</li>
+<li>PstRotator UDP（端口 12000）</li>
+<li>N1MM Logger+（12040）</li>
+<li>Win-Test（9871）</li>
+<li>AirScout（9872）：没有仰角也能进行飞机跟踪</li>
+<li>通过 UDP 的 WSJT-X/JTDX/MSHV（2237）</li>
+<li>状态文件 <code>wsjtx_status.txt</code>（WSJT-X、JTDX、NBMODES-IC8TEM）和 <code>mshv_status.txt</code>（MSHV）：当你在 FT8 程序中选中一个电台时，只要限位允许，天线就会转向它。</li>
+<li><strong>CALL3.TXT</strong>：呼号 → 网格定位查询，与 LIVETROPOVHF 使用相同的来源更新。手动添加的条目始终排在最前面。</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT，带月亮跟踪的全球地图" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>手册</h2>
+<p>手册（意大利语）位于 <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a> 中：安装、首次启动、旋转器、限位与重叠、地图、跟踪、其他程序、CALL3.TXT、数据和文件。</p>
+<h2>编译</h2>
+<p>需要 <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>。</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
-<li>Windows 7/8: <code>compila_win7.bat</code></li>
-<li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
+<li>Windows 10/11：<code>compila.bat</code>（或 <code>avvia.bat</code>，首次启动时进行编译）</li>
+<li>Windows 7/8：<code>compila_win7.bat</code></li>
+<li>Linux、Raspberry Pi、Mac：<code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>所有数据（设置、地图、CALL3.TXT、TLE、视界、日志）都保存在程序旁边的 <code>Dati</code> 文件夹中，绝不放在 AppData 中。</p>
+<h2>致谢</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>旋转器协议：<a href="https://github.com/Hamlib/Hamlib">Hamlib</a>（IZ7CRX 编写的 Prosistel 驱动、gs232a、spid、easycomm、rotorez）。</li>
+<li>卫星：<a href="https://github.com/parzivail/SGP.NET">SGP.NET</a>（MIT）、<a href="https://celestrak.org">CelesTrak</a>、<a href="https://db.satnogs.org">SatNOGS DB</a>。</li>
+<li>地图：<a href="https://www.naturalearthdata.com">Natural Earth</a>（公有领域）。</li>
+<li>高程：Copernicus DEM GLO-90（© DLR 和 Airbus，在 Copernicus 框架下提供），通过 <a href="https://open-meteo.com">Open-Meteo</a>。</li>
+<li>Win-Test/AirScout 消息：DL2ALF 的 <a href="https://github.com/dl2alf/AirScout">AirScout</a>。</li>
+<li>月亮、太阳和射电源：IC8TEM 的 YAEC。</li>
 </ul>
   </article>
 </main>

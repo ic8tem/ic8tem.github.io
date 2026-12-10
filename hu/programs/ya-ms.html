@@ -71,49 +71,49 @@
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Ez az oldal még nincs lefordítva az ön nyelvére: itt az angol README.</p>
-  <article class="md" lang="en">
+  <p class="note">Ez az oldal a program GitHubon lévő README-jének fordítása.</p>
+  <article class="md">
 <h1>YA-MS</h1>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
-<p><strong>YA-MS</strong> computes, live and as a forecast, the efficiency of meteor showers for amateur-radio <strong>meteor scatter</strong> contacts (50–432 MHz): where the radiants are, which hot spots to use, when the path works best and how much signal arrives.
-By Costantino Cerrotta IC8TEM. Free, for Windows, Linux, Raspberry Pi and Mac. Interface in 37 languages (Slovak added on 27/11/2026), wiki and manuals in 36.</p>
-<p><img alt="Forecast calculation: sky view, path map and hot spots" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
-<h2>What it does</h2>
+<p>A <strong>YA-MS</strong> élőben és előrejelzésként kiszámítja a meteorrajok hatékonyságát a rádióamatőr <strong>meteor scatter</strong> összeköttetésekhez (50–432 MHz): hol vannak a radiánsok, mely hot spotokat érdemes használni, mikor működik legjobban az útvonal, és mekkora jel érkezik.
+Készítette: Costantino Cerrotta IC8TEM. Ingyenes, Windowsra, Linuxra, Raspberry Pi-re és Macre. A felület 37 nyelvű (a szlovák 2026.11.27-én került be), a wiki és a kézikönyvek 36 nyelvűek.</p>
+<p><img alt="Előrejelzés-számítás: égbolt-nézet, útvonaltérkép és hot spotok" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
+<h2>Mit csinál</h2>
 <ul>
-<li><strong>Forecast calculation</strong>: sky view with the radiants, path map with Hot A / Hot B, antenna lobe, PREV zones and best headings; a summary strip with the efficiency at the chosen moment (date and hours from −12 to +36 h).</li>
-<li><strong>Efficiency calculation</strong> hour by hour for every shower, compared with the DH9GCD formula, with the ready-made settings <em>Cautious</em> (default) and <em>As DJ5HG</em>.</li>
-<li><strong>Geometry and path loss</strong>: path loss (McKinley, ITU-R P.843) and link budget with cautious values.</li>
-<li><strong>Live data</strong>: flux of the SKiYMET meteor radars (Collm, Sodankylä) with an estimate at 50/144/432 MHz, the GRAVES radar, collection of MS spots from DX cluster, Reverse Beacon Network and PSKReporter (also MQTT), live traffic on a map.</li>
-<li><strong>Technical documents</strong>: sources with comparisons, calculation manual and efficiency explanation with all the equations.</li>
+<li><strong>Előrejelzés-számítás</strong>: égbolt-nézet a radiánsokkal, útvonaltérkép Hot A / Hot B pontokkal, antennalebeny, PREV zónák és legjobb irányok; összesítő sáv a választott időpont hatékonyságával (dátum és órák −12-től +36 óráig).</li>
+<li><strong>Hatékonyság-számítás</strong> óráról órára minden rajra, összevetve a DH9GCD-képlettel, a kész <em>Óvatos</em> (alapértelmezett) és <em>DJ5HG szerint</em> beállításokkal.</li>
+<li><strong>Geometria és útcsillapítás</strong>: útcsillapítás (McKinley, ITU-R P.843) és link budget óvatos értékekkel.</li>
+<li><strong>Élő adatok</strong>: a SKiYMET meteorradarok (Collm, Sodankylä) fluxusa 50/144/432 MHz-re vonatkozó becsléssel, a GRAVES radar, MS spotok gyűjtése DX clusterből, a Reverse Beacon Networkből és a PSKReporterből (MQTT-n is), élő forgalom térképen.</li>
+<li><strong>Műszaki dokumentumok</strong>: források összehasonlításokkal, számítási kézikönyv és a hatékonyság magyarázata az összes egyenlettel.</li>
 </ul>
-<p><img alt="Hourly efficiency calculation" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
-<p><img alt="Meteor radar flux" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
-<h2>Installation</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> page:
-- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) or the portable zip;
-- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> or <code>...-linux-x64.tar.gz</code>;
-- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> or <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
+<p><img alt="Óránkénti hatékonyság-számítás" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
+<p><img alt="Meteorradar-fluxus" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
+<h2>Telepítés</h2>
+<p>A <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> oldalról:
+- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32 bites: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) vagy a hordozható zip;
+- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> vagy <code>...-linux-x64.tar.gz</code>;
+- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> vagy <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
 - <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>);
 - <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>);
 - <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>;
-- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; update by installing the new package);
-- <strong>FreeBSD amd64</strong> (experimental, untested): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (see <code>LEGGIMI-FREEBSD.txt</code>);
+- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; frissítés az új csomag telepítésével);
+- <strong>FreeBSD amd64</strong> (kísérleti, nem tesztelt): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (lásd <code>LEGGIMI-FREEBSD.txt</code>);
 - <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>;
-- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> or the 64- and 32-bit tar.gz;
-- <strong>Linux ARM</strong> (e.g. Slackware ARM64, armv7l boards): <code>...-linux-arm64.tar.gz</code> or <code>...-linux-armv7l.tar.gz</code>;
-- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip). If macOS blocks the first launch: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>. On macOS 11-13: the <code>...-mac-legacy-...</code> packages (.NET 8).
-- <strong>Mac with Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (installs to Applications/YA-MS);</p>
-<p>Data stay in the <code>data</code> folder next to the program. Full instructions in the <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> and in <code>LEGGIMI.txt</code>.</p>
-<p>From 1.8.0 YA-MS checks GitHub for a new version by itself and updates with one click (<strong>Updates</strong> button at the bottom), keeping the <code>data</code> folder; if program files are missing it offers to download them again.</p>
-<h2>Main source</h2>
-<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: how to reach all of Europe on VHF all year round without great means). The other sources are listed in the program and in the wiki.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) whenever the <code>release</code> branch is updated (version from the <code>VERSION</code> file). Locally: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. The documents in all languages are rebuilt with <code>tools/build_documenti.sh</code>.</p>
-<p>Radar data belong to their owners (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
-<h2>License</h2>
-<p>YA-MS is free of charge for any noncommercial use (personal, amateur radio, study and research, also by schools, associations and public bodies) under the PolyForm Noncommercial License 1.0.0 (file <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>; the English text is authoritative). Commercial use is not allowed without the author's permission. It is distributed without any warranty. Versions up to 1.8.27 remain under the GNU GPL-3.0. Notice and third-party parts: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
-<h2>Support the project</h2>
-<p>YA-MS is free. If you find it useful, you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> vagy a 64 és 32 bites tar.gz;
+- <strong>Linux ARM</strong> (pl. Slackware ARM64, armv7l lapok): <code>...-linux-arm64.tar.gz</code> vagy <code>...-linux-armv7l.tar.gz</code>;
+- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> vagy <code>...-mac-intel.dmg</code> (vagy az app.zip). Ha a macOS blokkolja az első indítást: Rendszerbeállítások &gt; Adatvédelem és biztonság &gt; <strong>Megnyitás mégis</strong>. macOS 11-13 esetén: a <code>...-mac-legacy-...</code> csomagok (.NET 8).
+- <strong>Mac Homebrew-val</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (az Applications/YA-MS mappába települ);</p>
+<p>Az adatok a program melletti <code>data</code> mappában maradnak. Teljes útmutató a <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wikiben</a></strong> és a <code>LEGGIMI.txt</code> fájlban.</p>
+<p>Az 1.8.0-tól a YA-MS magától ellenőrzi a GitHubon, van-e új verzió, és egy kattintással frissül (<strong>Frissítések</strong> gomb alul), megtartva a <code>data</code> mappát; ha programfájlok hiányoznak, felajánlja azok újbóli letöltését.</p>
+<h2>Fő forrás</h2>
+<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: hogyan érjük el egész Európát VHF-en egész évben, különösebb eszközök nélkül). A többi forrás a programban és a wikiben szerepel.</p>
+<h2>Fordítás</h2>
+<p>A telepítőket a GitHub Actions készíti (<code>.github/workflows/build.yml</code>) a <code>release</code> ág minden frissítésekor (a verzió a <code>VERSION</code> fájlból). Helyben: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. Az összes nyelvű dokumentumot a <code>tools/build_documenti.sh</code> állítja elő újra.</p>
+<p>A radaradatok a tulajdonosaikéi (Lipcsei Egyetem / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
+<h2>Licenc</h2>
+<p>A YA-MS bármilyen nem kereskedelmi felhasználásra ingyenes (személyes, rádióamatőr, tanulási és kutatási célra, iskolák, egyesületek és közintézmények számára is) a PolyForm Noncommercial License 1.0.0 alapján (<a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a> fájl; az angol szöveg a mérvadó). Kereskedelmi felhasználás a szerző engedélye nélkül nem megengedett. Mindenféle garancia nélkül terjesztjük. Az 1.8.27-ig terjedő verziók a GNU GPL-3.0 alatt maradnak. Közlemény és harmadik féltől származó részek: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
+<h2>A projekt támogatása</h2>
+<p>A YA-MS ingyenes. Ha hasznosnak találod, meghívhatsz egy kávéra a <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> oldalon.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-csoport</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">यह पृष्ठ अभी आपकी भाषा में अनूदित नहीं है: यह अंग्रेज़ी README है।</p>
-  <article class="md" lang="en">
+  <p class="note">यह पृष्ठ GitHub पर प्रोग्राम के README का अनुवाद है।</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>रेडियो एमेच्योर के लिए लाइव VHF/UHF ट्रोपोस्फ़ेरिक प्रोपेगेशन — IC8TEM द्वारा</strong></p>
+<p>LIVETROPOVHF एक ही मानचित्र पर ट्रोपो पूर्वानुमान और 144 MHz से ऊपर ऑन-एयर वास्तव में क्या हो रहा है, दोनों दिखाता है।</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>यह क्या करता है</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>पूर्वानुमान</strong> – Hepburn और F5LEN ट्रोपो मानचित्र, विश्वभर में संयुक्त; आइसोबार, 850 hPa आइसोथर्म और थर्मल इनवर्ज़न (Open-Meteo)।</li>
+<li><strong>लाइव</strong> – DX clusters (ON0DXK, RBN skimmer के साथ DXMAPS, S50CLX), RBN और DM4X, PSKReporter (MQTT) से स्पॉट, आपके अपने WSJT-X / JTDX / MSHV डिकोड (UDP), RR73/73 से अनुमानित QSO।</li>
+<li><strong>साफ़ डेटा</strong> – केवल 144 MHz और ऊपर (GRAVES 143.050 रखा गया); मीटियोर स्कैटर, EME, QO-100 और नकली श्रोता फ़िल्टर किए जाते हैं; 1000 km से अधिक के पाथ पुष्टि होने तक रोके रखे जाते हैं।</li>
+<li><strong>लोकेटर</strong> – हमेशा 6 अक्षर: CALL3.TXT, मैनुअल प्रविष्टियाँ, परतदार फ़ाइलें, DM4X/RBN से स्वचालित सुधार, MMMonVHF अपडेट और अंतिम स्रोत के रूप में G7VRD।</li>
+<li><strong>अपना पूर्वानुमान (प्रायोगिक, 1.2.0)</strong> – GFS ऊर्ध्वाधर प्रोफ़ाइलों से गणना किया गया गेन मानचित्र (Bean &amp; Dutton, Kerr), Copernicus GLO-30 भू-भाग पर (1.3.2 से पहले SRTM1) दो स्टेशनों के बीच सिग्नल का पूर्वानुमान (डिफ़्रैक्शन, ट्रोपोस्कैटर, डक्ट, ITU-R P.372 नॉइज़), वैकल्पिक गेन कंटूर, आइसोबार और इनवर्ज़न रेखाएँ। 1.2.3 से Windows 7 बिल्ड में भी।</li>
+<li><strong>टैब (पाँच समूह)</strong> – Map; Forecasts (अपना β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides। पुरानी सूची: Map, Hepburn, F5LEN, Forecast (प्रायोगिक), GRAVES, Suspicious reports (स्व-शिक्षण), Data collection, स्रोतों के साथ तीन तकनीकी मैनुअल।</li>
+<li><strong>पोर्टेबल</strong> – सब कुछ प्रोग्राम के पास (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): न रजिस्ट्री, न AppData। इंटरफ़ेस 36 भाषाओं में।</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
-- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+<h2>डाउनलोड</h2>
+<p>नवीनतम संस्करण <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong> से प्राप्त करें:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (<code>C:\LIVETROPOVHF</code> में इंस्टॉल होता है, एडमिन अधिकारों के बिना) या पोर्टेबल zip; x86 और ARM64 बिल्ड भी।
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (या x86, या पोर्टेबल zip): एक नेटिव .NET Framework 4.8 बिल्ड।
+- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 बिट; <strong>Alpine</strong>।
+- <strong>Mac</strong>: Apple Silicon या Intel के लिए <code>.dmg</code>।</p>
+<p>Windows पर सोर्स से बिल्ड करने के लिए: <code>build-win64.bat</code> पर डबल-क्लिक करें (यदि .NET 10 SDK नहीं है तो यह उसे स्थानीय रूप से इंस्टॉल करता है)।</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>मानक Windows बिल्ड .NET 10 का उपयोग करता है, जो Windows 7 पर शुरू नहीं होता (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); 1.0.1 के .NET 6 पैकेज भी हर Windows 7 पर शुरू नहीं होते थे।
+- <strong>1.0.2</strong> से <strong><code>-windows7-x64</code></strong> और <strong><code>-windows7-x86</code></strong> पैकेज (सेटअप या पोर्टेबल zip) <strong>.NET Framework 4.8</strong> के लिए WinForms विंडो के साथ लिखा गया एक अलग प्रोग्राम हैं (सोर्स में <code>Win7</code> फ़ोल्डर)। इंजन, मानचित्र और GRAVES दृश्य मानक बिल्ड वाला ही कोड है; विंडो और ड्रॉइंग (GDI+) फिर से लिखे गए हैं। वही टैब, वही 36 भाषाएँ।
+- इसके लिए <strong>Microsoft .NET Framework 4.8</strong> आवश्यक है (Windows 10/11 में शामिल, Windows 7 SP1 और 8.1 के लिए निःशुल्क डाउनलोड): सेटअप जाँच करता है और यदि यह नहीं है तो Microsoft डाउनलोड पेज खोलता है।
+- Windows 7 पर उपलब्ध नहीं: मानचित्र अक्षों का OCR पठन और मैनुअल कैलिब्रेशन बेंच (Hepburn और F5LEN क्षेत्रों का विस्तार फ़ैक्टरी से तय है, इसलिए व्यवहार में कुछ नहीं बदलता)।
+- यदि आपने Windows 7 पर 1.0.0 या 1.0.1 इंस्टॉल किया था, तो <code>windows7</code> सेटअप हाथ से डाउनलोड करें और पुराने के ऊपर इंस्टॉल करें। सेटिंग्स और डेटा सुरक्षित रहते हैं; उसके बाद अपडेट स्वचालित होते हैं। विवरण: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 और 8.1</a>।</p>
+<h2>स्वचालित अपडेट</h2>
+<p>हर 30 मिनट में प्रोग्राम नवीनतम Release की जाँच करता है और, यदि वह नया है, तो अपने प्लेटफ़ॉर्म के लिए पोर्टेबल पैकेज डाउनलोड करता है और चुपचाप अपनी फ़ाइलें बदल देता है; नया संस्करण अगली बार चलाने पर शुरू होता है। सेटिंग्स, आर्काइव, <code>Dati\</code> और <code>CALL3.TXT</code> को कभी छुआ नहीं जाता।</p>
+<h2>दस्तावेज़ीकरण</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – त्वरित शुरुआत, अस्वीकार करने के मानदंड, मानचित्र के रंग।</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – संस्करण इतिहास।</li>
+<li>प्रोग्राम में: टैब <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (इतालवी, Word में निर्यात योग्य)।</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>श्रेय</h2>
+<p>ट्रोपो मानचित्र: W. R. Hepburn (DX Info Centre), F5LEN। मौसम: NOAA GFS (NOMADS) और Open-Meteo; Open-Meteo के माध्यम से ECMWF ERA5 से रेडियो जलवायु (Copernicus Climate Change Service, CC BY 4.0)। भू-भाग: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 और © Airbus Defence and Space GmbH 2014–2018, European Union और ESA द्वारा COPERNICUS के तहत प्रदान)। प्रोपेगेशन मॉडल: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101। तटरेखाएँ: Natural Earth। स्पॉट: DX clusters, Reverse Beacon Network, DM4X, PSKReporter। कॉलसाइन डेटाबेस: CALL3.TXT / MMMonVHF, G7VRD locator API। GRAVES डेटा: PE1ITR और YA-MS प्रोजेक्ट।</p>
+<p>Windows 7 और Windows 8 पर परीक्षण के लिए <strong>I5MZY Massimo Zannoni</strong> को धन्यवाद।</p>
+<h2>लाइसेंस</h2>
+<p>LIVETROPOVHF <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>) के तहत फ़्री सॉफ़्टवेयर है: आप इसका उपयोग, अध्ययन, साझा और संशोधन कर सकते हैं; आपके द्वारा वितरित संशोधित संस्करण अपने सोर्स कोड के साथ GPL-3.0 के तहत ही रहने चाहिए। कोई वारंटी नहीं।</p>
+<p>तृतीय-पक्ष घटक (सभी GPL-3.0 संगत): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite और System.Text.Json (MIT), SQLite (सार्वजनिक डोमेन), NTIA/ITS कोड से ITM पोर्ट (U.S. Government work)। डेटा चलते समय उनके प्रदाताओं से डाउनलोड किया जाता है और यहाँ पुनर्वितरित नहीं किया जाता (ITU-R डेटा, Copernicus DEM, GFS, ERA5, मानचित्र और स्पॉट नेटवर्क अपनी-अपनी शर्तें बनाए रखते हैं)।</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>एमेच्योर रेडियो उपयोग के लिए सॉफ़्टवेयर। पूर्वानुमान संकेत हैं, गारंटी नहीं।</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook समूह</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

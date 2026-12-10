@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Táto stránka zatiaľ nie je preložená do vášho jazyka: tu je anglické README.</p>
-  <article class="md" lang="en">
+  <p class="note">Táto stránka je prekladom README programu na GitHube.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – analýza druhov šírenia VKV, na ktorých sa podieľa vrstva E: sporadická vrstva E (aj viacskokové a interkontinentálne šírenie), FAI, meteor scatter (so zabudovaným programom YA-MS) a rádiová polárna žiara (aurora).
+Autor: Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, rovnaký vzhľad ako YA-MS.
+Žiadne údaje v AppData: všetko zostáva v priečinku <code>data</code> vedľa programu.</p>
+<h2>Distribúcie a aktualizácie</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Systém</th>
+<th>Balík (stránka Releases)</th>
+<th>Automatická aktualizácia</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 a 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> alebo prenosné zipy</td>
+<td>áno</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 a 8.1 (64 a 32 bit, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> alebo prenosné zipy <code>-win7-...</code></td>
+<td>áno</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon a Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> alebo <code>-app.zip</code></td>
+<td>áno</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Akýkoľvek Linux x86_64 a aarch64</td>
+<td><code>.AppImage</code> alebo <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>áno</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 a 32 bit, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>áno</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 a aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>áno</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>nie</strong>: nainštalujte nový <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>nie</strong>: nainštalujte nový <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>nie</strong>: nainštalujte nový balík</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 a ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>nie</strong>: <code>upgradepkg</code> s novým balíkom</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimentálne, netestované</strong>)</td>
+<td>áno, ak sa program spustí</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Automatické tiché aktualizácie fungujú pri každom balíku <strong>okrem balíkov systémových správcov balíkov</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): tam program oznámi novú verziu, ktorú nainštalujete novým balíkom ako prvýkrát.
+Verzie pre Linux i686 (32-bitové PC) a OpenBSD neexistujú, pretože .NET pre tieto systémy neexistuje.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>Karta</th>
+<th>Obsah</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>azimutálna mapa (jeden skok alebo maximálna vzdialenosť) alebo pravouhlá mapa, spoty s prvými skokmi oboch staníc, oblaky Es na štvorcoch Maidenhead, tabuľka skokov od IK3XTV, pravidlo pre 144 MHz</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>celý ADIF denník (aj iných staníc): QSO podľa dňa a hodiny, skip podľa sektora, foEs, kontrola viacskokového šírenia, pohyb oblakov</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>foEs, foF2 a MUF(D) naživo z ionosond GIRO (každých 15 minút), 24-hodinový graf, MUF sporadickej vrstvy E na 1000-2400 km s pásmami, ktoré sa otvárajú, porovnanie s foEs odvodenou zo spotov</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>oblaky Es krok za krokom (5-15 minút) na bunkách 1-4°, minimálna foEs a NmE metódou Chartier 2022, zo spotov relácie, z ADIF denníka alebo CSV spotov</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>Viacskokové reťazce na 50 MHz</td>
+<td>v rámci SPORADIC-E, Prekurzory viacskokového šírenia: prvý a posledný krátky skok s MUF okolo 50 MHz a stredné skoky (podmienky IC8TEM), reťazce z vášho QTH, koridory po celom svete a «nájdi oblak» (len tam, kde sú stanice), projekcia vlastného signálu (ružové bodky), upozornenie hore, kontrola v BENCHMARK 50 MHz s CSV spotmi; rovnaký dvojitý skok do približne 4700 km (skoky «2 =», ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>stopa rozptylu bodov rozptylu pre dvojicu staníc a krivky izoodrazu (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>kompletný YA-MS (najnovšia verzia)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>ovál OVATION, Kp, slnečný vietor (NOAA SWPC), stopa auroválneho rozptylu a izoodraz, spoty <AU>/<AUR> s výpočtom</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 telnetové relácie (cluster podľa vlastného výberu, RBN, cluster DM4X s PSKReporter), PSKReporter MQTT, WSJT-X UDP, zozbierané spoty, archív CALL3</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>všeobecné voľby (stanica, jazyk, farby, písmo, kontinent, čas, aktualizácie) a triedenie spotov medzi kartami, s filtrami a jednoriadkovým testom</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>urobené a potvrdené štvorce, pásmo po pásme od 28 MHz vyššie</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>zdroje citované programom</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>vzorce a voľby výpočtu, podrobná používateľská príručka, technická správa o zvolených riešeniach (exportovateľné do Wordu)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>koľko skokov je potrebných na 50 MHz od 500 do 12000 km (po 100 km), s foEs každého skoku a zdrojmi (exportovateľné do Wordu)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Hlavné zdroje: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; tabuľka skokov Es od F. Egano IK3XTV.</p>
+<h2>Zostavenie</h2>
+<p>Inštalátory vytvára GitHub Actions (<code>.github/workflows/build.yml</code>) pri každej aktualizácii vetvy <code>release</code>
+(verzia zo súboru <code>VERSION</code>). Pri každom pushi do <code>main</code>: kontrolné zostavenie na Linuxe, záznam vo vetve <code>ci-log</code>
+a snímky obrazovky kariet vo vetve <code>ci-screenshots</code>.
+Lokálne: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; balíky pre Linux pomocou <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Dokumenty Word: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Poďakovanie</h2>
+<p>Za vývoj sporadickej vrstvy E na 50 MHz: Johan IW2DNI a Fabio IZ7NLJ.</p>
+<h2>Licencia</h2>
+<p>E-LAYER ANALYZER je slobodný softvér: môžete ho šíriť a upravovať podľa podmienok GNU General Public License verzie 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), rovnako ako YA-MS, ktorý program obsahuje. Šíri sa bez akejkoľvek záruky. Údaje externých zdrojov zostávajú majetkom príslušných inštitúcií a podliehajú ich vlastným podmienkam (napríklad údaje ionosond GIRO, CC BY-NC-SA 4.0, len na nekomerčné použitie); zoznam je na karte SOURCES.</p>
+<h3>Kontrola licencie (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Kód</strong>: GNU GPL-3.0; <code>COPYING</code> je oficiálny, nezmenený text Free Software Foundation a GitHub licenciu rozpoznáva.</li>
+<li><strong>Zahrnuté knižnice</strong>: Avalonia 11.2.3 (MIT), písmo Inter (SIL Open Font License 1.1), runtime .NET (MIT): všetky kompatibilné s GPL-3.0.</li>
+<li><strong>Údaje zahrnuté v balíku</strong>: koeficienty IGRF-14 (IAGA, šírené NOAA NCEI ako vládny materiál nepodliehajúci autorskému právu); JTDX <code>call3.txt</code> (archív značka → lokátor, zdroj [21]).</li>
+<li><strong>Údaje sťahované počas behu programu</strong> (nie sú súčasťou balíka): Natural Earth (public domain); NOAA SWPC (údaje vlády USA, public domain); ionosondy GIRO (CC BY-NC-SA 4.0, len na nekomerčné použitie); APRS-IS iba na čítanie, bez hesla a bez odosielania paketov; verejné spoty z DX clusterov, RBN a PSKReporter. Archív spotov zostáva v počítači používateľa.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Podporte projekt</h2>
+<p>E-LAYER ANALYZER je zadarmo. Ak vám je užitočný, môžete mi kúpiť kávu na <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Skupina na Facebooku</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
