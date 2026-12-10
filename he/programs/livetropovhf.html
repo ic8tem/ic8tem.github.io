@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">דף זה עדיין לא תורגם לשפה שלכם: הנה ה-README באנגלית.</p>
-  <article class="md" lang="en" dir="ltr">
+  <p class="note">דף זה הוא תרגום של קובץ ה-README של התוכנה ב-GitHub.</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>התפשטות טרופוספרית ב-VHF/UHF בזמן אמת לחובבי רדיו — מאת IC8TEM</strong></p>
+<p>LIVETROPOVHF מציגה על מפה אחת את תחזית הטרופו ואת מה שקורה באמת באוויר מ-144 MHz ומעלה.</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>מה היא עושה</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>תחזית</strong> – מפות הטרופו של Hepburn ושל F5LEN, ממוזגות לכל העולם; איזוברים, איזותרמות 850 hPa והיפוך טמפרטורה (Open-Meteo).</li>
+<li><strong>בזמן אמת</strong> – ספוטים מ-DX clusters ‏(ON0DXK, DXMAPS עם skimmer של RBN, ‏S50CLX), ‏RBN ו-DM4X, ‏PSKReporter ‏(MQTT), הפענוחים שלכם מ-WSJT-X / JTDX / MSHV ‏(UDP), ‏QSO שהוסקו מ-RR73/73.</li>
+<li><strong>נתונים נקיים</strong> – רק 144 MHz ומעלה (GRAVES 143.050 נשמר); meteor scatter, ‏EME, ‏QO-100 ומאזינים מזויפים מסוננים; נתיבים מעל 1000 km מוחזקים עד לאישור.</li>
+<li><strong>לוקטורים</strong> – תמיד 6 תווים: CALL3.TXT, רשומות ידניות, קבצים בשכבות, תיקונים אוטומטיים מ-DM4X/RBN, עדכוני MMMonVHF ו-G7VRD כמקור אחרון.</li>
+<li><strong>תחזית עצמית (ניסיונית, 1.2.0)</strong> – מפת הגבר המחושבת מפרופילים אנכיים של GFS ‏(Bean &amp; Dutton, Kerr), חיזוי אות בין שתי תחנות מעל שטח Copernicus GLO-30 ‏(SRTM1 לפני 1.3.2) (עקיפה, troposcatter, תעלות (ducts), רעש ITU-R P.372), קווי גובה הגבר אופציונליים, איזוברים וקווי היפוך. גם בבנייה ל-Windows 7 מגרסה 1.2.3.</li>
+<li><strong>לשוניות (חמש קבוצות)</strong> – מפה; תחזיות (עצמית β, ‏Hepburn, ‏F5LEN); ‏GRAVES; נתונים ומקורות; מדריכים. רשימה ישנה: מפה, Hepburn, ‏F5LEN, תחזית (ניסיונית), GRAVES, דיווחים חשודים (לומד בעצמו), איסוף נתונים, שלושה מדריכים טכניים עם מקורות.</li>
+<li><strong>נייד</strong> – הכול ליד התוכנה (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): בלי registry, בלי AppData. ממשק ב-36 שפות.</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
-- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+<h2>הורדה</h2>
+<p>קבלו את הגרסה האחרונה מ-<strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (מתקין ב-<code>C:\LIVETROPOVHF</code>, בלי הרשאות מנהל) או ה-zip הנייד; גם בניות x86 ו-ARM64.
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (או x86, או ה-zip הנייד): בנייה טבעית ל-.NET Framework 4.8.
+- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> ‏64/32 סיביות; <strong>Alpine</strong>.
+- <strong>Mac</strong>: <code>.dmg</code> ל-Apple Silicon או ל-Intel.</p>
+<p>לבנייה מקוד המקור ב-Windows: לחיצה כפולה על <code>build-win64.bat</code> (הוא מתקין את .NET 10 SDK מקומית אם הוא חסר).</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>בניית ה-Windows הרגילה משתמשת ב-.NET 10, שאינו עולה על Windows 7 ‏(<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); גם חבילות ה-.NET 6 של 1.0.1 לא עלו על כל מחשב Windows 7.
+- מגרסה <strong>1.0.2</strong> החבילות <strong><code>-windows7-x64</code></strong> ו-<strong><code>-windows7-x86</code></strong> (setup או zip נייד) הן תוכנה נפרדת שנכתבה עבור <strong>.NET Framework 4.8</strong> עם חלון WinForms (התיקייה <code>Win7</code> בקוד המקור). המנוע, המפה ותצוגת GRAVES הם אותו קוד כמו בבנייה הרגילה; החלון והציור (GDI+) נכתבו מחדש. אותן לשוניות, אותן 36 שפות.
+- נדרש <strong>Microsoft .NET Framework 4.8</strong> (כלול ב-Windows 10/11, הורדה חינמית ל-Windows 7 SP1 ו-8.1): תוכנית ההתקנה בודקת ופותחת את דף ההורדה של Microsoft אם הוא חסר.
+- חסר ב-Windows 7: קריאת OCR של צירי המפות וספסל הכיול הידני (לאזורים של Hepburn ו-F5LEN יש תחומים מוגדרים מראש, כך שבפועל דבר אינו משתנה).
+- אם התקנתם את 1.0.0 או 1.0.1 על Windows 7, הורידו ידנית את ה-setup של <code>windows7</code> והתקינו אותו מעל הישן. ההגדרות והנתונים נשמרים; מאז העדכונים אוטומטיים. פרטים: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
+<h2>עדכונים אוטומטיים</h2>
+<p>כל 30 דקות התוכנה בודקת את ה-Release האחרון, ואם הוא חדש יותר, היא מורידה את החבילה הניידת לפלטפורמה שלה ומחליפה את קבציה בשקט; הגרסה החדשה עולה בהפעלה הבאה. ההגדרות, הארכיון, <code>Dati\</code> ו-<code>CALL3.TXT</code> לעולם אינם נפגעים.</p>
+<h2>תיעוד</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – התחלה מהירה, קריטריוני פסילה, צבעי המפה.</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – היסטוריית גרסאות.</li>
+<li>בתוכנה: הלשוניות <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (באיטלקית, ניתנות לייצוא ל-Word).</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>קרדיטים</h2>
+<p>מפות טרופו: W. R. Hepburn (DX Info Centre), F5LEN. מזג אוויר: NOAA GFS (NOMADS) ו-Open-Meteo; אקלים רדיו מ-ECMWF ERA5 דרך Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). שטח: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 ו-© Airbus Defence and Space GmbH 2014–2018, מסופק במסגרת COPERNICUS על ידי האיחוד האירופי ו-ESA). מודלי התפשטות: NTIA/ITS Irregular Terrain Model (עבודת ממשלת ארה"ב), ITU-R P.452, P.617, P.453, NBS TN101. קווי חוף: Natural Earth. ספוטים: DX clusters, ‏Reverse Beacon Network, ‏DM4X, ‏PSKReporter. מאגר אותות קריאה: CALL3.TXT / MMMonVHF, ‏G7VRD locator API. נתוני GRAVES: ‏PE1ITR והפרויקט YA-MS.</p>
+<p>תודה ל-<strong>I5MZY Massimo Zannoni</strong> על הבדיקות ב-Windows 7 וב-Windows 8.</p>
+<h2>רישיון</h2>
+<p>LIVETROPOVHF היא תוכנה חופשית תחת <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): מותר להשתמש בה, ללמוד אותה, לשתף ולשנות אותה; גרסאות משונות שאתם מפיצים חייבות להישאר תחת GPL-3.0 עם קוד המקור שלהן. ללא אחריות.</p>
+<p>רכיבי צד שלישי (כולם תואמים ל-GPL-3.0): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite ו-System.Text.Json (MIT), SQLite (נחלת הכלל), פורט ITM מקוד NTIA/ITS (עבודת ממשלת ארה"ב). הנתונים מורדים בזמן ריצה מהספקים שלהם ואינם מופצים כאן מחדש (נתוני ITU-R, ‏Copernicus DEM, ‏GFS, ‏ERA5, מפות ורשתות ספוטים שומרים על התנאים שלהם).</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>תוכנה לשימוש חובבי רדיו. התחזיות הן אינדיקציות, לא ערובות.</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">קבוצת פייסבוק</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

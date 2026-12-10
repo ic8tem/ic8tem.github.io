@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">لم تُترجم هذه الصفحة إلى لغتك بعد: هذا ملف README بالإنجليزية.</p>
-  <article class="md" lang="en" dir="ltr">
+  <p class="note">هذه الصفحة ترجمة لملف README الخاص بالبرنامج على GitHub.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – تحليل أنماط انتشار VHF التي تشمل الطبقة E: الطبقة E المتقطعة sporadic-E (بما فيها متعددة القفزات والعابرة للقارات)، وFAI، والـ meteor scatter (مع برنامج YA-MS مدمجًا) والشفق الراديوي (aurora).
+من إعداد Costantino Cerrotta IC8TEM. ‏.NET 8 + Avalonia، بنفس مظهر YA-MS.
+لا بيانات في AppData: كل شيء يبقى في مجلد <code>data</code> بجوار البرنامج.</p>
+<h2>التوزيعات والتحديثات</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>النظام</th>
+<th>الحزمة (صفحة Releases)</th>
+<th>التحديث التلقائي</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 و11: ‏64 بت، 32 بت، ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>، <code>-win-x86-</code>، <code>-win-arm64-</code> أو ملفات zip المحمولة</td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1 و8 و8.1 (‏64 و32 بت، .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>، <code>-win7-x86-</code> أو ملفات zip المحمولة <code>-win7-...</code></td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon وIntel</td>
+<td><code>-osx-arm64.dmg</code>، <code>-osx-x64.dmg</code> أو <code>-app.zip</code></td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>أي Linux بمعمارية x86_64 وaarch64</td>
+<td><code>.AppImage</code> أو <code>-linux-x64-portatile.tar.gz</code>، <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
-<td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Raspberry Pi OS ‏64 و32 بت، Linux armv7l</td>
+<td><code>-linux-arm64-</code>، <code>-linux-arm-</code>، <code>-linux-armv7l-portatile.tar.gz</code></td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
-<td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Alpine Linux (musl) ‏x86_64 وaarch64</td>
+<td><code>-alpine-x64-portatile.tar.gz</code>، <code>-alpine-arm64-portatile.tar.gz</code></td>
+<td>نعم</td>
 </tr>
 <tr>
-<td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
-<td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td>Debian، Ubuntu، Mint، Raspberry Pi OS</td>
+<td><code>_amd64.deb</code>، <code>_arm64.deb</code>، <code>_armhf.deb</code></td>
+<td><strong>لا</strong>: ثبّت ملف <code>.deb</code> الجديد</td>
 </tr>
 <tr>
-<td>Fedora, openSUSE</td>
-<td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td>Fedora، openSUSE</td>
+<td><code>.x86_64.rpm</code>، <code>.aarch64.rpm</code>، <code>.armv7hl.rpm</code></td>
+<td><strong>لا</strong>: ثبّت ملف <code>.rpm</code> الجديد</td>
 </tr>
 <tr>
-<td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
-<td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td>Arch، Manjaro، EndeavourOS، Arch Linux ARM</td>
+<td><code>-x86_64.pkg.tar.zst</code>، <code>-aarch64.pkg.tar.zst</code></td>
+<td><strong>لا</strong>: ثبّت الحزمة الجديدة</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
-<td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td>Slackware ‏x86_64 وARM64</td>
+<td><code>-x86_64-1_ic8tem.txz</code>، <code>-aarch64-1_ic8tem.txz</code></td>
+<td><strong>لا</strong>: <code>upgradepkg</code> مع الحزمة الجديدة</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>تجريبي، غير مُختبَر</strong>)</td>
+<td>نعم، إذا اشتغل البرنامج</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>تعمل التحديثات التلقائية الصامتة مع كل الحزم <strong>باستثناء حزم مديري الحزم في النظام</strong> (<code>.deb</code>، <code>.rpm</code>، Arch، Slackware): هناك يعلن البرنامج عن الإصدار الجديد، الذي تثبّته بالحزمة الجديدة كما في المرة الأولى.
+لا توجد إصدارات لـ Linux i686 (حواسيب 32 بت) وOpenBSD، لأن .NET غير موجود لهذه الأنظمة.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>التبويب</th>
+<th>المحتوى</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>خريطة سمتية (قفزة واحدة أو أقصى مسافة) أو خريطة مستطيلة، إشارات (spots) مع القفزات الأولى لكلتا المحطتين، سحب Es على مربعات Maidenhead، جدول القفزات لـ IK3XTV، قاعدة 144 MHz</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>سجل ADIF كامل (ولو لمحطات أخرى): الاتصالات QSO حسب اليوم والساعة، مسافة القفز (skip) حسب القطاع، foEs، فحص تعدد القفزات، حركة السحب</td>
 </tr>
 <tr>
-<td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>أجهزة السبر الأيونوسفيري (IONOSONDES)</td>
+<td>foEs وfoF2 وMUF(D) مباشرة من أجهزة السبر الأيونوسفيري GIRO (كل 15 دقيقة)، مخطط 24 ساعة، MUF الطبقة sporadic-E عند 1000-2400 km مع النطاقات التي تنفتح، مقارنة مع foEs المستنتج من الإشارات</td>
 </tr>
 <tr>
-<td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>سحب Es عبر الزمن</td>
+<td>سحب Es خطوة بخطوة (5-15 دقيقة) على خلايا 1-4°، الحد الأدنى لـ foEs وNmE بطريقة Chartier 2022، من إشارات الجلسة أو سجل ADIF أو إشارات CSV</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>سلاسل القفزات المتعددة على 50 MHz</td>
+<td>داخل SPORADIC-E، مؤشرات القفزات المتعددة: قفزة قصيرة أولى وأخيرة مع MUF حول 50 MHz وقفزات مركزية (شروط IC8TEM)، سلاسل من موقعك QTH، ممرات في كل أنحاء العالم و«ابحث عن السحابة» (فقط حيث توجد محطات)، إسقاط إشارتك الخاصة (نقاط وردية)، تنبيه في الأعلى، تحقق في BENCHMARK على 50 MHz مع إشارات CSV؛ قفزة مزدوجة متساوية حتى نحو 4700 km (قفزات «2 =»، ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>مسار التبعثر لنقاط التبعثر لزوج من المحطات ومنحنيات تساوي الانعكاس (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>برنامج YA-MS الكامل (أحدث إصدار)</td>
 </tr>
 <tr>
-<td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>الشفق (AURORA)</td>
+<td>البيضاوي OVATION، مؤشر Kp، الرياح الشمسية (NOAA SWPC)، مسار التبعثر الشفقي وتساوي الانعكاس، إشارات <AU>/<AUR> مع الحساب</td>
 </tr>
 <tr>
-<td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>جمع البيانات</td>
+<td>3 جلسات telnet (cluster من اختيارك، RBN، كلستر DM4X مع PSKReporter)، PSKReporter MQTT، WSJT-X UDP، الإشارات المجمّعة، أرشيف CALL3</td>
 </tr>
 <tr>
-<td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>الإعدادات</td>
+<td>خيارات عامة (المحطة، اللغة، الألوان، الخط، القارة، الوقت، التحديثات) وفرز الإشارات بين التبويبات، مع المرشحات واختبار في سطر واحد</td>
 </tr>
 <tr>
-<td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>سجل ADIF</td>
+<td>المربعات المُتصل بها والمؤكدة، نطاقًا بنطاق من 28 MHz فما فوق</td>
 </tr>
 <tr>
-<td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>المصادر</td>
+<td>المصادر التي يستشهد بها البرنامج</td>
 </tr>
 <tr>
-<td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>ملخص خيارات الحساب / دليل المستخدم / التقرير التقني</td>
+<td>الصيغ وخيارات الحساب، دليل مستخدم مفصّل، تقرير تقني عن الخيارات (قابل للتصدير إلى Word)</td>
 </tr>
 <tr>
-<td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>جدول القفزات</td>
+<td>كم قفزة يلزم على 50 MHz من 500 إلى 12000 km (بخطوات 100 km)، مع foEs لكل قفزة والمصادر (قابل للتصدير إلى Word)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>المصادر الرئيسية: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html؛ جدول قفزات Es من إعداد F. Egano IK3XTV.</p>
+<h2>البناء</h2>
+<p>تُنتَج برامج التثبيت بواسطة GitHub Actions (<code>.github/workflows/build.yml</code>) عند كل تحديث لفرع <code>release</code>
+(الإصدار من ملف <code>VERSION</code>). عند كل push إلى <code>main</code>: بناء تحققي على Linux، والسجل في فرع <code>ci-log</code>
+ولقطات شاشة التبويبات في فرع <code>ci-screenshots</code>.
+محليًا: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>؛ حزم Linux باستخدام <code>installer/make-deb.sh</code>، <code>make-rpm.sh</code>، <code>make-arch.sh</code>، <code>make-txz.sh</code>، <code>make-appimage.sh</code>.
+مستندات Word: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>شكر</h2>
+<p>على تطوير الطبقة sporadic-E على 50 MHz: ‏Johan IW2DNI وFabio IZ7NLJ.</p>
+<h2>الترخيص</h2>
+<p>E-LAYER ANALYZER برنامج حر: يمكنك إعادة توزيعه وتعديله وفق شروط رخصة GNU General Public License الإصدار 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>)، نفس رخصة YA-MS الذي يتضمنه البرنامج. يُوزَّع دون أي ضمان. تبقى بيانات المصادر الخارجية ملكًا للجهات المعنية، وفق شروطها الخاصة (مثلًا بيانات أجهزة السبر GIRO، ‏CC BY-NC-SA 4.0، للاستخدام غير التجاري فقط)؛ القائمة في تبويب المصادر.</p>
+<h3>التحقق من الترخيص (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>الشيفرة</strong>: GNU GPL-3.0؛ الملف <code>COPYING</code> هو النص الرسمي غير المعدّل لـ Free Software Foundation، ويتعرّف GitHub على الرخصة.</li>
+<li><strong>المكتبات المضمّنة</strong>: Avalonia 11.2.3 (MIT)، خط Inter ‏(SIL Open Font License 1.1)، بيئة تشغيل .NET ‏(MIT): جميعها متوافقة مع GPL-3.0.</li>
+<li><strong>البيانات المضمّنة في الحزمة</strong>: معاملات IGRF-14 ‏(IAGA، توزعها NOAA NCEI كمواد حكومية غير خاضعة لحقوق النشر)؛ ملف JTDX <code>call3.txt</code> (أرشيف نداء → محدد موقع، المصدر [21]).</li>
+<li><strong>البيانات المنزّلة أثناء تشغيل البرنامج</strong> (غير مضمّنة في الحزمة): Natural Earth (ملكية عامة)؛ NOAA SWPC (بيانات حكومة الولايات المتحدة، ملكية عامة)؛ أجهزة السبر GIRO ‏(CC BY-NC-SA 4.0، للاستخدام غير التجاري فقط)؛ APRS-IS للقراءة فقط، دون كلمة مرور ودون إرسال حزم؛ إشارات DX cluster العامة وRBN وPSKReporter. يبقى أرشيف الإشارات على حاسوب المستخدم.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>ادعم المشروع</h2>
+<p>E-LAYER ANALYZER مجاني. إذا وجدته مفيدًا يمكنك أن تشتري لي قهوة على <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">مجموعة فيسبوك</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

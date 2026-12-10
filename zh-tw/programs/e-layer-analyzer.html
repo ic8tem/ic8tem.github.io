@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本頁尚未翻譯成您的語言：以下為英文 README。</p>
-  <article class="md" lang="en">
+  <p class="note">本頁是 GitHub 上該程式 README 的譯文。</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – 分析與 E 層相關的 VHF 傳播模式：偶發 E 層（Es，含多跳與洲際）、FAI、流星散射（內建 YA-MS 程式）以及極光反射。
+作者 Costantino Cerrotta IC8TEM。.NET 8 + Avalonia，外觀與 YA-MS 相同。
+不在 AppData 中存放任何資料：一切都保存在程式旁的 <code>data</code> 資料夾。</p>
+<h2>發行套件與更新</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>系統</th>
+<th>套件（Releases 頁面）</th>
+<th>自動更新</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 與 11：64 位元、32 位元、ARM64（Snapdragon）</td>
+<td><code>-win-x64-setup.exe</code>、<code>-win-x86-</code>、<code>-win-arm64-</code> 或可攜版 zip</td>
+<td>是</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1、8 與 8.1（64 與 32 位元，.NET 6）</td>
+<td><code>-win7-x64-setup.exe</code>、<code>-win7-x86-</code> 或可攜版 zip <code>-win7-...</code></td>
+<td>是</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon 與 Intel</td>
+<td><code>-osx-arm64.dmg</code>、<code>-osx-x64.dmg</code> 或 <code>-app.zip</code></td>
+<td>是</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>任何 Linux x86_64 與 aarch64</td>
+<td><code>.AppImage</code> 或 <code>-linux-x64-portatile.tar.gz</code>、<code>-linux-arm64-portatile.tar.gz</code></td>
+<td>是</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
-<td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Raspberry Pi OS 64 與 32 位元、Linux armv7l</td>
+<td><code>-linux-arm64-</code>、<code>-linux-arm-</code>、<code>-linux-armv7l-portatile.tar.gz</code></td>
+<td>是</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
-<td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Alpine Linux（musl）x86_64 與 aarch64</td>
+<td><code>-alpine-x64-portatile.tar.gz</code>、<code>-alpine-arm64-portatile.tar.gz</code></td>
+<td>是</td>
 </tr>
 <tr>
-<td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
-<td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td>Debian、Ubuntu、Mint、Raspberry Pi OS</td>
+<td><code>_amd64.deb</code>、<code>_arm64.deb</code>、<code>_armhf.deb</code></td>
+<td><strong>否</strong>：安裝新的 <code>.deb</code></td>
 </tr>
 <tr>
-<td>Fedora, openSUSE</td>
-<td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td>Fedora、openSUSE</td>
+<td><code>.x86_64.rpm</code>、<code>.aarch64.rpm</code>、<code>.armv7hl.rpm</code></td>
+<td><strong>否</strong>：安裝新的 <code>.rpm</code></td>
 </tr>
 <tr>
-<td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
-<td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td>Arch、Manjaro、EndeavourOS、Arch Linux ARM</td>
+<td><code>-x86_64.pkg.tar.zst</code>、<code>-aarch64.pkg.tar.zst</code></td>
+<td><strong>否</strong>：安裝新套件</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
-<td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td>Slackware x86_64 與 ARM64</td>
+<td><code>-x86_64-1_ic8tem.txz</code>、<code>-aarch64-1_ic8tem.txz</code></td>
+<td><strong>否</strong>：以新套件執行 <code>upgradepkg</code></td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code>（<strong>實驗性，未經測試</strong>）</td>
+<td>是，前提是程式能啟動</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>自動、靜默更新適用於所有套件，<strong>系統套件管理員的套件除外</strong>（<code>.deb</code>、<code>.rpm</code>、Arch、Slackware）：這些情況下程式會通知有新版本，請像第一次安裝時一樣以新套件安裝。
+沒有 Linux i686（32 位元 PC）與 OpenBSD 版本，因為這些系統沒有 .NET。</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>分頁</th>
+<th>內容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>方位等距地圖（單跳或最大距離）或矩形地圖、顯示雙方電台第一跳的 spot、Maidenhead 網格上的 Es 雲、IK3XTV 的跳數表、144 MHz 規則</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>完整的 ADIF 日誌（也可是其他電台的）：依日期與小時的 QSO、各扇區的跳距、foEs、多跳檢查、Es 雲的移動</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>來自 GIRO 電離層探測儀的即時 foEs、foF2 與 MUF(D)（每 15 分鐘）、24 小時圖表、1000-2400 km 的偶發 E 層 MUF 與開通的頻段、與由 spot 推得的 foEs 比較</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>逐步顯示 Es 雲（5-15 分鐘）於 1-4° 網格上，以 Chartier 2022 方法計算最小 foEs 與 NmE，資料來自本次 spot、ADIF 日誌或 CSV spot</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>50 MHz 多跳鏈</td>
+<td>位於 SPORADIC-E 內的多跳前兆：首尾短跳的 MUF 約 50 MHz，加上中間各跳（IC8TEM 的條件）、從你的 QTH 出發的跳躍鏈、全球的走廊與「找出 Es 雲」（僅限有電台之處）、你自己訊號的投影（粉紅色點）、頂部警示、在 50 MHz BENCHMARK 中以 CSV spot 檢查；等距雙跳最遠約 4700 km（「2 =」跳，ITU-R P.534-6）</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>一對電台的散射點散射軌跡與等反射曲線（IGRF-14）</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>完整的 YA-MS（最新版本）</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION 極光橢圓、Kp、太陽風（NOAA SWPC）、極光散射軌跡與等反射、<AU>/<AUR> spot 及其計算</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 個 telnet 連線（自選 cluster、RBN、含 PSKReporter 的 DM4X cluster）、PSKReporter MQTT、WSJT-X UDP、已收集的 spot、CALL3 資料庫</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>一般選項（電台、語言、顏色、字型、洲別、時間、更新）以及 spot 在各分頁間的分類，含篩選條件與單行測試</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>已通聯與已確認的網格，自 28 MHz 起逐頻段顯示</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>程式引用的資料來源</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>公式與計算選擇、詳細使用手冊、關於這些選擇的技術報告（可匯出為 Word）</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>50 MHz 在 500 至 12000 km（每 100 km 一級）所需的跳數，含每一跳的 foEs 及資料來源（可匯出為 Word）</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>主要資料來源：G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html；F. Egano IK3XTV 的 Es 跳數表。</p>
+<h2>建置</h2>
+<p>安裝檔由 GitHub Actions（<code>.github/workflows/build.yml</code>）在每次更新 <code>release</code> 分支時產生
+（版本號取自 <code>VERSION</code> 檔案）。每次推送到 <code>main</code>：在 Linux 上進行檢查建置，日誌存於 <code>ci-log</code> 分支，
+各分頁的螢幕截圖存於 <code>ci-screenshots</code> 分支。
+本機建置：<code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>；Linux 套件使用 <code>installer/make-deb.sh</code>、<code>make-rpm.sh</code>、<code>make-arch.sh</code>、<code>make-txz.sh</code>、<code>make-appimage.sh</code>。
+Word 文件：<code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>。</p>
+<h2>致謝</h2>
+<p>50 MHz 偶發 E 層功能的開發：感謝 Johan IW2DNI 與 Fabio IZ7NLJ。</p>
+<h2>授權</h2>
+<p>E-LAYER ANALYZER 是自由軟體：你可以依 GNU General Public License 第 3 版（<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>）的條款重新散布與修改，與本程式所包含的 YA-MS 相同。本軟體不提供任何擔保。外部來源的資料仍屬各自機構所有，並適用其各自條款（例如 GIRO 電離層探測資料為 CC BY-NC-SA 4.0，僅限非商業用途）；清單請見 SOURCES 分頁。</p>
+<h3>授權檢查（2026/11/23）</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>程式碼</strong>：GNU GPL-3.0；<code>COPYING</code> 是自由軟體基金會未經修改的官方文本，GitHub 可辨識此授權。</li>
+<li><strong>內含函式庫</strong>：Avalonia 11.2.3（MIT）、Inter 字型（SIL Open Font License 1.1）、.NET runtime（MIT）：皆與 GPL-3.0 相容。</li>
+<li><strong>套件內含資料</strong>：IGRF-14 係數（IAGA，由 NOAA NCEI 以不受著作權保護的政府資料發布）；JTDX <code>call3.txt</code>（呼號 → 網格定位資料庫，來源 [21]）。</li>
+<li><strong>程式執行時下載的資料</strong>（不包含在套件中）：Natural Earth（公有領域）；NOAA SWPC（美國政府資料，公有領域）；GIRO 電離層探測儀（CC BY-NC-SA 4.0，僅限非商業用途）；APRS-IS 唯讀，不使用密碼、不傳送封包；公開的 DX cluster、RBN 與 PSKReporter spot。spot 資料庫保存在使用者的電腦上。</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>支持本專案</h2>
+<p>E-LAYER ANALYZER 是免費的。如果你覺得它有用，可以在 <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> 請我喝杯咖啡。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 社團</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

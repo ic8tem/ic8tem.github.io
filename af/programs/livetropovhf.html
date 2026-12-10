@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Hierdie bladsy is nog nie in jou taal vertaal nie: hier is die Engelse README.</p>
-  <article class="md" lang="en">
+  <p class="note">Hierdie bladsy is 'n vertaling van die program se README op GitHub.</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>Regstreekse VHF/UHF-troposferiese voortplanting vir radioamateurs — deur IC8TEM</strong></p>
+<p>LIVETROPOVHF plaas die tropo-voorspelling en wat werklik in die lug gebeur vanaf 144 MHz en hoër op een kaart.</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>Wat dit doen</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>Voorspelling</strong> – Hepburn- en F5LEN-tropokaarte, wêreldwyd saamgevoeg; isobare, 850 hPa-isoterme en termiese inversie (Open-Meteo).</li>
+<li><strong>Regstreeks</strong> – spots van DX clusters (ON0DXK, DXMAPS met RBN-skimmer, S50CLX), RBN en DM4X, PSKReporter (MQTT), jou eie WSJT-X / JTDX / MSHV-dekoderings (UDP), QSO's afgelei uit RR73/73.</li>
+<li><strong>Skoon data</strong> – slegs 144 MHz en hoër (GRAVES 143.050 behou); meteor scatter, EME, QO-100 en vals luisteraars uitgefiltreer; paaie van meer as 1000 km teruggehou tot hulle bevestig word.</li>
+<li><strong>Lokators</strong> – altyd 6 karakters: CALL3.TXT, handinskrywings, gelaagde lêers, outomatiese korreksies van DM4X/RBN, MMMonVHF-opdaterings en G7VRD as laaste bron.</li>
+<li><strong>Eie voorspelling (eksperimenteel, 1.2.0)</strong> – winskaart bereken uit GFS-vertikale profiele (Bean &amp; Dutton, Kerr), seinvoorspelling tussen twee stasies oor Copernicus GLO-30-terrein (SRTM1 voor 1.3.2) (diffraksie, troposcatter, ducts, ITU-R P.372-ruis), opsionele winskontoere, isobare en inversielyne. Ook in die Windows 7-bou vanaf 1.2.3.</li>
+<li><strong>Oortjies (vyf groepe)</strong> – Kaart; Voorspellings (eie β, Hepburn, F5LEN); GRAVES; Data en bronne; Gidse. Ouer lys: Kaart, Hepburn, F5LEN, Voorspelling (eksperimenteel), GRAVES, Verdagte verslae (selflerend), Data-insameling, drie tegniese handleidings met bronne.</li>
+<li><strong>Draagbaar</strong> – alles langs die program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): geen register, geen AppData. Koppelvlak in 36 tale.</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
-- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+<h2>Aflaai</h2>
+<p>Kry die nuutste weergawe van <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installeer in <code>C:\LIVETROPOVHF</code>, geen administrateurregte nie) of die draagbare zip; ook x86- en ARM64-boue.
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (of x86, of die draagbare zip): 'n inheemse .NET Framework 4.8-bou.
+- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bis; <strong>Alpine</strong>.
+- <strong>Mac</strong>: <code>.dmg</code> vir Apple Silicon of Intel.</p>
+<p>Om vanaf bronkode op Windows te bou: dubbelklik op <code>build-win64.bat</code> (dit installeer die .NET 10 SDK plaaslik as dit ontbreek).</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>Die standaard Windows-bou gebruik .NET 10, wat nie op Windows 7 begin nie (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); die .NET 6-pakkette van 1.0.1 het ook nie op elke Windows 7 begin nie.
+- Vanaf <strong>1.0.2</strong> is die <strong><code>-windows7-x64</code></strong>- en <strong><code>-windows7-x86</code></strong>-pakkette (setup of draagbare zip) 'n aparte program geskryf vir <strong>.NET Framework 4.8</strong> met 'n WinForms-venster (gids <code>Win7</code> in die bronkode). Enjin, kaart en GRAVES-aansig is dieselfde kode as die standaard bou; die venster en die tekenwerk (GDI+) is herskryf. Dieselfde oortjies, dieselfde 36 tale.
+- Dit benodig <strong>Microsoft .NET Framework 4.8</strong> (ingesluit in Windows 10/11, gratis aflaai vir Windows 7 SP1 en 8.1): die setup kontroleer en maak die Microsoft-aflaaibladsy oop as dit ontbreek.
+- Ontbreek op Windows 7: OCR-lees van kaartasse en die handkalibrasiebank (Hepburn- en F5LEN-streke het fabrieksgrense, so in die praktyk verander niks).
+- As jy 1.0.0 of 1.0.1 op Windows 7 geïnstalleer het, laai die <code>windows7</code>-setup met die hand af en installeer dit oor die ou een. Instellings en data word behou; van dan af is opdaterings outomaties. Besonderhede: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
+<h2>Outomatiese opdaterings</h2>
+<p>Elke 30 minute kyk die program na die nuutste Release en, as dit nuwer is, laai dit die draagbare pakket vir sy platform af en vervang sy eie lêers stil; die nuwe weergawe begin by die volgende begin. Instellings, argief, <code>Dati\</code> en <code>CALL3.TXT</code> word nooit aangeraak nie.</p>
+<h2>Dokumentasie</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – vinnige begin, weggooikriteria, kaartkleure.</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – weergawegeskiedenis.</li>
+<li>In die program: oortjies <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italiaans, uitvoerbaar na Word).</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>Erkennings</h2>
+<p>Tropokaarte: W. R. Hepburn (DX Info Centre), F5LEN. Weer: NOAA GFS (NOMADS) en Open-Meteo; radioklimaat van ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrein: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 en © Airbus Defence and Space GmbH 2014–2018, voorsien onder COPERNICUS deur die Europese Unie en ESA). Voortplantingsmodelle: NTIA/ITS Irregular Terrain Model (werk van die Amerikaanse regering), ITU-R P.452, P.617, P.453, NBS TN101. Kuslyne: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Roepnaamdatabasis: CALL3.TXT / MMMonVHF, G7VRD-lokator-API. GRAVES-data: PE1ITR en die YA-MS-projek.</p>
+<p>Dank aan <strong>I5MZY Massimo Zannoni</strong> vir toetse op Windows 7 en Windows 8.</p>
+<h2>Lisensie</h2>
+<p>LIVETROPOVHF is vrye sagteware onder die <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): jy mag dit gebruik, bestudeer, deel en wysig; gewysigde weergawes wat jy versprei, moet onder GPL-3.0 bly, met hul bronkode. Geen waarborg nie.</p>
+<p>Komponente van derde partye (almal versoenbaar met GPL-3.0): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite en System.Text.Json (MIT), SQLite (publieke domein), ITM-port van NTIA/ITS-kode (werk van die Amerikaanse regering). Data word tydens uitvoering van hul verskaffers afgelaai en word nie hier herversprei nie (ITU-R-data, Copernicus DEM, GFS, ERA5, kaarte en spot-netwerke behou hul eie bepalings).</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>Sagteware vir radioamateurgebruik. Voorspellings is aanduidings, nie waarborge nie.</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-groep</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

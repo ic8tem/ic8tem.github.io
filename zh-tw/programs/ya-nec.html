@@ -71,73 +71,73 @@
     <a class="btn" href="https://github.com/ic8tem/YA-NEC">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本頁尚未翻譯成您的語言：以下為英文 README。</p>
-  <article class="md" lang="en">
+  <p class="note">本頁是 GitHub 上該程式 README 的譯文。</p>
+  <article class="md">
 <h1>YA-NEC</h1>
-<p><strong>NEC-2 wire antenna simulator</strong> for Windows, Linux and macOS (C#, .NET 8, Avalonia).
-By Costantino Cerrotta <strong>IC8TEM</strong>.</p>
+<p><strong>NEC-2 線天線模擬軟體</strong>，適用於 Windows、Linux 與 macOS（C#、.NET 8、Avalonia）。
+作者 Costantino Cerrotta <strong>IC8TEM</strong>。</p>
 <blockquote>
-<p><em>The story of this program will be written by you: with your projects, your ideas, your ingenuity, your discoveries and your certainties.</em></p>
+<p><em>這個程式的故事將由你來書寫：用你的設計、你的點子、你的巧思、你的發現與你的把握。</em></p>
 </blockquote>
-<p>The engine is a C# translation of <strong>nec2c</strong> (the NEC-2 of Lawrence Livermore National Laboratory), checked at every release against nec2c and EZNEC. It opens <strong>NEC (.nec)</strong>, <strong>MMANA (.maa)</strong>, <strong>AutoEZ (.weq)</strong>, <strong>EZNEC (.ez)</strong>, <strong>K6STI YO/AO (.yag, .ant)</strong> models and its own <strong>.yanec</strong> format.</p>
-<p>Features: impedance, SWR, gain, 2D and 3D patterns, frequency sweep and Smith chart; Leeson correction for telescopic (stepped-diameter) tubing, as in EZNEC; grounds (perfect, reflection coefficient, Sommerfeld, radial screen); variables, formulas and optimizer; more than 40 calculators (DL6WU long Yagi, Quagi, LPDA, Moxon, hexbeam, multiband dipoles and Yagis, four-square, verticals, dishes and feeds, element brackets and more); receiving antennas and RDF; noise, G/T and stacking; coax chart, matching lines and baluns; input data checks. Every calculation choice and every checkbox is explained in the <a href="https://github.com/ic8tem/YA-NEC/blob/main/doc/Manuale_d_uso.pdf">manual</a>, also available inside the program (Manual tab). More in the <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a>.</p>
-<p><strong>Language:</strong> the interface is available in 37 languages (Language menu, top right); the Wiki too. The manual is in Italian.</p>
-<h2>Screenshots</h2>
-<table><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png" alt="3D structure with currents and lobe"></a><br><sub>3D structure with currents and lobe</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png" alt="HFTA-style real terrain on the DEM profile"></a><br><sub>HFTA-style real terrain on the DEM profile</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png" alt="Reception: RDF, DMF and noise"></a><br><sub>Reception: RDF, DMF and noise</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png" alt="Build tolerances (Monte Carlo)"></a><br><sub>Build tolerances (Monte Carlo)</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png" alt="Cable and balun: common-mode current"></a><br><sub>Cable and balun: common-mode current</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png" alt="Crossed Yagis: RHCP, LHCP, axial ratio"></a><br><sub>Crossed Yagis: RHCP, LHCP, axial ratio</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png" alt="Mechanical calculations: wind (NTC 2018)"></a><br><sub>Mechanical calculations: wind (NTC 2018)</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png" alt="Power dividers and phasing lines"></a><br><sub>Power dividers and phasing lines</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png" alt="HF loads: traps and coils"></a><br><sub>HF loads: traps and coils</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png" alt="Smith chart"></a><br><sub>Smith chart</sub></td></tr></table>
+<p>運算引擎是 <strong>nec2c</strong>（Lawrence Livermore National Laboratory 的 NEC-2）的 C# 翻譯版本，每次發行都與 nec2c 及 EZNEC 進行比對驗證。可開啟 <strong>NEC (.nec)</strong>、<strong>MMANA (.maa)</strong>、<strong>AutoEZ (.weq)</strong>、<strong>EZNEC (.ez)</strong>、<strong>K6STI YO/AO (.yag, .ant)</strong> 模型，以及自有的 <strong>.yanec</strong> 格式。</p>
+<p>功能：阻抗、駐波比 (SWR)、增益、2D 與 3D 輻射場型、頻率掃描與史密斯圖；如同 EZNEC，對伸縮式（階梯管徑）管材進行 Leeson 修正；地面模型（理想地面、反射係數、Sommerfeld、地網輻射線）；變數、公式與最佳化器；超過 40 種計算器（DL6WU 長八木、Quagi、LPDA、Moxon、hexbeam、多頻段雙極與八木、four-square、垂直天線、碟形天線與饋源、振子固定座等）；接收天線與 RDF；雜訊、G/T 與天線堆疊；同軸電纜圖表、匹配線與巴倫；輸入資料檢查。每一項計算選擇與每一個核取方塊都在<a href="https://github.com/ic8tem/YA-NEC/blob/main/doc/Manuale_d_uso.pdf">使用手冊</a>中有說明，手冊也可在程式內（Manual 分頁）閱讀。更多內容請見 <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a>。</p>
+<p><strong>語言：</strong>介面提供 37 種語言（右上角的 Language 選單）；Wiki 亦同。使用手冊為義大利文。</p>
+<h2>螢幕截圖</h2>
+<table><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png" alt="含電流與波瓣的 3D 結構"></a><br><sub>含電流與波瓣的 3D 結構</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png" alt="DEM 剖面上的 HFTA 式真實地形"></a><br><sub>DEM 剖面上的 HFTA 式真實地形</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png" alt="接收：RDF、DMF 與雜訊"></a><br><sub>接收：RDF、DMF 與雜訊</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png" alt="製作公差（Monte Carlo）"></a><br><sub>製作公差（Monte Carlo）</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png" alt="電纜與巴倫：共模電流"></a><br><sub>電纜與巴倫：共模電流</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png" alt="交叉八木：RHCP、LHCP、軸比"></a><br><sub>交叉八木：RHCP、LHCP、軸比</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png" alt="機械計算：風力（NTC 2018）"></a><br><sub>機械計算：風力（NTC 2018）</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png" alt="功率分配器與相位線"></a><br><sub>功率分配器與相位線</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png" alt="HF 負載：陷波器與線圈"></a><br><sub>HF 負載：陷波器與線圈</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png" alt="史密斯圖"></a><br><sub>史密斯圖</sub></td></tr></table>
 
-<h2>What's new in 1.7</h2>
+<h2>1.7 版新功能</h2>
 <ul>
-<li><strong>New calculators</strong>: 2-3 element HF Yagi with tuning guide, interlaced dual-band Yagi, trap multiband vertical, inverted L / T for 160 m, half-sloper on the tower, broadband dipole, relay multiband dipole, linear loading, wire resonant on harmonics, gamma match and stub matching with the Smith chart.</li>
-<li><strong>Multiband quad</strong> with the lines of the unfed bands and decoupling lines; <strong>magnetic loop</strong> rectangular, with turns in parallel, with transformer and L network; <strong>Wire antennas</strong> with wire material and FT-82-43.</li>
-<li><strong>Stack</strong> with the effective area; <strong>SWR</strong> showing on which side R lies; <strong>Real terrain</strong> with take-off angles toward a locator; efficiency in calculators with coils and traps; new <strong>Tips</strong> tab.</li>
-<li><strong>1.7.1</strong>: clickable heights in the 3D structure; in Patterns the spacing of a stack changes live.</li>
-<li><strong>1.7.2 (security)</strong>: the automatic update installs only packages signed by YA-NEC; files prepared on purpose no longer close the program.</li>
+<li><strong>新計算器</strong>：附調整指南的 2-3 單元 HF 八木、交錯式雙頻八木、陷波式多頻段垂直天線、160 m 用倒 L / T 型天線、鐵塔上的半斜拉 (half-sloper)、寬頻雙極、繼電器切換多頻段雙極、線性加載、諧波諧振線天線、以史密斯圖進行 gamma 匹配與短截線 (stub) 匹配。</li>
+<li><strong>多頻段方框天線 (quad)</strong>，含未饋電頻段的線與去耦線；<strong>磁環天線</strong>：矩形、並聯匝、附變壓器與 L 型網路；<strong>線天線</strong>，含導線材質與 FT-82-43。</li>
+<li><strong>天線堆疊</strong>含有效面積；<strong>SWR</strong> 顯示 R 位於哪一側；<strong>真實地形</strong>含朝向某網格定位的仰角；含線圈與陷波器的計算器顯示效率；新增 <strong>Tips</strong> 分頁。</li>
+<li><strong>1.7.1</strong>：3D 結構中的高度可點擊；在 Patterns 中，堆疊間距可即時變更。</li>
+<li><strong>1.7.2（安全性）</strong>：自動更新只安裝由 YA-NEC 簽署的套件；刻意製作的檔案不再能使程式關閉。</li>
 </ul>
-<p>What's new in earlier versions (1.1 to 1.6) is in the <a href="https://github.com/ic8tem/YA-NEC/releases">release notes</a>, in the <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a> and in the manual.</p>
-<h2>Download</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-NEC/releases">Releases</a></strong> page download the zip for your platform, extract it to a <strong>writable folder</strong> (for example <code>C:\YA-NEC</code> or <code>~/YA-NEC</code>) and run <code>YA-NEC.exe</code> (Linux and macOS: <code>YA-NEC</code>). No .NET installation is needed. Settings and data stay in the <code>data</code> folder next to the program: no AppData, no registry.</p>
+<p>先前版本（1.1 至 1.6）的新功能請見<a href="https://github.com/ic8tem/YA-NEC/releases">發行說明</a>、<a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a> 及使用手冊。</p>
+<h2>下載</h2>
+<p>從 <strong><a href="https://github.com/ic8tem/YA-NEC/releases">Releases</a></strong> 頁面下載適合你平台的 zip，解壓縮到<strong>可寫入的資料夾</strong>（例如 <code>C:\YA-NEC</code> 或 <code>~/YA-NEC</code>），然後執行 <code>YA-NEC.exe</code>（Linux 與 macOS：<code>YA-NEC</code>）。不需要安裝 .NET。設定與資料都保存在程式旁的 <code>data</code> 資料夾：不使用 AppData，也不寫入登錄檔。</p>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package</th>
+<th>系統</th>
+<th>套件</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10/11 64-bit</td>
+<td>Windows 10/11 64 位元</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-x64-portatile.zip</code></td>
 </tr>
 <tr>
-<td>Windows 10/11 32-bit</td>
+<td>Windows 10/11 32 位元</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-x86-portatile.zip</code></td>
 </tr>
 <tr>
-<td>Windows on ARM (Snapdragon)</td>
+<td>Windows on ARM（Snapdragon）</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-arm64-portatile.zip</code></td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8, 8.1 (.NET 6)</td>
-<td><code>YA-NEC-&lt;version&gt;-windows7-x64-portatile.zip</code>, <code>-windows7-x86-portatile.zip</code> (updates KB2533623 and KB2999226 required)</td>
+<td>Windows 7 SP1、8、8.1（.NET 6）</td>
+<td><code>YA-NEC-&lt;version&gt;-windows7-x64-portatile.zip</code>、<code>-windows7-x86-portatile.zip</code>（需安裝更新 KB2533623 與 KB2999226）</td>
 </tr>
 <tr>
 <td>Linux x86_64</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-x64.tar.gz</code></td>
 </tr>
 <tr>
-<td>Linux ARM64 (Raspberry Pi OS 64-bit, other aarch64)</td>
+<td>Linux ARM64（Raspberry Pi OS 64 位元、其他 aarch64）</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-arm64.tar.gz</code></td>
 </tr>
 <tr>
-<td>Linux ARM 32-bit (Raspberry Pi OS 32-bit, armv7l)</td>
+<td>Linux ARM 32 位元（Raspberry Pi OS 32 位元、armv7l）</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-armv7l.tar.gz</code></td>
 </tr>
 <tr>
-<td>Alpine and other musl Linux</td>
-<td><code>YA-NEC-&lt;version&gt;-alpine-x64.tar.gz</code>, <code>-alpine-arm64.tar.gz</code></td>
+<td>Alpine 及其他 musl Linux</td>
+<td><code>YA-NEC-&lt;version&gt;-alpine-x64.tar.gz</code>、<code>-alpine-arm64.tar.gz</code></td>
 </tr>
 <tr>
-<td>macOS Apple Silicon (M1-M4)</td>
+<td>macOS Apple Silicon（M1-M4）</td>
 <td><code>YA-NEC-&lt;version&gt;-mac-apple-silicon-app.zip</code></td>
 </tr>
 <tr>
@@ -146,20 +146,20 @@ By Costantino Cerrotta <strong>IC8TEM</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>Each zip comes with its <code>.sha256</code> checksum.</p>
+<p>每個 zip 都附有對應的 <code>.sha256</code> 校驗碼。</p>
 <ul>
-<li><strong>Linux</strong>: after extracting, <code>chmod +x YA-NEC</code> if needed; <code>libfontconfig1</code> and <code>libicu</code> are required (already present on desktop distributions).</li>
-<li><strong>macOS</strong>: the program is not signed by Apple. After extracting, in Terminal: <code>xattr -dr com.apple.quarantine ~/YA-NEC</code> (the extracted folder), then <code>~/YA-NEC/YA-NEC</code>.</li>
+<li><strong>Linux</strong>：解壓縮後，如有需要執行 <code>chmod +x YA-NEC</code>；需要 <code>libfontconfig1</code> 與 <code>libicu</code>（桌面版發行版通常已內建）。</li>
+<li><strong>macOS</strong>：本程式未經 Apple 簽署。解壓縮後，在終端機執行：<code>xattr -dr com.apple.quarantine ~/YA-NEC</code>（解壓縮出的資料夾），接著執行 <code>~/YA-NEC/YA-NEC</code>。</li>
 </ul>
-<h2>Automatic update</h2>
-<p>The program checks 10 seconds after start-up and then every 3 minutes for a new version here. If there is one, it downloads it and verifies its SHA-256 checksum and, from 1.7.2, the <strong>YA-NEC signature</strong> (ECDSA P-256): without a signature, or with a wrong one, nothing is installed. The new version starts at the restart, which the program does by itself, reopening the model; the previous one is kept in <code>data/aggiornamenti/precedente-&lt;version&gt;</code>, settings and models are not touched. It can be turned off in <strong>Settings &gt; Update</strong>.</p>
-<p><strong>Exception: Debian/Ubuntu (.deb) and Fedora/openSUSE (.rpm) packages.</strong> When available, they will install into system folders with administrator rights, so the program cannot (and must not) change itself: they will be updated with the package manager. In those packages automatic update is off, and Settings says so.</p>
-<h2>Building from source</h2>
-<p>.NET 8 SDK required. Windows: <code>compila.bat</code> (program in <code>build\win-x64</code>), <code>compila.bat /distribuzione</code> for the self-contained version, <code>compila_win7.bat</code> for Windows 7. Linux and macOS: <code>./compila.sh</code>. Details in <a href="https://github.com/ic8tem/YA-NEC/blob/main/LEGGIMI.txt">LEGGIMI.txt</a> (Italian).</p>
-<h2>Credits and license</h2>
-<p><strong>GPL-3.0-or-later</strong> (<a href="https://github.com/ic8tem/YA-NEC/blob/main/LICENSE">LICENSE</a>, <a href="https://github.com/ic8tem/YA-NEC/blob/main/THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>), like nec2c and xnec2c from which the engine derives. YA-NEC exists thanks to the work of fellow radio amateurs and researchers: the full list is in <a href="https://github.com/ic8tem/YA-NEC/blob/main/CREDITI.txt">CREDITI.txt</a> and in the <strong>Credits</strong> tab. Thanks to Luis IV3PRK for the free publications on his website. The name "YA-NEC", the logo and the IC8TEM signature are not licensed for commercial use, and modified versions must be distributed under another name: additional terms (GPL section 7) in <a href="https://github.com/ic8tem/YA-NEC/blob/main/TERMINI-AGGIUNTIVI.txt">TERMINI-AGGIUNTIVI.txt</a>.</p>
-<h2>Contacts</h2>
-<p>ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">QRZ</a> · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · donations: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
+<h2>自動更新</h2>
+<p>程式在啟動 10 秒後檢查一次，之後每 3 分鐘到這裡檢查是否有新版本。若有，便會下載並驗證其 SHA-256 校驗碼，並自 1.7.2 起驗證 <strong>YA-NEC 簽章</strong>（ECDSA P-256）：沒有簽章或簽章錯誤時，不會安裝任何東西。新版本會在重新啟動時生效，程式會自行重新啟動並重新開啟模型；舊版本保留在 <code>data/aggiornamenti/precedente-&lt;version&gt;</code>，設定與模型不受影響。可在 <strong>Settings &gt; Update</strong> 中關閉。</p>
+<p><strong>例外：Debian/Ubuntu (.deb) 與 Fedora/openSUSE (.rpm) 套件。</strong>這些套件推出後，將以系統管理員權限安裝到系統資料夾，因此程式無法（也不應該）自行修改：它們將透過套件管理員更新。在這些套件中自動更新是關閉的，Settings 中也會註明。</p>
+<h2>從原始碼建置</h2>
+<p>需要 .NET 8 SDK。Windows：<code>compila.bat</code>（程式位於 <code>build\win-x64</code>），<code>compila.bat /distribuzione</code> 建置自含式版本，<code>compila_win7.bat</code> 用於 Windows 7。Linux 與 macOS：<code>./compila.sh</code>。詳見 <a href="https://github.com/ic8tem/YA-NEC/blob/main/LEGGIMI.txt">LEGGIMI.txt</a>（義大利文）。</p>
+<h2>致謝與授權</h2>
+<p><strong>GPL-3.0-or-later</strong>（<a href="https://github.com/ic8tem/YA-NEC/blob/main/LICENSE">LICENSE</a>、<a href="https://github.com/ic8tem/YA-NEC/blob/main/THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>），與引擎所源自的 nec2c 和 xnec2c 相同。YA-NEC 得以存在，要感謝許多業餘無線電同好與研究者的貢獻：完整名單請見 <a href="https://github.com/ic8tem/YA-NEC/blob/main/CREDITI.txt">CREDITI.txt</a> 及 <strong>Credits</strong> 分頁。感謝 Luis IV3PRK 在其網站上免費提供的出版品。「YA-NEC」名稱、標誌與 IC8TEM 署名不授權作商業用途，修改版本必須以其他名稱發布：附加條款（GPL 第 7 條）請見 <a href="https://github.com/ic8tem/YA-NEC/blob/main/TERMINI-AGGIUNTIVI.txt">TERMINI-AGGIUNTIVI.txt</a>。</p>
+<h2>聯絡方式</h2>
+<p>ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">QRZ</a> · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 社團</a> · 贊助：<a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 社團</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

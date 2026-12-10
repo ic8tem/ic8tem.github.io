@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">لم تُترجم هذه الصفحة إلى لغتك بعد: هذا ملف README بالإنجليزية.</p>
-  <article class="md" lang="en" dir="ltr">
+  <p class="note">هذه الصفحة ترجمة لملف README الخاص بالبرنامج على GitHub.</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>الانتشار التروبوسفيري على VHF/UHF مباشرةً لهواة الراديو — من إعداد IC8TEM</strong></p>
+<p>يجمع LIVETROPOVHF على خريطة واحدة توقّع التروبو (tropo) وما يحدث فعلًا على الهواء من 144 MHz فما فوق.</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>ماذا يفعل</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>التوقع</strong> – خرائط التروبو لـ Hepburn وF5LEN، مدموجة على مستوى العالم؛ خطوط تساوي الضغط (isobars)، وخطوط تساوي الحرارة عند 850 hPa والانقلاب الحراري (Open-Meteo).</li>
+<li><strong>مباشر</strong> – إشارات (spots) من DX clusters ‏(ON0DXK، DXMAPS مع RBN skimmer، S50CLX)، وRBN وDM4X، وPSKReporter ‏(MQTT)، وما تفكّه أنت من WSJT-X / JTDX / MSHV ‏(UDP)، واتصالات QSO مستنتجة من RR73/73.</li>
+<li><strong>بيانات نظيفة</strong> – 144 MHz فما فوق فقط (مع الإبقاء على GRAVES 143.050)؛ تُستبعد إشارات meteor scatter وEME وQO-100 والمستمعين الزائفين؛ المسارات التي تتجاوز 1000 km تُحتجز حتى تتأكد.</li>
+<li><strong>محددات الموقع (Locators)</strong> – دائمًا من 6 أحرف: CALL3.TXT، إدخالات يدوية، ملفات متعددة الطبقات، تصحيحات تلقائية من DM4X/RBN، تحديثات MMMonVHF وG7VRD كمصدر أخير.</li>
+<li><strong>توقّع خاص (تجريبي، 1.2.0)</strong> – خريطة الكسب محسوبة من المقاطع الرأسية لـ GFS ‏(Bean &amp; Dutton، Kerr)، توقّع الإشارة بين محطتين فوق تضاريس Copernicus GLO-30 ‏(SRTM1 قبل 1.3.2) (الحيود، التبعثر التروبوسفيري troposcatter، القنوات ducts، ضوضاء ITU-R P.372)، خطوط كفاف الكسب الاختيارية، خطوط تساوي الضغط وخطوط الانقلاب. متاح أيضًا في نسخة Windows 7 منذ 1.2.3.</li>
+<li><strong>التبويبات (خمس مجموعات)</strong> – الخريطة؛ التوقعات (الخاص β، Hepburn، F5LEN)؛ GRAVES؛ البيانات والمصادر؛ الأدلة. القائمة الأقدم: الخريطة، Hepburn، F5LEN، التوقع (تجريبي)، GRAVES، التقارير المشبوهة (ذاتية التعلم)، جمع البيانات، ثلاثة أدلة تقنية مع المصادر.</li>
+<li><strong>محمول</strong> – كل شيء بجوار البرنامج (LIVETROPOVHF.ini، LIVETROPOVHF.db، Dati\): لا سجل نظام (registry)، ولا AppData. الواجهة بـ 36 لغة.</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
-- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+<h2>التنزيل</h2>
+<p>احصل على أحدث إصدار من <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (يُثبَّت في <code>C:\LIVETROPOVHF</code>، دون صلاحيات المسؤول) أو ملف zip المحمول؛ وتوجد أيضًا نسختا x86 وARM64.
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (أو x86، أو ملف zip المحمول): نسخة أصلية مبنية على .NET Framework 4.8.
+- <strong>Linux</strong>: <code>.deb</code>، <code>.rpm</code>، Arch <code>.pkg.tar.zst</code>، Slackware <code>.txz</code>، <code>AppImage</code>، <code>tar.gz</code>؛ <strong>Raspberry Pi</strong> ‏64/32 بت؛ <strong>Alpine</strong>.
+- <strong>Mac</strong>: <code>.dmg</code> لـ Apple Silicon أو Intel.</p>
+<p>للبناء من الشيفرة المصدرية على Windows: انقر نقرًا مزدوجًا على <code>build-win64.bat</code> (يثبّت .NET 10 SDK محليًا إذا كان مفقودًا).</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>تستخدم نسخة Windows القياسية .NET 10، الذي لا يعمل على Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>)؛ كما أن حزم .NET 6 في الإصدار 1.0.1 لم تكن تعمل على كل أنظمة Windows 7.
+- منذ <strong>1.0.2</strong> فإن حزم <strong><code>-windows7-x64</code></strong> و<strong><code>-windows7-x86</code></strong> (برنامج الإعداد أو ملف zip المحمول) هي برنامج مستقل مكتوب لـ <strong>.NET Framework 4.8</strong> بنافذة WinForms (المجلد <code>Win7</code> في الشيفرة المصدرية). المحرك والخريطة وعرض GRAVES هي نفس شيفرة النسخة القياسية؛ أما النافذة والرسم (GDI+) فأُعيدت كتابتهما. نفس التبويبات، ونفس اللغات الـ 36.
+- يحتاج إلى <strong>Microsoft .NET Framework 4.8</strong> (مضمّن في Windows 10/11، وتنزيل مجاني لـ Windows 7 SP1 و8.1): يتحقق برنامج الإعداد ويفتح صفحة التنزيل من Microsoft إذا كان مفقودًا.
+- غير متوفر على Windows 7: قراءة محاور الخريطة بالتعرف الضوئي OCR ومنصة المعايرة اليدوية (لمناطق Hepburn وF5LEN امتدادات مضبوطة من المصنع، لذا عمليًا لا شيء يتغير).
+- إذا كنت قد ثبّت 1.0.0 أو 1.0.1 على Windows 7، نزّل برنامج إعداد <code>windows7</code> يدويًا وثبّته فوق القديم. تُحفظ الإعدادات والبيانات؛ ومن ثم تصبح التحديثات تلقائية. التفاصيل: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">الويكي – Windows 7 e 8.1</a>.</p>
+<h2>التحديثات التلقائية</h2>
+<p>كل 30 دقيقة يتحقق البرنامج من أحدث إصدار (Release)، وإذا كان أحدث، ينزّل الحزمة المحمولة لمنصته ويستبدل ملفاته بصمت؛ يبدأ الإصدار الجديد عند التشغيل التالي. لا تُمس أبدًا الإعدادات والأرشيف و<code>Dati\</code> و<code>CALL3.TXT</code>.</p>
+<h2>الوثائق</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">الويكي</a> – بداية سريعة، معايير الاستبعاد، ألوان الخريطة.</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – سجل الإصدارات.</li>
+<li>في البرنامج: التبويبات <em>Funzionamento</em>، <em>Costruzione della mappa</em>، <em>Come si forma la tropo</em> (بالإيطالية، قابلة للتصدير إلى Word).</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>الشكر والمصادر</h2>
+<p>خرائط التروبو: W. R. Hepburn ‏(DX Info Centre)، F5LEN. الطقس: NOAA GFS ‏(NOMADS) وOpen-Meteo؛ المناخ الراديوي من ECMWF ERA5 عبر Open-Meteo ‏(Copernicus Climate Change Service، CC BY 4.0). التضاريس: Copernicus DEM GLO-30 ‏(© DLR e.V. 2010–2014 و© Airbus Defence and Space GmbH 2014–2018، مقدَّمة في إطار COPERNICUS من الاتحاد الأوروبي وESA). نماذج الانتشار: NTIA/ITS Irregular Terrain Model (عمل لحكومة الولايات المتحدة)، ITU-R P.452، P.617، P.453، NBS TN101. السواحل: Natural Earth. الإشارات: DX clusters، Reverse Beacon Network، DM4X، PSKReporter. قاعدة بيانات النداءات: CALL3.TXT / MMMonVHF، واجهة G7VRD لمحددات الموقع. بيانات GRAVES: ‏PE1ITR ومشروع YA-MS.</p>
+<p>شكرًا لـ <strong>I5MZY Massimo Zannoni</strong> على الاختبار على Windows 7 وWindows 8.</p>
+<h2>الترخيص</h2>
+<p>LIVETROPOVHF برنامج حر بموجب <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): يمكنك استخدامه ودراسته ومشاركته وتعديله؛ النسخ المعدّلة التي توزّعها يجب أن تبقى تحت GPL-3.0 مع شيفرتها المصدرية. دون أي ضمان.</p>
+<p>مكونات الأطراف الثالثة (جميعها متوافقة مع GPL-3.0): Avalonia ‏(MIT)، MQTTnet ‏(MIT)، Microsoft.Data.Sqlite وSystem.Text.Json ‏(MIT)، SQLite (ملكية عامة)، منفذ ITM من شيفرة NTIA/ITS (عمل لحكومة الولايات المتحدة). تُنزَّل البيانات أثناء التشغيل من مزوديها ولا يُعاد توزيعها هنا (بيانات ITU-R، وCopernicus DEM، وGFS، وERA5، والخرائط وشبكات الإشارات تحتفظ بشروطها الخاصة).</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>برنامج لاستخدام هواة الراديو. التوقعات مؤشرات، وليست ضمانات.</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">مجموعة فيسبوك</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

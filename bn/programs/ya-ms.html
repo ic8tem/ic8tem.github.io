@@ -71,49 +71,49 @@
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">এই পাতাটি এখনো আপনার ভাষায় অনূদিত হয়নি: এখানে ইংরেজি README।</p>
-  <article class="md" lang="en">
+  <p class="note">এই পাতাটি GitHub-এ প্রোগ্রামের README-এর অনুবাদ।</p>
+  <article class="md">
 <h1>YA-MS</h1>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
-<p><strong>YA-MS</strong> computes, live and as a forecast, the efficiency of meteor showers for amateur-radio <strong>meteor scatter</strong> contacts (50–432 MHz): where the radiants are, which hot spots to use, when the path works best and how much signal arrives.
-By Costantino Cerrotta IC8TEM. Free, for Windows, Linux, Raspberry Pi and Mac. Interface in 37 languages (Slovak added on 27/11/2026), wiki and manuals in 36.</p>
-<p><img alt="Forecast calculation: sky view, path map and hot spots" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
-<h2>What it does</h2>
+<p><strong>YA-MS</strong> অ্যামেচার রেডিও <strong>meteor scatter</strong> যোগাযোগের (50–432 MHz) জন্য উল্কাবৃষ্টির দক্ষতা সরাসরি (লাইভ) ও পূর্বাভাস হিসেবে গণনা করে: রেডিয়েন্টগুলো কোথায়, কোন হট স্পট ব্যবহার করতে হবে, পাথ কখন সবচেয়ে ভালো কাজ করে এবং কতটা সিগন্যাল পৌঁছায়।
+নির্মাতা Costantino Cerrotta IC8TEM। বিনামূল্যে, Windows, Linux, Raspberry Pi ও Mac-এর জন্য। ইন্টারফেস ৩৭টি ভাষায় (স্লোভাক যোগ হয়েছে 27/11/2026-এ), উইকি ও ম্যানুয়াল ৩৬টি ভাষায়।</p>
+<p><img alt="পূর্বাভাস গণনা: আকাশের দৃশ্য, পাথ মানচিত্র ও হট স্পট" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
+<h2>এটি কী করে</h2>
 <ul>
-<li><strong>Forecast calculation</strong>: sky view with the radiants, path map with Hot A / Hot B, antenna lobe, PREV zones and best headings; a summary strip with the efficiency at the chosen moment (date and hours from −12 to +36 h).</li>
-<li><strong>Efficiency calculation</strong> hour by hour for every shower, compared with the DH9GCD formula, with the ready-made settings <em>Cautious</em> (default) and <em>As DJ5HG</em>.</li>
-<li><strong>Geometry and path loss</strong>: path loss (McKinley, ITU-R P.843) and link budget with cautious values.</li>
-<li><strong>Live data</strong>: flux of the SKiYMET meteor radars (Collm, Sodankylä) with an estimate at 50/144/432 MHz, the GRAVES radar, collection of MS spots from DX cluster, Reverse Beacon Network and PSKReporter (also MQTT), live traffic on a map.</li>
-<li><strong>Technical documents</strong>: sources with comparisons, calculation manual and efficiency explanation with all the equations.</li>
+<li><strong>পূর্বাভাস গণনা</strong>: রেডিয়েন্টসহ আকাশের দৃশ্য, Hot A / Hot B সহ পাথ মানচিত্র, অ্যান্টেনার লোব, PREV জোন ও সেরা দিক (হেডিং); নির্বাচিত মুহূর্তের দক্ষতাসহ একটি সারাংশ স্ট্রিপ (তারিখ ও ঘণ্টা −12 থেকে +36 h)।</li>
+<li>প্রতিটি উল্কাবৃষ্টির জন্য ঘণ্টা-ভিত্তিক <strong>দক্ষতা গণনা</strong>, DH9GCD সূত্রের সঙ্গে তুলনা করে, তৈরি সেটিংস <em>Cautious</em> (ডিফল্ট) ও <em>As DJ5HG</em> সহ।</li>
+<li><strong>জ্যামিতি ও পাথ লস</strong>: পাথ লস (McKinley, ITU-R P.843) এবং সতর্ক মান দিয়ে লিংক বাজেট।</li>
+<li><strong>লাইভ ডেটা</strong>: SKiYMET উল্কা রাডারের (Collm, Sodankylä) ফ্লাক্স, 50/144/432 MHz-এ আনুমানিক মানসহ, GRAVES রাডার, DX cluster, Reverse Beacon Network ও PSKReporter (MQTT-ও) থেকে MS স্পট সংগ্রহ, মানচিত্রে লাইভ ট্র্যাফিক।</li>
+<li><strong>প্রযুক্তিগত নথি</strong>: তুলনাসহ উৎস, গণনার ম্যানুয়াল এবং সমস্ত সমীকরণসহ দক্ষতার ব্যাখ্যা।</li>
 </ul>
-<p><img alt="Hourly efficiency calculation" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
-<p><img alt="Meteor radar flux" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
-<h2>Installation</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> page:
-- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) or the portable zip;
-- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> or <code>...-linux-x64.tar.gz</code>;
-- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> or <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
+<p><img alt="ঘণ্টা-ভিত্তিক দক্ষতা গণনা" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
+<p><img alt="উল্কা রাডারের ফ্লাক্স" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
+<h2>ইনস্টলেশন</h2>
+<p><strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> পাতা থেকে:
+- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) অথবা পোর্টেবল zip;
+- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> অথবা <code>...-linux-x64.tar.gz</code>;
+- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> অথবা <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
 - <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>);
 - <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>);
 - <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>;
-- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; update by installing the new package);
-- <strong>FreeBSD amd64</strong> (experimental, untested): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (see <code>LEGGIMI-FREEBSD.txt</code>);
+- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; নতুন প্যাকেজ ইনস্টল করে আপডেট করুন);
+- <strong>FreeBSD amd64</strong> (পরীক্ষামূলক, পরীক্ষা করা হয়নি): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (দেখুন <code>LEGGIMI-FREEBSD.txt</code>);
 - <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>;
-- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> or the 64- and 32-bit tar.gz;
-- <strong>Linux ARM</strong> (e.g. Slackware ARM64, armv7l boards): <code>...-linux-arm64.tar.gz</code> or <code>...-linux-armv7l.tar.gz</code>;
-- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip). If macOS blocks the first launch: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>. On macOS 11-13: the <code>...-mac-legacy-...</code> packages (.NET 8).
-- <strong>Mac with Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (installs to Applications/YA-MS);</p>
-<p>Data stay in the <code>data</code> folder next to the program. Full instructions in the <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> and in <code>LEGGIMI.txt</code>.</p>
-<p>From 1.8.0 YA-MS checks GitHub for a new version by itself and updates with one click (<strong>Updates</strong> button at the bottom), keeping the <code>data</code> folder; if program files are missing it offers to download them again.</p>
-<h2>Main source</h2>
-<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: how to reach all of Europe on VHF all year round without great means). The other sources are listed in the program and in the wiki.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) whenever the <code>release</code> branch is updated (version from the <code>VERSION</code> file). Locally: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. The documents in all languages are rebuilt with <code>tools/build_documenti.sh</code>.</p>
-<p>Radar data belong to their owners (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
-<h2>License</h2>
-<p>YA-MS is free of charge for any noncommercial use (personal, amateur radio, study and research, also by schools, associations and public bodies) under the PolyForm Noncommercial License 1.0.0 (file <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>; the English text is authoritative). Commercial use is not allowed without the author's permission. It is distributed without any warranty. Versions up to 1.8.27 remain under the GNU GPL-3.0. Notice and third-party parts: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
-<h2>Support the project</h2>
-<p>YA-MS is free. If you find it useful, you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> অথবা 64- ও 32-bit tar.gz;
+- <strong>Linux ARM</strong> (যেমন Slackware ARM64, armv7l বোর্ড): <code>...-linux-arm64.tar.gz</code> অথবা <code>...-linux-armv7l.tar.gz</code>;
+- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> অথবা <code>...-mac-intel.dmg</code> (অথবা app.zip)। macOS প্রথমবার চালু হতে বাধা দিলে: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>। macOS 11-13-এ: <code>...-mac-legacy-...</code> প্যাকেজ (.NET 8)।
+- <strong>Homebrew সহ Mac</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (Applications/YA-MS-এ ইনস্টল হয়);</p>
+<p>ডেটা প্রোগ্রামের পাশের <code>data</code> ফোল্ডারে থাকে। পূর্ণ নির্দেশনা <strong><a href="https://github.com/ic8tem/YA-MS/wiki">উইকিতে</a></strong> এবং <code>LEGGIMI.txt</code>-এ।</p>
+<p>1.8.0 থেকে YA-MS নিজেই GitHub-এ নতুন সংস্করণ খোঁজে এবং এক ক্লিকে আপডেট হয় (নিচে <strong>Updates</strong> বোতাম), <code>data</code> ফোল্ডার অক্ষত রেখে; প্রোগ্রামের কোনো ফাইল না থাকলে সেগুলো আবার ডাউনলোড করার প্রস্তাব দেয়।</p>
+<h2>প্রধান উৎস</h2>
+<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: বড় আয়োজন ছাড়াই সারা বছর VHF-এ পুরো ইউরোপের সঙ্গে কীভাবে যোগাযোগ করা যায়)। অন্যান্য উৎসের তালিকা প্রোগ্রামে ও উইকিতে আছে।</p>
+<h2>বিল্ড</h2>
+<p>ইনস্টলারগুলো GitHub Actions (<code>.github/workflows/build.yml</code>) তৈরি করে যখনই <code>release</code> ব্রাঞ্চ আপডেট হয় (সংস্করণ <code>VERSION</code> ফাইল থেকে)। লোকালি: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>। সব ভাষার নথি আবার তৈরি হয় <code>tools/build_documenti.sh</code> দিয়ে।</p>
+<p>রাডার ডেটা তাদের মালিকদের (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory)।</p>
+<h2>লাইসেন্স</h2>
+<p>YA-MS যেকোনো অবাণিজ্যিক ব্যবহারের জন্য বিনামূল্যে (ব্যক্তিগত, অ্যামেচার রেডিও, পড়াশোনা ও গবেষণা, স্কুল, সংগঠন ও সরকারি প্রতিষ্ঠানের জন্যও), PolyForm Noncommercial License 1.0.0-এর অধীনে (ফাইল <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>; ইংরেজি পাঠটিই প্রামাণ্য)। লেখকের অনুমতি ছাড়া বাণিজ্যিক ব্যবহার অনুমোদিত নয়। এটি কোনো ওয়ারেন্টি ছাড়াই বিতরণ করা হয়। 1.8.27 পর্যন্ত সংস্করণগুলো GNU GPL-3.0-এর অধীনেই থাকে। নোটিশ ও তৃতীয় পক্ষের অংশ: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>।</p>
+<h2>প্রকল্পকে সহায়তা করুন</h2>
+<p>YA-MS বিনামূল্যে। যদি এটি আপনার কাজে লাগে, <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>-এ আমাকে এক কাপ কফি কিনে দিতে পারেন।</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">ফেসবুক গ্রুপ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

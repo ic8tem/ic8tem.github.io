@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Deze pagina is nog niet in jouw taal vertaald: hier is de Engelse README.</p>
-  <article class="md" lang="en">
+  <p class="note">Deze pagina is een vertaling van de README van het programma op GitHub.</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, continentale kaart" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>Besturing van de antennerotor met een azimutale kaart, voor Windows (ook 7), Linux, Raspberry Pi en Mac.
+Door Costantino Cerrotta IC8TEM, licentie GPL-3.0-or-later. Eerste publieke versie 0.1.0, <strong>experimenteel</strong>.</p>
+<h2>Wat het doet</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li><strong>Azimutale equidistante kaart</strong> gecentreerd op uw locator, in twee algemene weergaven: <strong>continentaal</strong> (straal naar keuze, zoomen met het scrollwiel, locatorvakken) en <strong>wereldwijd</strong>. Ze toont land, kusten en grenzen (Natural Earth), afstandscirkels, de greyline, Zon en Maan, de antennelob met de openingshoek die u kiest en de opgedragen richting. Een klik op een punt geeft de locator, afstand en richting ervan; een dubbelklik draait de antenne.</li>
+<li><strong>Rotors</strong>: Prosistel (D en Combi-Track), Yaesu GS-232A/B (ook k3ng, ERC en vergelijkbare), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, en elke Hamlib-rotor via <strong>rotctld</strong>. De protocollen zijn herschreven op basis van de Hamlib-drivers.</li>
+<li><strong>Draaibereik en overlap</strong>: het standaard draaibereik is dat van de driver (0–360°, 0–450°, −180…540°); met rotctld wordt het uitgelezen uit de geconfigureerde rotor. Het kan ook met de hand worden ingevoerd (450, 500, 540°…). Met overlap kiest het programma de kortste draai en toont het, als de rotor voorbij 360° staat, de waarschuwing <strong>OVERLAP</strong>.</li>
+<li><strong>Verboden sectoren</strong>: de antenne wijst er nooit in en draait er nooit doorheen. Een commando waarvoor dat nodig is, wordt met een waarschuwing geweigerd.</li>
+<li><strong>Terreinhorizon</strong> (optioneel, alleen ter informatie). Gebruikt hoogtes uit Copernicus DEM GLO-90 via Open-Meteo. Waarschuwt u als u richt waar de horizon dicht is, maar houdt u niet tegen.</li>
+<li><strong>Volgen</strong> van de Maan (YAEC-efemeriden), de Zon, satellieten en radiobronnen (YAEC-tabel).</li>
+<li>Satellieten gebruiken SGP4 (SGP.NET), met automatisch bijgewerkte Kepler-elementen van CelesTrak en SatNOGS-frequenties gecorrigeerd voor Doppler.</li>
+<li>Zonder elevatierotor wordt alleen in azimut gevolgd.</li>
+<li><strong>Commando's van andere programma's</strong>:</li>
+<li>PstRotator UDP (poort 12000)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): het volgen van vliegtuigen werkt ook zonder elevatie</li>
+<li>WSJT-X/JTDX/MSHV via UDP (2237)</li>
+<li>de statusbestanden <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) en <code>mshv_status.txt</code> (MSHV): als u in uw FT8-programma een station kiest, draait de antenne ernaartoe, als de grenzen dat toelaten.</li>
+<li><strong>CALL3.TXT</strong>: opzoeken roepnaam → locator, bijgewerkt uit dezelfde bronnen als LIVETROPOVHF. Handmatige invoer blijft bovenaan.</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, wereldkaart met het volgen van de Maan" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>Handleiding</h2>
+<p>De handleiding (in het Italiaans) staat in de <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installatie, eerste start, rotors, grenzen en overlap, kaart, volgen, andere programma's, CALL3.TXT, gegevens en bestanden.</p>
+<h2>Compileren</h2>
+<p>U hebt de <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a> nodig.</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (of <code>avvia.bat</code>, dat bij de eerste start compileert)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>Alle gegevens (instellingen, kaarten, CALL3.TXT, TLE's, horizon, log) staan in de map <code>Dati</code> naast het programma, nooit in AppData.</p>
+<h2>Dankbetuigingen</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>Rotorprotocollen: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel-driver van IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
+<li>Satellieten: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
+<li>Kaarten: <a href="https://www.naturalearthdata.com">Natural Earth</a> (publiek domein).</li>
+<li>Hoogtes: Copernicus DEM GLO-90 (© DLR en Airbus, geleverd onder Copernicus) via <a href="https://open-meteo.com">Open-Meteo</a>.</li>
+<li>Win-Test/AirScout-berichten: <a href="https://github.com/dl2alf/AirScout">AirScout</a> van DL2ALF.</li>
+<li>Maan, Zon en radiobronnen: YAEC van IC8TEM.</li>
 </ul>
   </article>
 </main>

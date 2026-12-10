@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Hindi pa naisasalin ang pahinang ito sa iyong wika: narito ang README sa Ingles.</p>
-  <article class="md" lang="en">
+  <p class="note">Ang pahinang ito ay salin ng README ng programa sa GitHub.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – pagsusuri ng mga mode ng propagation sa VHF na may kinalaman sa E layer: sporadic-E (pati multi-hop at intercontinental), FAI, meteor scatter (kasama na sa loob ang programang YA-MS) at radio aurora.
+Gawa ni Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, kapareho ng itsura ng YA-MS.
+Walang data sa AppData: lahat ay nananatili sa folder na <code>data</code> katabi ng programa.</p>
+<h2>Mga distribusyon at update</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Sistema</th>
+<th>Package (pahinang Releases)</th>
+<th>Awtomatikong update</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 at 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> o ang mga portable na zip</td>
+<td>oo</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 at 8.1 (64 at 32 bit, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> o ang mga portable na zip <code>-win7-...</code></td>
+<td>oo</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon at Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> o <code>-app.zip</code></td>
+<td>oo</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Anumang Linux x86_64 at aarch64</td>
+<td><code>.AppImage</code> o <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>oo</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 at 32 bit, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>oo</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 at aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>oo</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>hindi</strong>: i-install ang bagong <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>hindi</strong>: i-install ang bagong <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>hindi</strong>: i-install ang bagong package</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 at ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>hindi</strong>: <code>upgradepkg</code> gamit ang bagong package</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>eksperimental, hindi pa nasusubukan</strong>)</td>
+<td>oo, kung tumatakbo ang programa</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Gumagana ang awtomatiko at tahimik na update sa bawat package <strong>maliban sa mga package ng system package manager</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): doon, inaanunsyo ng programa ang bagong bersyon, na ii-install ninyo gamit ang bagong package, gaya ng sa unang pagkakataon.
+Walang bersyon para sa Linux i686 (mga 32-bit na PC) at OpenBSD, dahil walang .NET para sa mga sistemang iyon.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
 <th>Tab</th>
-<th>Contents</th>
+<th>Nilalaman</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>azimuthal na mapa (single hop o pinakamalayong distansya) o parihabang mapa, mga spot na may unang mga hop ng dalawang istasyon, mga Es cloud sa mga Maidenhead square, hop table ni IK3XTV, panuntunan sa 144 MHz</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>isang buong ADIF log (pati ng ibang istasyon): mga QSO ayon sa araw at oras, skip ayon sa sektor, foEs, pagsusuri ng multi-hop, galaw ng mga cloud</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>foEs, foF2 at MUF(D) nang live mula sa mga GIRO ionosonde (tuwing 15 minuto), 24-oras na chart, sporadic-E MUF sa 1000-2400 km kasama ang mga band na bumubukas, paghahambing sa foEs na hinango mula sa mga spot</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>mga Es cloud hakbang-hakbang (5-15 minuto) sa mga cell na 1-4°, minimum na foEs at NmE gamit ang pamamaraang Chartier 2022, mula sa mga spot ng session, isang ADIF log o mga CSV spot</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>Mga multi-hop chain sa 50 MHz</td>
+<td>sa loob ng SPORADIC-E, Multi-hop precursors: una at huling maikling hop na may MUF na mga 50 MHz at mga gitnang hop (mga kondisyon ni IC8TEM), mga chain mula sa inyong QTH, mga corridor sa buong mundo at «hanapin ang cloud» (kung saan lang may mga istasyon), projection ng sarili ninyong signal (mga pink na tuldok), babala sa itaas, pagsusuri sa 50 MHz BENCHMARK gamit ang mga CSV spot; pantay na double hop hanggang mga 4700 km (mga hop na «2 =», ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>scatter trail ng mga scatter point para sa isang pares ng istasyon at mga iso-reflection curve (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>ang kumpletong YA-MS (pinakabagong bersyon)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail at iso-reflection, mga spot na <AU>/<AUR> na may kalkulasyon</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 telnet session (cluster na inyong pinili, RBN, DM4X cluster na may PSKReporter), PSKReporter MQTT, WSJT-X UDP, mga nakolektang spot, archive na CALL3</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>pangkalahatang opsyon (istasyon, wika, kulay, font, kontinente, oras, update) at pag-uuri ng mga spot sa pagitan ng mga tab, kasama ang mga filter at isang one-line na pagsubok</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>mga worked at confirmed na square, bawat band mula 28 MHz pataas</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>mga source na binanggit ng programa</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>mga formula at pagpili sa kalkulasyon, detalyadong manwal ng gumagamit, teknikal na ulat tungkol sa mga pagpili (maaaring i-export sa Word)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>ilang hop ang kailangan sa 50 MHz mula 500 hanggang 12000 km (hakbang na 100 km), kasama ang foEs ng bawat hop at ang mga source (maaaring i-export sa Word)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Mga pangunahing source: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; Es hop table ni F. Egano IK3XTV.</p>
+<h2>Pag-build</h2>
+<p>Ang mga installer ay ginagawa ng GitHub Actions (<code>.github/workflows/build.yml</code>) sa bawat update ng branch na <code>release</code>
+(bersyon mula sa file na <code>VERSION</code>). Sa bawat push sa <code>main</code>: check build sa Linux, log sa branch na <code>ci-log</code>
+at mga screenshot ng mga tab sa branch na <code>ci-screenshots</code>.
+Lokal: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; mga Linux package gamit ang <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Mga dokumentong Word: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Pasasalamat</h2>
+<p>Para sa pagbuo ng 50 MHz sporadic-E: Johan IW2DNI at Fabio IZ7NLJ.</p>
+<h2>Lisensya</h2>
+<p>Ang E-LAYER ANALYZER ay free software: maaari ninyo itong muling ipamahagi at baguhin sa ilalim ng mga termino ng GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), kapareho ng YA-MS, na nasa loob ng programa. Ipinamamahagi ito nang walang anumang garantiya. Ang data ng mga panlabas na source ay nananatiling pag-aari ng kani-kanilang institusyon, sa ilalim ng sarili nilang mga termino (halimbawa ang data ng GIRO ionosonde, CC BY-NC-SA 4.0, para lamang sa hindi komersyal na paggamit); ang listahan ay nasa tab na SOURCES.</p>
+<h3>Pagsusuri ng lisensya (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Code</strong>: GNU GPL-3.0; ang <code>COPYING</code> ay ang opisyal at hindi binagong teksto ng Free Software Foundation, at kinikilala ng GitHub ang lisensya.</li>
+<li><strong>Mga kasamang library</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): lahat ay compatible sa GPL-3.0.</li>
+<li><strong>Data na kasama sa package</strong>: mga coefficient ng IGRF-14 (IAGA, ipinamamahagi ng NOAA NCEI bilang materyal ng gobyerno na hindi sakop ng copyright); JTDX <code>call3.txt</code> (archive ng callsign → locator, source [21]).</li>
+<li><strong>Data na dina-download habang tumatakbo ang programa</strong> (hindi kasama sa package): Natural Earth (public domain); NOAA SWPC (data ng gobyerno ng US, public domain); mga GIRO ionosonde (CC BY-NC-SA 4.0, para lamang sa hindi komersyal na paggamit); APRS-IS read-only, walang password at walang ipinapadalang packet; mga pampublikong spot ng DX cluster, RBN at PSKReporter. Ang archive ng mga spot ay nananatili sa computer ng gumagamit.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Suportahan ang proyekto</h2>
+<p>Libre ang E-LAYER ANALYZER. Kung kapaki-pakinabang ito sa inyo, maaari ninyo akong ilibre ng kape sa <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo sa Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

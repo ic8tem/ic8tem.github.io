@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Seda lehte pole veel sinu keelde tõlgitud: siin on ingliskeelne README.</p>
-  <article class="md" lang="en">
+  <p class="note">See leht on programmi GitHubi README tõlge.</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>KL-raadiojaama kaugjuhtimine üle interneti: kahesuunaline heli AES-256 krüpteeringuga (Opus alates 0.3.6, 8 kHz PCM varasemate versioonide ja brauseriga), CAT-juhtimine Hamlibi või TCI kaudu (ka raadiojaama heli üle TCI, ilma helikaartide ja kaabliteta), PTT (CAT, RTS, DTR, VOX, TCI), keyer WAV-sõnumitega SSB-s ja tekstimakrodega CW-s, CW juga ja dekooder, VFO B koos split'iga, saatevõimsus, juurdepääs ka telefoni, tahvelarvuti või PC brauserist ilma midagi paigaldamata (alates 0.3.1), SWR-kaitse (hoiatus ja saate blokeerimine), maksimaalne saateaeg, eelisõigus sellel, kes on jaama juures, ainult kuulavad kliendid, raadiojaama juhtnupud (NR, NB, Notch, ATT, eelvõimendi, AGC, kompressor, squelch, ALC), alad, samm ja mälud, raadiojaama panadapter (Icom CI-V kaudu, SDR TCI kaudu), serveri helikaartide vaigistamine. Kliendil: digiprogrammid (WSJT-X, JTDX, fldigi…) kohaliku rigctld ja virtuaalsete helikaablitega, PTT jalglüliti ja mehaaniline CW-võti jadapordil, USB- ja MIDI-CW-võtmed (VBand, Vail) iambilise keyeriga, QSO-logi saadetakse UDP kaudu logiprogrammidele (GridTracker, JTAlert, Log4OM) ja ADIF-eksport. Serveris: mitu kuulajat korraga, samal ajal kui üks töötab, ning võrku ühendatud Icomi raadiojaamad (IC-7610, IC-9700, IC-705…) ilma USB-kaabliteta, nagu wfview (alates 0.3.6). Alates 0.3.9: CW dekodeerimine DeepCW närvivõrguga (ka müra all, automaatse täpishäälestusega), SkyRoof-stiilis CW juga (VE3NEA) kontrasti ja paletiga, vähem RAM-i ja ruuteri otsimisele ei raisata protsessorit. Alates 0.3.8: krüpteeritud (TLS) ühendus MQTT-maakleritega, efemeersed võtmed igaks seansiks ja globaalne piirang koodikatsetele. Alates 0.3.7: neuraalne mürasummutus (HamNoise) kõne ja CW jaoks, VOX nupuga PTT kõrval, kõne-squelch, märkmed operaatori ja kuulajate vahel, QSO salvestamine, otseühendus IPv6 kaudu PCP-ga, aknata server (ekraanita Raspberry Pi, systemd teenus) ja WinKeyeri emulatsioon logiprogrammidele. Pordid avatakse UPnP-ga ja kontrollitakse väljastpoolt, võimaluse korral pöördühendus ja heli üle UDP.</p>
+<p>Üks programm mõlemale arvutile: <strong>server</strong> (raadiojaam on ühendatud siia) ja <strong>klient</strong> (operaator). Rollid valitakse esimesel käivitusel ja neid saab vahetada.</p>
+<p>Versioonid: Windows 10/11 64- ja 32-bitine ning ARM, Windows 7 SP1, 8 ja 8.1 (64- ja 32-bitine), Linux (Debian ja tuletised, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage kõigile), Raspberry Pi 64- ja 32-bitine, macOS Apple Silicon ja Intel.</p>
+<h2>Allalaadimine</h2>
+<p>Failid on lehel <strong>Releases</strong>; iga väljalaske ülaosas on tabel «Laadi alla oma süsteemi versioon» otselingiga igale paketile.</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>Distributsioon</th>
+<th>Allalaaditav fail</th>
+<th>Uueneb ise</th>
+<th>Märkused</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64-bitine</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portatiivne: <code>…-win-x64-portatile.zip</code>)</td>
+<td>jah</td>
+<td>Hamlib kaasas; paigaldaja pakub ka VB-CABLE virtuaalset helikaablit digiprogrammide jaoks</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32-bitine</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portatiivne: <code>…-win-x86-portatile.zip</code>)</td>
+<td>jah</td>
+<td>Hamlib kaasas</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64- ja 32-bitine)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> või <code>…-win7-x86-setup.exe</code> (portatiivne: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>jah</td>
+<td>alates 0.3.5, .NET 6-ga (viimane, mis neil Windowsi versioonidel töötab); Hamlib kaasas. Paketid <code>-win-</code> nõuavad Windows 10 või 11</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portatiivne: <code>…-win-arm64-portatile.zip</code>)</td>
+<td>jah</td>
+<td>Hamlib kaasas (x64 rigctld, mida käitab Windows 11 emulatsioon)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>ei, teavitab</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> paigaldab ka Hamlibi</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (või <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>ei, teavitab</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> või <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib soovitatav (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (või <code>-aarch64</code>)</td>
+<td>ei, teavitab</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> paigaldab ka Hamlibi</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 ja ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (või <code>-aarch64-</code>)</td>
+<td>ei, teavitab</td>
+<td>root'ina <code>installpkg &lt;file&gt;.txz</code> (hilisemad versioonid: <code>upgradepkg</code>); Hamlib SlackBuildsist</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>Mis tahes Linux</strong> (x86_64 ja ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (või <code>-aarch64</code>)</td>
+<td>jah</td>
+<td>üks fail: tehke see käivitatavaks ja käivitage; Hamlib ja ALSA süsteemist</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 portatiivne</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>jah</td>
+<td>pakkige lahti ja käivitage; Hamlib paketihaldurist</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong> (32-bitine)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>pole saadaval: .NET 8, millel programm põhineb, ei ole olemas 32-bitise PC-Linuxi jaoks</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 ja ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (või <code>-linux-musl-arm64-</code>)</td>
+<td>jah</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64-bitine) või <code>…_armhf.deb</code> (32-bitine)</td>
+<td>ei, teavitab</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> paigaldab ka Hamlibi; automaatsete uuenduste jaoks on portatiivne <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> või <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>portatiivne uueneb</td>
+<td>Hamlib SlackBuildsist (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> või <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>portatiivne uueneb</td>
+<td>32-bitine ARM; Hamlib paketihaldurist</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>pole saadaval: .NET 8-l pole ametlikku FreeBSD versiooni (ainult kogukonna kompileeringud, mis ei sobi saatjat juhtivale programmile)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) või <code>…-osx-x64.dmg</code> (Intel); ainult rakendus: <code>…-app.zip</code></td>
+<td>jah, kui rakendus on kaustas Applications või muus kirjutatavas kaustas</td>
+<td>Hamlib käsuga <code>brew install hamlib</code>; esimesel käivitusel paremklõps rakendusel › Ava</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>Paigaldamine paketihalduriga</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon ja Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 ja ARM64), niipea kui Microsoft paketi aktsepteerib (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">taotlus</a>).</p>
+<h2>Automaatsed uuendused</h2>
+<p>Alates <strong>0.3.2</strong> uueneb programm ise. Käivitamisel ja seejärel iga 6 tunni järel kontrollib see siin GitHubis avaldatud viimast versiooni; kui see on uuem, laadib programm alla PC jaoks sobiva paketi, kontrollib selle suurust ja SHA-256 sõrmejälge ning taaskäivitub uues versioonis. Seda tehakse <strong>ainult siis, kui ükski seanss ei käi ja midagi ei saadeta</strong>: kui seanss on avatud, uus versioon ootab ja paigaldatakse kohe pärast selle lõppu. Sisse jäetud server uueneb ja taaskäivitub ise samade seadetega. Seadeid, võtmeid, sidumisi ja logisid ei puudutata.</p>
+<p>Ise uuenevad: Windowsi paigaldaja ja portatiivne zip, portatiivsed tar.gz arhiivid (Linux, Raspberry Pi, Alpine), AppImage, IP-TRX-CTRL.app Macil (teisaldatud kausta Applications või muusse kausta, kuhu kasutaja saab kirjutada).</p>
+<p>Süsteemsete paketihaldurite paketid <strong>ei</strong> uuene ise: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> ja <strong>Slackware</strong>. Need paigaldab root kausta <code>/opt</code> ja need kuuluvad paketihaldurile: programm näitab ainult uue versiooni teadet ning te paigaldate selle sama käsuga nagu esimesel korral. Kui soovite automaatseid uuendusi, kasutage AppImage'it või portatiivset tar.gz-d.</p>
+<p>Neid saab välja lülitada menüüs <strong>Seaded › Peaaken</strong> (kast «Automaatsed uuendused»): teade jääb alles koos nupuga «Uuenda kohe». 0.3.0 ja 0.3.1 ise ei uuene: paigaldage 0.3.2 üks kord käsitsi ja hilisemad versioonid saabuvad ise. Sama protokolli uued versioonid suhtlevad varasematega; kui protokoll ühel päeval muutub, joonduvad kaks PC-d esimesel kontrollil (käivitamisel või 6 tunni jooksul).</p>
+<p>Võite kasutada ka <strong>brauserit</strong> ilma midagi paigaldamata (alates 0.3.1): vt <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
+<h2>Vead ja logid</h2>
+<p>Programm kirjutab vead faili <code>errori.log</code> ja ühenduste logi faili <code>sessioni.log</code> andmekaustas:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, tippige tee ja vajutage Enter)</li>
+<li>Linux ja Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>Programmist: <strong>Seaded › Ava andmekaust</strong>. Probleemist teatamiseks avage <strong>Issue</strong> ja lisage <code>errori.log</code> (ning ühendusprobleemide korral <code>sessioni.log</code>). Üksikasjad failis <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
+<p>Dokumentatsioon on kaustas <code>docs</code>. Kolmandate osapoolte komponentide litsentsimärkused on failis <code>THIRD-PARTY-NOTICES.txt</code> ja programmi aknas «Teave ja litsentsid».</p>
+<p>Deklareeritud kasutus: raadioamatööride tegevus.</p>
+<h2>Ühilduvad versioonid</h2>
+<p>Serveril ja kliendil peavad olema sama protokolli versioonid:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>Versioonid</th>
+<th>Protokoll</th>
+<th>Ühildub</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>ainult 0.1.x</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>kõik 0.2.x (mõned funktsioonid nõuavad mõlemal PC-l minimaalset versiooni)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>ainult 0.3.x (10-kohaline number, fikseeritud serverikood, mitu klienti serveris, saateturvalisus, panadapter; alates 0.3.1 brauseri juurdepääs; alates 0.3.2 automaatsed uuendused)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>Üksikasjad ja automaatne kontroll: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
+<h2>Toeta projekti</h2>
+<p>IP-TRX-CTRL on tasuta. Kui see on sulle kasulik ja soovid selle arendust toetada: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
+<h2>Litsents</h2>
+<p>IP-TRX-CTRL on vaba tarkvara, Copyright (C) 2026 Costantino Cerrotta IC8TEM, levitatakse <strong>GNU Affero General Public License versiooni 3 või hilisema</strong> alusel (AGPL-3.0-or-later, fail <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), ilma igasuguse garantiita. See on GPL 3 ühe lisaklausliga võrgu kaudu kasutatavatele programmidele: kes programmi muudab ja laseb teistel oma versiooni võrgu kaudu kasutada (näiteks leht «Juurdepääs brauserist»), peab pakkuma neile ka lähtekoodi. Alates 0.3.6; versioonid kuni 0.3.5 jäävad GPL 3.0 või hilisema alla. Teiste projektide GPL 3 koodi (näiteks wfview) saab endiselt kasutada, sest neid kahte litsentsi saab kombineerida. Kolmandate osapoolte komponentide litsentsid on failis <code>THIRD-PARTY-NOTICES.txt</code>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebooki grupp</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

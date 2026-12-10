@@ -71,28 +71,28 @@
     <a class="btn" href="https://github.com/ic8tem/ya-gt">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本頁尚未翻譯成您的語言：以下為英文 README。</p>
-  <article class="md" lang="en">
+  <p class="note">本頁是 GitHub 上該程式 README 的譯文。</p>
+  <article class="md">
 <h1>YA-GT</h1>
 <p><img alt="YA-GT" src="https://raw.githubusercontent.com/ic8tem/ya-gt/main/assets/screenshot-linux.jpg" /></p>
-<p>YA-GT shows on a world map who hears your callsign and who you hear, with a <strong>clearly visible SNR bubble</strong> for every station, together with your LoTW, QLog and other station-log QSOs, your UDP decodes, the greyline, KC2G propagation and NOAA aurora. <strong>Every feature is a map layer</strong> that can be switched on or off.</p>
-<p>Interface in <strong>37 languages</strong> (the same as all IC8TEM programs): the system language on first start, then choose it in <em>Settings &gt; Language</em>.</p>
-<p>By <strong>Costantino Cerrotta • IC8TEM</strong> — ccerrotta@gmail.com · ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">qrz.com/db/ic8tem</a> · <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
+<p>YA-GT 在世界地圖上顯示誰聽到你的呼號、你聽到了誰，每個電台都有<strong>清楚可見的 SNR 氣泡</strong>，並同時顯示你的 LoTW、QLog 及其他電台日誌的 QSO、你的 UDP 解碼、晨昏線 (greyline)、KC2G 傳播資訊與 NOAA 極光。<strong>每項功能都是一個地圖圖層</strong>，可以開啟或關閉。</p>
+<p>介面提供 <strong>37 種語言</strong>（與所有 IC8TEM 程式相同）：首次啟動時使用系統語言，之後可在 <em>Settings &gt; Language</em> 中選擇。</p>
+<p>作者 <strong>Costantino Cerrotta • IC8TEM</strong> — ccerrotta@gmail.com · ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">qrz.com/db/ic8tem</a> · <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
 <ul>
-<li><strong>Start window</strong>: callsign and 6-character locator (centre of the azimuthal map, distance and bearing of every spot).</li>
-<li><strong>Map</strong>: Mercator or azimuthal equidistant centred on your locator; wheel zoom, drag to pan, double click for the whole view; hover a bubble for details. <strong>Data refresh</strong> drop-down: 1, 3, 5, 10, 15 or 30 minutes.</li>
-<li><strong>Layers</strong>: heard me (rectangular SNR bubbles, blue border) · I heard (purple border) · my UDP decodes (oval thought bubble, a different shape) · great-circle paths · Maidenhead grid · greyline · KC2G MUF/foF2 · NOAA aurora (OVATION) · LoTW squares · QSOs from QLog and other logs.</li>
-<li><strong>Sources</strong>: PSKReporter MQTT (plus last-hour HTTP history), Reverse Beacon Network (ports 7000/7001), DM4X telnet cluster <code>dm4x.ddns.net:8500</code>, second telnet cluster DXMAPS <code>dxmaps.com:7300</code> with switchable skimmer network, WSJT-X UDP protocol with <strong>two-way UDP relay</strong> to one or more <code>host:port</code> targets: packets pass unchanged (logged QSOs included, so QLog logs the QSO itself) and replies go back to the digital-mode program.</li>
-<li><strong>Station positions</strong>: the bundled ~18 MB <strong>CALL3.TXT</strong> (LIVETROPOVHF merged with the MSHV-IC8TEM locator databases), one universal file; web corrections are written into it; automatic look-ups (G7VRD) every 6 hours; cty.dat country position as a last resort.</li>
-<li><strong>LoTW</strong> (from LoTW Grid Map v2): orange = worked, green = LoTW confirmed, blue = QSL only, grey = confirmed on <strong>each</strong> of 80, 40, 30, 20, 17, 15, 12 and 10 m (60 m excluded); groups All, HF 80-10 m, VHF, UHF and single bands. The password is never stored.</li>
-<li><strong>QLog</strong>: reads a copy of <code>qlog.db</code> (table <code>contacts</code>), never modifies QLog's file.</li>
-<li><strong>UDP check</strong>: reads and, on request, fixes the UDP settings of WSJT-X, JTDX, MSHV, MadModem, Aurora, N1MM Logger+, CQRLOG and QLog (only when they are closed, after a backup copy); also at start-up.</li>
-<li><strong>Other station logs</strong>: ADIF/ADX (WSJT-X, JTDX, MSHV, Logger32…), Cabrillo, SQLite (Log4OM 2/1, N1MM Logger+, KLog, MacLoggerDX), Access on Windows (DXKeeper, ACLog, Swisslog, HRD), MySQL/MariaDB (CQRLOG, HRD), Wavelog/Cloudlog and QRZ Logbook APIs. Other programs' files are never modified: databases are read from a copy.</li>
-<li><strong>Propagation (experimental) tab</strong>: click a bubble (or type a locator) for a <strong>VOACAP</strong> forecast to that station, using a C# port of VE3NEA's DVOACAP (MIT), checked against its test cases. 24 UTC hours × 160-10 m bands (colour = reliability, number = median SNR in 2500 Hz), circuit MUF, best band per hour; short or long path, I transmit or I receive, mode with required SNR, power, local noise; daily eSSN from KC2G (NOAA predicted SSN or manual as fallback) and NOAA Kp; <strong>forecast vs heard</strong>: last-hour spots correct the hours around now; your antenna from ready-made models (dipole, inverted V, λ/4 and 5/8 λ verticals, 2-6 element Yagis with mutual-impedance currents, Moxon, quad, delta loop) over the chosen ground, VOACAP antenna files (types 11, 13, 14), one antenna per band, or <strong>on the real terrain</strong> (YA-NEC's HFTA-style calculation on a Copernicus GLO-30 profile toward the station); <strong>export for voacapl</strong> (<code>voacapx.dat</code>) and VOACAP for Windows (<code>.voa</code>), with your antenna as a type 14 file (<code>ya-gt.ant</code>). Monthly median model: no Es, scatter, aurora, TEP, greyline enhancement or current storms.</li>
-<li><strong>Automatic updates</strong> from GitHub every 3 minutes (signed packages; YA-GT.ini, CALL3.TXT and Dati are never touched).</li>
-<li><strong>Install</strong>: Windows 10/11 setup or portable zip; Linux x86_64/aarch64 tar.gz or Flatpak bundle (<code>flatpak install --user ./YA-GT-…-linux-x86_64.flatpak</code>); Mac (macOS 14+, Apple Silicon or Intel) dmg/zip or Homebrew <code>brew install --cask ic8tem/tap/ya-gt</code>; Windows 7 SP1/8.1 packages for .NET Framework 4.8. All data stays next to the program, nothing in AppData.</li>
+<li><strong>起始視窗</strong>：呼號與 6 字元網格定位（方位等距地圖的中心，以及每個 spot 的距離與方位）。</li>
+<li><strong>地圖</strong>：麥卡托投影或以你的網格為中心的方位等距投影；滾輪縮放、拖曳平移、雙擊顯示全圖；滑鼠移到氣泡上顯示詳細資料。<strong>資料更新</strong>下拉選單：1、3、5、10、15 或 30 分鐘。</li>
+<li><strong>圖層</strong>：聽到我的（矩形 SNR 氣泡，藍色邊框）· 我聽到的（紫色邊框）· 我的 UDP 解碼（橢圓形思考泡泡，形狀不同）· 大圓路徑 · Maidenhead 網格 · 晨昏線 · KC2G MUF/foF2 · NOAA 極光（OVATION）· LoTW 網格 · 來自 QLog 及其他日誌的 QSO。</li>
+<li><strong>資料來源</strong>：PSKReporter MQTT（加上最近一小時的 HTTP 歷史）、Reverse Beacon Network（連接埠 7000/7001）、DM4X telnet cluster <code>dm4x.ddns.net:8500</code>、第二個 telnet cluster DXMAPS <code>dxmaps.com:7300</code>（可切換 skimmer 網路）、WSJT-X UDP 協定，並可<strong>雙向 UDP 轉送</strong>到一個或多個 <code>host:port</code> 目標：封包原樣傳遞（包含已記錄的 QSO，因此由 QLog 自行記錄該 QSO），回覆則傳回數位模式程式。</li>
+<li><strong>電台位置</strong>：內附約 18 MB 的 <strong>CALL3.TXT</strong>（LIVETROPOVHF 與 MSHV-IC8TEM 網格定位資料庫合併而成），單一通用檔案；網路上的修正會寫入其中；每 6 小時自動查詢（G7VRD）；最後以 cty.dat 的國家位置作為備援。</li>
+<li><strong>LoTW</strong>（源自 LoTW Grid Map v2）：橘色 = 已通聯，綠色 = LoTW 已確認，藍色 = 僅 QSL，灰色 = 在 80、40、30、20、17、15、12 與 10 m <strong>每個</strong>頻段都已確認（不含 60 m）；群組有 All、HF 80-10 m、VHF、UHF 及單一頻段。密碼永遠不會被儲存。</li>
+<li><strong>QLog</strong>：讀取 <code>qlog.db</code>（<code>contacts</code> 資料表）的副本，從不修改 QLog 的檔案。</li>
+<li><strong>UDP 檢查</strong>：讀取並在要求時修正 WSJT-X、JTDX、MSHV、MadModem、Aurora、N1MM Logger+、CQRLOG 與 QLog 的 UDP 設定（僅在這些程式關閉時進行，並先做備份）；啟動時也會檢查。</li>
+<li><strong>其他電台日誌</strong>：ADIF/ADX（WSJT-X、JTDX、MSHV、Logger32…）、Cabrillo、SQLite（Log4OM 2/1、N1MM Logger+、KLog、MacLoggerDX）、Windows 上的 Access（DXKeeper、ACLog、Swisslog、HRD）、MySQL/MariaDB（CQRLOG、HRD）、Wavelog/Cloudlog 與 QRZ Logbook API。其他程式的檔案從不修改：資料庫一律從副本讀取。</li>
+<li><strong>Propagation（實驗性）分頁</strong>：點擊氣泡（或輸入網格定位）即可得到到該電台的 <strong>VOACAP</strong> 預報，使用 VE3NEA 的 DVOACAP（MIT）的 C# 移植，並已用其測試案例驗證。24 個 UTC 小時 × 160-10 m 頻段（顏色 = 可靠度，數字 = 2500 Hz 頻寬下的 SNR 中位數）、電路 MUF、每小時最佳頻段；短路徑或長路徑、我發射或我接收、模式與所需 SNR、功率、本地雜訊；來自 KC2G 的每日 eSSN（備援為 NOAA 預測 SSN 或手動輸入）與 NOAA Kp；<strong>預報 vs 實際收聽</strong>：最近一小時的 spot 會修正目前前後幾小時的預報；你的天線可選用現成模型（雙極、倒 V、λ/4 與 5/8 λ 垂直天線、以互阻抗計算電流的 2-6 單元八木、Moxon、方框天線 (quad)、三角環 (delta loop)）並置於所選地面上，或使用 VOACAP 天線檔（類型 11、13、14）、每個頻段一支天線，或<strong>置於真實地形上</strong>（在朝向該電台的 Copernicus GLO-30 剖面上進行 YA-NEC 的 HFTA 式計算）；<strong>匯出給 voacapl</strong>（<code>voacapx.dat</code>）與 VOACAP for Windows（<code>.voa</code>），你的天線則匯出為類型 14 檔案（<code>ya-gt.ant</code>）。月中位數模型：不含 Es、散射、極光、TEP、晨昏線增強或當前磁暴。</li>
+<li><strong>自動更新</strong>：每 3 分鐘從 GitHub 檢查（簽署套件；YA-GT.ini、CALL3.TXT 與 Dati 永遠不會被更動）。</li>
+<li><strong>安裝</strong>：Windows 10/11 安裝版或可攜版 zip；Linux x86_64/aarch64 tar.gz 或 Flatpak 套件（<code>flatpak install --user ./YA-GT-…-linux-x86_64.flatpak</code>）；Mac（macOS 14+，Apple Silicon 或 Intel）dmg/zip 或 Homebrew <code>brew install --cask ic8tem/tap/ya-gt</code>；適用 .NET Framework 4.8 的 Windows 7 SP1/8.1 套件。所有資料都保存在程式旁，不在 AppData 中存放任何東西。</li>
 </ul>
-<p>Credits as listed above.</p>
+<p>致謝如上所列。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 社團</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

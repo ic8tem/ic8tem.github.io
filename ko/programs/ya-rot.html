@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">이 페이지는 아직 귀하의 언어로 번역되지 않았습니다: 영어 README입니다.</p>
-  <article class="md" lang="en">
+  <p class="note">이 페이지는 GitHub에 있는 프로그램 README의 번역입니다.</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, 대륙 지도" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>방위 등거리 지도를 갖춘 안테나 로테이터 제어 프로그램, Windows(7 포함), Linux, Raspberry Pi, Mac용.
+제작: Costantino Cerrotta IC8TEM, 라이선스 GPL-3.0-or-later. 첫 공개 버전 0.1.0, <strong>실험적</strong>.</p>
+<h2>기능</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li><strong>방위 등거리 지도</strong>: 내 로케이터를 중심으로 하며 두 가지 기본 레이아웃이 있습니다: <strong>대륙</strong>(반경 선택 가능, 마우스 휠 확대/축소, 그리드 스퀘어)과 <strong>전 세계</strong>. 육지, 해안선과 국경(Natural Earth), 거리 원, 그레이라인, 태양과 달, 선택한 빔폭의 안테나 로브와 지시된 방향을 표시합니다. 한 점을 클릭하면 그 로케이터, 거리, 방위가 나오고, 더블클릭하면 안테나가 그쪽으로 돌아갑니다.</li>
+<li><strong>로테이터</strong>: Prosistel(D 및 Combi-Track), Yaesu GS-232A/B(k3ng, ERC 및 유사 제품 포함), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, 그리고 <strong>rotctld</strong>를 통한 모든 Hamlib 로테이터. 프로토콜은 Hamlib 드라이버를 바탕으로 새로 작성되었습니다.</li>
+<li><strong>회전 범위와 오버랩</strong>: 기본 회전 범위는 드라이버의 것입니다(0–360°, 0–450°, −180…540°). rotctld를 사용할 때는 설정된 로테이터에서 읽어 옵니다. 직접 입력할 수도 있습니다(450, 500, 540°…). 오버랩이 있으면 프로그램이 가장 짧은 회전을 고르며, 로테이터가 360°를 넘어가면 <strong>OVERLAP</strong> 경고를 표시합니다.</li>
+<li><strong>금지 섹터</strong>: 안테나는 절대 그 방향을 향하거나 그곳을 지나가지 않습니다. 금지 섹터가 필요한 명령은 경고와 함께 거부됩니다.</li>
+<li><strong>지형 수평선</strong>(선택 사항, 참고용). Open-Meteo를 통해 Copernicus DEM GLO-90 고도를 사용합니다. 수평선이 막힌 방향을 가리키면 경고하지만 막지는 않습니다.</li>
+<li><strong>추적</strong>: 달(YAEC 천체력), 태양, 위성, 전파원(YAEC 표).</li>
+<li>위성은 SGP4(SGP.NET)를 사용하며, 자동으로 업데이트되는 CelesTrak 케플러 요소와 도플러 보정된 SatNOGS 주파수를 사용합니다.</li>
+<li>앙각 로테이터가 없으면 방위각으로만 추적합니다.</li>
+<li><strong>다른 프로그램의 명령</strong>:</li>
+<li>PstRotator UDP (포트 12000)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): 항공기 추적은 앙각 없이도 작동합니다</li>
+<li>UDP를 통한 WSJT-X/JTDX/MSHV (2237)</li>
+<li>상태 파일 <code>wsjtx_status.txt</code>(WSJT-X, JTDX, NBMODES-IC8TEM)와 <code>mshv_status.txt</code>(MSHV): FT8 프로그램에서 국을 선택하면 제한이 허용하는 한 안테나가 그 국을 향해 돌아갑니다.</li>
+<li><strong>CALL3.TXT</strong>: 호출부호 → 로케이터 조회, LIVETROPOVHF와 같은 출처에서 업데이트됩니다. 직접 입력한 항목은 맨 위에 유지됩니다.</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, 달 추적이 표시된 세계 지도" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>매뉴얼</h2>
+<p>매뉴얼(이탈리아어)은 <a href="https://github.com/ic8tem/YA-ROT/wiki">위키</a>에 있습니다: 설치, 첫 실행, 로테이터, 제한과 오버랩, 지도, 추적, 다른 프로그램, CALL3.TXT, 데이터와 파일.</p>
+<h2>빌드</h2>
+<p><a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>가 필요합니다.</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (또는 처음 실행할 때 빌드하는 <code>avvia.bat</code>)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>모든 데이터(설정, 지도, CALL3.TXT, TLE, 수평선, 로그)는 프로그램 옆의 <code>Dati</code> 폴더에 저장되며, AppData에는 절대 저장되지 않습니다.</p>
+<h2>크레딧</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>로테이터 프로토콜: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (IZ7CRX의 Prosistel 드라이버, gs232a, spid, easycomm, rotorez).</li>
+<li>위성: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
+<li>지도: <a href="https://www.naturalearthdata.com">Natural Earth</a> (퍼블릭 도메인).</li>
+<li>고도: Copernicus DEM GLO-90 (© DLR 및 Airbus, Copernicus에 따라 제공), <a href="https://open-meteo.com">Open-Meteo</a> 경유.</li>
+<li>Win-Test/AirScout 메시지: DL2ALF의 <a href="https://github.com/dl2alf/AirScout">AirScout</a>.</li>
+<li>달, 태양 및 전파원: IC8TEM의 YAEC.</li>
 </ul>
   </article>
 </main>

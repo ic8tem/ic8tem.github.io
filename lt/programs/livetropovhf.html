@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Šis puslapis dar neišverstas į tavo kalbą: štai README anglų kalba.</p>
-  <article class="md" lang="en">
+  <p class="note">Šis puslapis yra programos README iš GitHub vertimas.</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>VHF/UHF troposferinis sklidimas realiuoju laiku radijo mėgėjams — IC8TEM</strong></p>
+<p>LIVETROPOVHF viename žemėlapyje sujungia tropo prognozę ir tai, kas iš tikrųjų vyksta eteryje nuo 144 MHz ir aukščiau.</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>Ką ji daro</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>Prognozė</strong> – Hepburn ir F5LEN tropo žemėlapiai, sujungti visam pasauliui; izobaros, 850 hPa izotermos ir temperatūros inversija (Open-Meteo).</li>
+<li><strong>Realiuoju laiku</strong> – pranešimai (spots) iš DX cluster (ON0DXK, DXMAPS su RBN skimeriu, S50CLX), RBN ir DM4X, PSKReporter (MQTT), jūsų pačių WSJT-X / JTDX / MSHV dekodavimai (UDP), QSO, nustatyti iš RR73/73.</li>
+<li><strong>Švarūs duomenys</strong> – tik 144 MHz ir aukščiau (GRAVES 143.050 paliekamas); meteor scatter, EME, QO-100 ir netikri klausytojai išfiltruojami; trasos ilgesnės nei 1000 km sulaikomos, kol bus patvirtintos.</li>
+<li><strong>Lokatoriai</strong> – visada 6 simbolių: CALL3.TXT, rankiniai įrašai, sluoksniniai failai, automatinės pataisos iš DM4X/RBN, MMMonVHF atnaujinimai ir G7VRD kaip paskutinis šaltinis.</li>
+<li><strong>Nuosava prognozė (eksperimentinė, 1.2.0)</strong> – stiprinimo žemėlapis, apskaičiuotas iš GFS vertikaliųjų profilių (Bean &amp; Dutton, Kerr), signalo prognozė tarp dviejų stočių virš Copernicus GLO-30 reljefo (iki 1.3.2 – SRTM1) (difrakcija, troposferinė sklaida, kanalai (ducts), ITU-R P.372 triukšmas), pasirenkami stiprinimo kontūrai, izobaros ir inversijos linijos. Taip pat Windows 7 versijoje nuo 1.2.3.</li>
+<li><strong>Skirtukai (penkios grupės)</strong> – Žemėlapis; Prognozės (nuosava β, Hepburn, F5LEN); GRAVES; Duomenys ir šaltiniai; Vadovai. Senesnis sąrašas: Žemėlapis, Hepburn, F5LEN, Prognozė (eksperimentinė), GRAVES, Įtartini pranešimai (savaime besimokantis), Duomenų rinkimas, trys techniniai vadovai su šaltiniais.</li>
+<li><strong>Nešiojamoji</strong> – viskas šalia programos (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): jokio registro, jokio AppData. Sąsaja 36 kalbomis.</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
-- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+<h2>Atsisiuntimas</h2>
+<p>Naujausią versiją rasite <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (diegiama į <code>C:\LIVETROPOVHF</code>, be administratoriaus teisių) arba nešiojamasis zip; taip pat x86 ir ARM64 versijos.
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (arba x86, arba nešiojamasis zip): natyvi .NET Framework 4.8 versija.
+- <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bitų; <strong>Alpine</strong>.
+- <strong>Mac</strong>: <code>.dmg</code> Apple Silicon arba Intel.</p>
+<p>Norėdami kompiliuoti iš šaltinio kodo Windows sistemoje: dukart spustelėkite <code>build-win64.bat</code> (jei trūksta, lokaliai įdiegia .NET 10 SDK).</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>Standartinė Windows versija naudoja .NET 10, kuri nepasileidžia Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); 1.0.1 versijos .NET 6 paketai taip pat pasileisdavo ne visose Windows 7.
+- Nuo <strong>1.0.2</strong> paketai <strong><code>-windows7-x64</code></strong> ir <strong><code>-windows7-x86</code></strong> (setup arba nešiojamasis zip) yra atskira programa, parašyta <strong>.NET Framework 4.8</strong> su WinForms langu (aplankas <code>Win7</code> šaltinio kode). Variklis, žemėlapis ir GRAVES vaizdas – tas pats kodas kaip standartinėje versijoje; langas ir piešimas (GDI+) perrašyti. Tie patys skirtukai, tos pačios 36 kalbos.
+- Reikalinga <strong>Microsoft .NET Framework 4.8</strong> (įtraukta į Windows 10/11, nemokamai atsisiunčiama Windows 7 SP1 ir 8.1): diegimo programa patikrina ir, jei trūksta, atveria Microsoft atsisiuntimo puslapį.
+- Windows 7 trūksta: žemėlapių ašių OCR nuskaitymo ir rankinio kalibravimo stendo (Hepburn ir F5LEN regionai turi gamyklines ribas, todėl praktiškai niekas nesikeičia).
+- Jei Windows 7 sistemoje įdiegėte 1.0.0 ar 1.0.1, rankiniu būdu atsisiųskite <code>windows7</code> setup ir įdiekite jį ant senosios versijos. Nustatymai ir duomenys išsaugomi; nuo tada atnaujinimai automatiniai. Išsamiau: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
+<h2>Automatiniai atnaujinimai</h2>
+<p>Kas 30 minučių programa tikrina naujausią laidą (Release) ir, jei ji naujesnė, atsisiunčia savo platformai skirtą nešiojamąjį paketą ir tyliai pakeičia savo failus; nauja versija pasileidžia kito paleidimo metu. Nustatymai, archyvas, <code>Dati\</code> ir <code>CALL3.TXT</code> niekada neliečiami.</p>
+<h2>Dokumentacija</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – greita pradžia, atmetimo kriterijai, žemėlapio spalvos.</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – versijų istorija.</li>
+<li>Programoje: skirtukai <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (italų kalba, eksportuojami į Word).</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>Padėkos</h2>
+<p>Tropo žemėlapiai: W. R. Hepburn (DX Info Centre), F5LEN. Orai: NOAA GFS (NOMADS) ir Open-Meteo; radijo klimatas iš ECMWF ERA5 per Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Reljefas: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 ir © Airbus Defence and Space GmbH 2014–2018, teikiama pagal COPERNICUS Europos Sąjungos ir ESA). Sklidimo modeliai: NTIA/ITS Irregular Terrain Model (JAV vyriausybės darbas), ITU-R P.452, P.617, P.453, NBS TN101. Kranto linijos: Natural Earth. Pranešimai: DX cluster, Reverse Beacon Network, DM4X, PSKReporter. Šaukinių duomenų bazė: CALL3.TXT / MMMonVHF, G7VRD lokatorių API. GRAVES duomenys: PE1ITR ir projektas YA-MS.</p>
+<p>Dėkoju <strong>I5MZY Massimo Zannoni</strong> už testavimą Windows 7 ir Windows 8.</p>
+<h2>Licencija</h2>
+<p>LIVETROPOVHF yra laisvoji programinė įranga pagal <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): galite ją naudoti, studijuoti, dalytis ir keisti; jūsų platinamos modifikuotos versijos turi likti pagal GPL-3.0 kartu su šaltinio kodu. Jokių garantijų.</p>
+<p>Trečiųjų šalių komponentai (visi suderinami su GPL-3.0): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite ir System.Text.Json (MIT), SQLite (viešasis domenas), ITM perkėlimas iš NTIA/ITS kodo (JAV vyriausybės darbas). Duomenys atsisiunčiami veikimo metu iš jų teikėjų ir čia neperplatinami (ITU-R duomenys, Copernicus DEM, GFS, ERA5, žemėlapiai ir pranešimų tinklai išlaiko savo sąlygas).</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>Programinė įranga radijo mėgėjų naudojimui. Prognozės yra orientacinės, ne garantijos.</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook grupė</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

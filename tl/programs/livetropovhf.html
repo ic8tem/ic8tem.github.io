@@ -71,53 +71,51 @@
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Hindi pa naisasalin ang pahinang ito sa iyong wika: narito ang README sa Ingles.</p>
-  <article class="md" lang="en">
+  <p class="note">Ang pahinang ito ay salin ng README ng programa sa GitHub.</p>
+  <article class="md">
 <h1>LIVETROPOVHF</h1>
-<p><strong>Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM</strong>
-<em>Propagazione troposferica VHF/UHF in tempo reale per radioamatori</em></p>
-<p>LIVETROPOVHF puts on one map the tropo forecast and what is really happening on the air from 144 MHz up.</p>
+<p><strong>Live na tropospheric propagation sa VHF/UHF para sa mga radio amateur — gawa ni IC8TEM</strong></p>
+<p>Pinagsasama ng LIVETROPOVHF sa iisang mapa ang tropo forecast at kung ano talaga ang nangyayari sa himpapawid mula 144 MHz pataas.</p>
 <p><img alt="release" src="https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF" /> <img alt="platforms" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue" /> <img alt=".NET" src="https://img.shields.io/badge/.NET-10-purple" /></p>
-<h2>What it does / Che cosa fa</h2>
+<h2>Ano ang ginagawa nito</h2>
 <ul>
-<li><strong>Forecast</strong> – Hepburn and F5LEN tropo maps, merged worldwide; isobars, 850 hPa isotherms and thermal inversion (Open-Meteo).</li>
-<li><strong>Live</strong> – spots from DX clusters (ON0DXK, DXMAPS with RBN skimmer, S50CLX), RBN and DM4X, PSKReporter (MQTT), your own WSJT-X / JTDX / MSHV decodes (UDP), QSOs inferred from RR73/73.</li>
-<li><strong>Clean data</strong> – only 144 MHz and up (GRAVES 143.050 kept); meteor scatter, EME, QO-100 and fake listeners filtered out; paths over 1000 km held until confirmed.</li>
-<li><strong>Locators</strong> – always 6 characters: CALL3.TXT, manual entries, layered files, automatic corrections from DM4X/RBN, MMMonVHF updates and G7VRD as last source.</li>
-<li><strong>Own forecast (experimental, 1.2.0)</strong> – gain map computed from GFS vertical profiles (Bean &amp; Dutton, Kerr), signal prediction between two stations over Copernicus GLO-30 terrain (SRTM1 before 1.3.2) (diffraction, troposcatter, ducts, ITU-R P.372 noise), optional gain contours, isobars and inversion lines. Also in the Windows 7 build from 1.2.3.</li>
-<li><strong>Tabs (five groups)</strong> – Map; Forecasts (own β, Hepburn, F5LEN); GRAVES; Data &amp; sources; Guides. Older list: Map, Hepburn, F5LEN, Forecast (experimental), GRAVES, Suspicious reports (self-learning), Data collection, three technical manuals with sources.</li>
-<li><strong>Portable</strong> – everything next to the program (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): no registry, no AppData. Interface in 36 languages.</li>
+<li><strong>Forecast</strong> – mga tropo map ng Hepburn at F5LEN, pinagsama para sa buong mundo; mga isobar, isotherm sa 850 hPa at thermal inversion (Open-Meteo).</li>
+<li><strong>Live</strong> – mga spot mula sa mga DX cluster (ON0DXK, DXMAPS na may RBN skimmer, S50CLX), RBN at DM4X, PSKReporter (MQTT), sarili ninyong mga decode ng WSJT-X / JTDX / MSHV (UDP), mga QSO na hinuha mula sa RR73/73.</li>
+<li><strong>Malinis na data</strong> – 144 MHz pataas lamang (pinananatili ang GRAVES 143.050); sinasala ang meteor scatter, EME, QO-100 at mga pekeng tagapakinig; ang mga path na lampas 1000 km ay pinipigil hanggang makumpirma.</li>
+<li><strong>Mga locator</strong> – laging 6 na character: CALL3.TXT, mga manu-manong entry, mga layered na file, awtomatikong pagwawasto mula sa DM4X/RBN, mga update ng MMMonVHF at G7VRD bilang huling source.</li>
+<li><strong>Sariling forecast (eksperimental, 1.2.0)</strong> – gain map na kinakalkula mula sa mga vertical profile ng GFS (Bean &amp; Dutton, Kerr), prediksyon ng signal sa pagitan ng dalawang istasyon sa terrain ng Copernicus GLO-30 (SRTM1 bago ang 1.3.2) (diffraction, troposcatter, duct, ITU-R P.372 noise), opsyonal na mga gain contour, isobar at linya ng inversion. Kasama rin sa Windows 7 build mula 1.2.3.</li>
+<li><strong>Mga tab (limang grupo)</strong> – Mapa; Mga Forecast (sariling β, Hepburn, F5LEN); GRAVES; Data at mga source; Mga Gabay. Lumang listahan: Mapa, Hepburn, F5LEN, Forecast (eksperimental), GRAVES, Mga kahina-hinalang ulat (self-learning), Pagkolekta ng data, tatlong teknikal na manwal na may mga source.</li>
+<li><strong>Portable</strong> – lahat ay katabi ng programa (LIVETROPOVHF.ini, LIVETROPOVHF.db, Dati\): walang registry, walang AppData. Interface sa 36 na wika.</li>
 </ul>
-<h2>Download / Scarica</h2>
-<p>Get the latest version from <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
-- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (installs in <code>C:\LIVETROPOVHF</code>, no admin rights) or the portable zip; x86 and ARM64 builds too.
-- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (or x86, or the portable zip): a native .NET Framework 4.8 build.
+<h2>Download</h2>
+<p>Kunin ang pinakabagong bersyon mula sa <strong><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Releases</a></strong>:
+- <strong>Windows 10/11</strong>: <code>LIVETROPOVHF-…-windows-x64-setup.exe</code> (nag-i-install sa <code>C:\LIVETROPOVHF</code>, walang admin rights) o ang portable na zip; may x86 at ARM64 build din.
+- <strong>Windows 7 SP1 / 8.1</strong>: <code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> (o x86, o ang portable na zip): isang native na build para sa .NET Framework 4.8.
 - <strong>Linux</strong>: <code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code>, <code>AppImage</code>, <code>tar.gz</code>; <strong>Raspberry Pi</strong> 64/32 bit; <strong>Alpine</strong>.
-- <strong>Mac</strong>: <code>.dmg</code> for Apple Silicon or Intel.</p>
-<p>To build from source on Windows: double-click <code>build-win64.bat</code> (it installs the .NET 10 SDK locally if missing).</p>
+- <strong>Mac</strong>: <code>.dmg</code> para sa Apple Silicon o Intel.</p>
+<p>Para mag-build mula sa source sa Windows: i-double-click ang <code>build-win64.bat</code> (ini-install nito nang lokal ang .NET 10 SDK kung wala pa).</p>
 <h2>Windows 7 SP1 / 8.1</h2>
-<p>The standard Windows build uses .NET 10, which does not start on Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); the .NET 6 packages of 1.0.1 did not start on every Windows 7 either.
-- From <strong>1.0.2</strong> the <strong><code>-windows7-x64</code></strong> and <strong><code>-windows7-x86</code></strong> packages (setup or portable zip) are a separate program written for <strong>.NET Framework 4.8</strong> with a WinForms window (folder <code>Win7</code> in the sources). Engine, map and GRAVES view are the same code as the standard build; the window and the drawing (GDI+) are rewritten. Same tabs, same 36 languages.
-- It needs <strong>Microsoft .NET Framework 4.8</strong> (included in Windows 10/11, free download for Windows 7 SP1 and 8.1): the setup checks and opens the Microsoft download page if it is missing.
-- Missing on Windows 7: OCR reading of map axes and the manual calibration bench (Hepburn and F5LEN regions have factory extents, so in practice nothing changes).
-- If you installed 1.0.0 or 1.0.1 on Windows 7, download the <code>windows7</code> setup manually and install it over the old one. Settings and data are kept; from then on updates are automatic. Details: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
-<h2>Automatic updates</h2>
-<p>Every 30 minutes the program checks the latest Release and, if newer, downloads the portable package for its platform and replaces its own files silently; the new version starts at the next launch. Settings, archive, <code>Dati\</code> and <code>CALL3.TXT</code> are never touched.</p>
-<h2>Documentation</h2>
+<p>Ang karaniwang Windows build ay gumagamit ng .NET 10, na hindi tumatakbo sa Windows 7 (<em>"Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime…"</em>); ang mga package na .NET 6 ng 1.0.1 ay hindi rin tumakbo sa lahat ng Windows 7.
+- Mula <strong>1.0.2</strong>, ang mga package na <strong><code>-windows7-x64</code></strong> at <strong><code>-windows7-x86</code></strong> (setup o portable na zip) ay isang hiwalay na programang isinulat para sa <strong>.NET Framework 4.8</strong> na may WinForms na window (folder na <code>Win7</code> sa mga source). Ang engine, mapa at view ng GRAVES ay parehong code ng karaniwang build; ang window at ang pagguhit (GDI+) ay muling isinulat. Parehong mga tab, parehong 36 na wika.
+- Kailangan nito ang <strong>Microsoft .NET Framework 4.8</strong> (kasama sa Windows 10/11, libreng download para sa Windows 7 SP1 at 8.1): sinusuri ito ng setup at binubuksan ang download page ng Microsoft kung wala pa.
+- Wala sa Windows 7: OCR na pagbasa ng mga axis ng mapa at ang manu-manong calibration bench (ang mga rehiyon ng Hepburn at F5LEN ay may factory extent, kaya sa praktika walang nagbabago).
+- Kung nag-install kayo ng 1.0.0 o 1.0.1 sa Windows 7, i-download nang manu-mano ang setup na <code>windows7</code> at i-install ito sa ibabaw ng luma. Pinananatili ang mga setting at data; mula noon ay awtomatiko na ang mga update. Mga detalye: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 e 8.1</a>.</p>
+<h2>Mga awtomatikong update</h2>
+<p>Tuwing 30 minuto, sinusuri ng programa ang pinakabagong Release at, kung mas bago, dina-download ang portable na package para sa platform nito at tahimik na pinapalitan ang sarili nitong mga file; magsisimula ang bagong bersyon sa susunod na pagbukas. Hindi kailanman ginagalaw ang mga setting, archive, <code>Dati\</code> at <code>CALL3.TXT</code>.</p>
+<h2>Dokumentasyon</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – quick start, discard criteria, map colours.</li>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – version history.</li>
-<li>In the program: tabs <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italian, exportable to Word).</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – mabilis na pagsisimula, pamantayan sa pagtatapon, mga kulay ng mapa.</li>
+<li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – kasaysayan ng mga bersyon.</li>
+<li>Sa programa: mga tab na <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (Italyano, maaaring i-export sa Word).</li>
 </ul>
-<h2>Credits</h2>
-<p>Tropo maps: W. R. Hepburn (DX Info Centre), F5LEN. Weather: NOAA GFS (NOMADS) and Open-Meteo; radio climate from ECMWF ERA5 via Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA). Propagation models: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Coastlines: Natural Earth. Spots: DX clusters, Reverse Beacon Network, DM4X, PSKReporter. Callsign database: CALL3.TXT / MMMonVHF, G7VRD locator API. GRAVES data: PE1ITR and the YA-MS project.</p>
-<p>Thanks to <strong>I5MZY Massimo Zannoni</strong> for testing on Windows 7 and Windows 8.</p>
-<h2>License / Licenza</h2>
-<p>LIVETROPOVHF is free software under the <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): you may use, study, share and modify it; modified versions you distribute must stay under GPL-3.0 with their source code. No warranty.
-LIVETROPOVHF è software libero con licenza <strong>GNU GPL v3.0</strong>: si può usare, studiare, condividere e modificare; le versioni modificate distribuite restano GPL-3.0, con il codice sorgente. Nessuna garanzia.</p>
-<p>Third-party components (all GPL-3.0 compatible): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite and System.Text.Json (MIT), SQLite (public domain), ITM port from NTIA/ITS code (U.S. Government work). Data are downloaded at run time from their providers and are not redistributed here (ITU-R data, Copernicus DEM, GFS, ERA5, maps and spot networks keep their own terms).</p>
+<h2>Mga kredito</h2>
+<p>Mga tropo map: W. R. Hepburn (DX Info Centre), F5LEN. Panahon: NOAA GFS (NOMADS) at Open-Meteo; radio climate mula sa ECMWF ERA5 sa pamamagitan ng Open-Meteo (Copernicus Climate Change Service, CC BY 4.0). Terrain: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 at © Airbus Defence and Space GmbH 2014–2018, ibinigay sa ilalim ng COPERNICUS ng European Union at ESA). Mga modelo ng propagation: NTIA/ITS Irregular Terrain Model (U.S. Government work), ITU-R P.452, P.617, P.453, NBS TN101. Mga baybayin: Natural Earth. Mga spot: mga DX cluster, Reverse Beacon Network, DM4X, PSKReporter. Database ng callsign: CALL3.TXT / MMMonVHF, G7VRD locator API. Data ng GRAVES: PE1ITR at ang proyektong YA-MS.</p>
+<p>Salamat kay <strong>I5MZY Massimo Zannoni</strong> sa pagsubok sa Windows 7 at Windows 8.</p>
+<h2>Lisensya</h2>
+<p>Ang LIVETROPOVHF ay free software sa ilalim ng <strong>GNU General Public License v3.0</strong> (<a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/LICENSE">LICENSE</a>): maaari ninyo itong gamitin, pag-aralan, ibahagi at baguhin; ang mga binagong bersyon na inyong ipinamamahagi ay dapat manatili sa ilalim ng GPL-3.0 kasama ang kanilang source code. Walang garantiya.</p>
+<p>Mga third-party na bahagi (lahat ay compatible sa GPL-3.0): Avalonia (MIT), MQTTnet (MIT), Microsoft.Data.Sqlite at System.Text.Json (MIT), SQLite (public domain), ITM port mula sa code ng NTIA/ITS (U.S. Government work). Ang data ay dina-download habang tumatakbo mula sa kanilang mga provider at hindi muling ipinamamahagi rito (ang data ng ITU-R, Copernicus DEM, GFS, ERA5, mga mapa at mga spot network ay may sarili nilang mga termino).</p>
 <hr />
-<p><em>Software for amateur radio use. Forecasts are indications, not guarantees.</em></p>
+<p><em>Software para sa gamit sa amateur radio. Ang mga forecast ay mga indikasyon, hindi garantiya.</em></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo sa Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

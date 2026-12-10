@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">이 페이지는 아직 귀하의 언어로 번역되지 않았습니다: 영어 README입니다.</p>
-  <article class="md" lang="en">
+  <p class="note">이 페이지는 GitHub에 있는 프로그램 README의 번역입니다.</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>인터넷을 통한 HF 무선기 원격 제어: AES-256 암호화 양방향 오디오(0.3.6부터 Opus, 이전 버전과 브라우저에서는 8 kHz PCM), Hamlib 또는 TCI를 이용한 CAT 제어(TCI로 무선기 오디오도 전송, 사운드카드나 케이블 불필요), PTT(CAT, RTS, DTR, VOX, TCI), SSB용 WAV 메시지와 CW용 텍스트 매크로를 갖춘 키어, CW 워터폴과 디코더, 스플릿이 가능한 VFO B, 송신 출력, 휴대폰·태블릿·PC의 브라우저에서 아무것도 설치하지 않고 접속(0.3.1부터), SWR 보호(경고 및 송신 잠금), 최대 송신 시간, 무선기 앞에 있는 사람에게 우선권, 수신 전용 클라이언트, 무선기 컨트롤(NR, NB, Notch, ATT, 프리앰프, AGC, 컴프레서, 스켈치, ALC), 밴드, 스텝과 메모리, 무선기의 팬어댑터(Icom은 CI-V, SDR은 TCI), 서버 사운드카드 음소거. 클라이언트에서는: 로컬 rigctld와 가상 오디오 케이블을 이용한 디지털 프로그램(WSJT-X, JTDX, fldigi…), 시리얼 포트에 연결한 PTT 풋스위치와 기계식 CW 전건, 이앰빅 키어를 갖춘 USB 및 MIDI CW 키(VBand, Vail), UDP로 로깅 프로그램(GridTracker, JTAlert, Log4OM)에 보내는 QSO 로그와 ADIF 내보내기. 서버에서는: 한 사람이 운용하는 동안 여러 청취자가 동시에 접속, 그리고 wfview처럼 USB 케이블 없이 네트워크에 연결된 Icom 무선기(IC-7610, IC-9700, IC-705…)(0.3.6부터). 0.3.9부터: DeepCW 신경망을 이용한 CW 디코딩(잡음 아래에서도, 자동 미세 동조 포함), 대비와 팔레트를 갖춘 SkyRoof 스타일 CW 워터폴(VE3NEA), RAM 사용 감소, 라우터 검색에 CPU를 낭비하지 않음. 0.3.8부터: MQTT 브로커와의 암호화(TLS) 연결, 세션마다 임시 키, 코드 시도 횟수에 대한 전체 제한. 0.3.7부터: 음성과 CW용 신경망 잡음 제거(HamNoise), PTT 옆 버튼으로 켜는 VOX, 음성 스켈치, 운용자와 청취자 간 메모, QSO 녹음, PCP를 이용한 IPv6 직접 연결, 창 없는 서버(헤드리스 Raspberry Pi, systemd 서비스), 로깅 프로그램용 WinKeyer 에뮬레이션. UPnP로 포트를 열고 외부에서 확인하며, 가능하면 역방향 연결과 UDP 오디오를 사용합니다.</p>
+<p>두 PC 모두에 쓰는 하나의 프로그램: <strong>서버</strong>(무선기가 연결된 쪽)와 <strong>클라이언트</strong>(운용자 쪽). 역할은 처음 실행할 때 선택하며 서로 바꿀 수 있습니다.</p>
+<p>버전: Windows 10/11 64비트·32비트 및 ARM, Windows 7 SP1, 8 및 8.1(64비트·32비트), Linux(Debian 및 파생판, Fedora, openSUSE, Arch, Slackware, Alpine, 모든 배포판용 AppImage), Raspberry Pi 64비트·32비트, macOS Apple Silicon 및 Intel.</p>
+<h2>다운로드</h2>
+<p>파일은 <strong>Releases</strong> 페이지에 있습니다. 각 릴리스 맨 위에는 모든 패키지로 바로 가는 링크가 있는 «내 시스템용 버전 다운로드» 표가 있습니다.</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>배포판</th>
+<th>다운로드할 파일</th>
+<th>자동 업데이트</th>
+<th>참고</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64비트</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (포터블: <code>…-win-x64-portatile.zip</code>)</td>
+<td>예</td>
+<td>Hamlib 포함; 설치 프로그램이 디지털 프로그램용 VB-CABLE 가상 오디오 케이블도 제공</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32비트</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (포터블: <code>…-win-x86-portatile.zip</code>)</td>
+<td>예</td>
+<td>Hamlib 포함</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64비트·32비트)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> 또는 <code>…-win7-x86-setup.exe</code> (포터블: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>예</td>
+<td>0.3.5부터, .NET 6 사용(이 Windows 버전들에서 실행되는 마지막 버전); Hamlib 포함. <code>-win-</code> 패키지는 Windows 10 또는 11이 필요</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (포터블: <code>…-win-arm64-portatile.zip</code>)</td>
+<td>예</td>
+<td>Hamlib 포함(x64 rigctld, Windows 11 에뮬레이션으로 실행)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>아니요, 알림만</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code>로 Hamlib도 설치됨</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (또는 <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>아니요, 알림만</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> 또는 <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib 권장(<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (또는 <code>-aarch64</code>)</td>
+<td>아니요, 알림만</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code>로 Hamlib도 설치됨</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 및 ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (또는 <code>-aarch64-</code>)</td>
+<td>아니요, 알림만</td>
+<td>root로 <code>installpkg &lt;file&gt;.txz</code> (이후 버전: <code>upgradepkg</code>); Hamlib은 SlackBuilds에서</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>모든 Linux</strong> (x86_64 및 ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (또는 <code>-aarch64</code>)</td>
+<td>예</td>
+<td>단일 파일: 실행 권한을 주고 실행; Hamlib과 ALSA는 시스템에서</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 포터블</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>예</td>
+<td>압축을 풀고 실행; Hamlib은 패키지 관리자에서</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong> (32비트)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>제공되지 않음: 프로그램의 기반인 .NET 8은 PC용 32비트 Linux를 지원하지 않음</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 및 ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (또는 <code>-linux-musl-arm64-</code>)</td>
+<td>예</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64비트) 또는 <code>…_armhf.deb</code> (32비트)</td>
+<td>아니요, 알림만</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code>로 Hamlib도 설치됨; 자동 업데이트를 원하면 포터블 <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code> 사용</td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> 또는 <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>포터블은 예</td>
+<td>Hamlib은 SlackBuilds에서(<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> 또는 <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>포터블은 예</td>
+<td>32비트 ARM; Hamlib은 패키지 관리자에서</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>제공되지 않음: .NET 8에는 공식 FreeBSD 버전이 없음(커뮤니티 빌드만 있으며, 송신기를 제어하는 프로그램에는 적합하지 않음)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) 또는 <code>…-osx-x64.dmg</code> (Intel); 앱만: <code>…-app.zip</code></td>
+<td>예, 앱이 응용 프로그램 폴더나 쓰기 가능한 다른 폴더에 있는 경우</td>
+<td>Hamlib은 <code>brew install hamlib</code>; 처음 실행할 때 앱을 오른쪽 클릭 › 열기</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>패키지 관리자로 설치</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon 및 Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 및 ARM64), Microsoft가 패키지를 승인하는 대로 사용 가능(<a href="https://github.com/microsoft/winget-pkgs/pull/494933">요청</a>).</p>
+<h2>자동 업데이트</h2>
+<p><strong>0.3.2</strong>부터 프로그램이 스스로 업데이트합니다. 시작할 때와 그 후 6시간마다 이곳 GitHub에 게시된 최신 버전을 확인하고, 더 새로우면 해당 PC용 패키지를 다운로드하여 크기와 SHA-256 지문을 확인한 뒤 새 버전으로 다시 시작합니다. 이 작업은 <strong>세션이 진행 중이 아니고 아무것도 송신하지 않을 때만</strong> 이루어집니다: 세션이 열려 있으면 새 버전은 기다렸다가 세션이 끝나는 즉시 설치됩니다. 켜 둔 서버는 같은 설정으로 스스로 업데이트하고 다시 시작합니다. 설정, 키, 페어링, 로그는 건드리지 않습니다.</p>
+<p>스스로 업데이트되는 것: Windows 설치 프로그램과 포터블 zip, 포터블 tar.gz 아카이브(Linux, Raspberry Pi, Alpine), AppImage, Mac의 IP-TRX-CTRL.app(응용 프로그램 폴더나 사용자가 쓸 수 있는 다른 폴더로 옮긴 경우).</p>
+<p>시스템 패키지 관리자의 패키지는 스스로 업데이트되지 <strong>않습니다</strong>: <strong>.deb</strong>(Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong>(Fedora, openSUSE), <strong>Arch</strong> 및 <strong>Slackware</strong>. 이 패키지들은 root가 <code>/opt</code>에 설치하며 패키지 관리자에 속합니다: 프로그램은 새 버전 알림만 표시하고, 설치는 처음과 같은 명령으로 직접 합니다. 자동 업데이트를 원하면 AppImage나 포터블 tar.gz를 사용하세요.</p>
+<p><strong>설정 › 메인 창</strong>(«자동 업데이트» 확인란)에서 끌 수 있습니다: 알림은 «지금 업데이트» 버튼과 함께 계속 표시됩니다. 0.3.0과 0.3.1은 스스로 업데이트되지 않습니다: 0.3.2를 한 번 직접 설치하면 이후 버전은 저절로 들어옵니다. 같은 프로토콜의 새 버전은 이전 버전과 통신합니다. 언젠가 프로토콜이 바뀌면 두 PC는 첫 확인 시(시작할 때 또는 6시간 이내) 서로 맞춰집니다.</p>
+<p>아무것도 설치하지 않고 <strong>브라우저</strong>를 사용할 수도 있습니다(0.3.1부터): <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a> 참조.</p>
+<h2>오류와 로그</h2>
+<p>프로그램은 오류를 <code>errori.log</code>에, 연결 로그를 <code>sessioni.log</code>에 기록하며, 데이터 폴더에 저장됩니다:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R을 누르고 경로를 입력한 뒤 Enter)</li>
+<li>Linux 및 Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>프로그램에서: <strong>설정 › 데이터 폴더 열기</strong>. 문제를 보고하려면 <strong>Issue</strong>를 열고 <code>errori.log</code>를 첨부하세요(연결 문제라면 <code>sessioni.log</code>도). 자세한 내용은 <code>docs/Registri-e-risoluzione-problemi.md</code>에 있습니다.</p>
+<p>문서는 <code>docs</code> 폴더에 있습니다. 서드파티 구성 요소의 라이선스 고지는 <code>THIRD-PARTY-NOTICES.txt</code>와 프로그램의 «정보 및 라이선스» 창에 있습니다.</p>
+<p>신고된 용도: 아마추어 무선 활동.</p>
+<h2>호환 버전</h2>
+<p>서버와 클라이언트는 같은 프로토콜의 버전이어야 합니다:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>버전</th>
+<th>프로토콜</th>
+<th>호환 대상</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>0.1.x만</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>모든 0.2.x (일부 기능은 두 PC 모두에 최소 버전 필요)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>0.3.x만 (10자리 번호, 고정 서버 코드, 서버에 여러 클라이언트, 송신 안전, 팬어댑터; 0.3.1부터 브라우저 접속; 0.3.2부터 자동 업데이트)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>자세한 내용과 자동 확인: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
+<h2>프로젝트 후원</h2>
+<p>IP-TRX-CTRL은 무료입니다. 유용하다고 생각하시고 개발을 후원하고 싶으시면: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
+<h2>라이선스</h2>
+<p>IP-TRX-CTRL은 자유 소프트웨어입니다. Copyright (C) 2026 Costantino Cerrotta IC8TEM, <strong>GNU Affero General Public License 버전 3 이상</strong>(AGPL-3.0-or-later, 파일 <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>)으로 어떠한 보증도 없이 배포됩니다. 이는 네트워크로 사용되는 프로그램을 위한 조항이 하나 더 추가된 GPL 3입니다: 프로그램을 수정하고 그 버전을 네트워크를 통해 다른 사람이 사용하게 하는 경우(예: «브라우저 접속» 페이지) 그 사람들에게 소스 코드도 제공해야 합니다. 0.3.6부터 적용되며, 0.3.5까지의 버전은 GPL 3.0 이상으로 유지됩니다. 다른 프로젝트(예: wfview)의 GPL 3 코드는 두 라이선스를 결합할 수 있으므로 계속 사용할 수 있습니다. 서드파티 구성 요소의 라이선스는 <code>THIRD-PARTY-NOTICES.txt</code>에 있습니다.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 그룹</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

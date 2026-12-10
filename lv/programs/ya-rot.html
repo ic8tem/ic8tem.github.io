@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Šī lapa vēl nav iztulkota tavā valodā: te ir README angļu valodā.</p>
-  <article class="md" lang="en">
+  <p class="note">Šī lapa ir programmas README tulkojums no GitHub.</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, kontinentālā karte" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>Antenas rotatora vadība ar azimutālo karti, operētājsistēmām Windows (arī 7), Linux, Raspberry Pi un Mac.
+Autors: Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. Pirmā publiskā versija 0.1.0, <strong>eksperimentāla</strong>.</p>
+<h2>Ko tā dara</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li><strong>Azimutālā vienādattāluma karte</strong> ar centru jūsu lokatorā, divos vispārīgos izkārtojumos: <strong>kontinentālā</strong> (rādiuss pēc jūsu izvēles, tālummaiņa ar peles ritentiņu, lokatoru kvadrāti) un <strong>pasaules</strong>. Tā rāda sauszemi, krastus un robežas (Natural Earth), attāluma apļus, greyline, Sauli un Mēnesi, antenas starojuma lapu ar jūsu izvēlēto diagrammas platumu un komandēto virzienu. Klikšķis uz punkta parāda tā lokatoru, attālumu un azimutu; dubultklikšķis pagriež antenu.</li>
+<li><strong>Rotatori</strong>: Prosistel (D un Combi-Track), Yaesu GS-232A/B (arī k3ng, ERC un līdzīgi), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ un jebkurš Hamlib rotators caur <strong>rotctld</strong>. Protokoli ir pārrakstīti no Hamlib draiveriem.</li>
+<li><strong>Pagriešanas diapazons un overlap</strong>: noklusējuma diapazons ir draivera (0–360°, 0–450°, −180…540°); ar rotctld tas tiek nolasīts no konfigurētā rotatora. To var ievadīt arī manuāli (450, 500, 540°…). Ar overlap programma izvēlas īsāko pagriezienu un, kad rotators ir aiz 360°, parāda brīdinājumu <strong>OVERLAP</strong>.</li>
+<li><strong>Aizliegtie sektori</strong>: antena nekad nevēršas tajos un neiet tiem cauri. Komanda, kurai tie būtu nepieciešami, tiek noraidīta ar brīdinājumu.</li>
+<li><strong>Reljefa horizonts</strong> (pēc izvēles, tikai informācijai). Tas izmanto Copernicus DEM GLO-90 augstumus caur Open-Meteo. Tas brīdina, kad vēršat antenu tur, kur horizonts ir aizsegts, bet neaptur jūs.</li>
+<li><strong>Sekošana</strong> Mēnesim (YAEC efemerīdas), Saulei, satelītiem un radioavotiem (YAEC tabula).</li>
+<li>Satelītiem izmanto SGP4 (SGP.NET), ar automātiski atjauninātiem CelesTrak Keplera elementiem un SatNOGS frekvencēm, koriģētām Doplera efektam.</li>
+<li>Bez elevācijas rotatora sekošana notiek tikai azimutā.</li>
+<li><strong>Komandas no citām programmām</strong>:</li>
+<li>PstRotator UDP (ports 12000)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): lidmašīnu sekošana darbojas arī bez elevācijas</li>
+<li>WSJT-X/JTDX/MSHV caur UDP (2237)</li>
+<li>statusa faili <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) un <code>mshv_status.txt</code> (MSHV): kad savā FT8 programmā izvēlaties staciju, antena pagriežas uz to, ja ierobežojumi to atļauj.</li>
+<li><strong>CALL3.TXT</strong>: izsaukuma signāla → lokatora meklēšana, atjaunināta no tiem pašiem avotiem kā LIVETROPOVHF. Manuāli veidoti ieraksti paliek augšpusē.</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, pasaules karte ar sekošanu Mēnesim" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>Rokasgrāmata</h2>
+<p>Rokasgrāmata (itāļu valodā) atrodas <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: instalēšana, pirmā palaišana, rotatori, ierobežojumi un overlap, karte, sekošana, citas programmas, CALL3.TXT, dati un faili.</p>
+<h2>Kompilēšana</h2>
+<p>Nepieciešams <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (vai <code>avvia.bat</code>, kas kompilē pirmajā palaišanā)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>Visi dati (iestatījumi, kartes, CALL3.TXT, TLE, horizonts, žurnāls) atrodas mapē <code>Dati</code> blakus programmai, nekad AppData.</p>
+<h2>Pateicības</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>Rotatoru protokoli: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel draiveris no IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
+<li>Satelīti: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
+<li>Kartes: <a href="https://www.naturalearthdata.com">Natural Earth</a> (publiskais domēns).</li>
+<li>Augstumi: Copernicus DEM GLO-90 (© DLR un Airbus, nodrošināts Copernicus ietvaros) caur <a href="https://open-meteo.com">Open-Meteo</a>.</li>
+<li>Win-Test/AirScout ziņojumi: <a href="https://github.com/dl2alf/AirScout">AirScout</a> no DL2ALF.</li>
+<li>Mēness, Saule un radioavoti: YAEC no IC8TEM.</li>
 </ul>
   </article>
 </main>

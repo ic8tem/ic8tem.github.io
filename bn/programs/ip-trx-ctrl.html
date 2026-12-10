@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">এই পাতাটি এখনো আপনার ভাষায় অনূদিত হয়নি: এখানে ইংরেজি README।</p>
-  <article class="md" lang="en">
+  <p class="note">এই পাতাটি GitHub-এ প্রোগ্রামের README-এর অনুবাদ।</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>ইন্টারনেটের মাধ্যমে একটি HF রেডিওর রিমোট কন্ট্রোল: AES-256 এনক্রিপশনসহ দ্বিমুখী অডিও (0.3.6 থেকে Opus, আগের সংস্করণ ও ব্রাউজারে 8 kHz PCM), Hamlib বা TCI দিয়ে CAT কন্ট্রোল (TCI-র মাধ্যমে রেডিওর অডিওও, সাউন্ড কার্ড বা কেবল ছাড়াই), PTT (CAT, RTS, DTR, VOX, TCI), SSB-তে WAV বার্তা ও CW-তে টেক্সট ম্যাক্রোসহ কিয়ার, CW ওয়াটারফল ও ডিকোডার, স্প্লিটসহ VFO B, TX পাওয়ার, কিছু ইনস্টল না করেই ফোন, ট্যাবলেট বা PC-র ব্রাউজার থেকেও অ্যাক্সেস (0.3.1 থেকে), SWR সুরক্ষা (সতর্কবার্তা ও ট্রান্সমিট লক), সর্বোচ্চ ট্রান্সমিট সময়, রেডিওর সামনে যিনি আছেন তাঁর অগ্রাধিকার, কেবল-শোনার ক্লায়েন্ট, রেডিওর কন্ট্রোল (NR, NB, Notch, ATT, প্রিঅ্যাম্প, AGC, কম্প্রেসর, স্কোয়েলচ, ALC), ব্যান্ড, স্টেপ ও মেমোরি, রেডিওর প্যানঅ্যাডাপ্টার (CI-V দিয়ে Icom, TCI দিয়ে SDR), সার্ভারের সাউন্ড কার্ড মিউট। ক্লায়েন্টে: লোকাল rigctld ও ভার্চুয়াল অডিও কেবল দিয়ে ডিজিটাল প্রোগ্রাম (WSJT-X, JTDX, fldigi…), সিরিয়াল পোর্টে PTT ফুট সুইচ ও যান্ত্রিক CW কি, ইয়াম্বিক কিয়ারসহ USB ও MIDI CW কি (VBand, Vail), লগিং প্রোগ্রামে (GridTracker, JTAlert, Log4OM) UDP-র মাধ্যমে পাঠানো QSO লগ এবং ADIF এক্সপোর্ট। সার্ভারে: একজন অপারেট করার সময় একসঙ্গে একাধিক শ্রোতা, এবং USB কেবল ছাড়াই নেটওয়ার্কে যুক্ত Icom রেডিও (IC-7610, IC-9700, IC-705…), wfview-এর মতো (0.3.6 থেকে)। 0.3.9 থেকে: DeepCW নিউরাল নেটওয়ার্ক দিয়ে CW ডিকোডিং (নয়েজের নিচেও, স্বয়ংক্রিয় ফাইন টিউনিংসহ), কনট্রাস্ট ও প্যালেটসহ SkyRoof-ধাঁচের CW ওয়াটারফল (VE3NEA), কম RAM এবং রাউটার খুঁজতে CPU অপচয় নেই। 0.3.8 থেকে: MQTT ব্রোকারের সঙ্গে এনক্রিপ্টেড (TLS) সংযোগ, প্রতিটি সেশনের জন্য ক্ষণস্থায়ী কি এবং কোড প্রচেষ্টার ওপর সামগ্রিক সীমা। 0.3.7 থেকে: ভয়েস ও CW-এর জন্য নিউরাল নয়েজ রিডাকশন (HamNoise), PTT-র পাশে বোতামসহ VOX, ভয়েস স্কোয়েলচ, অপারেটর ও শ্রোতাদের মধ্যে নোট, QSO রেকর্ডিং, PCP দিয়ে সরাসরি IPv6 সংযোগ, উইন্ডোবিহীন সার্ভার (headless Raspberry Pi, systemd সার্ভিস) এবং লগিং প্রোগ্রামের জন্য WinKeyer এমুলেশন। UPnP দিয়ে পোর্ট খোলা ও বাইরে থেকে যাচাই, সম্ভব হলে রিভার্স সংযোগ ও UDP-তে অডিও।</p>
+<p>দুই PC-র জন্য একটিই প্রোগ্রাম: <strong>সার্ভার</strong> (রেডিও এখানে যুক্ত থাকে) এবং <strong>ক্লায়েন্ট</strong> (অপারেটর)। প্রথমবার চালু করার সময় ভূমিকা বেছে নেওয়া হয় এবং পরে অদলবদল করা যায়।</p>
+<p>সংস্করণ: Windows 10/11 64 ও 32 bit এবং ARM, Windows 7 SP1, 8 ও 8.1 (64 ও 32 bit), Linux (Debian ও তার থেকে উদ্ভূত, Fedora, openSUSE, Arch, Slackware, Alpine, সবার জন্য AppImage), Raspberry Pi 64 ও 32 bit, macOS Apple Silicon ও Intel।</p>
+<h2>ডাউনলোড</h2>
+<p>ফাইলগুলো <strong>Releases</strong> পাতায় আছে; প্রতিটি রিলিজের শীর্ষে «আপনার সিস্টেমের সংস্করণ ডাউনলোড করুন» টেবিল আছে, প্রতিটি প্যাকেজের সরাসরি লিংকসহ।</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>ডিস্ট্রিবিউশন</th>
+<th>ডাউনলোড করার ফাইল</th>
+<th>নিজে আপডেট হয়</th>
+<th>মন্তব্য</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (পোর্টেবল: <code>…-win-x64-portatile.zip</code>)</td>
+<td>হ্যাঁ</td>
+<td>Hamlib অন্তর্ভুক্ত; সেটআপ ডিজিটাল প্রোগ্রামের জন্য VB-CABLE ভার্চুয়াল অডিও কেবলও প্রস্তাব করে</td>
 </tr>
 <tr>
 <td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (পোর্টেবল: <code>…-win-x86-portatile.zip</code>)</td>
+<td>হ্যাঁ</td>
+<td>Hamlib অন্তর্ভুক্ত</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 ও 32 bit)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> অথবা <code>…-win7-x86-setup.exe</code> (পোর্টেবল: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>হ্যাঁ</td>
+<td>0.3.5 থেকে, .NET 6 সহ (এই Windows সংস্করণগুলোতে চলা শেষ সংস্করণ); Hamlib অন্তর্ভুক্ত। <code>-win-</code> প্যাকেজের জন্য Windows 10 বা 11 প্রয়োজন</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (পোর্টেবল: <code>…-win-arm64-portatile.zip</code>)</td>
+<td>হ্যাঁ</td>
+<td>Hamlib অন্তর্ভুক্ত (x64 rigctld, Windows 11 এমুলেশনে চলে)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>না, জানিয়ে দেয়</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> Hamlib-ও ইনস্টল করে</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (অথবা <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>না, জানিয়ে দেয়</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> অথবা <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib সুপারিশকৃত (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (অথবা <code>-aarch64</code>)</td>
+<td>না, জানিয়ে দেয়</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> Hamlib-ও ইনস্টল করে</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 ও ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (অথবা <code>-aarch64-</code>)</td>
+<td>না, জানিয়ে দেয়</td>
+<td>root হিসেবে <code>installpkg &lt;file&gt;.txz</code> (পরের সংস্করণে: <code>upgradepkg</code>); Hamlib SlackBuilds থেকে</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>যেকোনো Linux</strong> (x86_64 ও ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (অথবা <code>-aarch64</code>)</td>
+<td>হ্যাঁ</td>
+<td>একটিমাত্র ফাইল: এক্সিকিউটেবল করে চালান; Hamlib ও ALSA সিস্টেম থেকে</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 পোর্টেবল</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>হ্যাঁ</td>
+<td>আনপ্যাক করে চালান; Hamlib প্যাকেজ ম্যানেজার থেকে</td>
 </tr>
 <tr>
 <td><strong>Linux i686</strong> (32 bit)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>পাওয়া যায় না: যে .NET 8-এর ওপর প্রোগ্রামটি তৈরি, তা PC-র 32-bit Linux-এর জন্য নেই</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 ও ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (অথবা <code>-linux-musl-arm64-</code>)</td>
+<td>হ্যাঁ</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) অথবা <code>…_armhf.deb</code> (32 bit)</td>
+<td>না, জানিয়ে দেয়</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> Hamlib-ও ইনস্টল করে; স্বয়ংক্রিয় আপডেটের জন্য আছে পোর্টেবল <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> অথবা <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>পোর্টেবলটি হয়</td>
+<td>Hamlib SlackBuilds থেকে (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> অথবা <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>পোর্টেবলটি হয়</td>
+<td>32-bit ARM; Hamlib প্যাকেজ ম্যানেজার থেকে</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>পাওয়া যায় না: .NET 8-এর কোনো অফিসিয়াল FreeBSD সংস্করণ নেই (কেবল কমিউনিটি বিল্ড, যা ট্রান্সমিটার নিয়ন্ত্রণকারী প্রোগ্রামের জন্য উপযুক্ত নয়)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) অথবা <code>…-osx-x64.dmg</code> (Intel); কেবল অ্যাপ: <code>…-app.zip</code></td>
+<td>হ্যাঁ, যদি অ্যাপটি Applications-এ বা লেখার অনুমতিযুক্ত অন্য ফোল্ডারে থাকে</td>
+<td><code>brew install hamlib</code> দিয়ে Hamlib; প্রথমবার চালু করার সময় অ্যাপে রাইট-ক্লিক › Open</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>প্যাকেজ ম্যানেজার দিয়ে ইনস্টল</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon ও Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 ও ARM64), Microsoft প্যাকেজটি গ্রহণ করার সঙ্গে সঙ্গেই (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">অনুরোধ</a>)।</p>
+<h2>স্বয়ংক্রিয় আপডেট</h2>
+<p><strong>0.3.2</strong> থেকে প্রোগ্রামটি নিজেকে আপডেট করে। চালু হওয়ার সময় এবং তারপর প্রতি ৬ ঘণ্টায় এটি এখানে GitHub-এ প্রকাশিত সর্বশেষ সংস্করণ দেখে; সেটি নতুন হলে PC-র জন্য প্যাকেজ ডাউনলোড করে, তার আকার ও SHA-256 ফিঙ্গারপ্রিন্ট যাচাই করে এবং নতুন সংস্করণে রিস্টার্ট হয়। এটি তা করে <strong>কেবল যখন কোনো সেশন চলছে না এবং কিছু ট্রান্সমিট হচ্ছে না</strong>: কোনো সেশন খোলা থাকলে নতুন সংস্করণ অপেক্ষা করে এবং সেশন শেষ হওয়ামাত্র ইনস্টল হয়। চালু রাখা সার্ভার একই সেটিংসে নিজেই আপডেট ও রিস্টার্ট হয়। সেটিংস, কি, পেয়ারিং ও লগে হাত দেওয়া হয় না।</p>
+<p>যেগুলো নিজে আপডেট হয়: Windows ইনস্টলার ও পোর্টেবল zip, পোর্টেবল tar.gz আর্কাইভ (Linux, Raspberry Pi, Alpine), AppImage, Mac-এ IP-TRX-CTRL.app (Applications-এ বা ব্যবহারকারী লিখতে পারেন এমন অন্য ফোল্ডারে সরানো)।</p>
+<p>সিস্টেম প্যাকেজ ম্যানেজারের প্যাকেজগুলো নিজে আপডেট <strong>হয় না</strong>: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> ও <strong>Slackware</strong>। এগুলো root দ্বারা <code>/opt</code>-এ ইনস্টল হয় এবং প্যাকেজ ম্যানেজারের অধীন: প্রোগ্রাম কেবল নতুন সংস্করণের নোটিশ দেখায়, আর আপনি প্রথমবারের মতো একই কমান্ড দিয়ে তা ইনস্টল করেন। স্বয়ংক্রিয় আপডেট চাইলে AppImage বা পোর্টেবল tar.gz ব্যবহার করুন।</p>
+<p>এগুলো <strong>Settings › Main window</strong>-এ বন্ধ করা যায় («Automatic updates» বক্স): নোটিশ থেকে যায়, «Update now» বোতামসহ। 0.3.0 ও 0.3.1 নিজে আপডেট হয় না: একবার হাতে 0.3.2 ইনস্টল করুন, পরের সংস্করণগুলো নিজেই আসবে। একই প্রোটোকলের নতুন সংস্করণ আগেরগুলোর সঙ্গে কথা বলতে পারে; কোনোদিন প্রোটোকল বদলালে দুই PC প্রথম যাচাইয়েই (চালু হওয়ার সময় বা ৬ ঘণ্টার মধ্যে) নিজেদের মিলিয়ে নেয়।</p>
+<p>কিছু ইনস্টল না করে <strong>ব্রাউজারও</strong> ব্যবহার করতে পারেন (0.3.1 থেকে): দেখুন <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>।</p>
+<h2>ত্রুটি ও লগ</h2>
+<p>প্রোগ্রামটি ডেটা ফোল্ডারে ত্রুটিগুলো <code>errori.log</code>-এ এবং সংযোগের লগ <code>sessioni.log</code>-এ লেখে:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, পাথটি লিখে Enter চাপুন)</li>
+<li>Linux ও Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>প্রোগ্রাম থেকে: <strong>Settings › Open data folder</strong>। কোনো সমস্যা জানাতে একটি <strong>Issue</strong> খুলুন এবং <code>errori.log</code> সংযুক্ত করুন (সংযোগ সমস্যার জন্য <code>sessioni.log</code>-ও)। বিস্তারিত <code>docs/Registri-e-risoluzione-problemi.md</code>-এ।</p>
+<p>ডকুমেন্টেশন <code>docs</code> ফোল্ডারে আছে। তৃতীয় পক্ষের উপাদানগুলোর লাইসেন্স নোট আছে <code>THIRD-PARTY-NOTICES.txt</code>-এ এবং প্রোগ্রামের «About and licenses» উইন্ডোতে।</p>
+<p>ঘোষিত ব্যবহার: অ্যামেচার রেডিও কার্যক্রম।</p>
+<h2>সামঞ্জস্যপূর্ণ সংস্করণ</h2>
+<p>সার্ভার ও ক্লায়েন্টের সংস্করণ একই প্রোটোকলের হতে হবে:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>সংস্করণ</th>
+<th>প্রোটোকল</th>
+<th>যার সঙ্গে সামঞ্জস্যপূর্ণ</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>কেবল 0.1.x</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>সব 0.2.x (কিছু ফাংশনের জন্য দুই PC-তেই ন্যূনতম একটি সংস্করণ প্রয়োজন)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>কেবল 0.3.x (১০ অঙ্কের নম্বর, নির্দিষ্ট সার্ভার কোড, সার্ভারে একাধিক ক্লায়েন্ট, ট্রান্সমিট সুরক্ষা, প্যানঅ্যাডাপ্টার; 0.3.1 থেকে ব্রাউজার অ্যাক্সেস; 0.3.2 থেকে স্বয়ংক্রিয় আপডেট)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>বিস্তারিত ও স্বয়ংক্রিয় যাচাই: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>।</p>
+<h2>প্রকল্পকে সহায়তা করুন</h2>
+<p>IP-TRX-CTRL বিনামূল্যে। যদি এটি আপনার কাজে লাগে এবং এর উন্নয়নে সহায়তা করতে চান: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>।</p>
+<h2>লাইসেন্স</h2>
+<p>IP-TRX-CTRL একটি মুক্ত সফটওয়্যার, Copyright (C) 2026 Costantino Cerrotta IC8TEM, <strong>GNU Affero General Public License version 3 or later</strong>-এর অধীনে বিতরণকৃত (AGPL-3.0-or-later, ফাইল <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), কোনো ওয়ারেন্টি ছাড়াই। এটি হলো নেটওয়ার্কে ব্যবহৃত প্রোগ্রামের জন্য একটি অতিরিক্ত ধারাসহ GPL 3: যিনি প্রোগ্রামটি পরিবর্তন করেন এবং অন্যদের নেটওয়ার্কের মাধ্যমে তাঁর সংস্করণ ব্যবহার করতে দেন (যেমন «Browser access» পাতা), তাঁকে তাদের সোর্স কোডও দিতে হবে। 0.3.6 থেকে; 0.3.5 পর্যন্ত সংস্করণগুলো GPL 3.0 or later-এর অধীনেই থাকে। অন্য প্রকল্পের GPL 3 কোড (যেমন wfview) এখনও ব্যবহার করা যায়, কারণ দুটি লাইসেন্স একসঙ্গে মেলানো যায়। তৃতীয় পক্ষের উপাদানগুলোর লাইসেন্স আছে <code>THIRD-PARTY-NOTICES.txt</code>-এ।</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">ফেসবুক গ্রুপ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

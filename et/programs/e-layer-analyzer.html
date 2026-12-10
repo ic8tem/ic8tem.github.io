@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Seda lehte pole veel sinu keelde tõlgitud: siin on ingliskeelne README.</p>
-  <article class="md" lang="en">
+  <p class="note">See leht on programmi GitHubi README tõlge.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – E-kihti hõlmavate VHF-levimoodide analüüs: sporaadiline E (ka mitmehüppeline ja mandritevaheline), FAI, meteor scatter (sisseehitatud programmiga YA-MS) ja raadioaurora.
+Autor Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, sama välimus kui YA-MS-il.
+AppData-s andmeid pole: kõik jääb programmi kõrval olevasse kausta <code>data</code>.</p>
+<h2>Distributsioonid ja uuendused</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Süsteem</th>
+<th>Pakett (leht Releases)</th>
+<th>Automaatne uuendus</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 ja 11: 64-bitine, 32-bitine, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> või portatiivsed zipid</td>
+<td>jah</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 ja 8.1 (64- ja 32-bitine, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> või portatiivsed zipid <code>-win7-...</code></td>
+<td>jah</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon ja Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> või <code>-app.zip</code></td>
+<td>jah</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Mis tahes Linux x86_64 ja aarch64</td>
+<td><code>.AppImage</code> või <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>jah</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64- ja 32-bitine, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>jah</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 ja aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>jah</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>ei</strong>: paigaldage uus <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>ei</strong>: paigaldage uus <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>ei</strong>: paigaldage uus pakett</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 ja ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>ei</strong>: <code>upgradepkg</code> uue paketiga</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>eksperimentaalne, testimata</strong>)</td>
+<td>jah, kui programm käivitub</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Automaatsed vaiksed uuendused töötavad kõigi pakettidega <strong>välja arvatud süsteemsete paketihaldurite omad</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): seal teatab programm uuest versioonist, mille paigaldate uue paketiga nagu esimesel korral.
+Linux i686 (32-bitised PC-d) ja OpenBSD jaoks versioone pole, sest nende süsteemide jaoks .NET-i ei ole.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>Vahekaart</th>
+<th>Sisu</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>asimutaalkaart (üks hüpe või maksimaalne kaugus) või ristkülikukaart, spotid mõlema jaama esimeste hüpetega, Es-pilved Maidenheadi ruutudel, IK3XTV hüpete tabel, 144 MHz reegel</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>terve ADIF-logi (ka teiste jaamade oma): QSO-d päeva ja tunni kaupa, skip sektori kaupa, foEs, mitmehüppelisuse kontroll, pilvede liikumine</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>foEs, foF2 ja MUF(D) reaalajas GIRO ionosondidelt (iga 15 minuti järel), 24 tunni graafik, sporaadilise E MUF 1000-2400 km juures koos avanevate aladega, võrdlus spottidest tuletatud foEs-iga</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>Es-pilved samm-sammult (5-15 minutit) 1-4° lahtritel, minimaalne foEs ja NmE Chartier 2022 meetodiga, seansi spottidest, ADIF-logist või CSV-spottidest</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>50 MHz mitmehüppelised ahelad</td>
+<td>SPORADIC-E sees, mitmehüppelisuse eelkäijad: esimene ja viimane lühike hüpe MUF-iga umbes 50 MHz ja keskmised hüpped (IC8TEM-i tingimused), ahelad sinu QTH-st, koridorid üle kogu maailma ja «leia pilv» (ainult seal, kus on jaamu), oma signaali projektsioon (roosad punktid), hoiatus üleval, kontroll 50 MHz BENCHMARK-is CSV-spottidega; võrdne topelthüpe kuni umbes 4700 km («2 =» hüpped, ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>hajumispunktide hajumisjälg jaamapaari jaoks ja isopeegelduskõverad (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>täielik YA-MS (viimane versioon)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION ovaal, Kp, päikesetuul (NOAA SWPC), auroraalse hajumise jälg ja isopeegeldus, <AU>/<AUR> spotid koos arvutusega</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 telnet-seanssi (valitud klaster, RBN, DM4X klaster PSKReporteriga), PSKReporter MQTT, WSJT-X UDP, kogutud spotid, CALL3 arhiiv</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>üldvalikud (jaam, keel, värvid, font, kontinent, aeg, uuendused) ja spottide sorteerimine vahekaartide vahel, filtrite ja üherealise testiga</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>töötatud ja kinnitatud ruudud, ala kaupa alates 28 MHz-st</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>programmis viidatud allikad</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>valemid ja arvutusvalikud, üksikasjalik kasutusjuhend, tehniline aruanne valikute kohta (eksporditav Wordi)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>mitu hüpet on 50 MHz-l vaja 500 kuni 12000 km jaoks (100 km sammuga), iga hüppe foEs ja allikatega (eksporditav Wordi)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Peamised allikad: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; F. Egano IK3XTV Es-hüpete tabel.</p>
+<h2>Kompileerimine</h2>
+<p>Paigaldajad toodab GitHub Actions (<code>.github/workflows/build.yml</code>) igal haru <code>release</code> uuendamisel
+(versioon failist <code>VERSION</code>). Igal push'il harusse <code>main</code>: kontrollkompileerimine Linuxil, logi harus <code>ci-log</code>
+ja vahekaartide ekraanipildid harus <code>ci-screenshots</code>.
+Kohalikult: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linuxi paketid käskudega <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Wordi dokumendid: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Tänud</h2>
+<p>50 MHz sporaadilise E arendamise eest: Johan IW2DNI ja Fabio IZ7NLJ.</p>
+<h2>Litsents</h2>
+<p>E-LAYER ANALYZER on vaba tarkvara: võite seda levitada ja muuta GNU General Public License versiooni 3 tingimustel (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), sama mis YA-MS-il, mida programm sisaldab. Seda levitatakse ilma igasuguse garantiita. Väliste allikate andmed jäävad vastavate asutuste omandisse nende enda tingimustel (näiteks GIRO ionosondide andmed, CC BY-NC-SA 4.0, ainult mitteäriliseks kasutuseks); nimekiri on vahekaardil SOURCES.</p>
+<h3>Litsentsikontroll (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Kood</strong>: GNU GPL-3.0; <code>COPYING</code> on Free Software Foundationi ametlik, muutmata tekst ja GitHub tunneb litsentsi ära.</li>
+<li><strong>Kaasatud teegid</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): kõik GPL-3.0-ga ühilduvad.</li>
+<li><strong>Paketis sisalduvad andmed</strong>: IGRF-14 koefitsiendid (IAGA, levitab NOAA NCEI autoriõigusega kaitsmata valitsusmaterjalina); JTDX <code>call3.txt</code> (kutsung → lokaator arhiiv, allikas [21]).</li>
+<li><strong>Programmi töö ajal allalaaditavad andmed</strong> (paketis ei sisaldu): Natural Earth (avalik omand); NOAA SWPC (USA valitsuse andmed, avalik omand); GIRO ionosondid (CC BY-NC-SA 4.0, ainult mitteäriliseks kasutuseks); APRS-IS ainult lugemiseks, ilma paroolita ja pakette saatmata; avalikud DX-klastri, RBN-i ja PSKReporteri spotid. Spottide arhiiv jääb kasutaja arvutisse.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Toeta projekti</h2>
+<p>E-LAYER ANALYZER on tasuta. Kui see on sulle kasulik, võid mulle välja teha kohvi <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> kaudu.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebooki grupp</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

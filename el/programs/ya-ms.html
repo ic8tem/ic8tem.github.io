@@ -71,49 +71,49 @@
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Αυτή η σελίδα δεν έχει ακόμη μεταφραστεί στη γλώσσα σας: ακολουθεί το αγγλικό README.</p>
-  <article class="md" lang="en">
+  <p class="note">Αυτή η σελίδα είναι μετάφραση του README του προγράμματος στο GitHub.</p>
+  <article class="md">
 <h1>YA-MS</h1>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
-<p><strong>YA-MS</strong> computes, live and as a forecast, the efficiency of meteor showers for amateur-radio <strong>meteor scatter</strong> contacts (50–432 MHz): where the radiants are, which hot spots to use, when the path works best and how much signal arrives.
-By Costantino Cerrotta IC8TEM. Free, for Windows, Linux, Raspberry Pi and Mac. Interface in 37 languages (Slovak added on 27/11/2026), wiki and manuals in 36.</p>
-<p><img alt="Forecast calculation: sky view, path map and hot spots" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
-<h2>What it does</h2>
+<p>Το <strong>YA-MS</strong> υπολογίζει, σε πραγματικό χρόνο και ως πρόβλεψη, την αποδοτικότητα των βροχών μετεωριτών για ραδιοερασιτεχνικές επαφές <strong>meteor scatter</strong> (50–432 MHz): πού βρίσκονται τα ακτινοβόλα σημεία (radiants), ποια hot spots να χρησιμοποιήσετε, πότε η διαδρομή λειτουργεί καλύτερα και πόσο σήμα φτάνει.
+Από τον Costantino Cerrotta IC8TEM. Δωρεάν, για Windows, Linux, Raspberry Pi και Mac. Διεπαφή σε 37 γλώσσες (τα σλοβακικά προστέθηκαν στις 27/11/2026), wiki και εγχειρίδια σε 36.</p>
+<p><img alt="Υπολογισμός πρόβλεψης: όψη ουρανού, χάρτης διαδρομής και hot spots" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
+<h2>Τι κάνει</h2>
 <ul>
-<li><strong>Forecast calculation</strong>: sky view with the radiants, path map with Hot A / Hot B, antenna lobe, PREV zones and best headings; a summary strip with the efficiency at the chosen moment (date and hours from −12 to +36 h).</li>
-<li><strong>Efficiency calculation</strong> hour by hour for every shower, compared with the DH9GCD formula, with the ready-made settings <em>Cautious</em> (default) and <em>As DJ5HG</em>.</li>
-<li><strong>Geometry and path loss</strong>: path loss (McKinley, ITU-R P.843) and link budget with cautious values.</li>
-<li><strong>Live data</strong>: flux of the SKiYMET meteor radars (Collm, Sodankylä) with an estimate at 50/144/432 MHz, the GRAVES radar, collection of MS spots from DX cluster, Reverse Beacon Network and PSKReporter (also MQTT), live traffic on a map.</li>
-<li><strong>Technical documents</strong>: sources with comparisons, calculation manual and efficiency explanation with all the equations.</li>
+<li><strong>Υπολογισμός πρόβλεψης</strong>: όψη του ουρανού με τα radiants, χάρτης διαδρομής με Hot A / Hot B, λοβός κεραίας, ζώνες PREV και καλύτερες κατευθύνσεις· μια λωρίδα σύνοψης με την αποδοτικότητα τη στιγμή που επιλέξατε (ημερομηνία και ώρες από −12 έως +36 h).</li>
+<li><strong>Υπολογισμός αποδοτικότητας</strong> ώρα προς ώρα για κάθε βροχή, σε σύγκριση με τον τύπο του DH9GCD, με τις έτοιμες ρυθμίσεις <em>Συντηρητικές</em> (προεπιλογή) και <em>Όπως ο DJ5HG</em>.</li>
+<li><strong>Γεωμετρία και απώλειες διαδρομής</strong>: απώλειες διαδρομής (McKinley, ITU-R P.843) και ισολογισμός ζεύξης (link budget) με συντηρητικές τιμές.</li>
+<li><strong>Ζωντανά δεδομένα</strong>: ροή των ραντάρ μετεώρων SKiYMET (Collm, Sodankylä) με εκτίμηση στα 50/144/432 MHz, το ραντάρ GRAVES, συλλογή spots MS από DX cluster, Reverse Beacon Network και PSKReporter (και MQTT), ζωντανή κίνηση σε χάρτη.</li>
+<li><strong>Τεχνικά έγγραφα</strong>: πηγές με συγκρίσεις, εγχειρίδιο υπολογισμών και εξήγηση της αποδοτικότητας με όλες τις εξισώσεις.</li>
 </ul>
-<p><img alt="Hourly efficiency calculation" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
-<p><img alt="Meteor radar flux" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
-<h2>Installation</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> page:
-- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) or the portable zip;
-- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> or <code>...-linux-x64.tar.gz</code>;
-- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> or <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
-- <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>);
-- <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>);
-- <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>;
-- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; update by installing the new package);
-- <strong>FreeBSD amd64</strong> (experimental, untested): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (see <code>LEGGIMI-FREEBSD.txt</code>);
-- <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>;
-- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> or the 64- and 32-bit tar.gz;
-- <strong>Linux ARM</strong> (e.g. Slackware ARM64, armv7l boards): <code>...-linux-arm64.tar.gz</code> or <code>...-linux-armv7l.tar.gz</code>;
-- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip). If macOS blocks the first launch: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>. On macOS 11-13: the <code>...-mac-legacy-...</code> packages (.NET 8).
-- <strong>Mac with Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (installs to Applications/YA-MS);</p>
-<p>Data stay in the <code>data</code> folder next to the program. Full instructions in the <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> and in <code>LEGGIMI.txt</code>.</p>
-<p>From 1.8.0 YA-MS checks GitHub for a new version by itself and updates with one click (<strong>Updates</strong> button at the bottom), keeping the <code>data</code> folder; if program files are missing it offers to download them again.</p>
-<h2>Main source</h2>
-<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: how to reach all of Europe on VHF all year round without great means). The other sources are listed in the program and in the wiki.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) whenever the <code>release</code> branch is updated (version from the <code>VERSION</code> file). Locally: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. The documents in all languages are rebuilt with <code>tools/build_documenti.sh</code>.</p>
-<p>Radar data belong to their owners (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
-<h2>License</h2>
-<p>YA-MS is free of charge for any noncommercial use (personal, amateur radio, study and research, also by schools, associations and public bodies) under the PolyForm Noncommercial License 1.0.0 (file <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>; the English text is authoritative). Commercial use is not allowed without the author's permission. It is distributed without any warranty. Versions up to 1.8.27 remain under the GNU GPL-3.0. Notice and third-party parts: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
-<h2>Support the project</h2>
-<p>YA-MS is free. If you find it useful, you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<p><img alt="Ωριαίος υπολογισμός αποδοτικότητας" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
+<p><img alt="Ροή ραντάρ μετεώρων" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
+<h2>Εγκατάσταση</h2>
+<p>Από τη σελίδα <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong>:
+- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) ή το φορητό zip·
+- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> ή <code>...-linux-x64.tar.gz</code>·
+- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> ή <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>)·
+- <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>)·
+- <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>)·
+- <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>·
+- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>· ενημέρωση εγκαθιστώντας το νέο πακέτο)·
+- <strong>FreeBSD amd64</strong> (πειραματικό, μη δοκιμασμένο): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (βλ. <code>LEGGIMI-FREEBSD.txt</code>)·
+- <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>·
+- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> ή τα tar.gz 64 και 32 bit·
+- <strong>Linux ARM</strong> (π.χ. Slackware ARM64, πλακέτες armv7l): <code>...-linux-arm64.tar.gz</code> ή <code>...-linux-armv7l.tar.gz</code>·
+- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> ή <code>...-mac-intel.dmg</code> (ή το app.zip). Αν το macOS μπλοκάρει την πρώτη εκκίνηση: Ρυθμίσεις συστήματος &gt; Απόρρητο και ασφάλεια &gt; <strong>Άνοιγμα ούτως ή άλλως</strong>. Σε macOS 11-13: τα πακέτα <code>...-mac-legacy-...</code> (.NET 8).
+- <strong>Mac με Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (εγκαθίσταται στις Εφαρμογές/YA-MS)·</p>
+<p>Τα δεδομένα μένουν στον φάκελο <code>data</code> δίπλα στο πρόγραμμα. Πλήρεις οδηγίες στο <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> και στο <code>LEGGIMI.txt</code>.</p>
+<p>Από την 1.8.0 το YA-MS ελέγχει μόνο του στο GitHub για νέα έκδοση και ενημερώνεται με ένα κλικ (κουμπί <strong>Ενημερώσεις</strong> στο κάτω μέρος), διατηρώντας τον φάκελο <code>data</code>· αν λείπουν αρχεία του προγράμματος, προτείνει να τα κατεβάσει ξανά.</p>
+<h2>Κύρια πηγή</h2>
+<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: πώς να φτάσετε σε όλη την Ευρώπη στα VHF όλο τον χρόνο χωρίς μεγάλα μέσα). Οι υπόλοιπες πηγές αναφέρονται στο πρόγραμμα και στο wiki.</p>
+<h2>Μεταγλώττιση</h2>
+<p>Τα προγράμματα εγκατάστασης παράγονται από το GitHub Actions (<code>.github/workflows/build.yml</code>) κάθε φορά που ενημερώνεται ο κλάδος <code>release</code> (έκδοση από το αρχείο <code>VERSION</code>). Τοπικά: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. Τα έγγραφα σε όλες τις γλώσσες αναδημιουργούνται με το <code>tools/build_documenti.sh</code>.</p>
+<p>Τα δεδομένα των ραντάρ ανήκουν στους κατόχους τους (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
+<h2>Άδεια χρήσης</h2>
+<p>Το YA-MS διατίθεται δωρεάν για κάθε μη εμπορική χρήση (προσωπική, ραδιοερασιτεχνική, μελέτη και έρευνα, και από σχολεία, συλλόγους και δημόσιους φορείς) υπό την PolyForm Noncommercial License 1.0.0 (αρχείο <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>· το αγγλικό κείμενο είναι το δεσμευτικό). Η εμπορική χρήση δεν επιτρέπεται χωρίς την άδεια του δημιουργού. Διανέμεται χωρίς καμία εγγύηση. Οι εκδόσεις έως την 1.8.27 παραμένουν υπό GNU GPL-3.0. Σημείωμα και τμήματα τρίτων: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
+<h2>Υποστηρίξτε το έργο</h2>
+<p>Το YA-MS είναι δωρεάν. Αν σας φαίνεται χρήσιμο, μπορείτε να μου κεράσετε έναν καφέ στο <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Ομάδα στο Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

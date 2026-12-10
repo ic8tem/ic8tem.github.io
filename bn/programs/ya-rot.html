@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">এই পাতাটি এখনো আপনার ভাষায় অনূদিত হয়নি: এখানে ইংরেজি README।</p>
-  <article class="md" lang="en">
+  <p class="note">এই পাতাটি GitHub-এ প্রোগ্রামের README-এর অনুবাদ।</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, মহাদেশীয় মানচিত্র" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>অ্যাজিমুথাল মানচিত্রসহ অ্যান্টেনা রোটেটর নিয়ন্ত্রণ, Windows (7-ও), Linux, Raspberry Pi ও Mac-এর জন্য।
+নির্মাতা Costantino Cerrotta IC8TEM, লাইসেন্স GPL-3.0-or-later। প্রথম পাবলিক সংস্করণ 0.1.0, <strong>পরীক্ষামূলক</strong>।</p>
+<h2>এটি কী করে</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li>আপনার লোকেটর-কেন্দ্রিক <strong>অ্যাজিমুথাল ইকুইডিস্ট্যান্ট মানচিত্র</strong>, দুটি সাধারণ বিন্যাসে: <strong>মহাদেশীয়</strong> (আপনার পছন্দের ব্যাসার্ধ, মাউস-হুইলে জুম, গ্রিড স্কোয়ার) এবং <strong>বিশ্বব্যাপী</strong>। এটি দেখায় স্থলভাগ, উপকূল ও সীমান্ত (Natural Earth), দূরত্বের বৃত্ত, গ্রেলাইন, সূর্য ও চাঁদ, আপনার বেছে নেওয়া বিমউইডথসহ অ্যান্টেনার লোব এবং নির্দেশিত দিক। কোনো বিন্দুতে ক্লিক করলে তার লোকেটর, দূরত্ব ও দিক পাওয়া যায়; ডাবল ক্লিকে অ্যান্টেনা ঘোরে।</li>
+<li><strong>রোটেটর</strong>: Prosistel (D ও Combi-Track), Yaesu GS-232A/B (k3ng, ERC ও অনুরূপও), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, এবং <strong>rotctld</strong>-এর মাধ্যমে যেকোনো Hamlib রোটেটর। প্রোটোকলগুলো Hamlib ড্রাইভার থেকে নতুন করে লেখা।</li>
+<li><strong>ঘোরার পরিসর ও ওভারল্যাপ</strong>: ডিফল্ট পরিসর ড্রাইভারেরটি (0–360°, 0–450°, −180…540°); rotctld-এ এটি কনফিগার করা রোটেটর থেকে পড়া হয়। হাতেও লেখা যায় (450, 500, 540°…)। ওভারল্যাপ থাকলে প্রোগ্রাম সবচেয়ে ছোট ঘোরা বেছে নেয় এবং রোটেটর 360° পেরিয়ে গেলে <strong>OVERLAP</strong> সতর্কবার্তা দেখায়।</li>
+<li><strong>নিষিদ্ধ সেক্টর</strong>: অ্যান্টেনা কখনো সেগুলোর দিকে তাক করে না বা সেগুলোর ভেতর দিয়ে যায় না। যে কমান্ডে সেগুলো লাগে তা সতর্কবার্তাসহ প্রত্যাখ্যান করা হয়।</li>
+<li><strong>ভূমির দিগন্ত</strong> (ঐচ্ছিক, কেবল তথ্যের জন্য)। এটি Open-Meteo-র মাধ্যমে Copernicus DEM GLO-90 উচ্চতা ব্যবহার করে। দিগন্ত যেখানে বন্ধ সেদিকে তাক করলে সতর্ক করে, কিন্তু থামায় না।</li>
+<li>চাঁদ (YAEC ইফেমেরিস), সূর্য, স্যাটেলাইট ও রেডিও উৎসের (YAEC টেবিল) <strong>ট্র্যাকিং</strong>।</li>
+<li>স্যাটেলাইটের জন্য SGP4 (SGP.NET) ব্যবহৃত হয়, স্বয়ংক্রিয়ভাবে আপডেট হওয়া CelesTrak কেপলারীয় উপাদান এবং Doppler-সংশোধিত SatNOGS ফ্রিকোয়েন্সিসহ।</li>
+<li>এলিভেশন রোটেটর না থাকলে ট্র্যাকিং কেবল অ্যাজিমুথে হয়।</li>
+<li><strong>অন্য প্রোগ্রাম থেকে কমান্ড</strong>:</li>
+<li>PstRotator UDP (পোর্ট 12000)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): বিমান ট্র্যাকিং এলিভেশন ছাড়াও কাজ করে</li>
+<li>UDP-তে WSJT-X/JTDX/MSHV (2237)</li>
+<li>স্ট্যাটাস ফাইল <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) ও <code>mshv_status.txt</code> (MSHV): আপনার FT8 প্রোগ্রামে কোনো স্টেশন বাছলে, সীমা অনুমতি দিলে অ্যান্টেনা সেদিকে ঘোরে।</li>
+<li><strong>CALL3.TXT</strong>: কলসাইন → লোকেটর অনুসন্ধান, LIVETROPOVHF-এর একই উৎস থেকে আপডেট হয়। হাতে তৈরি এন্ট্রিগুলো শীর্ষে থাকে।</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, চাঁদ ট্র্যাকিংসহ বিশ্ব মানচিত্র" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>ম্যানুয়াল</h2>
+<p>ম্যানুয়ালটি (ইতালীয় ভাষায়) <a href="https://github.com/ic8tem/YA-ROT/wiki">উইকিতে</a> আছে: ইনস্টলেশন, প্রথমবার চালু, রোটেটর, সীমা ও ওভারল্যাপ, মানচিত্র, ট্র্যাকিং, অন্য প্রোগ্রাম, CALL3.TXT, ডেটা ও ফাইল।</p>
+<h2>বিল্ড</h2>
+<p>আপনার প্রয়োজন <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>।</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (অথবা <code>avvia.bat</code>, যা প্রথমবার চালু করলে বিল্ড করে)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>সব ডেটা (সেটিংস, মানচিত্র, CALL3.TXT, TLE, দিগন্ত, লগ) প্রোগ্রামের পাশের <code>Dati</code> ফোল্ডারে থাকে, কখনো AppData-তে নয়।</p>
+<h2>কৃতজ্ঞতা</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>রোটেটর প্রোটোকল: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (IZ7CRX-এর Prosistel ড্রাইভার, gs232a, spid, easycomm, rotorez)।</li>
+<li>স্যাটেলাইট: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>।</li>
+<li>মানচিত্র: <a href="https://www.naturalearthdata.com">Natural Earth</a> (পাবলিক ডোমেইন)।</li>
+<li>উচ্চতা: Copernicus DEM GLO-90 (© DLR ও Airbus, Copernicus-এর অধীনে প্রদত্ত) <a href="https://open-meteo.com">Open-Meteo</a>-র মাধ্যমে।</li>
+<li>Win-Test/AirScout বার্তা: DL2ALF-এর <a href="https://github.com/dl2alf/AirScout">AirScout</a>।</li>
+<li>চাঁদ, সূর্য ও রেডিও উৎস: IC8TEM-এর YAEC।</li>
 </ul>
   </article>
 </main>

@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Hindi pa naisasalin ang pahinang ito sa iyong wika: narito ang README sa Ingles.</p>
-  <article class="md" lang="en">
+  <p class="note">Ang pahinang ito ay salin ng README ng programa sa GitHub.</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
+<p>Remote control ng isang HF radio sa internet: two-way na audio na may AES-256 encryption (Opus mula 0.3.6, 8 kHz PCM sa mga naunang bersyon at sa browser), CAT control gamit ang Hamlib o TCI (pati ang audio ng radyo sa TCI, walang sound card o kable), PTT (CAT, RTS, DTR, VOX, TCI), keyer na may mga WAV message sa SSB at text macro sa CW, CW waterfall at decoder, VFO B na may split, TX power, access din mula sa browser ng telepono, tablet o PC nang walang ini-install (mula 0.3.1), proteksyon sa SWR (babala at transmit lock), maximum na oras ng pag-transmit, prayoridad sa sinumang nasa radyo, mga client na pakikinig lamang, mga kontrol ng radyo (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), mga band, step at memory, ang panadapter ng radyo (Icom sa pamamagitan ng CI-V, SDR sa pamamagitan ng TCI), mute ng mga sound card ng server. Sa client: mga digital na programa (WSJT-X, JTDX, fldigi…) na may lokal na rigctld at mga virtual audio cable, PTT foot switch at mekanikal na CW key sa serial port, mga USB at MIDI CW key (VBand, Vail) na may iambic keyer, QSO log na ipinapadala sa UDP sa mga logging program (GridTracker, JTAlert, Log4OM) at ADIF export. Sa server: ilang tagapakinig nang sabay habang may isang nag-o-operate, at mga Icom radio na nakakonekta sa network (IC-7610, IC-9700, IC-705…) nang walang USB cable, gaya ng wfview (mula 0.3.6). Mula 0.3.9: CW decoding gamit ang neural network na DeepCW (pati sa ilalim ng noise, may awtomatikong fine tuning), CW waterfall na istilong SkyRoof (VE3NEA) na may contrast at mga palette, mas kaunting RAM at walang CPU na nasasayang sa paghahanap ng router. Mula 0.3.8: naka-encrypt (TLS) na link sa mga MQTT broker, ephemeral na key para sa bawat session at pandaigdigang limitasyon sa mga pagsubok ng code. Mula 0.3.7: neural noise reduction (HamNoise) para sa boses at CW, VOX na may button sa tabi ng PTT, voice squelch, mga tala sa pagitan ng operator at mga tagapakinig, pag-record ng QSO, direktang IPv6 na koneksyon gamit ang PCP, server na walang window (headless na Raspberry Pi, systemd service) at WinKeyer emulation para sa mga logging program. Mga port na binubuksan gamit ang UPnP at sinusuri mula sa labas, reverse connection at audio sa UDP kung posible.</p>
+<p>Iisang programa para sa dalawang PC: <strong>server</strong> (dito nakakonekta ang radyo) at <strong>client</strong> (ang operator). Ang mga tungkulin ay pinipili sa unang pagbukas at maaaring pagpalitin.</p>
+<p>Mga bersyon: Windows 10/11 64 at 32 bit at ARM, Windows 7 SP1, 8 at 8.1 (64 at 32 bit), Linux (Debian at mga derivative, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage para sa lahat), Raspberry Pi 64 at 32 bit, macOS Apple Silicon at Intel.</p>
 <h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>Ang mga file ay nasa pahinang <strong>Releases</strong>; sa itaas ng bawat release ay may talahanayang «I-download ang bersyon para sa inyong sistema» na may direktang link sa bawat package.</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>Distribusyon</th>
+<th>File na ida-download</th>
+<th>Kusang nag-a-update</th>
+<th>Mga tala</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Windows 64 bit</strong></td>
 <td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td>oo</td>
+<td>kasama ang Hamlib; iniaalok din ng setup ang virtual audio cable na VB-CABLE para sa mga digital na programa</td>
 </tr>
 <tr>
 <td><strong>Windows 32 bit</strong></td>
 <td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td>oo</td>
+<td>kasama ang Hamlib</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 at 32 bit)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> o <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>oo</td>
+<td>mula 0.3.5, gamit ang .NET 6 (ang huling tumatakbo sa mga bersyong ito ng Windows); kasama ang Hamlib. Ang mga package na <code>-win-</code> ay nangangailangan ng Windows 10 o 11</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
 <td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td>oo</td>
+<td>kasama ang Hamlib (x64 rigctld, pinapatakbo ng emulation ng Windows 11)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>hindi, nag-aabiso</td>
+<td>ini-install din ng <code>sudo apt install ./&lt;file&gt;.deb</code> ang Hamlib</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (o <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>hindi, nag-aabiso</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> o <code>sudo zypper install ./&lt;file&gt;.rpm</code>; inirerekomenda ang Hamlib (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (o <code>-aarch64</code>)</td>
+<td>hindi, nag-aabiso</td>
+<td>ini-install din ng <code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> ang Hamlib</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 at ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (o <code>-aarch64-</code>)</td>
+<td>hindi, nag-aabiso</td>
+<td>bilang root <code>installpkg &lt;file&gt;.txz</code> (mga susunod na bersyon: <code>upgradepkg</code>); Hamlib mula sa SlackBuilds</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>Anumang Linux</strong> (x86_64 at ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (o <code>-aarch64</code>)</td>
+<td>oo</td>
+<td>iisang file: gawin itong executable at patakbuhin; Hamlib at ALSA mula sa sistema</td>
 </tr>
 <tr>
 <td><strong>Linux x86_64 portable</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>oo</td>
+<td>i-unpack at patakbuhin; Hamlib mula sa package manager</td>
 </tr>
 <tr>
 <td><strong>Linux i686</strong> (32 bit)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>hindi available: ang .NET 8, kung saan binuo ang programa, ay wala para sa 32-bit na Linux sa mga PC</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 at ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (o <code>-linux-musl-arm64-</code>)</td>
+<td>oo</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) o <code>…_armhf.deb</code> (32 bit)</td>
+<td>hindi, nag-aabiso</td>
+<td>ini-install din ng <code>sudo apt install ./&lt;file&gt;.deb</code> ang Hamlib; para sa awtomatikong update may portable na <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> o <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>ang portable, oo</td>
+<td>Hamlib mula sa SlackBuilds (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> o <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>ang portable, oo</td>
+<td>32-bit ARM; Hamlib mula sa package manager</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>hindi available: walang opisyal na bersyon ng .NET 8 para sa FreeBSD (mga community build lamang, hindi angkop para sa programang kumokontrol ng transmitter)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) o <code>…-osx-x64.dmg</code> (Intel); app lamang: <code>…-app.zip</code></td>
+<td>oo, kung ang app ay nasa Applications o ibang folder na maaaring sulatan</td>
+<td>Hamlib gamit ang <code>brew install hamlib</code>; sa unang pagbukas, right-click sa app › Open</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>Pag-install gamit ang package manager</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon at Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 at ARM64), sa sandaling tanggapin ng Microsoft ang package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">kahilingan</a>).</p>
+<h2>Mga awtomatikong update</h2>
+<p>Mula <strong>0.3.2</strong>, kusang nag-a-update ang programa. Sa pagsisimula at pagkatapos ay tuwing 6 na oras, sinusuri nito ang pinakabagong bersyong inilathala rito sa GitHub; kung mas bago, dina-download nito ang package para sa PC, sinusuri ang laki at SHA-256 fingerprint nito at nagre-restart sa bagong bersyon. Ginagawa lamang nito ito <strong>kapag walang tumatakbong session at walang tina-transmit</strong>: kung may bukas na session, naghihintay ang bagong bersyon at ini-install sa sandaling matapos ito. Ang server na iniwang bukas ay kusang nag-a-update at nagre-restart, na may parehong mga setting. Hindi ginagalaw ang mga setting, key, pairing at log.</p>
+<p>Kusang nag-a-update ang mga ito: ang Windows installer at portable na zip, ang mga portable na tar.gz archive (Linux, Raspberry Pi, Alpine), ang AppImage, ang IP-TRX-CTRL.app sa Mac (inilipat sa Applications o ibang folder na maaaring sulatan ng gumagamit).</p>
+<p>Ang mga package ng system package manager ay <strong>hindi</strong> kusang nag-a-update: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> at <strong>Slackware</strong>. Ini-install ang mga ito ng root sa <code>/opt</code> at pag-aari ng package manager: ipinapakita lamang ng programa ang abiso ng bagong bersyon, at ii-install ninyo ito gamit ang parehong command gaya ng sa unang pagkakataon. Kung gusto ninyo ng awtomatikong update, gamitin ang AppImage o ang portable na tar.gz.</p>
+<p>Maaaring patayin ang mga ito sa <strong>Settings › Main window</strong> (kahon na «Automatic updates»): nananatili ang abiso, kasama ang button na «Update now». Ang 0.3.0 at 0.3.1 ay hindi kusang nag-a-update: i-install nang manu-mano ang 0.3.2 nang isang beses, at kusa nang darating ang mga susunod na bersyon. Ang mga bagong bersyon ng parehong protocol ay nakikipag-usap sa mga nauna; kung balang araw magbago ang protocol, kusang magkakatugma ang dalawang PC sa unang pagsusuri (sa pagsisimula o sa loob ng 6 na oras).</p>
+<p>Maaari ring gamitin ang <strong>browser</strong> nang walang ini-install (mula 0.3.1): tingnan ang <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
+<h2>Mga error at log</h2>
+<p>Isinusulat ng programa ang mga error sa <code>errori.log</code> at ang log ng koneksyon sa <code>sessioni.log</code>, sa data folder:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, i-type ang path at pindutin ang Enter)</li>
+<li>Linux at Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>Mula sa programa: <strong>Settings › Open data folder</strong>. Para mag-ulat ng problema, magbukas ng <strong>Issue</strong> at ilakip ang <code>errori.log</code> (at <code>sessioni.log</code> para sa mga problema sa koneksyon). Mga detalye sa <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
+<p>Ang dokumentasyon ay nasa folder na <code>docs</code>. Ang mga tala sa lisensya ng mga third-party na bahagi ay nasa <code>THIRD-PARTY-NOTICES.txt</code> at sa window na «About and licenses» ng programa.</p>
+<p>Idineklarang gamit: aktibidad sa amateur radio.</p>
+<h2>Mga compatible na bersyon</h2>
+<p>Ang server at client ay dapat may mga bersyon ng parehong protocol:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
+<th>Mga bersyon</th>
 <th>Protocol</th>
-<th>Compatible with</th>
+<th>Compatible sa</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>0.1.x lamang</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>lahat ng 0.2.x (may ilang function na nangangailangan ng minimum na bersyon sa dalawang PC)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>0.3.x lamang (10-digit na numero, nakapirming server code, ilang client sa server, kaligtasan sa pag-transmit, panadapter; mula 0.3.1 access sa browser; mula 0.3.2 awtomatikong update)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>Mga detalye at awtomatikong pagsusuri: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
+<h2>Suportahan ang proyekto</h2>
+<p>Libre ang IP-TRX-CTRL. Kung kapaki-pakinabang ito sa inyo at gusto ninyong suportahan ang pagbuo nito: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
+<h2>Lisensya</h2>
+<p>Ang IP-TRX-CTRL ay free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, ipinamamahagi sa ilalim ng <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file na <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), nang walang anumang garantiya. Ito ay ang GPL 3 na may isa pang probisyon para sa mga programang ginagamit sa network: sinumang magbago sa programa at hayaang gamitin ng iba ang kanilang bersyon sa network (halimbawa ang pahinang «Browser access») ay dapat ding mag-alok sa kanila ng source code. Mula 0.3.6; ang mga bersyon hanggang 0.3.5 ay nananatili sa ilalim ng GPL 3.0 or later. Maaari pa ring gamitin ang GPL 3 code mula sa ibang proyekto (halimbawa wfview), dahil maaaring pagsamahin ang dalawang lisensya. Ang mga lisensya ng mga third-party na bahagi ay nasa <code>THIRD-PARTY-NOTICES.txt</code>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo sa Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

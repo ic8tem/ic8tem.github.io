@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Den här sidan är inte översatt till ditt språk än: här är den engelska README-filen.</p>
-  <article class="md" lang="en">
+  <p class="note">Den här sidan är en översättning av programmets README på GitHub.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – analys av de VHF-utbredningsmoder som involverar E-skiktet: sporadiskt E (även multi-hop och interkontinentalt), FAI, meteor scatter (med programmet YA-MS inbyggt) och radionorrsken (aurora).
+Av Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, samma utseende som YA-MS.
+Inga data i AppData: allt stannar i mappen <code>data</code> bredvid programmet.</p>
+<h2>Distributioner och uppdateringar</h2>
 <table>
 <thead>
 <tr>
 <th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Paket (sidan Releases)</th>
+<th>Automatisk uppdatering</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 och 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> eller de portabla zip-filerna</td>
+<td>ja</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 och 8.1 (64 och 32 bit, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> eller de portabla zip-filerna <code>-win7-...</code></td>
+<td>ja</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon och Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> eller <code>-app.zip</code></td>
+<td>ja</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Valfri Linux x86_64 och aarch64</td>
+<td><code>.AppImage</code> eller <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>ja</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 och 32 bit, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>ja</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 och aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>ja</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>nej</strong>: installera den nya <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>nej</strong>: installera den nya <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>nej</strong>: installera det nya paketet</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 och ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>nej</strong>: <code>upgradepkg</code> med det nya paketet</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimentellt, inte testat</strong>)</td>
+<td>ja, om programmet startar</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Automatiska, tysta uppdateringar fungerar med alla paket <strong>utom systempakethanterarnas</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): där meddelar programmet den nya versionen, som du installerar med det nya paketet, som första gången.
+Det finns inga versioner för Linux i686 (32-bitars PC) och OpenBSD, eftersom .NET inte finns för de systemen.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>Flik</th>
+<th>Innehåll</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>azimutalkarta (ett hopp eller maximalt avstånd) eller rektangulär karta, spots med de första hoppen för båda stationerna, Es-moln på Maidenhead-rutorna, IK3XTV:s hopptabell, 144 MHz-regeln</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>en hel ADIF-logg (även från andra stationer): QSO per dag och timme, skip per sektor, foEs, multi-hop-kontroll, molnens förflyttning</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>foEs, foF2 och MUF(D) i realtid från GIRO-jonosonderna (var 15:e minut), 24-timmarsdiagram, sporadiskt E-MUF vid 1000-2400 km med de band som öppnar, jämförelse med foEs härledd från spotsen</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>Es-moln steg för steg (5-15 minuter) på celler om 1-4°, minsta foEs och NmE med metoden Chartier 2022, från sessionens spots, en ADIF-logg eller CSV-spots</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>50 MHz multi-hop-kedjor</td>
+<td>inne i SPORADIC-E, Multi-hop-förelöpare: första och sista korta hopp med en MUF runt 50 MHz och mellanliggande hopp (IC8TEM:s villkor), kedjor från ditt QTH, korridorer över hela världen och «hitta molnet» (bara där det finns stationer), projektion av din egen signal (rosa punkter), varning högst upp, kontroll i 50 MHz BENCHMARK med CSV-spots; lika dubbelhopp upp till cirka 4700 km («2 =»-hopp, ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>spridningsspår för spridningspunkterna för ett stationspar och isoreflektionskurvor (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>hela YA-MS (senaste versionen)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION-ovalen, Kp, solvind (NOAA SWPC), auroral spridningsspår och isoreflektion, <AU>/<AUR>-spots med beräkningen</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 telnet-sessioner (valfritt kluster, RBN, DM4X-klustret med PSKReporter), PSKReporter MQTT, WSJT-X UDP, insamlade spots, CALL3-arkiv</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>allmänna alternativ (station, språk, färger, typsnitt, kontinent, tid, uppdateringar) och sortering av spotsen mellan flikarna, med filtren och ett test på en rad</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>körda och bekräftade rutor, band för band från 28 MHz och uppåt</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>källor som programmet citerar</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>formler och beräkningsval, detaljerad användarmanual, teknisk rapport om valen (kan exporteras till Word)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>hur många hopp som behövs på 50 MHz från 500 till 12000 km (steg om 100 km), med foEs för varje hopp och källorna (kan exporteras till Word)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Huvudkällor: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; Es-hopptabell av F. Egano IK3XTV.</p>
+<h2>Bygga</h2>
+<p>Installationsprogrammen skapas av GitHub Actions (<code>.github/workflows/build.yml</code>) vid varje uppdatering av grenen <code>release</code>
+(version från filen <code>VERSION</code>). Vid varje push till <code>main</code>: kontrollbygge på Linux, logg på grenen <code>ci-log</code>
+och skärmbilder av flikarna på grenen <code>ci-screenshots</code>.
+Lokalt: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux-paket med <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Word-dokument: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Tack</h2>
+<p>För utvecklingen av sporadiskt E på 50 MHz: Johan IW2DNI och Fabio IZ7NLJ.</p>
+<h2>Licens</h2>
+<p>E-LAYER ANALYZER är fri programvara: du kan distribuera den vidare och ändra den enligt villkoren i GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), samma som YA-MS, som programmet innehåller. Den distribueras utan någon garanti. Data från externa källor förblir respektive organisations egendom, under deras egna villkor (till exempel GIRO-jonosondernas data, CC BY-NC-SA 4.0, endast icke-kommersiell användning); listan finns i fliken SOURCES.</p>
+<h3>Licenskontroll (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Kod</strong>: GNU GPL-3.0; <code>COPYING</code> är Free Software Foundations officiella, oförändrade text, och GitHub känner igen licensen.</li>
+<li><strong>Inkluderade bibliotek</strong>: Avalonia 11.2.3 (MIT), typsnittet Inter (SIL Open Font License 1.1), .NET runtime (MIT): alla kompatibla med GPL-3.0.</li>
+<li><strong>Data som ingår i paketet</strong>: IGRF-14-koefficienter (IAGA, distribuerade av NOAA NCEI som statligt material som inte omfattas av upphovsrätt); JTDX <code>call3.txt</code> (arkiv anropssignal → lokator, källa [21]).</li>
+<li><strong>Data som laddas ner medan programmet körs</strong> (ingår inte i paketet): Natural Earth (public domain); NOAA SWPC (amerikanska statens data, public domain); GIRO-jonosonder (CC BY-NC-SA 4.0, endast icke-kommersiell användning); APRS-IS endast läsning, utan lösenord och utan att skicka paket; offentliga spots från DX-kluster, RBN och PSKReporter. Spotarkivet stannar på användarens dator.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Stöd projektet</h2>
+<p>E-LAYER ANALYZER är gratis. Om du tycker att det är användbart kan du bjuda mig på en kaffe via <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebookgrupp</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Þessi síða er ekki enn þýdd á þitt tungumál: hér er enska README-skráin.</p>
-  <article class="md" lang="en">
+  <p class="note">Þessi síða er þýðing á README forritsins á GitHub.</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, kort af heimsálfu" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>Stýring loftnetssnúnings (rotor) með jafnfjarlægðarkorti, fyrir Windows (einnig 7), Linux, Raspberry Pi og Mac.
+Eftir Costantino Cerrotta IC8TEM, leyfi GPL-3.0-or-later. Fyrsta opinbera útgáfa 0.1.0, <strong>tilraunaútgáfa</strong>.</p>
+<h2>Hvað það gerir</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li><strong>Jafnfjarlægðarkort (azimuthal equidistant)</strong> með miðju á locatornum þínum, í tveimur almennum útlitum: <strong>heimsálfa</strong> (radíus að eigin vali, aðdráttur með músarhjóli, locator-reitir) og <strong>allur heimurinn</strong>. Það sýnir land, strendur og landamæri (Natural Earth), fjarlægðarhringi, greyline, sól og tungl, geisla loftnetsins með þeirri geislabreidd sem þú velur og skipaða stefnu. Smellur á punkt gefur locator hans, fjarlægð og stefnu; tvísmellur snýr loftnetinu.</li>
+<li><strong>Rotorar</strong>: Prosistel (D og Combi-Track), Yaesu GS-232A/B (einnig k3ng, ERC og svipaðir), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, og hvaða Hamlib-rotor sem er í gegnum <strong>rotctld</strong>. Samskiptareglurnar eru endurskrifaðar úr Hamlib-reklunum.</li>
+<li><strong>Snúningssvið og skörun (overlap)</strong>: sjálfgefið snúningssvið er rekilsins (0–360°, 0–450°, −180…540°); með rotctld er það lesið af stilltum rotornum. Einnig má slá það inn handvirkt (450, 500, 540°…). Með skörun velur forritið stysta snúninginn og, þegar rotorinn er kominn yfir 360°, sýnir það viðvörunina <strong>OVERLAP</strong>.</li>
+<li><strong>Bannsvæði</strong>: loftnetinu er aldrei beint inn í þau né fer það í gegnum þau. Skipun sem krefst þeirra er hafnað með viðvörun.</li>
+<li><strong>Sjóndeildarhringur landslags</strong> (valfrjálst, aðeins til upplýsingar). Það notar hæðir Copernicus DEM GLO-90 í gegnum Open-Meteo. Það varar þig við þegar þú beinir þangað sem sjóndeildarhringurinn er lokaður, en stöðvar þig ekki.</li>
+<li><strong>Rakning (tracking)</strong> tunglsins (YAEC stjörnualmanak), sólarinnar, gervitungla og útvarpsuppspretta (YAEC tafla).</li>
+<li>Gervitungl nota SGP4 (SGP.NET), með Kepler-stikum frá CelesTrak sem uppfærast sjálfkrafa og SatNOGS-tíðnum leiðréttum fyrir Doppler.</li>
+<li>Án hæðarrotors fer rakningin aðeins fram í stefnu (azimuth).</li>
+<li><strong>Skipanir frá öðrum forritum</strong>:</li>
+<li>PstRotator UDP (gátt 12000)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): rakning flugvéla virkar líka án hæðar</li>
+<li>WSJT-X/JTDX/MSHV um UDP (2237)</li>
+<li>stöðuskrárnar <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) og <code>mshv_status.txt</code> (MSHV): þegar þú velur stöð í FT8-forritinu þínu snýst loftnetið að henni, ef mörkin leyfa.</li>
+<li><strong>CALL3.TXT</strong>: uppfletting kallmerki → locator, uppfærð frá sömu heimildum og LIVETROPOVHF. Handvirkar færslur haldast efst.</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, heimskort með rakningu tunglsins" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>Handbók</h2>
+<p>Handbókin (á ítölsku) er í <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: uppsetning, fyrsta ræsing, rotorar, mörk og skörun, kort, rakning, önnur forrit, CALL3.TXT, gögn og skrár.</p>
+<h2>Smíði</h2>
+<p>Þú þarft <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (eða <code>avvia.bat</code>, sem smíðar við fyrstu ræsingu)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>Öll gögn (stillingar, kort, CALL3.TXT, TLE, sjóndeildarhringur, annáll) eru geymd í möppunni <code>Dati</code> við hlið forritsins, aldrei í AppData.</p>
+<h2>Þakkir</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>Samskiptareglur rotora: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel-rekill eftir IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
+<li>Gervitungl: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
+<li>Kort: <a href="https://www.naturalearthdata.com">Natural Earth</a> (almenningseign).</li>
+<li>Hæðir: Copernicus DEM GLO-90 (© DLR og Airbus, veitt undir Copernicus) í gegnum <a href="https://open-meteo.com">Open-Meteo</a>.</li>
+<li>Win-Test/AirScout skilaboð: <a href="https://github.com/dl2alf/AirScout">AirScout</a> eftir DL2ALF.</li>
+<li>Tungl, sól og útvarpsuppsprettur: YAEC eftir IC8TEM.</li>
 </ul>
   </article>
 </main>

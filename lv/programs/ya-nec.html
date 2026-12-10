@@ -71,69 +71,69 @@
     <a class="btn" href="https://github.com/ic8tem/YA-NEC">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Šī lapa vēl nav iztulkota tavā valodā: te ir README angļu valodā.</p>
-  <article class="md" lang="en">
+  <p class="note">Šī lapa ir programmas README tulkojums no GitHub.</p>
+  <article class="md">
 <h1>YA-NEC</h1>
-<p><strong>NEC-2 wire antenna simulator</strong> for Windows, Linux and macOS (C#, .NET 8, Avalonia).
-By Costantino Cerrotta <strong>IC8TEM</strong>.</p>
+<p><strong>NEC-2 vadu antenu simulators</strong> operētājsistēmām Windows, Linux un macOS (C#, .NET 8, Avalonia).
+Autors: Costantino Cerrotta <strong>IC8TEM</strong>.</p>
 <blockquote>
-<p><em>The story of this program will be written by you: with your projects, your ideas, your ingenuity, your discoveries and your certainties.</em></p>
+<p><em>Šīs programmas vēsturi rakstīsiet jūs: ar saviem projektiem, savām idejām, savu atjautību, saviem atklājumiem un savām pārliecībām.</em></p>
 </blockquote>
-<p>The engine is a C# translation of <strong>nec2c</strong> (the NEC-2 of Lawrence Livermore National Laboratory), checked at every release against nec2c and EZNEC. It opens <strong>NEC (.nec)</strong>, <strong>MMANA (.maa)</strong>, <strong>AutoEZ (.weq)</strong>, <strong>EZNEC (.ez)</strong>, <strong>K6STI YO/AO (.yag, .ant)</strong> models and its own <strong>.yanec</strong> format.</p>
-<p>Features: impedance, SWR, gain, 2D and 3D patterns, frequency sweep and Smith chart; Leeson correction for telescopic (stepped-diameter) tubing, as in EZNEC; grounds (perfect, reflection coefficient, Sommerfeld, radial screen); variables, formulas and optimizer; more than 40 calculators (DL6WU long Yagi, Quagi, LPDA, Moxon, hexbeam, multiband dipoles and Yagis, four-square, verticals, dishes and feeds, element brackets and more); receiving antennas and RDF; noise, G/T and stacking; coax chart, matching lines and baluns; input data checks. Every calculation choice and every checkbox is explained in the <a href="https://github.com/ic8tem/YA-NEC/blob/main/doc/Manuale_d_uso.pdf">manual</a>, also available inside the program (Manual tab). More in the <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a>.</p>
-<p><strong>Language:</strong> the interface is available in 37 languages (Language menu, top right); the Wiki too. The manual is in Italian.</p>
-<h2>Screenshots</h2>
-<table><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png" alt="3D structure with currents and lobe"></a><br><sub>3D structure with currents and lobe</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png" alt="HFTA-style real terrain on the DEM profile"></a><br><sub>HFTA-style real terrain on the DEM profile</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png" alt="Reception: RDF, DMF and noise"></a><br><sub>Reception: RDF, DMF and noise</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png" alt="Build tolerances (Monte Carlo)"></a><br><sub>Build tolerances (Monte Carlo)</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png" alt="Cable and balun: common-mode current"></a><br><sub>Cable and balun: common-mode current</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png" alt="Crossed Yagis: RHCP, LHCP, axial ratio"></a><br><sub>Crossed Yagis: RHCP, LHCP, axial ratio</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png" alt="Mechanical calculations: wind (NTC 2018)"></a><br><sub>Mechanical calculations: wind (NTC 2018)</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png" alt="Power dividers and phasing lines"></a><br><sub>Power dividers and phasing lines</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png" alt="HF loads: traps and coils"></a><br><sub>HF loads: traps and coils</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png" alt="Smith chart"></a><br><sub>Smith chart</sub></td></tr></table>
+<p>Dzinējs ir <strong>nec2c</strong> (Lawrence Livermore National Laboratory NEC-2) tulkojums C# valodā, ko katrā laidienā salīdzina ar nec2c un EZNEC. Tas atver <strong>NEC (.nec)</strong>, <strong>MMANA (.maa)</strong>, <strong>AutoEZ (.weq)</strong>, <strong>EZNEC (.ez)</strong>, <strong>K6STI YO/AO (.yag, .ant)</strong> modeļus un savu <strong>.yanec</strong> formātu.</p>
+<p>Iespējas: impedance, SWR, pastiprinājums, 2D un 3D virziena diagrammas, frekvenču skenēšana un Smita diagramma; Leesona korekcija teleskopiskām (pakāpeniska diametra) caurulēm, kā EZNEC; zemes modeļi (ideāla, atstarošanas koeficients, Sommerfeld, radiālu tīkls); mainīgie, formulas un optimizētājs; vairāk nekā 40 kalkulatori (DL6WU garā Yagi, Quagi, LPDA, Moxon, hexbeam, daudzjoslu dipoli un Yagi, four-square, vertikālās antenas, paraboliskās antenas un apstarotāji, elementu stiprinājumi un citi); uztveršanas antenas un RDF; troksnis, G/T un antenu grupēšana (stacking); koaksiālā kabeļa diagramma, saskaņošanas līnijas un baluni; ievaddatu pārbaudes. Katra aprēķina izvēle un katra izvēles rūtiņa ir izskaidrota <a href="https://github.com/ic8tem/YA-NEC/blob/main/doc/Manuale_d_uso.pdf">rokasgrāmatā</a>, kas pieejama arī programmā (cilne Manual). Vairāk <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a>.</p>
+<p><strong>Valoda:</strong> saskarne ir pieejama 37 valodās (izvēlne Language augšējā labajā stūrī); arī Wiki. Rokasgrāmata ir itāļu valodā.</p>
+<h2>Ekrānuzņēmumi</h2>
+<table><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/struttura-3d.png" alt="3D struktūra ar strāvām un starojuma lapu"></a><br><sub>3D struktūra ar strāvām un starojuma lapu</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/terreno-reale.png" alt="Reālais reljefs HFTA stilā uz DEM profila"></a><br><sub>Reālais reljefs HFTA stilā uz DEM profila</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/ricezione-rdf.png" alt="Uztveršana: RDF, DMF un troksnis"></a><br><sub>Uztveršana: RDF, DMF un troksnis</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/tolleranze.png" alt="Izgatavošanas pielaides (Monte Carlo)"></a><br><sub>Izgatavošanas pielaides (Monte Carlo)</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/cavo-balun.png" alt="Kabelis un balun: sinfāzā (common-mode) strāva"></a><br><sub>Kabelis un balun: sinfāzā (common-mode) strāva</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/yagi-incrociate.png" alt="Krustotas Yagi: RHCP, LHCP, aksiālā attiecība"></a><br><sub>Krustotas Yagi: RHCP, LHCP, aksiālā attiecība</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/vento.png" alt="Mehāniskie aprēķini: vējš (NTC 2018)"></a><br><sub>Mehāniskie aprēķini: vējš (NTC 2018)</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/divisori.png" alt="Jaudas dalītāji un fāzēšanas līnijas"></a><br><sub>Jaudas dalītāji un fāzēšanas līnijas</sub></td></tr><tr><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/carichi-hf.png" alt="HF slodzes: trapi un spoles"></a><br><sub>HF slodzes: trapi un spoles</sub></td><td width="50%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-NEC/main/docs/screenshots/smith.png" alt="Smita diagramma"></a><br><sub>Smita diagramma</sub></td></tr></table>
 
-<h2>What's new in 1.7</h2>
+<h2>Jaunumi versijā 1.7</h2>
 <ul>
-<li><strong>New calculators</strong>: 2-3 element HF Yagi with tuning guide, interlaced dual-band Yagi, trap multiband vertical, inverted L / T for 160 m, half-sloper on the tower, broadband dipole, relay multiband dipole, linear loading, wire resonant on harmonics, gamma match and stub matching with the Smith chart.</li>
-<li><strong>Multiband quad</strong> with the lines of the unfed bands and decoupling lines; <strong>magnetic loop</strong> rectangular, with turns in parallel, with transformer and L network; <strong>Wire antennas</strong> with wire material and FT-82-43.</li>
-<li><strong>Stack</strong> with the effective area; <strong>SWR</strong> showing on which side R lies; <strong>Real terrain</strong> with take-off angles toward a locator; efficiency in calculators with coils and traps; new <strong>Tips</strong> tab.</li>
-<li><strong>1.7.1</strong>: clickable heights in the 3D structure; in Patterns the spacing of a stack changes live.</li>
-<li><strong>1.7.2 (security)</strong>: the automatic update installs only packages signed by YA-NEC; files prepared on purpose no longer close the program.</li>
+<li><strong>Jauni kalkulatori</strong>: 2-3 elementu HF Yagi ar skaņošanas ceļvedi, savīta divjoslu Yagi, daudzjoslu vertikālā antena ar trapiem, inverted L / T 160 m joslai, half-sloper pie masta, platjoslas dipols, daudzjoslu dipols ar relejiem, lineārā noslodze, vads, kas rezonē uz harmonikām, gamma match un saskaņošana ar šleifiem (stub) ar Smita diagrammu.</li>
+<li><strong>Daudzjoslu quad</strong> ar nebarojamo joslu līnijām un atsaistes līnijām; <strong>magnētiskā cilpa</strong> taisnstūra, ar paralēliem vijumiem, ar transformatoru un L ķēdi; <strong>Vadu antenas</strong> ar vada materiālu un FT-82-43.</li>
+<li><strong>Stack</strong> ar efektīvo laukumu; <strong>SWR</strong> rāda, kurā pusē atrodas R; <strong>Reālais reljefs</strong> ar starojuma (take-off) leņķiem uz lokatoru; lietderības koeficients kalkulatoros ar spolēm un trapiem; jauna cilne <strong>Padomi</strong>.</li>
+<li><strong>1.7.1</strong>: noklikšķināmi augstumi 3D struktūrā; sadaļā Diagrammas stack attālums mainās reāllaikā.</li>
+<li><strong>1.7.2 (drošība)</strong>: automātiskā atjaunināšana instalē tikai YA-NEC parakstītas pakotnes; speciāli sagatavoti faili vairs neaizver programmu.</li>
 </ul>
-<p>What's new in earlier versions (1.1 to 1.6) is in the <a href="https://github.com/ic8tem/YA-NEC/releases">release notes</a>, in the <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a> and in the manual.</p>
-<h2>Download</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-NEC/releases">Releases</a></strong> page download the zip for your platform, extract it to a <strong>writable folder</strong> (for example <code>C:\YA-NEC</code> or <code>~/YA-NEC</code>) and run <code>YA-NEC.exe</code> (Linux and macOS: <code>YA-NEC</code>). No .NET installation is needed. Settings and data stay in the <code>data</code> folder next to the program: no AppData, no registry.</p>
+<p>Jaunumi iepriekšējās versijās (no 1.1 līdz 1.6) ir atrodami <a href="https://github.com/ic8tem/YA-NEC/releases">laidienu piezīmēs</a>, <a href="https://github.com/ic8tem/YA-NEC/wiki">Wiki</a> un rokasgrāmatā.</p>
+<h2>Lejupielāde</h2>
+<p>Lapā <strong><a href="https://github.com/ic8tem/YA-NEC/releases">Releases</a></strong> lejupielādējiet savai platformai paredzēto zip, izpakojiet to <strong>mapē ar rakstīšanas tiesībām</strong> (piemēram, <code>C:\YA-NEC</code> vai <code>~/YA-NEC</code>) un palaidiet <code>YA-NEC.exe</code> (Linux un macOS: <code>YA-NEC</code>). .NET instalēšana nav nepieciešama. Iestatījumi un dati paliek mapē <code>data</code> blakus programmai: nekāda AppData, nekāda reģistra.</p>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package</th>
+<th>Sistēma</th>
+<th>Pakotne</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10/11 64-bit</td>
+<td>Windows 10/11 64 bitu</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-x64-portatile.zip</code></td>
 </tr>
 <tr>
-<td>Windows 10/11 32-bit</td>
+<td>Windows 10/11 32 bitu</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-x86-portatile.zip</code></td>
 </tr>
 <tr>
-<td>Windows on ARM (Snapdragon)</td>
+<td>Windows uz ARM (Snapdragon)</td>
 <td><code>YA-NEC-&lt;version&gt;-windows-arm64-portatile.zip</code></td>
 </tr>
 <tr>
 <td>Windows 7 SP1, 8, 8.1 (.NET 6)</td>
-<td><code>YA-NEC-&lt;version&gt;-windows7-x64-portatile.zip</code>, <code>-windows7-x86-portatile.zip</code> (updates KB2533623 and KB2999226 required)</td>
+<td><code>YA-NEC-&lt;version&gt;-windows7-x64-portatile.zip</code>, <code>-windows7-x86-portatile.zip</code> (nepieciešami atjauninājumi KB2533623 un KB2999226)</td>
 </tr>
 <tr>
 <td>Linux x86_64</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-x64.tar.gz</code></td>
 </tr>
 <tr>
-<td>Linux ARM64 (Raspberry Pi OS 64-bit, other aarch64)</td>
+<td>Linux ARM64 (Raspberry Pi OS 64 bitu, citas aarch64)</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-arm64.tar.gz</code></td>
 </tr>
 <tr>
-<td>Linux ARM 32-bit (Raspberry Pi OS 32-bit, armv7l)</td>
+<td>Linux ARM 32 bitu (Raspberry Pi OS 32 bitu, armv7l)</td>
 <td><code>YA-NEC-&lt;version&gt;-linux-armv7l.tar.gz</code></td>
 </tr>
 <tr>
-<td>Alpine and other musl Linux</td>
+<td>Alpine un citas musl Linux</td>
 <td><code>YA-NEC-&lt;version&gt;-alpine-x64.tar.gz</code>, <code>-alpine-arm64.tar.gz</code></td>
 </tr>
 <tr>
@@ -146,20 +146,20 @@ By Costantino Cerrotta <strong>IC8TEM</strong>.</p>
 </tr>
 </tbody>
 </table>
-<p>Each zip comes with its <code>.sha256</code> checksum.</p>
+<p>Katram zip ir pievienota <code>.sha256</code> kontrolsumma.</p>
 <ul>
-<li><strong>Linux</strong>: after extracting, <code>chmod +x YA-NEC</code> if needed; <code>libfontconfig1</code> and <code>libicu</code> are required (already present on desktop distributions).</li>
-<li><strong>macOS</strong>: the program is not signed by Apple. After extracting, in Terminal: <code>xattr -dr com.apple.quarantine ~/YA-NEC</code> (the extracted folder), then <code>~/YA-NEC/YA-NEC</code>.</li>
+<li><strong>Linux</strong>: pēc izpakošanas, ja nepieciešams, <code>chmod +x YA-NEC</code>; nepieciešami <code>libfontconfig1</code> un <code>libicu</code> (darbvirsmas distribūcijās jau ir).</li>
+<li><strong>macOS</strong>: programmu nav parakstījis Apple. Pēc izpakošanas terminālī: <code>xattr -dr com.apple.quarantine ~/YA-NEC</code> (izpakotā mape), tad <code>~/YA-NEC/YA-NEC</code>.</li>
 </ul>
-<h2>Automatic update</h2>
-<p>The program checks 10 seconds after start-up and then every 3 minutes for a new version here. If there is one, it downloads it and verifies its SHA-256 checksum and, from 1.7.2, the <strong>YA-NEC signature</strong> (ECDSA P-256): without a signature, or with a wrong one, nothing is installed. The new version starts at the restart, which the program does by itself, reopening the model; the previous one is kept in <code>data/aggiornamenti/precedente-&lt;version&gt;</code>, settings and models are not touched. It can be turned off in <strong>Settings &gt; Update</strong>.</p>
-<p><strong>Exception: Debian/Ubuntu (.deb) and Fedora/openSUSE (.rpm) packages.</strong> When available, they will install into system folders with administrator rights, so the program cannot (and must not) change itself: they will be updated with the package manager. In those packages automatic update is off, and Settings says so.</p>
-<h2>Building from source</h2>
-<p>.NET 8 SDK required. Windows: <code>compila.bat</code> (program in <code>build\win-x64</code>), <code>compila.bat /distribuzione</code> for the self-contained version, <code>compila_win7.bat</code> for Windows 7. Linux and macOS: <code>./compila.sh</code>. Details in <a href="https://github.com/ic8tem/YA-NEC/blob/main/LEGGIMI.txt">LEGGIMI.txt</a> (Italian).</p>
-<h2>Credits and license</h2>
-<p><strong>GPL-3.0-or-later</strong> (<a href="https://github.com/ic8tem/YA-NEC/blob/main/LICENSE">LICENSE</a>, <a href="https://github.com/ic8tem/YA-NEC/blob/main/THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>), like nec2c and xnec2c from which the engine derives. YA-NEC exists thanks to the work of fellow radio amateurs and researchers: the full list is in <a href="https://github.com/ic8tem/YA-NEC/blob/main/CREDITI.txt">CREDITI.txt</a> and in the <strong>Credits</strong> tab. Thanks to Luis IV3PRK for the free publications on his website. The name "YA-NEC", the logo and the IC8TEM signature are not licensed for commercial use, and modified versions must be distributed under another name: additional terms (GPL section 7) in <a href="https://github.com/ic8tem/YA-NEC/blob/main/TERMINI-AGGIUNTIVI.txt">TERMINI-AGGIUNTIVI.txt</a>.</p>
-<h2>Contacts</h2>
-<p>ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">QRZ</a> · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · donations: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
+<h2>Automātiskā atjaunināšana</h2>
+<p>Programma 10 sekundes pēc palaišanas un pēc tam ik pēc 3 minūtēm šeit pārbauda, vai ir jauna versija. Ja tāda ir, tā to lejupielādē un pārbauda tās SHA-256 kontrolsummu un, sākot no 1.7.2, <strong>YA-NEC parakstu</strong> (ECDSA P-256): bez paraksta vai ar nepareizu parakstu nekas netiek instalēts. Jaunā versija sāk darboties pēc restartēšanas, ko programma veic pati, atkārtoti atverot modeli; iepriekšējā versija tiek saglabāta mapē <code>data/aggiornamenti/precedente-&lt;version&gt;</code>, iestatījumi un modeļi netiek skarti. To var izslēgt sadaļā <strong>Settings &gt; Update</strong>.</p>
+<p><strong>Izņēmums: Debian/Ubuntu (.deb) un Fedora/openSUSE (.rpm) pakotnes.</strong> Kad tās būs pieejamas, tās tiks instalētas sistēmas mapēs ar administratora tiesībām, tāpēc programma nevar (un nedrīkst) mainīt pati sevi: tās tiks atjauninātas ar pakotņu pārvaldnieku. Šajās pakotnēs automātiskā atjaunināšana ir izslēgta, un iestatījumos tas ir norādīts.</p>
+<h2>Kompilēšana no pirmkoda</h2>
+<p>Nepieciešams .NET 8 SDK. Windows: <code>compila.bat</code> (programma mapē <code>build\win-x64</code>), <code>compila.bat /distribuzione</code> pašpietiekamajai versijai, <code>compila_win7.bat</code> operētājsistēmai Windows 7. Linux un macOS: <code>./compila.sh</code>. Sīkāka informācija failā <a href="https://github.com/ic8tem/YA-NEC/blob/main/LEGGIMI.txt">LEGGIMI.txt</a> (itāļu valodā).</p>
+<h2>Pateicības un licence</h2>
+<p><strong>GPL-3.0-or-later</strong> (<a href="https://github.com/ic8tem/YA-NEC/blob/main/LICENSE">LICENSE</a>, <a href="https://github.com/ic8tem/YA-NEC/blob/main/THIRD-PARTY-NOTICES.txt">THIRD-PARTY-NOTICES.txt</a>), tāpat kā nec2c un xnec2c, no kuriem cēlies dzinējs. YA-NEC pastāv, pateicoties kolēģu radioamatieru un pētnieku darbam: pilns saraksts ir failā <a href="https://github.com/ic8tem/YA-NEC/blob/main/CREDITI.txt">CREDITI.txt</a> un cilnē <strong>Credits</strong>. Paldies Luis IV3PRK par bezmaksas publikācijām viņa tīmekļa vietnē. Nosaukums "YA-NEC", logotips un IC8TEM paraksts nav licencēti komerciālai izmantošanai, un modificētās versijas jāizplata ar citu nosaukumu: papildu noteikumi (GPL 7. sadaļa) failā <a href="https://github.com/ic8tem/YA-NEC/blob/main/TERMINI-AGGIUNTIVI.txt">TERMINI-AGGIUNTIVI.txt</a>.</p>
+<h2>Kontakti</h2>
+<p>ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">QRZ</a> · <a href="https://www.facebook.com/groups/1675310160982493">Facebook grupa</a> · ziedojumi: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook grupa</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
