@@ -71,50 +71,50 @@
     <a class="btn" href="https://github.com/ic8tem/YA-ROT">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Ez az oldal még nincs lefordítva az ön nyelvére: itt az angol README.</p>
-  <article class="md" lang="en">
+  <p class="note">Ez az oldal a program GitHubon lévő README-jének fordítása.</p>
+  <article class="md">
 <h1>YA-ROT</h1>
-<p><img alt="YA-ROT, continental map" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
-<p>Antenna rotator control with an azimuthal map, for Windows (7 too), Linux, Raspberry Pi and Mac.
-By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.1.0, <strong>experimental</strong>.</p>
-<h2>What it does</h2>
+<p><img alt="YA-ROT, kontinentális térkép" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" /></p>
+<p>Antennaforgató vezérlése azimutális térképpel, Windowsra (7-re is), Linuxra, Raspberry Pi-re és Macre.
+Készítette: Costantino Cerrotta IC8TEM, licenc: GPL-3.0-or-later. Első nyilvános verzió: 0.1.0, <strong>kísérleti</strong>.</p>
+<h2>Mit csinál</h2>
 <ul>
-<li><strong>Azimuthal equidistant map</strong> centred on your locator, in two general layouts: <strong>continental</strong> (radius of your choice, mouse-wheel zoom, grid squares) and <strong>worldwide</strong>. It shows land, coasts and borders (Natural Earth), distance circles, the greyline, Sun and Moon, the antenna lobe with the beamwidth you choose and the commanded direction. A click on a point gives its locator, distance and bearing; a double click turns the antenna.</li>
-<li><strong>Rotators</strong>: Prosistel (D and Combi-Track), Yaesu GS-232A/B (also k3ng, ERC and similar), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, and any Hamlib rotator through <strong>rotctld</strong>. The protocols are rewritten from the Hamlib drivers.</li>
-<li><strong>Travel and overlap</strong>: the default travel is the driver's (0–360°, 0–450°, −180…540°); with rotctld it is read from the configured rotator. It can also be typed by hand (450, 500, 540°…). With overlap the program picks the shortest turn and, when the rotator is past 360°, shows the <strong>OVERLAP</strong> warning.</li>
-<li><strong>Forbidden sectors</strong>: the antenna never points into them or passes through them. A command that needs them is refused with a warning.</li>
-<li><strong>Terrain horizon</strong> (optional, for information only). It uses Copernicus DEM GLO-90 heights through Open-Meteo. It warns you when you point where the horizon is closed, but does not stop you.</li>
-<li><strong>Tracking</strong> of the Moon (YAEC ephemeris), the Sun, satellites and radio sources (YAEC table).</li>
-<li>Satellites use SGP4 (SGP.NET), with CelesTrak Keplerian elements updated automatically and SatNOGS frequencies corrected for Doppler.</li>
-<li>Without an elevation rotator, tracking is done in azimuth only.</li>
-<li><strong>Commands from other programs</strong>:</li>
-<li>PstRotator UDP (port 12000)</li>
+<li><strong>Azimutális ekvidisztáns térkép</strong> a lokátorodra középre állítva, két általános elrendezésben: <strong>kontinentális</strong> (választható sugár, nagyítás egérgörgővel, lokátornégyzetek) és <strong>világ</strong>. Megjeleníti a szárazföldet, a partokat és a határokat (Natural Earth), a távolsági köröket, a szürkesávot (greyline), a Napot és a Holdat, az antennalebenyt a választott nyílásszöggel és a parancsolt irányt. Egy pontra kattintva megkapod annak lokátorát, távolságát és irányát; dupla kattintásra az antenna odafordul.</li>
+<li><strong>Forgatók</strong>: Prosistel (D és Combi-Track), Yaesu GS-232A/B (k3ng, ERC és hasonlók is), SPID Rot1Prog/Rot2Prog, EasyComm I/II, Hy-Gain DCU-1 / Rotor-EZ, valamint bármely Hamlib-forgató a <strong>rotctld</strong>-n keresztül. A protokollok a Hamlib driverek alapján újraírva.</li>
+<li><strong>Forgási tartomány és átfedés (overlap)</strong>: az alapértelmezett tartomány a driveré (0–360°, 0–450°, −180…540°); rotctld esetén a beállított forgatóból olvassa ki. Kézzel is megadható (450, 500, 540°…). Átfedés esetén a program a legrövidebb fordulatot választja, és amikor a forgató 360° fölött van, <strong>OVERLAP</strong> figyelmeztetést mutat.</li>
+<li><strong>Tiltott szektorok</strong>: az antenna soha nem mutat beléjük, és nem halad át rajtuk. Az ezeket igénylő parancsot figyelmeztetéssel elutasítja.</li>
+<li><strong>Terephorizont</strong> (opcionális, csak tájékoztató jellegű). A Copernicus DEM GLO-90 magassági adatait használja az Open-Meteón keresztül. Figyelmeztet, ha olyan irányba fordítasz, ahol a horizont zárt, de nem akadályoz meg benne.</li>
+<li><strong>Követés</strong>: Hold (YAEC efemeridák), Nap, műholdak és rádióforrások (YAEC táblázat).</li>
+<li>A műholdakhoz SGP4 (SGP.NET), automatikusan frissített CelesTrak Kepler-elemekkel és Doppler-korrigált SatNOGS frekvenciákkal.</li>
+<li>Elevációs forgató nélkül a követés csak azimutban történik.</li>
+<li><strong>Parancsok más programokból</strong>:</li>
+<li>PstRotator UDP (12000-es port)</li>
 <li>N1MM Logger+ (12040)</li>
 <li>Win-Test (9871)</li>
-<li>AirScout (9872): aircraft tracking works without elevation too</li>
-<li>WSJT-X/JTDX/MSHV over UDP (2237)</li>
-<li>the status files <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) and <code>mshv_status.txt</code> (MSHV): when you pick a station in your FT8 program, the antenna turns to it, if the limits allow.</li>
-<li><strong>CALL3.TXT</strong>: callsign → locator lookup, updated from the same sources as LIVETROPOVHF. Hand-made entries stay at the top.</li>
+<li>AirScout (9872): a repülőgép-követés eleváció nélkül is működik</li>
+<li>WSJT-X/JTDX/MSHV UDP-n (2237)</li>
+<li>a <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) és <code>mshv_status.txt</code> (MSHV) állapotfájlok: amikor kiválasztasz egy állomást az FT8-programodban, az antenna odafordul, ha a korlátok megengedik.</li>
+<li><strong>CALL3.TXT</strong>: hívójel → lokátor keresés, ugyanazokból a forrásokból frissítve, mint a LIVETROPOVHF. A kézzel felvett bejegyzések felül maradnak.</li>
 </ul>
-<p><img alt="YA-ROT, worldwide map with Moon tracking" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
-<h2>Manual</h2>
-<p>The manual (in Italian) is in the <a href="https://github.com/ic8tem/YA-ROT/wiki">wiki</a>: installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.</p>
-<h2>Building</h2>
-<p>You need the <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
+<p><img alt="YA-ROT, világtérkép Hold-követéssel" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png" /></p>
+<h2>Kézikönyv</h2>
+<p>A kézikönyv (olaszul) a <a href="https://github.com/ic8tem/YA-ROT/wiki">wikiben</a> található: telepítés, első indítás, forgatók, korlátok és átfedés, térkép, követés, más programok, CALL3.TXT, adatok és fájlok.</p>
+<h2>Fordítás</h2>
+<p>A <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a> szükséges.</p>
 <ul>
-<li>Windows 10/11: <code>compila.bat</code> (or <code>avvia.bat</code>, which builds on first start)</li>
+<li>Windows 10/11: <code>compila.bat</code> (vagy <code>avvia.bat</code>, amely első indításkor lefordítja)</li>
 <li>Windows 7/8: <code>compila_win7.bat</code></li>
 <li>Linux, Raspberry Pi, Mac: <code>./compila.sh</code></li>
 </ul>
-<p>All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the <code>Dati</code> folder next to the program, never in AppData.</p>
-<h2>Credits</h2>
+<p>Minden adat (beállítások, térképek, CALL3.TXT, TLE-k, horizont, napló) a program melletti <code>Dati</code> mappában van, soha nem az AppData-ban.</p>
+<h2>Köszönetnyilvánítás</h2>
 <ul>
-<li>Rotator protocols: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver by IZ7CRX, gs232a, spid, easycomm, rotorez).</li>
-<li>Satellites: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
-<li>Maps: <a href="https://www.naturalearthdata.com">Natural Earth</a> (public domain).</li>
-<li>Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through <a href="https://open-meteo.com">Open-Meteo</a>.</li>
-<li>Win-Test/AirScout messages: <a href="https://github.com/dl2alf/AirScout">AirScout</a> by DL2ALF.</li>
-<li>Moon, Sun and radio sources: YAEC by IC8TEM.</li>
+<li>Forgatóprotokollok: <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> (Prosistel driver IZ7CRX-tól, gs232a, spid, easycomm, rotorez).</li>
+<li>Műholdak: <a href="https://github.com/parzivail/SGP.NET">SGP.NET</a> (MIT), <a href="https://celestrak.org">CelesTrak</a>, <a href="https://db.satnogs.org">SatNOGS DB</a>.</li>
+<li>Térképek: <a href="https://www.naturalearthdata.com">Natural Earth</a> (közkincs).</li>
+<li>Magassági adatok: Copernicus DEM GLO-90 (© DLR és Airbus, a Copernicus keretében biztosítva) az <a href="https://open-meteo.com">Open-Meteón</a> keresztül.</li>
+<li>Win-Test/AirScout üzenetek: <a href="https://github.com/dl2alf/AirScout">AirScout</a>, DL2ALF-tól.</li>
+<li>Hold, Nap és rádióforrások: YAEC, IC8TEM-től.</li>
 </ul>
   </article>
 </main>
