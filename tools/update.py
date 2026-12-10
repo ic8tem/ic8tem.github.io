@@ -43,6 +43,27 @@ cfg = load("src/auto.json")
 # ---------- 1. programmi ----------
 MAIN = [r"-win(dows)?-x64-setup\.exe$", r"-x86_64\.AppImage$", r"(apple-silicon|osx-arm64)\.dmg$", r"(mac-intel|osx-x64)\.dmg$"]
 rel = load("src/releases.json")
+
+def txt2md(txt):
+    """README in testo semplice (YAEC lingue/README_xx.txt) -> markdown: titolo, intestazioni, elenchi e link."""
+    L = txt.lstrip("\ufeff").replace("\r", "").split("\n"); out = []
+    def heading(i, s):
+        if not s or len(s) > 60 or s.startswith(("-", "•")) or re.match(r"^\d+[.)]", s): return False
+        if s.upper() == s and any(c != c.lower() for c in s): return True          # MAIUSCOLO (alfabeti con maiuscole)
+        prev = L[i - 1].strip() if i else ""; nxt = L[i + 1].strip() if i + 1 < len(L) else ""
+        return (not prev and bool(nxt) and not re.search(r"[.。:：!?！？،۔।]$", s) and ":" not in s and "：" not in s
+                and "http" not in s and not any("a" <= c <= "z" for c in s[:2]))  # scritture senza maiuscole
+    url = r"(?<![(<])(https?://[A-Za-z0-9:/?#\[\]@!$&'*+,;=%._~-]*[A-Za-z0-9/#=_~-])"
+    for i, line in enumerate(L):
+        s = line.strip()
+        if re.fullmatch(r"=+", s): continue
+        if i == 0: out.append("# " + s); continue
+        if heading(i, s): out += ["", "## " + s, ""]; continue
+        if re.match(r"^(\d+[.)]|-|•) ", s) and out and out[-1].strip() and not re.match(r"^(\d+[.)]|-|•) ", out[-1].strip()): out.append("")
+        if line.startswith("      ") and s: out += ["", "    " + s, ""]; continue
+        out.append(re.sub(url, r"<\1>", line))
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
+
 for repo, pc in cfg["programs"].items():
     try:
         r = json.loads(get(f"https://api.github.com/repos/{OWNER}/{repo}/releases/latest", api=True))
@@ -81,6 +102,7 @@ for repo, pc in cfg["programs"].items():
             if part.startswith("^"):
                 i = md.find(f'<a id="{part[1:]}"></a>')
                 if i >= 0: md = md[:i].rstrip() + "\n"
+            if path.endswith(".txt"): md = txt2md(md)
             md = re.sub(r"(?m)^(\*\*[^*]+\*\*|\[[^\]]+\]\(README[^)]*\))( · (\*\*[^*]+\*\*|\[[^\]]+\]\(README[^)]*\)))+\s*\n", "", md)  # riga dei link alle lingue
             md = "<!-- orig -->\n" + md
             os.makedirs(f"src/readmes/{lang}", exist_ok=True)
