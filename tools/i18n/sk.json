@@ -126,7 +126,7 @@
 "nyanec1111_w": "Čo je nové",
 "nyarot020_w": "Čo je nové",
 "nyarot020_k": "Wiki",
-"nyarot070_p": "YA-ROT 0.7.1: ikona s azimutom v oblasti oznámení (Windows, Linux, Mac); mapa pri prvom spustení s voliteľným, aj posúvateľným bočným oknom; 6 vlastných tlačidiel smeru a pamäte vytvárané z okna; mestá vlastnej krajiny ako tlačidlá; externé riadenie cez rotctld pre Gpredict a programy Hamlib; Prosistel s presahom; kontrola aktualizácií každých 5 minút s automatickým reštartom; všetkých 37 jazykov kompletných. Vo verzii 0.7.1: zoznam sériových portov, ktorý sa sám obnovuje (v Linuxe aj ttyUSB/ttyACM), a adresa a port rotctld už pri prvom spustení.",
+"nyarot070_p": "YA-ROT 0.7.2: ikona s azimutom v oblasti oznámení (Windows, Linux, Mac); mapa pri prvom spustení s voliteľným, aj posúvateľným bočným oknom; 6 vlastných tlačidiel smeru a pamäte vytvárané z okna; mestá vlastnej krajiny ako tlačidlá; externé riadenie cez rotctld pre Gpredict a programy Hamlib; Prosistel s presahom; kontrola aktualizácií každých 5 minút s automatickým reštartom; všetkých 37 jazykov kompletných. Vo verzii 0.7.1: zoznam sériových portov, ktorý sa sám obnovuje (v Linuxe aj ttyUSB/ttyACM), a adresa a port rotctld už pri prvom spustení.",
 "nyarot070_w": "Čo je nové",
 "nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.",

@@ -131,7 +131,7 @@
 "pg_note_en": "หน้านี้ยังไม่ได้แปลเป็นภาษาของคุณ: นี่คือ README ภาษาอังกฤษ",
 "pg_note_old": "README บน GitHub เปลี่ยนไปหลังการแปลนี้: หน้าภาษาอังกฤษเป็นฉบับล่าสุด",
 "nyanec1111_w": "มีอะไรใหม่",
-"nyarot070_p": "YA-ROT 0.7.1: ไอคอนแสดงมุมทิศในพื้นที่แจ้งเตือน (Windows, Linux, Mac); แผนที่เมื่อเปิดครั้งแรกพร้อมหน้าต่างด้านข้างที่เลือกได้และย้ายได้; ปุ่มหันทิศ 6 ปุ่มที่กำหนดเองและหน่วยความจำจากหน้าต่าง; เมืองในประเทศของคุณเป็นปุ่ม; ควบคุมภายนอกผ่าน rotctld สำหรับ Gpredict และโปรแกรม Hamlib; Prosistel พร้อมส่วนซ้อนทับ; ตรวจหาอัปเดตทุก 5 นาทีพร้อมเริ่มใหม่อัตโนมัติ; ครบทั้ง 37 ภาษา ใน 0.7.1: รายการพอร์ตอนุกรมรีเฟรชเอง (รวม ttyUSB/ttyACM บน Linux) และตั้งที่อยู่กับพอร์ตของ rotctld ได้ตั้งแต่เปิดครั้งแรก",
+"nyarot070_p": "YA-ROT 0.7.2: ไอคอนแสดงมุมทิศในพื้นที่แจ้งเตือน (Windows, Linux, Mac); แผนที่เมื่อเปิดครั้งแรกพร้อมหน้าต่างด้านข้างที่เลือกได้และย้ายได้; ปุ่มหันทิศ 6 ปุ่มที่กำหนดเองและหน่วยความจำจากหน้าต่าง; เมืองในประเทศของคุณเป็นปุ่ม; ควบคุมภายนอกผ่าน rotctld สำหรับ Gpredict และโปรแกรม Hamlib; Prosistel พร้อมส่วนซ้อนทับ; ตรวจหาอัปเดตทุก 5 นาทีพร้อมเริ่มใหม่อัตโนมัติ; ครบทั้ง 37 ภาษา ใน 0.7.1: รายการพอร์ตอนุกรมรีเฟรชเอง (รวม ttyUSB/ttyACM บน Linux) และตั้งที่อยู่กับพอร์ตของ rotctld ได้ตั้งแต่เปิดครั้งแรก",
 "nyarot070_w": "มีอะไรใหม่",
 "nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.",

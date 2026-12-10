@@ -125,7 +125,7 @@
 "pg_note_en": "এই পাতাটি এখনো আপনার ভাষায় অনূদিত হয়নি: এখানে ইংরেজি README।",
 "pg_note_old": "এই অনুবাদের পর GitHub-এ README বদলেছে: ইংরেজি পাতাটি হালনাগাদ।",
 "nyanec1111_w": "নতুন কী",
-"nyarot070_p": "YA-ROT 0.7.1: বিজ্ঞপ্তি এলাকায় দিগংশসহ আইকন (Windows, Linux, Mac); প্রথম চালুতে মানচিত্র, ঐচ্ছিক ও সরানো যায় এমন পাশের জানালাসহ; নিজের পছন্দের ৬টি দিক বোতাম ও জানালা থেকে তৈরি স্মৃতি; নিজের দেশের শহর বোতাম হিসেবে; Gpredict ও Hamlib প্রোগ্রামের জন্য rotctld বাহ্যিক নিয়ন্ত্রণ; ওভারল্যাপসহ Prosistel; প্রতি ৫ মিনিটে হালনাগাদ যাচাই ও স্বয়ংক্রিয় পুনরায় চালু; ৩৭টি ভাষাই সম্পূর্ণ। 0.7.1-এ: নিজে থেকে হালনাগাদ হওয়া সিরিয়াল পোর্টের তালিকা (Linux-এ ttyUSB/ttyACM-ও) এবং প্রথম চালুতেই rotctld-এর ঠিকানা ও পোর্ট।",
+"nyarot070_p": "YA-ROT 0.7.2: বিজ্ঞপ্তি এলাকায় দিগংশসহ আইকন (Windows, Linux, Mac); প্রথম চালুতে মানচিত্র, ঐচ্ছিক ও সরানো যায় এমন পাশের জানালাসহ; নিজের পছন্দের ৬টি দিক বোতাম ও জানালা থেকে তৈরি স্মৃতি; নিজের দেশের শহর বোতাম হিসেবে; Gpredict ও Hamlib প্রোগ্রামের জন্য rotctld বাহ্যিক নিয়ন্ত্রণ; ওভারল্যাপসহ Prosistel; প্রতি ৫ মিনিটে হালনাগাদ যাচাই ও স্বয়ংক্রিয় পুনরায় চালু; ৩৭টি ভাষাই সম্পূর্ণ। 0.7.1-এ: নিজে থেকে হালনাগাদ হওয়া সিরিয়াল পোর্টের তালিকা (Linux-এ ttyUSB/ttyACM-ও) এবং প্রথম চালুতেই rotctld-এর ঠিকানা ও পোর্ট।",
 "nyarot070_w": "নতুন কী",
 "nyarot070_k": "উইকি",
 "nyarot060_p": "YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.",

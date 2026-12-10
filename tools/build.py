@@ -180,9 +180,9 @@ ver = {NAME.get(p, p): t.lstrip("v") for p, (t, _) in rel.items()}
 AUTO = json.load(open("src/auto.json", encoding="utf-8"))["programs"]
 def main_files(repo):
     tag, names = rel[repo]
-    pick = lambda pat: next(n for n in names if re.search(pat, n))
+    pick = lambda pat: next((n for n in names if re.search(pat, n)), None)   # un file mancante (per es. Mac non compilato) si salta
     pats = AUTO.get(repo, {}).get("main") or [r"-win(dows)?-x64-setup\.exe$", r"-x86_64\.AppImage$", r"(apple-silicon|osx-arm64)\.dmg$", r"(mac-intel|osx-x64)\.dmg$"]
-    return [(lab, pick(p)) for lab, p in zip(("Windows", "Linux", "macOS Apple Silicon", "macOS Intel"), pats)], tag
+    return [(lab, f) for lab, f in ((lab, pick(p)) for lab, p in zip(("Windows", "Linux", "macOS Apple Silicon", "macOS Intel"), pats)) if f], tag
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
