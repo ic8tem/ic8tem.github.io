@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, แผนที่ระดับทวีป](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - ความสูง: Copernicus DEM GLO-90 (© DLR และ Airbus จัดให้ภายใต้ Copernicus) ผ่าน [Open-Meteo](https://open-meteo.com)
 - ข้อความ Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) โดย DL2ALF
 - ดวงจันทร์ ดวงอาทิตย์ และแหล่งกำเนิดคลื่นวิทยุ: YAEC โดย IC8TEM
+
+## ขอบคุณ
+
+- IU6PPX Cristian และ IC8FAX Giacobbe สำหรับแนวคิดและการขอให้สร้างโปรแกรม.
+- IK7FPV Pino และ IK7IMK Nicola สำหรับการทดสอบช่วงแรกสุด.
+- IU5HIU Simona สำหรับการทดสอบบน Linux.

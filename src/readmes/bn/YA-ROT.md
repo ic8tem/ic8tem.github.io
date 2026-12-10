@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, মহাদেশীয় মানচিত্র](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - উচ্চতা: Copernicus DEM GLO-90 (© DLR ও Airbus, Copernicus-এর অধীনে প্রদত্ত) [Open-Meteo](https://open-meteo.com)-র মাধ্যমে।
 - Win-Test/AirScout বার্তা: DL2ALF-এর [AirScout](https://github.com/dl2alf/AirScout)।
 - চাঁদ, সূর্য ও রেডিও উৎস: IC8TEM-এর YAEC।
+
+## কৃতজ্ঞতা
+
+- IU6PPX Cristian ও IC8FAX Giacobbe ধারণা ও প্রোগ্রামের অনুরোধের জন্য.
+- IK7FPV Pino ও IK7IMK Nicola একেবারে প্রথম পরীক্ষার জন্য.
+- IU5HIU Simona Linux-এ পরীক্ষার জন্য.

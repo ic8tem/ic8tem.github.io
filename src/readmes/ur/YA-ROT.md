@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT، براعظمی نقشہ](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ azimuthal نقشے کے ساتھ اینٹینا روٹیٹر کنٹرول، Wind
 - بلندیاں: Copernicus DEM GLO-90 (© DLR اور Airbus، Copernicus کے تحت فراہم کردہ) بذریعہ [Open-Meteo](https://open-meteo.com)۔
 - Win-Test/AirScout پیغامات: DL2ALF کا [AirScout](https://github.com/dl2alf/AirScout)۔
 - چاند، سورج اور ریڈیو ماخذ: IC8TEM کا YAEC۔
+
+## اظہارِ تشکر
+
+- IU6PPX Cristian اور IC8FAX Giacobbe خیال اور پروگرام کی فرمائش کے لیے.
+- IK7FPV Pino اور IK7IMK Nicola بالکل ابتدائی جانچ کے لیے.
+- IU5HIU Simona Linux پر جانچ کے لیے.

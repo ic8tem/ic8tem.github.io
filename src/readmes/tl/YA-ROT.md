@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kontinental na mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Lahat ng data (mga setting, mapa, CALL3.TXT, mga TLE, horizon, log) ay nasa fold
 - Mga taas: Copernicus DEM GLO-90 (© DLR at Airbus, ibinigay sa ilalim ng Copernicus) sa pamamagitan ng [Open-Meteo](https://open-meteo.com).
 - Mga mensahe ng Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) ni DL2ALF.
 - Buwan, Araw at mga radio source: YAEC ni IC8TEM.
+
+## Pasasalamat
+
+- IU6PPX Cristian at IC8FAX Giacobbe sa ideya at sa paghiling ng programa.
+- IK7FPV Pino at IK7IMK Nicola sa pinakaunang mga pagsubok.
+- IU5HIU Simona sa mga pagsubok sa Linux.

@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, hartă continentală](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Toate datele (setări, hărți, CALL3.TXT, TLE-uri, orizont, log) se află în f
 - Înălțimi: Copernicus DEM GLO-90 (© DLR și Airbus, furnizat în cadrul Copernicus) prin [Open-Meteo](https://open-meteo.com).
 - Mesaje Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) de DL2ALF.
 - Luna, Soarele și radiosursele: YAEC de IC8TEM.
+
+## Mulțumiri
+
+- IU6PPX Cristian și IC8FAX Giacobbe pentru idee și cererea programului.
+- IK7FPV Pino și IK7IMK Nicola pentru primele teste.
+- IU5HIU Simona pentru testele pe Linux.

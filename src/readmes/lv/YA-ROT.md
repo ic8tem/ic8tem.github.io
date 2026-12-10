@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kontinentālā karte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Visi dati (iestatījumi, kartes, CALL3.TXT, TLE, horizonts, žurnāls) atrodas m
 - Augstumi: Copernicus DEM GLO-90 (© DLR un Airbus, nodrošināts Copernicus ietvaros) caur [Open-Meteo](https://open-meteo.com).
 - Win-Test/AirScout ziņojumi: [AirScout](https://github.com/dl2alf/AirScout) no DL2ALF.
 - Mēness, Saule un radioavoti: YAEC no IC8TEM.
+
+## Pateicības
+
+- IU6PPX Cristian un IC8FAX Giacobbe par ideju un programmas lūgumu.
+- IK7FPV Pino un IK7IMK Nicola par pašiem pirmajiem testiem.
+- IU5HIU Simona par testiem Linux vidē.

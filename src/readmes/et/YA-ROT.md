@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, mandrikaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Kõik andmed (seaded, kaardid, CALL3.TXT, TLE-d, horisont, logi) asuvad programm
 - Kõrgused: Copernicus DEM GLO-90 (© DLR ja Airbus, pakutud Copernicuse raames) [Open-Meteo](https://open-meteo.com) kaudu.
 - Win-Testi/AirScouti sõnumid: [AirScout](https://github.com/dl2alf/AirScout), autor DL2ALF.
 - Kuu, Päike ja raadioallikad: YAEC, autor IC8TEM.
+
+## Tänusõnad
+
+- IU6PPX Cristian ja IC8FAX Giacobbe idee ja programmi soovi eest.
+- IK7FPV Pino ja IK7IMK Nicola kõige esimeste testide eest.
+- IU5HIU Simona Linuxi testide eest.

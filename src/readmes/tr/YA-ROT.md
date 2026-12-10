@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kıtasal harita](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Tüm veriler (ayarlar, haritalar, CALL3.TXT, TLE'ler, ufuk, log) programın yan�
 - Yükseklikler: Copernicus DEM GLO-90 (© DLR ve Airbus, Copernicus kapsamında sağlanmıştır), [Open-Meteo](https://open-meteo.com) üzerinden.
 - Win-Test/AirScout mesajları: DL2ALF'nin [AirScout](https://github.com/dl2alf/AirScout) programı.
 - Ay, Güneş ve radyo kaynakları: IC8TEM'in YAEC programı.
+
+## Teşekkürler
+
+- IU6PPX Cristian ve IC8FAX Giacobbe fikir ve program isteği için.
+- IK7FPV Pino ve IK7IMK Nicola ilk testler için.
+- IU5HIU Simona Linux'taki testler için.

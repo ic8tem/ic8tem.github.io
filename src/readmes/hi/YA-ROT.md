@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, महाद्वीपीय मानचित्र](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - ऊँचाइयाँ: [Open-Meteo](https://open-meteo.com) के माध्यम से Copernicus DEM GLO-90 (© DLR और Airbus, Copernicus के तहत प्रदान)।
 - Win-Test/AirScout संदेश: DL2ALF द्वारा [AirScout](https://github.com/dl2alf/AirScout)।
 - चंद्रमा, सूर्य और रेडियो स्रोत: IC8TEM द्वारा YAEC।
+
+## आभार
+
+- IU6PPX Cristian और IC8FAX Giacobbe विचार और प्रोग्राम के अनुरोध के लिए.
+- IK7FPV Pino और IK7IMK Nicola बिल्कुल शुरुआती परीक्षणों के लिए.
+- IU5HIU Simona Linux पर परीक्षण के लिए.

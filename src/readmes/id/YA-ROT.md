@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, peta kontinental](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Semua data (pengaturan, peta, CALL3.TXT, TLE, cakrawala, log) berada di folder `
 - Ketinggian: Copernicus DEM GLO-90 (© DLR dan Airbus, disediakan di bawah Copernicus) melalui [Open-Meteo](https://open-meteo.com).
 - Pesan Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) oleh DL2ALF.
 - Bulan, Matahari dan sumber radio: YAEC oleh IC8TEM.
+
+## Terima kasih
+
+- IU6PPX Cristian dan IC8FAX Giacobbe atas ide dan permintaan programnya.
+- IK7FPV Pino dan IK7IMK Nicola atas uji coba paling awal.
+- IU5HIU Simona atas uji coba di Linux.

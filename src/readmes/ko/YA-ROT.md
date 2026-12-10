@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, 대륙 지도](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - 고도: Copernicus DEM GLO-90 (© DLR 및 Airbus, Copernicus에 따라 제공), [Open-Meteo](https://open-meteo.com) 경유.
 - Win-Test/AirScout 메시지: DL2ALF의 [AirScout](https://github.com/dl2alf/AirScout).
 - 달, 태양 및 전파원: IC8TEM의 YAEC.
+
+## 감사의 말
+
+- IU6PPX Cristian 및 IC8FAX Giacobbe 아이디어와 프로그램 요청에 대해.
+- IK7FPV Pino 및 IK7IMK Nicola 초기 테스트에 대해.
+- IU5HIU Simona Linux 테스트에 대해.

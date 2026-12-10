@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kort af heimsálfu](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Handbókin (á ítölsku) er í [wiki](https://github.com/ic8tem/YA-ROT/wiki): u
 - Hæðir: Copernicus DEM GLO-90 (© DLR og Airbus, veitt undir Copernicus) í gegnum [Open-Meteo](https://open-meteo.com).
 - Win-Test/AirScout skilaboð: [AirScout](https://github.com/dl2alf/AirScout) eftir DL2ALF.
 - Tungl, sól og útvarpsuppsprettur: YAEC eftir IC8TEM.
+
+## Þakkir
+
+- IU6PPX Cristian og IC8FAX Giacobbe fyrir hugmyndina og beiðnina um forritið.
+- IK7FPV Pino og IK7IMK Nicola fyrir allra fyrstu prófanirnar.
+- IU5HIU Simona fyrir prófanir á Linux.

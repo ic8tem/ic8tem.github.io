@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Yang baru",
+"nyarot070_p": "YA-ROT 0.7.1: ikon dengan azimut di area notifikasi (Windows, Linux, Mac); peta saat pertama dijalankan dengan jendela samping opsional yang juga bisa dipindah; 6 tombol arah pilihan sendiri dan memori dari jendela; kota-kota negara sendiri sebagai tombol; kendali eksternal rotctld untuk Gpredict dan program Hamlib; Prosistel dengan overlap; pemeriksaan pembaruan tiap 5 menit dengan mulai ulang otomatis; semua 37 bahasa lengkap. Di 0.7.1: daftar port serial yang diperbarui sendiri (juga ttyUSB/ttyACM di Linux) serta alamat dan port rotctld sejak pertama dijalankan.",
+"nyarot070_w": "Yang baru",
+"nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.",
 "nyarot060_w": "Yang baru",
 "nyarot060_k": "Wiki",

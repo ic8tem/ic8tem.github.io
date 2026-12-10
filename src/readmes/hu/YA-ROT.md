@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kontinentális térkép](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Minden adat (beállítások, térképek, CALL3.TXT, TLE-k, horizont, napló) a p
 - Magassági adatok: Copernicus DEM GLO-90 (© DLR és Airbus, a Copernicus keretében biztosítva) az [Open-Meteón](https://open-meteo.com) keresztül.
 - Win-Test/AirScout üzenetek: [AirScout](https://github.com/dl2alf/AirScout), DL2ALF-tól.
 - Hold, Nap és rádióforrások: YAEC, IC8TEM-től.
+
+## Köszönet
+
+- IU6PPX Cristian és IC8FAX Giacobbe az ötletért és a program kéréséért.
+- IK7FPV Pino és IK7IMK Nicola a legelső tesztekért.
+- IU5HIU Simona a linuxos tesztekért.

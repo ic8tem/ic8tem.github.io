@@ -48,3 +48,9 @@ All data (settings, maps, CALL3.TXT, TLEs, horizon, log) live in the `Dati` fold
 - Heights: Copernicus DEM GLO-90 (© DLR and Airbus, provided under Copernicus) through [Open-Meteo](https://open-meteo.com).
 - Win-Test/AirScout messages: [AirScout](https://github.com/dl2alf/AirScout) by DL2ALF.
 - Moon, Sun and radio sources: YAEC by IC8TEM.
+
+## Thanks
+
+- IU6PPX Cristian and IC8FAX Giacobbe for the idea and for asking for the program.
+- IK7FPV Pino and IK7IMK Nicola for the very first tests.
+- IU5HIU Simona for testing on Linux.

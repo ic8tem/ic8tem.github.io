@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "What's new",
+"nyarot070_p": "YA-ROT 0.7.1: azimuth icon in the notification area (Windows, Linux, Mac); map at first start with an optional side window, also movable; 6 user pointing buttons and memories created from the window; cities of your own country as pills; rotctld external control for Gpredict and Hamlib programs; Prosistel with overlap; update check every 5 minutes with automatic restart; all 37 languages complete. In 0.7.1: serial port list that refreshes by itself (also ttyUSB/ttyACM on Linux) and rotctld address and port already at first start.",
+"nyarot070_w": "What's new",
+"nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.",
 "nyarot060_w": "What's new",
 "nyarot060_k": "Wiki",

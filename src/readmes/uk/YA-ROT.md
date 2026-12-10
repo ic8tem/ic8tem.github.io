@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, континентальна карта](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - Висоти: Copernicus DEM GLO-90 (© DLR і Airbus, надано в межах Copernicus) через [Open-Meteo](https://open-meteo.com).
 - Повідомлення Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) від DL2ALF.
 - Місяць, Сонце та радіоджерела: YAEC від IC8TEM.
+
+## Подяки
+
+- IU6PPX Cristian і IC8FAX Giacobbe за ідею та прохання про програму.
+- IK7FPV Pino і IK7IMK Nicola за найперші випробування.
+- IU5HIU Simona за випробування в Linux.

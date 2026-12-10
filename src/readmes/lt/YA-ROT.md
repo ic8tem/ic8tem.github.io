@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, žemyno žemėlapis](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Visi duomenys (nustatymai, žemėlapiai, CALL3.TXT, TLE, horizontas, žurnalas) 
 - Aukščiai: Copernicus DEM GLO-90 (© DLR ir Airbus, teikiama pagal Copernicus) per [Open-Meteo](https://open-meteo.com).
 - Win-Test/AirScout pranešimai: DL2ALF [AirScout](https://github.com/dl2alf/AirScout).
 - Mėnulis, Saulė ir radijo šaltiniai: IC8TEM YAEC.
+
+## Padėkos
+
+- IU6PPX Cristian ir IC8FAX Giacobbe už idėją ir programos prašymą.
+- IK7FPV Pino ir IK7IMK Nicola už pačius pirmuosius bandymus.
+- IU5HIU Simona už bandymus su Linux.

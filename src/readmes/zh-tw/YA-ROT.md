@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT，洲際地圖](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - 高程：Copernicus DEM GLO-90（© DLR 與 Airbus，依 Copernicus 計畫提供），經由 [Open-Meteo](https://open-meteo.com)。
 - Win-Test/AirScout 訊息：DL2ALF 的 [AirScout](https://github.com/dl2alf/AirScout)。
 - 月亮、太陽與電波源：IC8TEM 的 YAEC。
+
+## 致謝
+
+- IU6PPX Cristian 和 IC8FAX Giacobbe 感謝提出想法並請求開發本程式.
+- IK7FPV Pino 和 IK7IMK Nicola 感謝最早的測試.
+- IU5HIU Simona 感謝在 Linux 上的測試.

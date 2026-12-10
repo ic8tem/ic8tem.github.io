@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novità",
+"nyarot070_p": "YA-ROT 0.7.1: icona con l'azimut nell'area di notifica (Windows, Linux, Mac); la mappa al primo avvio con la finestra a lato facoltativa, anche mobile; 6 pulsanti di puntamento a scelta e memorie create dalla finestra; le città della propria nazione come pillole; controllo esterno rotctld per Gpredict e i programmi Hamlib; Prosistel con overlap; aggiornamento ogni 5 minuti con riavvio automatico; tutte le 37 lingue complete. Nella 0.7.1: elenco delle porte seriali che si aggiorna da solo (anche ttyUSB/ttyACM su Linux) e indirizzo e porta di rotctld già al primo avvio.",
+"nyarot070_w": "Novità",
+"nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: beacon da 50 MHz a 47 GHz, soprattutto dai 1296 MHz in su (elenco IARU Regione 1, raggiungibili o dietro l'orizzonte, un clic punta); rotore nord passante o sud passante; primo avvio completo con rotore, lingua, vista e tema; memorie di puntamento, parcheggio automatico, taratura guidata, N1MM in tutte e due le direzioni, scorciatoie da tastiera, temi notturni; strisce regolabili che restano dentro lo schermo anche sui monitor 4K; file di log per le segnalazioni.",
 "nyarot060_w": "Novità",
 "nyarot060_k": "Wiki",

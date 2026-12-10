@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, mapa continental](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Todos os dados (configurações, mapas, CALL3.TXT, TLEs, horizonte, log) ficam n
 - Altitudes: Copernicus DEM GLO-90 (© DLR e Airbus, fornecido no âmbito do Copernicus) através do [Open-Meteo](https://open-meteo.com).
 - Mensagens Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) de DL2ALF.
 - Lua, Sol e radiofontes: YAEC de IC8TEM.
+
+## Agradecimentos
+
+- IU6PPX Cristian e IC8FAX Giacobbe pela ideia e pelo pedido do programa.
+- IK7FPV Pino e IK7IMK Nicola pelos primeiros testes.
+- IU5HIU Simona pelos testes no Linux.

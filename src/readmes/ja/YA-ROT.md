@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT、大陸地図](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - 標高：[Open-Meteo](https://open-meteo.com) 経由の Copernicus DEM GLO-90（© DLR および Airbus、Copernicus のもとで提供）。
 - Win-Test/AirScout のメッセージ：DL2ALF による [AirScout](https://github.com/dl2alf/AirScout)。
 - 月、太陽、電波源：IC8TEM による YAEC。
+
+## 謝辞
+
+- IU6PPX Cristian と IC8FAX Giacobbe アイデアとプログラムの要望に.
+- IK7FPV Pino と IK7IMK Nicola 最初期のテストに.
+- IU5HIU Simona Linux でのテストに.

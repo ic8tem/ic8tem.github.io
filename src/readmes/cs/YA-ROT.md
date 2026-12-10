@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, kontinentální mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Všechna data (nastavení, mapy, CALL3.TXT, TLE, horizont, log) jsou ve složce 
 - Výšky: Copernicus DEM GLO-90 (© DLR a Airbus, poskytnuto v rámci programu Copernicus) přes [Open-Meteo](https://open-meteo.com).
 - Zprávy Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) od DL2ALF.
 - Měsíc, Slunce a radiové zdroje: YAEC od IC8TEM.
+
+## Poděkování
+
+- IU6PPX Cristian a IC8FAX Giacobbe za nápad a žádost o program.
+- IK7FPV Pino a IK7IMK Nicola za úplně první testy.
+- IU5HIU Simona za testy v Linuxu.

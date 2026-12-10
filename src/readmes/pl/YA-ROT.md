@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, mapa kontynentalna](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@ Wszystkie dane (ustawienia, mapy, CALL3.TXT, TLE, horyzont, log) znajdują się 
 - Wysokości: Copernicus DEM GLO-90 (© DLR i Airbus, udostępnione w ramach Copernicus) przez [Open-Meteo](https://open-meteo.com).
 - Komunikaty Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) autorstwa DL2ALF.
 - Księżyc, Słońce i radioźródła: YAEC autorstwa IC8TEM.
+
+## Podziękowania
+
+- IU6PPX Cristian i IC8FAX Giacobbe za pomysł i prośbę o program.
+- IK7FPV Pino i IK7IMK Nicola za pierwsze testy.
+- IU5HIU Simona za testy w Linuksie.

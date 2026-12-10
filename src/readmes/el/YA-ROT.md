@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, ηπειρωτικός χάρτης](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - Υψόμετρα: Copernicus DEM GLO-90 (© DLR και Airbus, παρέχεται στο πλαίσιο του Copernicus) μέσω [Open-Meteo](https://open-meteo.com).
 - Μηνύματα Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) του DL2ALF.
 - Σελήνη, Ήλιος και ραδιοπηγές: YAEC του IC8TEM.
+
+## Ευχαριστίες
+
+- IU6PPX Cristian και IC8FAX Giacobbe για την ιδέα και το αίτημα για το πρόγραμμα.
+- IK7FPV Pino και IK7IMK Nicola για τις πρώτες δοκιμές.
+- IU5HIU Simona για τις δοκιμές σε Linux.

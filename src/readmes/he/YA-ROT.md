@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT, מפה יבשתית](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - גבהים: Copernicus DEM GLO-90 (© DLR ו-Airbus, מסופק במסגרת Copernicus) דרך [Open-Meteo](https://open-meteo.com).
 - הודעות Win-Test/AirScout: ‏[AirScout](https://github.com/dl2alf/AirScout) מאת DL2ALF.
 - ירח, שמש ומקורות רדיו: YAEC מאת IC8TEM.
+
+## תודות
+
+- IU6PPX Cristian ו IC8FAX Giacobbe על הרעיון ועל הבקשה לתוכנה.
+- IK7FPV Pino ו IK7IMK Nicola על הבדיקות הראשונות.
+- IU5HIU Simona על הבדיקות בלינוקס.

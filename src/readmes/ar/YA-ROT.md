@@ -1,4 +1,4 @@
-<!-- src: 4fe8c9bdfcce -->
+<!-- src: fe9c693e4d6e -->
 # YA-ROT
 
 ![YA-ROT، الخريطة القارية](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -49,3 +49,9 @@
 - الارتفاعات: Copernicus DEM GLO-90 ‏(© DLR وAirbus، مقدَّمة في إطار Copernicus) عبر [Open-Meteo](https://open-meteo.com).
 - رسائل Win-Test/AirScout: ‏[AirScout](https://github.com/dl2alf/AirScout) من DL2ALF.
 - القمر والشمس والمصادر الراديوية: YAEC من IC8TEM.
+
+## شكر وتقدير
+
+- IU6PPX Cristian و IC8FAX Giacobbe على الفكرة وطلب البرنامج.
+- IK7FPV Pino و IK7IMK Nicola على الاختبارات الأولى.
+- IU5HIU Simona على الاختبارات على Linux.

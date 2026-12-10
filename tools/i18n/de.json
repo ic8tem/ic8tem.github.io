@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Neuigkeiten",
+"nyarot070_p": "YA-ROT 0.7.1: Symbol mit dem Azimut im Infobereich (Windows, Linux, Mac); Karte beim ersten Start mit optionalem, auch verschiebbarem Seitenfenster; 6 frei belegbare Richtungstasten und Speicher direkt aus dem Fenster; Städte des eigenen Landes als Schaltflächen; externe Steuerung über rotctld für Gpredict und Hamlib-Programme; Prosistel mit Overlap; Update-Prüfung alle 5 Minuten mit automatischem Neustart; alle 37 Sprachen vollständig. In 0.7.1: Liste der seriellen Ports, die sich selbst aktualisiert (auch ttyUSB/ttyACM unter Linux), sowie Adresse und Port von rotctld schon beim ersten Start.",
+"nyarot070_w": "Neuheiten",
+"nyarot070_k": "Wiki",
 "nyarot060_p": "YA-ROT 0.6.0: Baken von 50 MHz bis 47 GHz, vor allem ab 1296 MHz (IARU-Region-1-Liste, erreichbar oder hinter dem Horizont, ein Klick richtet aus); Rotoren mit Endanschlag Nord oder Süd; vollständiger erster Start mit Rotor, Sprache, Ansicht und Design; Richtungsspeicher, automatisches Parken, geführte Kalibrierung, N1MM in beide Richtungen, Tastenkürzel, Nachtdesigns; einstellbare Leisten, die auch auf 4K-Monitoren im Bildschirm bleiben; Logdatei für Fehlermeldungen.",
 "nyarot060_w": "Neuheiten",
 "nyarot060_k": "Wiki",
