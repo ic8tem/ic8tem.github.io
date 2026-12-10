@@ -15,8 +15,9 @@ PROGS = [  # file, repo, slug, title, tagline
     ("IP-TRX-CTRL", "IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "Remote control of your HF radio"),
     ("LIVETROPOVHF", "LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropospheric propagation"),
     ("ya-gt", "ya-gt", "ya-gt", "YA-GT", "Spots of your callsign, LoTW and logs on a layered map"),
+    ("YA-ROT", "YA-ROT", "ya-rot", "YA-ROT", "Antenna rotator control with an azimuthal map"),
 ]
-TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL"}
+TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT"}
 
 def fix_links(md, repo):
     blob = f"https://github.com/ic8tem/{repo}/blob/main/"
@@ -152,6 +153,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "@tag_ip", "d_ip", []),
     ("LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropo", "d_ltv", [("https://www.youtube.com/playlist?list=PLbNitGQIwVXQ", "ltv_course")]),
     ("ya-gt", "ya-gt", "YA-GT", "@tag_yagt", "d_yagt", []),
+    ("YA-ROT", "ya-rot", "YA-ROT", "@tag_yarot", "d_yarot", []),
 ]
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
@@ -163,6 +165,7 @@ BANDPLAN = {  # repo: (from, to, colour, label key, badge)
     "LIVETROPOVHF": (5, 11, "#0a8aa8", "w_ltv", "144 MHz → 10 GHz"),
     "IP-TRX-CTRL": (0, 8, "#4b5d78", "w_ip", "0 → 1296 MHz"),
     "ya-gt": (0, 8, "#b8456b", "w_yagt", "HF → 1296 MHz"),
+    "YA-ROT": (0, 15, "#8a6d2f", "w_yarot", "0 MHz → µW"),
 }
 VID = json.load(open("src/videos.json", encoding="utf-8"))
 VIDS = ([(f"https://youtu.be/{v['id']}", v["id"], v["title"].replace("{", "{{").replace("}", "}}"), v.get("sub", "").replace("{", "{{").replace("}", "}}"))

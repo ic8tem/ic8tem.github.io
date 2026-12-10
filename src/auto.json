@@ -29,6 +29,9 @@
    ],
    "exclude": "\\.(sha256|sig)$|^YA-GT-mac-",
    "readme_head": "# YA-GT\n\n![YA-GT](assets/screenshot-linux.jpg)\n\n"
+  },
+  "YA-ROT": {
+   "readme": null
   }
  },
  "youtube": {
