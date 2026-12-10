@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Yang baru",
+"nyarot020_p": "YA-ROT 0.2.0, program baru: kendali rotator antena (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 dan semua rotator Hamlib lewat rotctld). Strip ringkas yang selalu di depan, kurang dari 15% layar 1366×768, dengan jam azimut yang bisa diklik dan peta sederhana; peta azimut benua atau dunia opsional; hingga 4 antena pada satu rotator dengan offset; zona arah per benua; peringatan overlap dan sektor terlarang; Bulan, Matahari, satelit dan sumber radio bahkan tanpa elevasi; AirScout, WSJT-X, JTDX, MSHV dan NBMODES; MUF KC2G dan oval aurora; lokator 10 karakter dan ketinggian tanah dari DEM Copernicus.",
+"nyarot020_w": "Yang baru",
+"nyarot020_k": "Wiki",
 "nyanec1111_p": "YA-NEC 1.11.1 (sejak 1.10.0): tab baru Lembar PDF antena dengan gambar berukuran sesuai skala, posisi lubang di boom dan peringatan untuk lubang yang berjarak kurang dari 1 cm, koreksi boom dengan panjang potong, pola E dan H, polarisasi kedua dan stack; Geometri > Salin: sisipkan polarisasi ganda (elemen diputar 90° dan digeser isolator + setengah boom); pencarian di manual (Ctrl+F), juga dalam bahasa Inggris; tabel dibaca terbalik; diuji di Mac dan dapat dipasang dengan Homebrew.",
 "news_more": "Berita sebelumnya",
 "nip037_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7",

@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "新内容",
+"nyarot020_p": "YA-ROT 0.2.0，新程序：天线转台控制（Prosistel、Yaesu GS-232、SPID、EasyComm、DCU-1，以及通过 rotctld 支持的所有 Hamlib 转台）。始终置顶的紧凑条，占 1366×768 屏幕不到 15%，带可点击的方位表盘和简化地图；可选大洲或全球方位等距地图；同一转台最多 4 副带偏移角的天线；按大洲划分的指向区域；超转警告和禁止扇区；即使没有仰角也能跟踪月亮、太阳、卫星和射电源；支持 AirScout、WSJT-X、JTDX、MSHV 和 NBMODES；KC2G 的 MUF 和极光卵；10 位网格定位和来自 Copernicus DEM 的地面高度。",
+"nyarot020_w": "新功能",
+"nyarot020_k": "维基",
 "nyanec1111_p": "YA-NEC 1.11.1（自1.10.0起）：新增天线PDF资料页标签：按比例的标注尺寸图、横杆上的孔位和间距小于1 cm的孔位警告、带切割长度的横杆修正、E面和H面方向图、第二极化和叠阵；几何 > 复制：插入双极化（振子旋转90°并按绝缘子+半个横杆偏移）；手册搜索（Ctrl+F，也支持英文）；可读取行列颠倒的表格；已在Mac上测试，可用Homebrew安装。",
 "news_more": "更早的消息",
 "nip037_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7",

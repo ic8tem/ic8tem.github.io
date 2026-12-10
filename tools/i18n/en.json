@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "What's new",
+"nyarot020_p": "YA-ROT 0.2.0, a new program: antenna rotator control (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 and every Hamlib rotator via rotctld). Compact always-on-top strip, less than 15% of a 1366×768 screen, with a clickable azimuth dial and a stylised map; optional continental or world azimuthal map; up to 4 antennas on one rotator with offsets; pointing zones per continent; overlap warning and forbidden sectors; Moon, Sun, satellites and radio sources even without elevation; AirScout, WSJT-X, JTDX, MSHV and NBMODES; KC2G MUF and auroral oval; 10-character locator and ground height from the Copernicus DEM.",
+"nyarot020_w": "What's new",
+"nyarot020_k": "Wiki",
 "nyanec1111_p": "YA-NEC 1.11.1 (since 1.10.0): new PDF sheet tab for the antenna with a dimensioned drawing to scale, hole positions along the boom and a warning for holes closer than 1 cm, boom correction with cut lengths, E and H patterns, second polarisation and stacks; Geometry > Copy: insert dual polarisation (elements turned 90° and moved by insulator + half the boom); Search the manual (Ctrl+F), in English too; tables read the other way round; tested on Mac and installable with Homebrew.",
 "news_more": "Earlier news",
 "nip037_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7",
