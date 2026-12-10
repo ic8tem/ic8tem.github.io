@@ -1,5 +1,8 @@
 // IC8TEM'S SOFTWARE FARM – language picker and download finder
-var LANGS = ['it','en','fr','de','es','pt','hi','ja','zh','id'];
+var LANGS = ['it','en','fr','de','es','pt','pt-br','hi','ja','zh','zh-tw','id','ru','uk','pl','cs','sk','hu','ro','el','nl','sv','da','nb','is','et','lv','lt','tr','ar','he','ur','bn','th','ko','tl','af'];
+// codice del browser -> lingua del sito (pt-BR, zh-TW/HK, norvegese, filippino)
+function siteLang(n){ n = (n || 'it').toLowerCase(); if (n === 'pt-br') return 'pt-br'; if (/^zh-(tw|hk|mo|hant)/.test(n)) return 'zh-tw';
+  var b = n.slice(0,2); return {no:'nb', nn:'nb', fi:'en', iw:'he'}[b] || (n.indexOf('fil') === 0 ? 'tl' : b); }
 function langPath(l){ return l === 'it' ? '/' : '/' + l + '/'; }
 function pickLang(l){ try{ localStorage.setItem('lang', l); }catch(e){} location.href = langPath(l) + location.hash; }
 
@@ -7,7 +10,7 @@ function pickLang(l){ try{ localStorage.setItem('lang', l); }catch(e){} location
   // first visit on the Italian root page: go to the visitor's language if the site has it
   if (window.LANG === 'it' && location.pathname === '/') {
     var saved = null; try{ saved = localStorage.getItem('lang'); }catch(e){}
-    var want = saved || (navigator.language || 'it').slice(0,2).toLowerCase();
+    var want = saved || siteLang(navigator.language);
     if (LANGS.indexOf(want) < 0) want = 'en';  // lingua che il sito non ha (russo, polacco…): meglio l'inglese dell'italiano
     if (want !== 'it' && !/[?&]lang=it/.test(location.search)) { location.replace(langPath(want) + location.search + location.hash); return; }
   }

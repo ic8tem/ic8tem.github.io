@@ -136,8 +136,15 @@ open("assets/downloads.js", "w", encoding="utf-8").write(js)
 print("assets/downloads.js", len(rows), "files")
 
 # ---------- home page in every language ----------
-LANGS = ["it", "en", "fr", "de", "es", "pt", "hi", "ja", "zh", "id"]
-I = {l: json.load(open(f"tools/i18n/{l}.json", encoding="utf-8")) for l in LANGS}
+LANGS = ["it", "en", "fr", "de", "es", "pt", "pt-br", "hi", "ja", "zh", "zh-tw", "id",  # le 37 lingue dei programmi
+         "ru", "uk", "pl", "cs", "sk", "hu", "ro", "el", "nl", "sv", "da", "nb", "is", "et", "lv", "lt",
+         "tr", "ar", "he", "ur", "bn", "th", "ko", "tl", "af"]
+RTL = {"ar", "he", "ur"}
+EN = json.load(open("tools/i18n/en.json", encoding="utf-8"))
+def load(l):  # una voce che manca in una lingua (per esempio una notizia non ancora tradotta) si prende dall'inglese
+    t = json.load(open(f"tools/i18n/{l}.json", encoding="utf-8"))
+    return {k: ({**EN[k], **t[k]} if isinstance(EN[k], dict) and k in t else t.get(k, EN[k])) for k in EN} | {k: v for k, v in t.items() if k not in EN}
+I = {l: load(l) for l in LANGS}
 ver = {NAME.get(p, p): t.lstrip("v") for p, (t, _) in rel.items()}
 AUTO = json.load(open("src/auto.json", encoding="utf-8"))["programs"]
 def main_files(repo):
@@ -200,10 +207,14 @@ for l in LANGS:
     jsT = json.dumps({"js": t["js"], "sys": t["sys"], "kind": t["kind"]}, ensure_ascii=False)
     out = TPL
     fam = "family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600"
-    fam += {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700"}.get(l, "")
+    fam += {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700",
+            "zh-tw": "&family=Noto+Sans+TC:wght@400;700", "ko": "&family=Noto+Sans+KR:wght@400;700", "ar": "&family=Noto+Sans+Arabic:wght@400;600",
+            "ur": "&family=Noto+Sans+Arabic:wght@400;600", "he": "&family=Noto+Sans+Hebrew:wght@400;600", "bn": "&family=Noto+Sans+Bengali:wght@400;600",
+            "th": "&family=Noto+Sans+Thai:wght@400;600", "el": "&family=Noto+Sans:wght@400;600", "ru": "&family=Noto+Sans:wght@400;600",
+            "uk": "&family=Noto+Sans:wght@400;600"}.get(l, "")
     fontlink = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                 f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fam}&display=swap">')
-    rep = {"fontlink": fontlink, "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT}
+    rep = {"fontlink": fontlink, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT}
     for k, v in rep.items(): out = out.replace("{{" + k + "}}", v)
     def sub(m):
         k = m.group(1)
