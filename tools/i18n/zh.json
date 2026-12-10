@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "新内容",
+"nyarot030_p": "YA-ROT 0.3.0：与 PstRotator 相同的继电器板（KMTronic 8/16 路，网络或 USB，Modbus），用于选择天线、切换固定扇区天线、按 FT8 程序的频率选择波段，并在转台转动时禁止发射；内置帮助（F1）可导出 PDF；界面支持 37 种语言；同一台电脑可运行多个实例，各有自己的设置。",
+"nyarot030_w": "新功能",
+"nyarot030_k": "维基",
 "nyarot020_p": "YA-ROT 0.2.0，新程序：天线转台控制（Prosistel、Yaesu GS-232、SPID、EasyComm、DCU-1，以及通过 rotctld 支持的所有 Hamlib 转台）。始终置顶的紧凑条，占 1366×768 屏幕不到 15%，带可点击的方位表盘和简化地图；可选大洲或全球方位等距地图；同一转台最多 4 副带偏移角的天线；按大洲划分的指向区域；超转警告和禁止扇区；即使没有仰角也能跟踪月亮、太阳、卫星和射电源；支持 AirScout、WSJT-X、JTDX、MSHV 和 NBMODES；KC2G 的 MUF 和极光卵；10 位网格定位和来自 Copernicus DEM 的地面高度。",
 "nyarot020_w": "新功能",
 "nyarot020_k": "维基",

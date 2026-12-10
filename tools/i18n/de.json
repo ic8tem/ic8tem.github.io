@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Neuigkeiten",
+"nyarot030_p": "YA-ROT 0.3.0: Relaiskarte wie in PstRotator (KMTronic 8/16 Relais über Netzwerk oder USB, Modbus) zur Antennenwahl, für feste Sektorantennen, zur Bandwahl nach der Frequenz der FT8-Programme und als TX-Sperre während der Rotor dreht; eingebaute Hilfe (F1) mit PDF-Export; Oberfläche in 37 Sprachen; mehrere Instanzen auf demselben PC, jede mit eigenen Einstellungen.",
+"nyarot030_w": "Neuheiten",
+"nyarot030_k": "Wiki",
 "nyarot020_p": "YA-ROT 0.2.0, ein neues Programm: Rotorsteuerung (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 und alle Hamlib-Rotoren über rotctld). Kompakte Leiste, immer im Vordergrund, weniger als 15 % eines 1366×768-Bildschirms, mit anklickbarer Azimutuhr und stilisierter Karte; optionale azimutale Karte für den Kontinent oder die Welt; bis zu 4 Antennen am selben Rotor mit Versatz; Zielzonen je Kontinent; Overlap-Warnung und gesperrte Sektoren; Mond, Sonne, Satelliten und Radioquellen auch ohne Elevation; AirScout, WSJT-X, JTDX, MSHV und NBMODES; MUF von KC2G und Polarlichtoval; 10-stelliger Locator und Geländehöhe aus dem Copernicus-DEM.",
 "nyarot020_w": "Neuheiten",
 "nyarot020_k": "Wiki",
