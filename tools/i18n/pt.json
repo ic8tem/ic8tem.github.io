@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novidades",
+"nyarot040_p": "YA-ROT 0.4.0: a barra horizontal ajusta-se em altura e largura arrastando as margens e move-se para onde quiseres (encaixa junto às margens superior e inferior); os botões ficam sempre visíveis, também em ecrãs 4K, e o clique direito oferece «Fechar o YA-ROT»; passar da barra para o mapa já não fecha o programa; corrigido o registo das definições; traduções completadas nas 37 línguas; ajuda e wiki em italiano, inglês, alemão, francês e espanhol.",
+"nyarot040_w": "Novidades",
+"nyarot040_k": "Wiki",
 "nyarot030_p": "YA-ROT 0.3.0: placa de relés como no PstRotator (KMTronic 8/16 relés por rede ou USB, Modbus) para escolher a antena, comutar antenas fixas por setores, selecionar a banda lida dos programas FT8 e bloquear o TX enquanto o rotor roda; ajuda integrada (F1) exportável em PDF; interface em 37 idiomas; várias instâncias no mesmo PC, cada uma com as suas definições.",
 "nyarot030_w": "Novidades",
 "nyarot030_k": "Wiki",

@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Neuigkeiten",
+"nyarot040_p": "YA-ROT 0.4.0: die waagerechte Leiste lässt sich durch Ziehen der Ränder in Höhe und Breite ändern und beliebig verschieben (sie rastet am oberen und unteren Rand ein); die Knöpfe bleiben auch auf 4K-Bildschirmen sichtbar, Rechtsklick bietet «YA-ROT beenden»; der Wechsel von der Leiste zur Karte schließt das Programm nicht mehr; Speichern der Einstellungen korrigiert; Übersetzungen in allen 37 Sprachen vervollständigt; Hilfe und Wiki auf Italienisch, Englisch, Deutsch, Französisch und Spanisch.",
+"nyarot040_w": "Neuheiten",
+"nyarot040_k": "Wiki",
 "nyarot030_p": "YA-ROT 0.3.0: Relaiskarte wie in PstRotator (KMTronic 8/16 Relais über Netzwerk oder USB, Modbus) zur Antennenwahl, für feste Sektorantennen, zur Bandwahl nach der Frequenz der FT8-Programme und als TX-Sperre während der Rotor dreht; eingebaute Hilfe (F1) mit PDF-Export; Oberfläche in 37 Sprachen; mehrere Instanzen auf demselben PC, jede mit eigenen Einstellungen.",
 "nyarot030_w": "Neuheiten",
 "nyarot030_k": "Wiki",

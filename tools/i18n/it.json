@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novità",
+"nyarot040_p": "YA-ROT 0.4.0: la striscia orizzontale si regola in altezza e larghezza trascinandone i bordi e si sposta dove vuoi (si aggancia vicino ai bordi alto e basso); i pulsanti restano sempre visibili anche sugli schermi 4K e c'è «Chiudi YA-ROT» col tasto destro; il passaggio dalla striscia alla mappa non chiude più il programma; corretto il salvataggio delle impostazioni; traduzioni completate nelle 37 lingue; aiuto e wiki in italiano, inglese, tedesco, francese e spagnolo.",
+"nyarot040_w": "Novità",
+"nyarot040_k": "Wiki",
 "nyarot030_p": "YA-ROT 0.3.0: scheda relè come in PstRotator (KMTronic 8/16 relè via rete o USB, Modbus) per scegliere l'antenna, commutare le antenne fisse a settori, selezionare la banda letta dai programmi FT8 e bloccare la TX mentre il rotore gira; aiuto dentro il programma (F1) esportabile in PDF; interfaccia in 37 lingue; più istanze sullo stesso PC, ognuna con le sue impostazioni.",
 "nyarot030_w": "Novità",
 "nyarot030_k": "Wiki",
