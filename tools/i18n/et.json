@@ -116,5 +116,12 @@
 "w_ela": "E-kiht",
 "w_ltv": "troposfääriline",
 "w_ip": "kaugjaam (kõrgemal transverteritega)",
-"v_ltv_140": "mis on prognoosis uut"
+"v_ltv_140": "mis on prognoosis uut",
+"pg_home": "Avaleht",
+"pg_dl": "Laadi alla oma süsteemile",
+"pg_all": "Kõik failid (GitHub Releases)",
+"pg_note_tr": "See leht on programmi GitHubi README tõlge.",
+"pg_note_orig": "See leht on programmi README GitHubis.",
+"pg_note_en": "Seda lehte pole veel sinu keelde tõlgitud: siin on ingliskeelne README.",
+"pg_note_old": "GitHubi README on pärast seda tõlget muutunud: ingliskeelne leht on ajakohane."
 }

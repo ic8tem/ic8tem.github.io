@@ -122,5 +122,12 @@
 "w_ela": "E 層",
 "w_ltv": "對流層",
 "w_ip": "遠端電台（加轉頻器可更高）",
-"v_ltv_140": "預報的新功能"
+"v_ltv_140": "預報的新功能",
+"pg_home": "首頁",
+"pg_dl": "下載適合您系統的版本",
+"pg_all": "所有檔案（GitHub Releases）",
+"pg_note_tr": "本頁是 GitHub 上該程式 README 的譯文。",
+"pg_note_orig": "本頁是 GitHub 上該程式的 README。",
+"pg_note_en": "本頁尚未翻譯成您的語言：以下為英文 README。",
+"pg_note_old": "此譯文之後 GitHub 上的 README 已有變更：英文頁面為最新。"
 }

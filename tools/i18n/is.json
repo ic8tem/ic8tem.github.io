@@ -116,5 +116,12 @@
 "w_ela": "E-lagið",
 "w_ltv": "veðrahvolf",
 "w_ip": "fjarstöð (hærra með transverterum)",
-"v_ltv_140": "nýtt í spánni"
+"v_ltv_140": "nýtt í spánni",
+"pg_home": "Heim",
+"pg_dl": "Sækja fyrir kerfið þitt",
+"pg_all": "Allar skrár (GitHub Releases)",
+"pg_note_tr": "Þessi síða er þýðing á README forritsins á GitHub.",
+"pg_note_orig": "Þessi síða er README forritsins á GitHub.",
+"pg_note_en": "Þessi síða er ekki enn þýdd á þitt tungumál: hér er enska README-skráin.",
+"pg_note_old": "README á GitHub hefur breyst síðan þessi þýðing var gerð: enska síðan er uppfærð."
 }

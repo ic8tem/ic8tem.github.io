@@ -116,5 +116,12 @@
 "w_ela": "E sluoksnis",
 "w_ltv": "troposferinis",
 "w_ip": "nuotolinė stotis (aukščiau su transverteriais)",
-"v_ltv_140": "kas naujo prognozėje"
+"v_ltv_140": "kas naujo prognozėje",
+"pg_home": "Pradžia",
+"pg_dl": "Atsisiųsti savo sistemai",
+"pg_all": "Visi failai (GitHub Releases)",
+"pg_note_tr": "Šis puslapis yra programos README iš GitHub vertimas.",
+"pg_note_orig": "Šis puslapis yra programos README iš GitHub.",
+"pg_note_en": "Šis puslapis dar neišverstas į tavo kalbą: štai README anglų kalba.",
+"pg_note_old": "README GitHub pasikeitė po šio vertimo: anglų puslapis yra naujausias."
 }

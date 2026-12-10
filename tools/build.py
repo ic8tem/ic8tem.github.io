@@ -32,21 +32,6 @@ def fix_links(md, repo):
     md = re.sub(r'href="([^"]+)"', lambda m: f'href="{absu(m.group(1), bool(re.search(r"\.(png|jpe?g|gif)$", m.group(1))))}"', md)
     return md
 
-PAGE = open("tools/program.tpl.html", encoding="utf-8").read()
-
-for fname, repo, slug, title, tag in PROGS:
-    md = open(f"src/readmes/{fname}.md", encoding="utf-8").read()
-    md = re.sub(r"(?m)^\[Italiano\]\(README\.md\).*\n", "", md)       # language switcher of the README
-    md = re.sub(r"(?m)^!\[[^\]]*\]\([^)]*splash[^)]*\)\s*\n", "", md)  # niente immagine di avvio (splash) nelle pagine: solo schermate vere
-    md = fix_links(md, repo)
-    body = markdown.markdown(md, extensions=["tables", "fenced_code", "md_in_html", "sane_lists"])
-    note = ("<p class=\"note\">This page is an English translation of the program's README, which on GitHub is in Italian.</p>"
-            if fname in TRANSLATED else "<p class=\"note\">This page is the English README of the program on GitHub.</p>")
-    out = (PAGE.replace("{{TITLE}}", html.escape(title)).replace("{{TAG}}", html.escape(tag))
-               .replace("{{REPO}}", repo).replace("{{SLUG}}", slug).replace("{{NOTE}}", note).replace("{{BODY}}", body))
-    open(f"programs/{slug}.html", "w", encoding="utf-8").write(out)
-    print("programs/%s.html" % slug, len(out))
-
 # ---------- download table ----------
 SYS = [  # key, Italian label, English label
     ("win64", "Windows 10/11 a 64 bit", "Windows 10/11 64-bit"),
@@ -146,6 +131,51 @@ def load(l):  # una voce che manca in una lingua (per esempio una notizia non an
     t = json.load(open(f"tools/i18n/{l}.json", encoding="utf-8"))
     return {k: ({**EN[k], **t[k]} if isinstance(EN[k], dict) and k in t else t.get(k, EN[k])) for k in EN} | {k: v for k, v in t.items() if k not in EN}
 I = {l: load(l) for l in LANGS}
+
+# ---------- program pages, one per language ----------
+# Body: src/readmes/<lang>/<file>.md (translation, first line "<!-- src: <sha1 of the English README> -->"),
+# otherwise the English README src/readmes/<file>.md with a note. Italian lives at programs/, the others at <lang>/programs/.
+import hashlib
+PAGE = open("tools/program.tpl.html", encoding="utf-8").read()
+FONTS = {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700",
+         "zh-tw": "&family=Noto+Sans+TC:wght@400;700", "ko": "&family=Noto+Sans+KR:wght@400;700", "ar": "&family=Noto+Sans+Arabic:wght@400;600",
+         "ur": "&family=Noto+Sans+Arabic:wght@400;600", "he": "&family=Noto+Sans+Hebrew:wght@400;600", "bn": "&family=Noto+Sans+Bengali:wght@400;600",
+         "th": "&family=Noto+Sans+Thai:wght@400;600", "el": "&family=Noto+Sans:wght@400;600", "ru": "&family=Noto+Sans:wght@400;600",
+         "uk": "&family=Noto+Sans:wght@400;600"}
+def prep(md, repo):
+    md = re.sub(r"(?m)^\[Italiano\]\(README\.md\).*\n", "", md)       # language switcher of the README
+    md = re.sub(r"(?m)^!\[[^\]]*\]\([^)]*splash[^)]*\)\s*\n", "", md)  # niente immagine di avvio (splash) nelle pagine: solo schermate vere
+    md = re.sub(r"^<!-- src: \w+ -->\n", "", md)
+    return markdown.markdown(fix_links(md, repo), extensions=["tables", "fenced_code", "md_in_html", "sane_lists"])
+for fname, repo, slug, title, tag in PROGS:
+    en_md = open(f"src/readmes/{fname}.md", encoding="utf-8").read()
+    en_sha = hashlib.sha1(en_md.encode("utf-8")).hexdigest()[:12]
+    for l in LANGS:
+        t = I[l]; e = lambda k: html.escape(t[k], quote=False)
+        tp = f"src/readmes/{l}/{fname}.md"; artdir = ""
+        if os.path.exists(tp):
+            md = open(tp, encoding="utf-8").read()
+            m = re.match(r"<!-- src: (\w+) -->", md)
+            if md.startswith("<!-- orig -->"): note = e("pg_note_orig")  # README originale (italiano) preso da GitHub
+            else: note = e("pg_note_tr") + ("" if m and m.group(1) == en_sha else " " + e("pg_note_old"))
+            md = re.sub(r"^<!-- orig -->\n", "", md)
+        else:
+            md = en_md; artdir = ' lang="en" dir="ltr"' if l in RTL else ' lang="en"'
+            note = e("pg_note_en") if l != "en" else ("This page is an English translation of the program's README, which on GitHub is in Italian."
+                                                      if fname in TRANSLATED else "This page is the English README of the program on GitHub.")
+        path = "" if l == "it" else f"{l}/"
+        opts = "".join(f'<option value="{"../../" if l != "it" else "../"}{"" if x == "it" else x + "/"}programs/{slug}.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
+        alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}programs/{slug}.html">' for x in LANGS)
+        out = (PAGE.replace("{{TITLE}}", html.escape(title)).replace("{{TAG}}", html.escape(t.get(f"tag_{slug}", tag)))
+                   .replace("{{REPO}}", repo).replace("{{SLUG}}", slug).replace("{{NOTE}}", f'<p class="note">{note}</p>')
+                   .replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{PATH}}", path)
+                   .replace("{{ROOT}}", "../" if l == "it" else "../../").replace("{{FONTS}}", FONTS.get(l, ""))
+                   .replace("{{LANGOPTS}}", opts).replace("{{ARTDIR}}", artdir).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", prep(md, repo)))
+        out = re.sub(r"\{\{(\w+)\}\}", lambda m: e(m.group(1)), out)
+        dest = f"{path}programs/{slug}.html"
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        open(dest, "w", encoding="utf-8").write(out)
+    print("programs/%s.html" % slug, "x", len(LANGS))
 ver = {NAME.get(p, p): t.lstrip("v") for p, (t, _) in rel.items()}
 AUTO = json.load(open("src/auto.json", encoding="utf-8"))["programs"]
 def main_files(repo):
@@ -189,7 +219,7 @@ for l in LANGS:
         tg = e(tag[1:]) if tag.startswith("@") else tag
         dl = "".join(f'<a href="https://github.com/ic8tem/{repo}/releases/download/{rtag}/{f}">⬇️ {lab}</a>' for lab, f in files)
         allsys = e("ela_bsd") if repo == "E-LAYER-ANALYZER" else e("all_sys")
-        links = (f'<a href="{root}programs/{slug}.html">{e("full_desc")}</a><a href="?p={repo}#download">{e("all_files")}</a><a href="https://github.com/ic8tem/{repo}">GitHub</a>'
+        links = (f'<a href="programs/{slug}.html">{e("full_desc")}</a><a href="?p={repo}#download">{e("all_files")}</a><a href="https://github.com/ic8tem/{repo}">GitHub</a>'
                  + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
         img = f'<img loading="lazy" src="{root}assets/shots/{slug}.jpg" alt="{name}">'
         b0, b1, _, _, badge = BANDPLAN[repo]

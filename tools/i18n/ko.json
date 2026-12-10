@@ -122,5 +122,12 @@
 "w_ela": "E층",
 "w_ltv": "대류권",
 "w_ip": "원격 무선기(트랜스버터로 더 높이)",
-"v_ltv_140": "예보의 새로운 점"
+"v_ltv_140": "예보의 새로운 점",
+"pg_home": "홈",
+"pg_dl": "내 시스템용 다운로드",
+"pg_all": "모든 파일(GitHub Releases)",
+"pg_note_tr": "이 페이지는 GitHub에 있는 프로그램 README의 번역입니다.",
+"pg_note_orig": "이 페이지는 GitHub에 있는 프로그램의 README입니다.",
+"pg_note_en": "이 페이지는 아직 귀하의 언어로 번역되지 않았습니다: 영어 README입니다.",
+"pg_note_old": "이 번역 이후 GitHub의 README가 바뀌었습니다: 영어 페이지가 최신입니다."
 }

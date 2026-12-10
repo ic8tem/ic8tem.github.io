@@ -224,5 +224,12 @@
 "nyagt130_p": "YA-GT 1.3.0 (since 1.0.2): new Propagation tab with the VOACAP forecast towards the clicked station or a locator (24 hours × 160-10 m bands, SNR, MUF, check against heard spots) and ready-made antennas, also on real Copernicus terrain; short and long path by clicking a bubble, greyline, many station logs read together, signed updates, 37 languages.",
 "nyagt130_w": "What's new",
 "nyaec1919_p": "YAEC 1.9.19 for macOS: it can also be installed with Homebrew (brew install --cask ic8tem/tap/yaec, with Mono and XQuartz). With the native Apple Silicon Mono, such as Homebrew's, YAEC closed as soon as its window appeared because of a Mono error in XGetIMValues: the launcher now turns off the XIM input method, which Latin-script languages do not need. Tested on GitHub's Intel and Apple Silicon Macs.",
-"nyaec1919_w": "What's new"
+"nyaec1919_w": "What's new",
+"pg_home": "Home",
+"pg_dl": "Download for your system",
+"pg_all": "All files (GitHub Releases)",
+"pg_note_tr": "This page is a translation of the program's README on GitHub.",
+"pg_note_orig": "This page is the README of the program on GitHub.",
+"pg_note_en": "This page is not translated into your language yet: here is the English README.",
+"pg_note_old": "The README on GitHub has changed since this translation: the English page is up to date."
 }

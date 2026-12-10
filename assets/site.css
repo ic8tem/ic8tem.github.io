@@ -125,7 +125,7 @@ footer{margin-top:64px;padding:28px 0 40px;border-top:1px solid var(--riga);colo
 .md{background:var(--carta);color:var(--inchiostro);border-top:7px solid var(--tramonto);border-radius:3px;padding:28px 34px;margin:24px 0;overflow-x:auto}
 .md a{color:#1F6E46}
 .md h1{font-family:var(--disp);font-size:44px;line-height:1;margin-top:0}
-.md h2{font-size:30px;margin-top:34px;border-bottom:1px solid var(--carta-riga);padding-bottom:4px}
+.md h2{color:inherit;font-size:30px;margin-top:34px;border-bottom:1px solid var(--carta-riga);padding-bottom:4px}
 .md h3{font-size:20px;margin-top:22px}
 .md p,.md li{max-width:80ch}
 .md img{max-width:100%;height:auto;border-radius:4px}

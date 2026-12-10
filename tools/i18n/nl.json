@@ -116,5 +116,12 @@
 "w_ela": "E-laag",
 "w_ltv": "troposferisch",
 "w_ip": "radio op afstand (hoger met transverters)",
-"v_ltv_140": "wat is er nieuw in de voorspelling"
+"v_ltv_140": "wat is er nieuw in de voorspelling",
+"pg_home": "Home",
+"pg_dl": "Download voor je systeem",
+"pg_all": "Alle bestanden (GitHub Releases)",
+"pg_note_tr": "Deze pagina is een vertaling van de README van het programma op GitHub.",
+"pg_note_orig": "Deze pagina is de README van het programma op GitHub.",
+"pg_note_en": "Deze pagina is nog niet in jouw taal vertaald: hier is de Engelse README.",
+"pg_note_old": "De README op GitHub is na deze vertaling gewijzigd: de Engelse pagina is actueel."
 }

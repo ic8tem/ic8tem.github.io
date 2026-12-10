@@ -116,5 +116,12 @@
 "w_ela": "E-skiktet",
 "w_ltv": "troposfärisk",
 "w_ip": "fjärradio (högre med transverter)",
-"v_ltv_140": "nyheter i prognosen"
+"v_ltv_140": "nyheter i prognosen",
+"pg_home": "Hem",
+"pg_dl": "Ladda ner för ditt system",
+"pg_all": "Alla filer (GitHub Releases)",
+"pg_note_tr": "Den här sidan är en översättning av programmets README på GitHub.",
+"pg_note_orig": "Den här sidan är programmets README på GitHub.",
+"pg_note_en": "Den här sidan är inte översatt till ditt språk än: här är den engelska README-filen.",
+"pg_note_old": "README på GitHub har ändrats sedan denna översättning: den engelska sidan är aktuell."
 }

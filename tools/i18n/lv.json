@@ -116,5 +116,12 @@
 "w_ela": "E slānis",
 "w_ltv": "troposfēra",
 "w_ip": "attālais raidītājs (augstāk ar transverteriem)",
-"v_ltv_140": "kas jauns prognozē"
+"v_ltv_140": "kas jauns prognozē",
+"pg_home": "Sākums",
+"pg_dl": "Lejupielādēt savai sistēmai",
+"pg_all": "Visi faili (GitHub Releases)",
+"pg_note_tr": "Šī lapa ir programmas README tulkojums no GitHub.",
+"pg_note_orig": "Šī lapa ir programmas README no GitHub.",
+"pg_note_en": "Šī lapa vēl nav iztulkota tavā valodā: te ir README angļu valodā.",
+"pg_note_old": "README GitHub ir mainījies kopš šī tulkojuma: angļu lapa ir aktuāla."
 }

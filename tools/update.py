@@ -72,6 +72,23 @@ for repo, pc in cfg["programs"].items():
                 open(dest, "w", encoding="utf-8").write(md); changes.append(f"{repo}: README aggiornato")
         except Exception as e:
             print(f"{repo}: README non letto ({e})")
+    # README dell'autore in altre lingue (per le pagine del sito in quella lingua): "readmes": {"it": "README.md", ...}
+    # "FILE#^english" = solo la parte prima di <a id="english"></a> (README bilingue)
+    for lang, spec in pc.get("readmes", {}).items():
+        try:
+            path, _, part = spec.partition("#")
+            md = get(f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/{path}")
+            if part.startswith("^"):
+                i = md.find(f'<a id="{part[1:]}"></a>')
+                if i >= 0: md = md[:i].rstrip() + "\n"
+            md = re.sub(r"(?m)^(\*\*[^*]+\*\*|\[[^\]]+\]\(README[^)]*\))( · (\*\*[^*]+\*\*|\[[^\]]+\]\(README[^)]*\)))+\s*\n", "", md)  # riga dei link alle lingue
+            md = "<!-- orig -->\n" + md
+            os.makedirs(f"src/readmes/{lang}", exist_ok=True)
+            dest = f"src/readmes/{lang}/{repo}.md"
+            if md.strip() and (not os.path.exists(dest) or md != open(dest, encoding="utf-8").read()):
+                open(dest, "w", encoding="utf-8").write(md); changes.append(f"{repo}: README {lang} aggiornato")
+        except Exception as e:
+            print(f"{repo}: README {lang} non letto ({e})")
 open("src/releases.json", "w", encoding="utf-8").write(json.dumps(rel, ensure_ascii=False))  # stesso formato di prima
 
 # ---------- 2. lezioni dei videocorsi ----------

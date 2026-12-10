@@ -116,5 +116,12 @@
 "w_ela": "E katmanı",
 "w_ltv": "troposferik",
 "w_ip": "uzaktaki telsiz (transverterlerle daha yukarı)",
-"v_ltv_140": "tahmindeki yenilikler"
+"v_ltv_140": "tahmindeki yenilikler",
+"pg_home": "Ana sayfa",
+"pg_dl": "Sisteminiz için indirin",
+"pg_all": "Tüm dosyalar (GitHub Releases)",
+"pg_note_tr": "Bu sayfa, programın GitHub'daki README dosyasının çevirisidir.",
+"pg_note_orig": "Bu sayfa, programın GitHub'daki README dosyasıdır.",
+"pg_note_en": "Bu sayfa henüz dilinize çevrilmedi: İngilizce README aşağıda.",
+"pg_note_old": "Bu çeviriden sonra GitHub'daki README değişti: İngilizce sayfa güncel."
 }

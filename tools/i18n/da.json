@@ -116,5 +116,12 @@
 "w_ela": "E-laget",
 "w_ltv": "troposfærisk",
 "w_ip": "fjernradio (højere med transvertere)",
-"v_ltv_140": "nyt i prognosen"
+"v_ltv_140": "nyt i prognosen",
+"pg_home": "Forside",
+"pg_dl": "Hent til dit system",
+"pg_all": "Alle filer (GitHub Releases)",
+"pg_note_tr": "Denne side er en oversættelse af programmets README på GitHub.",
+"pg_note_orig": "Denne side er programmets README på GitHub.",
+"pg_note_en": "Denne side er endnu ikke oversat til dit sprog: her er den engelske README.",
+"pg_note_old": "README på GitHub er ændret siden denne oversættelse: den engelske side er opdateret."
 }

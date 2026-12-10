@@ -211,5 +211,12 @@
 "nyagt130_p": "YA-GT 1.3.0 (1.0.2 óta): új Terjedés fül VOACAP-előrejelzéssel a kattintott állomás vagy egy lokátor felé (24 óra × 160–10 m-es sávok, SNR, MUF, összevetés a hallott spotokkal) és kész antennákkal, valós Copernicus-terepen is; rövid és hosszú út egy buborékra kattintva, szürkevonal, sok állomásnapló együttes olvasása, aláírt frissítések, 37 nyelv.",
 "nyagt130_w": "Újdonságok",
 "nyaec1919_p": "YAEC 1.9.19 macOS-re: Homebrew-val is telepíthető (brew install --cask ic8tem/tap/yaec, Monóval és XQuartz-cal). A natív Apple Silicon Monóval, mint a Homebrew-é, a YAEC az ablak megjelenésekor bezárult egy Mono-hiba miatt az XGetIMValues-ban: az indító most kikapcsolja az XIM beviteli módszert, amelyre a latin betűs nyelveknek nincs szükségük. A GitHub Intel és Apple Silicon Macjein tesztelve.",
-"nyaec1919_w": "Újdonságok"
+"nyaec1919_w": "Újdonságok",
+"pg_home": "Kezdőlap",
+"pg_dl": "Letöltés a rendszeréhez",
+"pg_all": "Minden fájl (GitHub Releases)",
+"pg_note_tr": "Ez az oldal a program GitHubon lévő README-jének fordítása.",
+"pg_note_orig": "Ez az oldal a program README-je a GitHubon.",
+"pg_note_en": "Ez az oldal még nincs lefordítva az ön nyelvére: itt az angol README.",
+"pg_note_old": "A GitHubon lévő README e fordítás óta megváltozott: az angol oldal naprakész."
 }

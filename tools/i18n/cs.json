@@ -211,5 +211,12 @@
 "nyagt130_p": "YA-GT 1.3.0 (od 1.0.2): nová záložka Šíření s předpovědí VOACAP ke kliknuté stanici nebo lokátoru (24 hodin × pásma 160–10 m, SNR, MUF, porovnání se slyšenými spoty) a hotovými anténami, i na skutečném terénu Copernicus; krátká a dlouhá cesta kliknutím na bublinu, šedá linie, mnoho staničních deníků čtených najednou, podepsané aktualizace, 37 jazyků.",
 "nyagt130_w": "Co je nového",
 "nyaec1919_p": "YAEC 1.9.19 pro macOS: lze ho nainstalovat i přes Homebrew (brew install --cask ic8tem/tap/yaec, s Mono a XQuartz). S nativním Mono pro Apple Silicon, jako je to z Homebrew, se YAEC zavřel hned po objevení okna kvůli chybě Mono v XGetIMValues: spouštěč teď vypíná vstupní metodu XIM, kterou jazyky psané latinkou nepotřebují. Vyzkoušeno na Macích GitHubu s Intelem i Apple Silicon.",
-"nyaec1919_w": "Co je nového"
+"nyaec1919_w": "Co je nového",
+"pg_home": "Domů",
+"pg_dl": "Stáhnout pro váš systém",
+"pg_all": "Všechny soubory (GitHub Releases)",
+"pg_note_tr": "Tato stránka je překladem README programu na GitHubu.",
+"pg_note_orig": "Tato stránka je README programu na GitHubu.",
+"pg_note_en": "Tato stránka zatím není přeložena do vašeho jazyka: zde je anglické README.",
+"pg_note_old": "README na GitHubu se od tohoto překladu změnilo: anglická stránka je aktuální."
 }

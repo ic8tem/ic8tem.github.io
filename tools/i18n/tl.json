@@ -116,5 +116,12 @@
 "w_ela": "E layer",
 "w_ltv": "tropospheric",
 "w_ip": "remote na radyo (mas mataas gamit ang transverter)",
-"v_ltv_140": "ano ang bago sa forecast"
+"v_ltv_140": "ano ang bago sa forecast",
+"pg_home": "Home",
+"pg_dl": "I-download para sa iyong sistema",
+"pg_all": "Lahat ng file (GitHub Releases)",
+"pg_note_tr": "Ang pahinang ito ay salin ng README ng programa sa GitHub.",
+"pg_note_orig": "Ang pahinang ito ay ang README ng programa sa GitHub.",
+"pg_note_en": "Hindi pa naisasalin ang pahinang ito sa iyong wika: narito ang README sa Ingles.",
+"pg_note_old": "Nagbago ang README sa GitHub mula sa pagsasaling ito: napapanahon ang pahinang Ingles."
 }

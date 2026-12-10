@@ -1,20 +1,42 @@
 {
- "_note": "Configurazione dell'aggiornamento automatico (tools/update.py, lanciato da .github/workflows/aggiorna-link.yml). readme: file del README inglese da copiare nel sito (null = README tradotto a mano, non si tocca). main: espressioni dei file principali, se diverse da quelle predefinite (YA-GT non ha AppImage: per Linux il tar.gz). exclude: file da non mettere nei download. readme \"README.md#english\": solo la parte inglese di un README bilingue.",
+ "_note": "Configurazione dell'aggiornamento automatico (tools/update.py, lanciato da .github/workflows/aggiorna-link.yml). readme: file del README inglese da copiare nel sito (null = README tradotto a mano, non si tocca). main: espressioni dei file principali, se diverse da quelle predefinite (YA-GT non ha AppImage: per Linux il tar.gz). exclude: file da non mettere nei download. readme \"README.md#english\": solo la parte inglese di un README bilingue. readmes: README dell'autore in altre lingue, copiati in src/readmes/<lingua>/ per le pagine dei programmi in quella lingua (le altre lingue sono traduzioni fatte a mano, con l'impronta del README inglese da cui vengono).",
  "programs": {
   "YA-NEC": {
-   "readme": "README.en.md"
+   "readme": "README.en.md",
+   "readmes": {
+    "it": "README.md",
+    "fr": "README.fr.md",
+    "de": "README.de.md",
+    "es": "README.es.md",
+    "pt": "README.pt.md",
+    "ja": "README.ja.md",
+    "ko": "README.ko.md"
+   }
   },
   "YA-MS": {
-   "readme": "README.en.md"
+   "readme": "README.en.md",
+   "readmes": {
+    "it": "README.md",
+    "de": "README.de.md",
+    "fr": "README.fr.md",
+    "es": "README.es.md",
+    "pt": "README.pt.md"
+   }
   },
   "YAEC": {
    "readme": "README.md"
   },
   "E-LAYER-ANALYZER": {
-   "readme": null
+   "readme": null,
+   "readmes": {
+    "it": "README.md"
+   }
   },
   "IP-TRX-CTRL": {
-   "readme": null
+   "readme": null,
+   "readmes": {
+    "it": "README.md"
+   }
   },
   "LIVETROPOVHF": {
    "readme": "README.md"
@@ -28,10 +50,16 @@
     "(mac-intel|osx-x64)\\.dmg$"
    ],
    "exclude": "\\.(sha256|sig)$|^YA-GT-mac-",
-   "readme_head": "# YA-GT\n\n![YA-GT](assets/screenshot-linux.jpg)\n\n"
+   "readme_head": "# YA-GT\n\n![YA-GT](assets/screenshot-linux.jpg)\n\n",
+   "readmes": {
+    "it": "README.md#^english"
+   }
   },
   "YA-ROT": {
-   "readme": null
+   "readme": null,
+   "readmes": {
+    "it": "README.md"
+   }
   }
  },
  "youtube": {

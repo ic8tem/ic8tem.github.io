@@ -116,5 +116,12 @@
 "w_ela": "E-laag",
 "w_ltv": "troposferies",
 "w_ip": "afgeleë radio (hoër met transverters)",
-"v_ltv_140": "wat is nuut in die voorspelling"
+"v_ltv_140": "wat is nuut in die voorspelling",
+"pg_home": "Tuis",
+"pg_dl": "Laai af vir jou stelsel",
+"pg_all": "Alle lêers (GitHub Releases)",
+"pg_note_tr": "Hierdie bladsy is 'n vertaling van die program se README op GitHub.",
+"pg_note_orig": "Hierdie bladsy is die program se README op GitHub.",
+"pg_note_en": "Hierdie bladsy is nog nie in jou taal vertaal nie: hier is die Engelse README.",
+"pg_note_old": "Die README op GitHub het sedert hierdie vertaling verander: die Engelse bladsy is op datum."
 }

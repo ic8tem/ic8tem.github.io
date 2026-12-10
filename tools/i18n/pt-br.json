@@ -116,5 +116,12 @@
 "w_ela": "camada E",
 "w_ltv": "troposférica",
 "w_ip": "rádio remoto (acima com transverters)",
-"v_ltv_140": "novidades da previsão"
+"v_ltv_140": "novidades da previsão",
+"pg_home": "Início",
+"pg_dl": "Baixe para o seu sistema",
+"pg_all": "Todos os arquivos (GitHub Releases)",
+"pg_note_tr": "Esta página é a tradução do README do programa no GitHub.",
+"pg_note_orig": "Esta página é o README do programa no GitHub.",
+"pg_note_en": "Esta página ainda não foi traduzida para o seu idioma: aqui está o README em inglês.",
+"pg_note_old": "O README no GitHub mudou desde esta tradução: a página em inglês está atualizada."
 }
