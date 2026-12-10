@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **VHF/UHF troposferinis sklidimas realiuoju laiku radijo mėgėjams — IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF viename žemėlapyje sujungia tropo prognozę ir tai, kas iš tikrųjų vyksta eteryje nuo 144 MHz ir aukščiau.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Ką ji daro
 - **Prognozė** – Hepburn ir F5LEN tropo žemėlapiai, sujungti visam pasauliui; izobaros, 850 hPa izotermos ir temperatūros inversija (Open-Meteo).

@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **VHF/UHF troposfēriskā izplatīšanās reāllaikā radioamatieriem — no IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF vienā kartē apvieno tropo prognozi un to, kas ēterā patiešām notiek no 144 MHz uz augšu.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Ko tā dara
 - **Prognoze** – Hepburn un F5LEN tropo kartes, apvienotas visai pasaulei; izobāras, 850 hPa izotermas un temperatūras inversija (Open-Meteo).

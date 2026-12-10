@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **VHF/UHF troposfærísk útbreiðsla í rauntíma fyrir radíóamatöra — eftir IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF setur á eitt kort tropo-spána og það sem raunverulega gerist í loftinu frá 144 MHz og upp.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Hvað það gerir
 - **Spá** – tropo-kort Hepburn og F5LEN, sameinuð um allan heim; jafnþrýstilínur, 850 hPa jafnhitalínur og hitahvörf (Open-Meteo).

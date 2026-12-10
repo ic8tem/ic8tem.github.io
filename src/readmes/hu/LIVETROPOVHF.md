@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Élő VHF/UHF troposzférikus terjedés rádióamatőröknek — IC8TEM-től**
@@ -6,6 +6,10 @@
 A LIVETROPOVHF egyetlen térképen mutatja a tropo-előrejelzést és azt, ami 144 MHz-től felfelé valóban történik a sávokon.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Mit csinál
 - **Előrejelzés** – Hepburn és F5LEN tropo-térképei világszerte összefésülve; izobárok, 850 hPa-os izotermák és hőmérsékleti inverzió (Open-Meteo).

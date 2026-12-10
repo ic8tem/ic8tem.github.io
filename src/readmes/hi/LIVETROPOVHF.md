@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **रेडियो एमेच्योर के लिए लाइव VHF/UHF ट्रोपोस्फ़ेरिक प्रोपेगेशन — IC8TEM द्वारा**
@@ -6,6 +6,10 @@
 LIVETROPOVHF एक ही मानचित्र पर ट्रोपो पूर्वानुमान और 144 MHz से ऊपर ऑन-एयर वास्तव में क्या हो रहा है, दोनों दिखाता है।
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## यह क्या करता है
 - **पूर्वानुमान** – Hepburn और F5LEN ट्रोपो मानचित्र, विश्वभर में संयुक्त; आइसोबार, 850 hPa आइसोथर्म और थर्मल इनवर्ज़न (Open-Meteo)।

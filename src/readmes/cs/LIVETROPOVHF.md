@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Troposférické šíření na VKV/UKV živě pro radioamatéry — od IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF spojuje na jedné mapě předpověď troposférického šíření a to, co se skutečně děje na pásmech od 144 MHz výše.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Co umí
 - **Předpověď** – tropo mapy Hepburn a F5LEN, sloučené pro celý svět; izobary, izotermy 850 hPa a teplotní inverze (Open-Meteo).

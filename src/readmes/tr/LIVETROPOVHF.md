@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Radyo amatörleri için canlı VHF/UHF troposferik yayılım — IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF, tropo tahminini ve 144 MHz'den yukarıda havada gerçekte olanları tek bir haritada birleştirir.
 
 ![sürüm](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platformlar](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Ne yapar
 - **Tahmin** – dünya çapında birleştirilmiş Hepburn ve F5LEN tropo haritaları; izobarlar, 850 hPa izotermleri ve termal inversiyon (Open-Meteo).

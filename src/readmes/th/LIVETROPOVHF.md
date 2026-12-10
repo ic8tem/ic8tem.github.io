@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **การแพร่กระจายคลื่นแบบโทรโพสเฟียร์ VHF/UHF แบบเรียลไทม์สำหรับนักวิทยุสมัครเล่น — โดย IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF รวมพยากรณ์ tropo และสิ่งที่เกิดขึ้นจริงบนอากาศตั้งแต่ 144 MHz ขึ้นไปไว้บนแผนที่เดียว
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## ทำอะไรได้บ้าง
 - **พยากรณ์** – แผนที่ tropo ของ Hepburn และ F5LEN รวมกันทั่วโลก; ไอโซบาร์, ไอโซเทิร์มที่ 850 hPa และการผกผันของอุณหภูมิ (Open-Meteo)

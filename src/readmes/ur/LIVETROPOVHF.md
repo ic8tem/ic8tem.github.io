@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **ریڈیو ایمیچرز کے لیے براہِ راست VHF/UHF ٹروپوسفیرک پروپیگیشن — از IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF ایک ہی نقشے پر tropo کی پیشگوئی اور 144 MHz سے اوپر فضا میں واقعتاً جو ہو رہا ہے، دونوں دکھاتا ہے۔
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## یہ کیا کرتا ہے
 - **پیشگوئی** – Hepburn اور F5LEN کے tropo نقشے، دنیا بھر میں یکجا؛ isobars، 850 hPa isotherms اور حرارتی inversion (Open-Meteo)۔

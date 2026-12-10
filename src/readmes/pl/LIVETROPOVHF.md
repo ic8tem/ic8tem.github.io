@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Propagacja troposferyczna VHF/UHF na żywo dla krótkofalowców — autor IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF łączy na jednej mapie prognozę tropo i to, co naprawdę dzieje się w eterze od 144 MHz w górę.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Co robi
 - **Prognoza** – mapy tropo Hepburna i F5LEN, połączone dla całego świata; izobary, izotermy 850 hPa i inwersja temperatury (Open-Meteo).

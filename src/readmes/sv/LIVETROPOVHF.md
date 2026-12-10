@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Troposfärisk VHF/UHF-utbredning i realtid för radioamatörer — av IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF samlar på en enda karta troposprognosen och det som verkligen händer på banden från 144 MHz och uppåt.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Vad det gör
 - **Prognos** – troposkartor från Hepburn och F5LEN, sammanfogade över hela världen; isobarer, isotermer vid 850 hPa och temperaturinversion (Open-Meteo).

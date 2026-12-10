@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Propagasi troposferik VHF/UHF secara langsung untuk radio amatir — oleh IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF menampilkan dalam satu peta prakiraan tropo dan apa yang benar-benar terjadi di udara dari 144 MHz ke atas.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Apa yang dilakukannya
 - **Prakiraan** – peta tropo Hepburn dan F5LEN, digabungkan untuk seluruh dunia; isobar, isoterm 850 hPa dan inversi suhu (Open-Meteo).

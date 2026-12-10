@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **アマチュア無線家のためのリアルタイム VHF/UHF 対流圏伝搬 — IC8TEM 作**
@@ -6,6 +6,10 @@
 LIVETROPOVHF は、tropo（対流圏伝搬）の予報と、144 MHz 以上で実際にバンド上で起きていることを 1 枚の地図に表示します。
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## 機能
 - **予報** – Hepburn と F5LEN の tropo マップを全世界で合成。等圧線、850 hPa 等温線、気温の逆転層（Open-Meteo）。

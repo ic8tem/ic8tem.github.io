@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **아마추어 무선사를 위한 실시간 VHF/UHF 대류권 전파 — IC8TEM 제작**
@@ -6,6 +6,10 @@
 LIVETROPOVHF는 대류권(tropo) 전파 예보와 144 MHz 이상에서 실제로 전파에 일어나고 있는 일을 하나의 지도에 보여줍니다.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## 기능
 - **예보** – Hepburn과 F5LEN의 tropo 지도를 전 세계적으로 합성; 등압선, 850 hPa 등온선과 기온 역전층(Open-Meteo).

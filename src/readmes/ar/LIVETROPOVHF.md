@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **الانتشار التروبوسفيري على VHF/UHF مباشرةً لهواة الراديو — من إعداد IC8TEM**
@@ -6,6 +6,10 @@
 يجمع LIVETROPOVHF على خريطة واحدة توقّع التروبو (tropo) وما يحدث فعلًا على الهواء من 144 MHz فما فوق.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## ماذا يفعل
 - **التوقع** – خرائط التروبو لـ Hepburn وF5LEN، مدموجة على مستوى العالم؛ خطوط تساوي الضغط (isobars)، وخطوط تساوي الحرارة عند 850 hPa والانقلاب الحراري (Open-Meteo).

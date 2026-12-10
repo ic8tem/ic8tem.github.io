@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **業餘無線電即時 VHF/UHF 對流層傳播 — IC8TEM 製作**
@@ -6,6 +6,10 @@
 LIVETROPOVHF 把對流層 (tropo) 傳播預報與 144 MHz 以上空中實際發生的情況放在同一張地圖上。
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## 功能
 - **預報** – Hepburn 與 F5LEN 的 tropo 地圖，合併為全球範圍；等壓線、850 hPa 等溫線與逆溫層（Open-Meteo）。

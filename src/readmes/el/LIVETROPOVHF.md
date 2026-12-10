@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Τροποσφαιρική διάδοση VHF/UHF σε πραγματικό χρόνο για ραδιοερασιτέχνες — από τον IC8TEM**
@@ -6,6 +6,10 @@
 Το LIVETROPOVHF βάζει σε έναν χάρτη την πρόβλεψη tropo και ό,τι πραγματικά συμβαίνει στον αέρα από τα 144 MHz και πάνω.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Τι κάνει
 - **Πρόβλεψη** – χάρτες tropo Hepburn και F5LEN, συγχωνευμένοι σε παγκόσμια κλίμακα· ισοβαρείς, ισόθερμες 850 hPa και θερμοκρασιακή αναστροφή (Open-Meteo).

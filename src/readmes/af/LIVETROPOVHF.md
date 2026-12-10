@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Regstreekse VHF/UHF-troposferiese voortplanting vir radioamateurs — deur IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF plaas die tropo-voorspelling en wat werklik in die lug gebeur vanaf 144 MHz en hoër op een kaart.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Wat dit doen
 - **Voorspelling** – Hepburn- en F5LEN-tropokaarte, wêreldwyd saamgevoeg; isobare, 850 hPa-isoterme en termiese inversie (Open-Meteo).

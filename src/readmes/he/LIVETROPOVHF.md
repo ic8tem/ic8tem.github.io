@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **התפשטות טרופוספרית ב-VHF/UHF בזמן אמת לחובבי רדיו — מאת IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF מציגה על מפה אחת את תחזית הטרופו ואת מה שקורה באמת באוויר מ-144 MHz ומעלה.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## מה היא עושה
 - **תחזית** – מפות הטרופו של Hepburn ושל F5LEN, ממוזגות לכל העולם; איזוברים, איזותרמות 850 hPa והיפוך טמפרטורה (Open-Meteo).

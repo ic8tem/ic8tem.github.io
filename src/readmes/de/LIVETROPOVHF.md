@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Troposphärische VHF/UHF-Ausbreitung live für Funkamateure — von IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF bringt die Tropo-Vorhersage und das, was ab 144 MHz aufwärts wirklich auf den Bändern los ist, auf eine Karte.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Was es macht
 - **Vorhersage** – Tropo-Karten von Hepburn und F5LEN, weltweit zusammengeführt; Isobaren, 850-hPa-Isothermen und Temperaturinversion (Open-Meteo).

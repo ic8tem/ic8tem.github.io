@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Тропосферное прохождение на УКВ в реальном времени для радиолюбителей — от IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF объединяет на одной карте прогноз тропо и то, что реально происходит в эфире начиная со 144 МГц.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Что делает программа
 - **Прогноз** – карты тропо Hepburn и F5LEN, объединённые по всему миру; изобары, изотермы 850 гПа и температурная инверсия (Open-Meteo).

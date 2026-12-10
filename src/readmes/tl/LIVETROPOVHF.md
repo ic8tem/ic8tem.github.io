@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Live na tropospheric propagation sa VHF/UHF para sa mga radio amateur — gawa ni IC8TEM**
@@ -6,6 +6,10 @@
 Pinagsasama ng LIVETROPOVHF sa iisang mapa ang tropo forecast at kung ano talaga ang nangyayari sa himpapawid mula 144 MHz pataas.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Ano ang ginagawa nito
 - **Forecast** – mga tropo map ng Hepburn at F5LEN, pinagsama para sa buong mundo; mga isobar, isotherm sa 850 hPa at thermal inversion (Open-Meteo).

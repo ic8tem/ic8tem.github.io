@@ -1,4 +1,4 @@
-<!-- src: 40cc9a7f0aa9 -->
+<!-- src: af031b03fca8 -->
 # LIVETROPOVHF
 
 **Propagare troposferică VHF/UHF în timp real pentru radioamatori — de IC8TEM**
@@ -6,6 +6,10 @@
 LIVETROPOVHF reunește pe o singură hartă prognoza tropo și ceea ce se întâmplă cu adevărat în eter de la 144 MHz în sus.
 
 ![release](https://img.shields.io/github/v/release/ic8tem/LIVETROPOVHF) ![platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Raspberry%20Pi%20%7C%20Mac-blue) ![.NET](https://img.shields.io/badge/.NET-10-purple)
+
+![LIVETROPOVHF](docs/img/schermata-mappa-linux.jpg)
+
+![LIVETROPOVHF](docs/img/schermata-previsione-linux.jpg)
 
 ## Ce face
 - **Prognoză** – hărțile tropo Hepburn și F5LEN, îmbinate la nivel mondial; izobare, izoterme la 850 hPa și inversiune termică (Open-Meteo).
