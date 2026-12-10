@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novità",
+"nyarot060_p": "YA-ROT 0.6.0: beacon da 50 MHz a 47 GHz, soprattutto dai 1296 MHz in su (elenco IARU Regione 1, raggiungibili o dietro l'orizzonte, un clic punta); rotore nord passante o sud passante; primo avvio completo con rotore, lingua, vista e tema; memorie di puntamento, parcheggio automatico, taratura guidata, N1MM in tutte e due le direzioni, scorciatoie da tastiera, temi notturni; strisce regolabili che restano dentro lo schermo anche sui monitor 4K; file di log per le segnalazioni.",
+"nyarot060_w": "Novità",
+"nyarot060_k": "Wiki",
 "nyarot050_p": "YA-ROT 0.5.0: aggiornamento automatico con avviso. Il programma controlla da solo su GitHub le versioni nuove; su Windows scarica il setup, lo verifica con impronta SHA-256 e firma digitale e chiede «Installa adesso / Più tardi», poi si riapre aggiornato con impostazioni e dati intatti. Corretto anche il clic su «Mappa» dalla striscia che chiudeva il programma. Chi ha la 0.4.0 installa la 0.5.0 a mano un'ultima volta.",
 "nyarot050_w": "Novità",
 "nyarot050_k": "Wiki",

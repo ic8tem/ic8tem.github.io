@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Neuigkeiten",
+"nyarot060_p": "YA-ROT 0.6.0: Baken von 50 MHz bis 47 GHz, vor allem ab 1296 MHz (IARU-Region-1-Liste, erreichbar oder hinter dem Horizont, ein Klick richtet aus); Rotoren mit Endanschlag Nord oder Süd; vollständiger erster Start mit Rotor, Sprache, Ansicht und Design; Richtungsspeicher, automatisches Parken, geführte Kalibrierung, N1MM in beide Richtungen, Tastenkürzel, Nachtdesigns; einstellbare Leisten, die auch auf 4K-Monitoren im Bildschirm bleiben; Logdatei für Fehlermeldungen.",
+"nyarot060_w": "Neuheiten",
+"nyarot060_k": "Wiki",
 "nyarot050_p": "YA-ROT 0.5.0: automatische Aktualisierung mit Hinweis. Das Programm prüft selbst auf GitHub, ob es neue Versionen gibt; unter Windows lädt es das Setup, prüft es mit SHA-256-Prüfsumme und digitaler Signatur und fragt «Jetzt installieren / Später», danach öffnet es sich aktualisiert, Einstellungen und Daten bleiben. Außerdem korrigiert: der Klick auf «Karte» in der Leiste schloss das Programm. Wer 0.4.0 hat, installiert 0.5.0 ein letztes Mal von Hand.",
 "nyarot050_w": "Neuheiten",
 "nyarot050_k": "Wiki",

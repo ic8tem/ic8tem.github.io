@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novedades",
+"nyarot060_p": "YA-ROT 0.6.0: balizas de 50 MHz a 47 GHz, sobre todo desde 1296 MHz (lista IARU Región 1, alcanzables o tras el horizonte, un clic apunta); rotores con tope al norte o al sur; primer inicio completo con rotor, idioma, vista y tema; memorias de apuntamiento, aparcamiento automático, calibración guiada, N1MM en los dos sentidos, atajos de teclado, temas nocturnos; barras ajustables que quedan dentro de la pantalla también en 4K; archivo de registro para los informes.",
+"nyarot060_w": "Novedades",
+"nyarot060_k": "Wiki",
 "nyarot050_p": "YA-ROT 0.5.0: actualización automática con aviso. El programa comprueba solo en GitHub si hay versiones nuevas; en Windows descarga el setup, lo verifica con huella SHA-256 y firma digital y pregunta «Instalar ahora / Más tarde», luego se vuelve a abrir actualizado con ajustes y datos intactos. Corregido también: el clic en «Mapa» desde la barra cerraba el programa. Con la 0.4.0, instala la 0.5.0 a mano una última vez.",
 "nyarot050_w": "Novedades",
 "nyarot050_k": "Wiki",
