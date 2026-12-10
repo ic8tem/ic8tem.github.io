@@ -1,4 +1,6 @@
 {
+"nyanec1111_w": "What's new",
+"nyanec1111_p": "YA-NEC 1.11.1 (since 1.10.0): new PDF sheet tab for the antenna with a dimensioned drawing to scale, hole positions along the boom and a warning for holes closer than 1 cm, boom correction with cut lengths, E and H patterns, second polarisation and stacks; Geometry > Copy: insert dual polarisation (elements turned 90° and moved by insulator + half the boom); Search the manual (Ctrl+F), in English too; tables read the other way round; tested on Mac and installable with Homebrew.",
 "news_more": "Earlier news",
 "nip037_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7",
 "nip037_p": "IP-TRX-CTRL 0.3.7, remote control of your radio over the internet, is out. New: HamNoise neural noise reduction for voice and CW; VOX with a button next to PTT; notes between operator and listeners, also from the browser; listeners also hear whoever transmits (handy for nets); voice squelch; QSO recording to WAV; direct IPv6 connection with ports opened via PCP, which also gets past CGNAT; server without a window for a headless Raspberry Pi; WinKeyer emulation for N1MM, DXLog and QLog. Since 0.3.6: Opus audio, several listeners on one server, USB and MIDI CW key (VBand, Vail), QSO log to GridTracker, JTAlert and Log4OM with ADIF export for LoTW, networked Icom radios with no PC next to them. GNU AGPL 3.0 licence.",

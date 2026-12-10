@@ -1,4 +1,6 @@
 {
+"nyanec1111_w": "新着",
+"nyanec1111_p": "YA-NEC 1.11.1（1.10.0から）：アンテナのPDFシートの新しいタブ（縮尺どおりの寸法図、ブーム上の穴位置、1 cm未満の穴の警告、切断長つきブーム補正、E面・H面パターン、第2偏波、スタック）；ジオメトリ > コピー：二偏波の挿入（エレメントを90°回転し、絶縁体＋ブーム半分だけ移動）；マニュアル検索（Ctrl+F、英語でも可）；縦横逆の表の読み取り；Macでのテスト、Homebrewでのインストール。",
 "news_more": "以前のお知らせ",
 "nip037_u": "https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7",
 "nip037_p": "IP-TRX-CTRL 0.3.7 を公開しました。インターネット経由で無線機をリモート操作するソフトです。新機能：音声と CW 用のニューラルノイズ除去 HamNoise、PTT の横のボタンで使う VOX、オペレーターとリスナーの間のメモ（ブラウザからも）、リスナーにも送信者の声が聞こえる機能（ネットに便利）、音声スケルチ、QSO の WAV 録音、PCP でポートを開く IPv6 直接接続（CGNAT も通過）、画面なしの Raspberry Pi 向けのウィンドウなしサーバー、N1MM・DXLog・QLog 向けの WinKeyer エミュレーション。0.3.6 から：Opus 音声、1 台のサーバーに複数のリスナー、USB・MIDI の CW キー（VBand、Vail）、GridTracker・JTAlert・Log4OM への QSO ログと LoTW 用 ADIF 出力、近くに PC がなくてもネットワーク接続の Icom 無線機。ライセンスは GNU AGPL 3.0。",
