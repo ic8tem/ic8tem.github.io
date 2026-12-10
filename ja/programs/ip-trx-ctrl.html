@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">このページはまだあなたの言語に翻訳されていません。英語の README を表示しています。</p>
-  <article class="md" lang="en">
+  <p class="note">このページは GitHub にあるプログラムの README の翻訳です。</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>インターネット経由で HF 無線機をリモート操作します：AES-256 で暗号化した双方向オーディオ（0.3.6 から Opus、それ以前のバージョンとブラウザーでは 8 kHz PCM）、Hamlib または TCI による CAT 制御（TCI では無線機のオーディオも扱え、サウンドカードもケーブルも不要）、PTT（CAT、RTS、DTR、VOX、TCI）、SSB では WAV メッセージ、CW ではテキストマクロのキーヤー、CW ウォーターフォールとデコーダー、スプリット用の VFO B、送信出力、スマートフォン・タブレット・PC のブラウザーから何もインストールせずにアクセス（0.3.1 から）、SWR 保護（警告と送信ロック）、最大送信時間、無線機の前にいる人を優先、受信専用クライアント、無線機のコントロール（NR、NB、Notch、ATT、プリアンプ、AGC、コンプレッサー、スケルチ、ALC）、バンド、ステップ、メモリー、無線機のパンアダプター（Icom は CI-V、SDR は TCI）、サーバー側サウンドカードのミュート。クライアント側：ローカルの rigctld と仮想オーディオケーブルによるデジタルモードソフト（WSJT-X、JTDX、fldigi…）、シリアルポートに接続するフットスイッチ PTT と機械式 CW キー、USB および MIDI の CW キー（VBand、Vail）とエレキー（iambic）、ロギングソフト（GridTracker、JTAlert、Log4OM）への UDP による QSO ログ送信と ADIF エクスポート。サーバー側：1 人が運用している間に複数人が同時に受信可能、ネットワーク接続の Icom 無線機（IC-7610、IC-9700、IC-705…）を USB ケーブルなしで、wfview のように（0.3.6 から）。0.3.9 から：DeepCW ニューラルネットワークによる CW デコード（ノイズ以下でも、自動微調整付き）、SkyRoof 風（VE3NEA）の CW ウォーターフォールとコントラスト・パレット、RAM 使用量の削減、ルーター探索での CPU の無駄をなくしました。0.3.8 から：MQTT ブローカーへの暗号化（TLS）接続、セッションごとの一時鍵、コード試行回数の全体制限。0.3.7 から：音声と CW 用のニューラルノイズリダクション（HamNoise）、PTT の隣のボタンによる VOX、音声スケルチ、オペレーターと受信者間のメモ、QSO 録音、PCP による IPv6 直接接続、ウィンドウなしのサーバー（ヘッドレス Raspberry Pi、systemd サービス）、ロギングソフト向けの WinKeyer エミュレーション。ポートは UPnP で開放して外部から確認し、可能な場合はリバース接続と UDP によるオーディオを使います。</p>
+<p>両方の PC で使う 1 つのプログラムです：<strong>サーバー</strong>（無線機を接続する側）と <strong>クライアント</strong>（オペレーター側）。役割は初回起動時に選び、入れ替えることもできます。</p>
+<p>対応バージョン：Windows 10/11 64 ビット・32 ビット・ARM、Windows 7 SP1、8、8.1（64 ビットと 32 ビット）、Linux（Debian 系、Fedora、openSUSE、Arch、Slackware、Alpine、すべてに使える AppImage）、Raspberry Pi 64 ビットと 32 ビット、macOS Apple Silicon と Intel。</p>
+<h2>ダウンロード</h2>
+<p>ファイルは <strong>Releases</strong> ページにあります。各リリースの先頭に «お使いのシステム用のバージョンをダウンロード» という表があり、各パッケージへの直接リンクがあります。</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>ディストリビューション</th>
+<th>ダウンロードするファイル</th>
+<th>自動更新</th>
+<th>備考</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64 ビット</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code>（ポータブル：<code>…-win-x64-portatile.zip</code>）</td>
+<td>あり</td>
+<td>Hamlib 同梱。セットアップではデジタルモードソフト用の仮想オーディオケーブル VB-CABLE も提案</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32 ビット</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code>（ポータブル：<code>…-win-x86-portatile.zip</code>）</td>
+<td>あり</td>
+<td>Hamlib 同梱</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1、8、8.1</strong>（64 ビットと 32 ビット）</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> または <code>…-win7-x86-setup.exe</code>（ポータブル：<code>…-win7-x64-portatile.zip</code>、<code>…-win7-x86-portatile.zip</code>）</td>
+<td>あり</td>
+<td>0.3.5 から、.NET 6（これらの Windows で動く最後のもの）を使用。Hamlib 同梱。<code>-win-</code> パッケージには Windows 10 または 11 が必要</td>
 </tr>
 <tr>
-<td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><strong>Windows ARM</strong>（Snapdragon）</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code>（ポータブル：<code>…-win-arm64-portatile.zip</code>）</td>
+<td>あり</td>
+<td>Hamlib 同梱（x64 の rigctld を Windows 11 のエミュレーションで実行）</td>
 </tr>
 <tr>
-<td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
+<td><strong>Debian、Ubuntu、Mint</strong>（x86_64）</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>なし、通知のみ</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> で Hamlib もインストール</td>
 </tr>
 <tr>
-<td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><strong>Fedora、openSUSE、RHEL</strong></td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code>（または <code>.aarch64.rpm</code>、<code>.armv7hl.rpm</code>）</td>
+<td>なし、通知のみ</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> または <code>sudo zypper install ./&lt;file&gt;.rpm</code>。Hamlib を推奨（<code>hamlib</code>）</td>
 </tr>
 <tr>
-<td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><strong>Arch、Manjaro、EndeavourOS、Arch Linux ARM</strong></td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code>（または <code>-aarch64</code>）</td>
+<td>なし、通知のみ</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> で Hamlib もインストール</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong>（x86_64 と ARM64）</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code>（または <code>-aarch64-</code>）</td>
+<td>なし、通知のみ</td>
+<td>root で <code>installpkg &lt;file&gt;.txz</code>（以降のバージョン：<code>upgradepkg</code>）。Hamlib は SlackBuilds から</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>あらゆる Linux</strong>（x86_64 と ARM64）</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code>（または <code>-aarch64</code>）</td>
+<td>あり</td>
+<td>単一ファイル：実行権限を付けて起動。Hamlib と ALSA はシステムのもの</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 ポータブル</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>あり</td>
+<td>展開して起動。Hamlib はパッケージマネージャーから</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong>（32 ビット）</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>提供なし：プログラムの基盤である .NET 8 は、PC 向け 32 ビット Linux には存在しない</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong>（musl、x86_64 と ARM64）</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code>（または <code>-linux-musl-arm64-</code>）</td>
+<td>あり</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
-<td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><strong>Raspberry Pi（ARM）</strong></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code>（Raspberry Pi OS 64 ビット）または <code>…_armhf.deb</code>（32 ビット）</td>
+<td>なし、通知のみ</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> で Hamlib もインストール。自動更新にはポータブル版 <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> または <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>ポータブル版はあり</td>
+<td>Hamlib は SlackBuilds から（<code>hamlib</code>）</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>、<code>ip-trx-ctrl-….armv7hl.rpm</code> または <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>ポータブル版はあり</td>
+<td>32 ビット ARM。Hamlib はパッケージマネージャーから</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>提供なし：.NET 8 には公式の FreeBSD 版がない（コミュニティビルドのみで、送信機を制御するプログラムには不適）</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code>（Apple Silicon）または <code>…-osx-x64.dmg</code>（Intel）。アプリのみ：<code>…-app.zip</code></td>
+<td>あり（アプリが Applications または書き込み可能な別フォルダーにある場合）</td>
+<td>Hamlib は <code>brew install hamlib</code> で。初回起動時はアプリを右クリック › 開く</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>パッケージマネージャーでインストール</h3>
+<p><strong>macOS — Homebrew</strong>（Apple Silicon と Intel、<a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>）：</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>：<code>winget install ic8tem.IP-TRX-CTRL</code>（x64、x86、ARM64）。Microsoft がパッケージを承認し次第利用可能（<a href="https://github.com/microsoft/winget-pkgs/pull/494933">リクエスト</a>）。</p>
+<h2>自動更新</h2>
+<p><strong>0.3.2</strong> からプログラムは自分で更新します。起動時とその後 6 時間ごとに、ここ GitHub で公開されている最新バージョンを確認し、新しければその PC 用のパッケージをダウンロードし、サイズと SHA-256 フィンガープリントを確認してから新しいバージョンで再起動します。これは <strong>セッションが動作しておらず、何も送信していないときにだけ</strong> 行われます。セッションが開いている場合、新バージョンは待機し、セッション終了後すぐにインストールされます。電源を入れたままのサーバーは、同じ設定のまま自分で更新・再起動します。設定、鍵、ペアリング、ログには手を触れません。</p>
+<p>自動更新されるもの：Windows のインストーラーとポータブル zip、ポータブル tar.gz アーカイブ（Linux、Raspberry Pi、Alpine）、AppImage、Mac の IP-TRX-CTRL.app（Applications またはユーザーが書き込める別フォルダーに移動したもの）。</p>
+<p>システムのパッケージマネージャー用パッケージは自動更新 <strong>されません</strong>：<strong>.deb</strong>（Debian、Ubuntu、Mint、Raspberry Pi OS）、<strong>.rpm</strong>（Fedora、openSUSE）、<strong>Arch</strong>、<strong>Slackware</strong>。これらは root によって <code>/opt</code> にインストールされ、パッケージマネージャーの管理下にあります。プログラムは新バージョンの通知を表示するだけで、初回と同じコマンドでインストールします。自動更新を使いたい場合は、AppImage またはポータブル tar.gz を使ってください。</p>
+<p>自動更新は <strong>設定 › メインウィンドウ</strong>（«自動更新» チェックボックス）でオフにできます。通知は残り、«今すぐ更新» ボタンが表示されます。0.3.0 と 0.3.1 は自動更新しません：一度だけ手動で 0.3.2 をインストールすれば、以降のバージョンは自動で届きます。同じプロトコルの新バージョンは以前のバージョンと通信できます。いつかプロトコルが変わった場合は、最初の確認時（起動時または 6 時間以内）に 2 台の PC がそろえられます。</p>
+<p>何もインストールせずに <strong>ブラウザー</strong> から使うこともできます（0.3.1 から）：<a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a> を参照してください。</p>
+<h2>エラーとログ</h2>
+<p>プログラムはエラーを <code>errori.log</code> に、接続ログを <code>sessioni.log</code> に、データフォルダー内に書き込みます：</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
-<li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows：<code>%APPDATA%\IP-TRX-CTRL</code>（Win+R でパスを入力して Enter）</li>
+<li>Linux と Raspberry Pi：<code>~/.config/IP-TRX-CTRL</code></li>
+<li>macOS：<code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>プログラムから：<strong>設定 › データフォルダーを開く</strong>。問題を報告するには <strong>Issue</strong> を作成し、<code>errori.log</code>（接続の問題なら <code>sessioni.log</code> も）を添付してください。詳細は <code>docs/Registri-e-risoluzione-problemi.md</code> にあります。</p>
+<p>ドキュメントは <code>docs</code> フォルダーにあります。サードパーティーのコンポーネントのライセンス情報は <code>THIRD-PARTY-NOTICES.txt</code> と、プログラムの «情報とライセンス» ウィンドウにあります。</p>
+<p>用途の申告：アマチュア無線活動。</p>
+<h2>互換バージョン</h2>
+<p>サーバーとクライアントは同じプロトコルのバージョンでなければなりません：</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>バージョン</th>
+<th>プロトコル</th>
+<th>互換性</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>0.1.x のみ</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>すべての 0.2.x（一部の機能は両方の PC に最低バージョンが必要）</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>0.3.x のみ（10 桁の番号、固定のサーバーコード、サーバーに複数クライアント、送信の安全機能、パンアダプター。0.3.1 からブラウザーアクセス、0.3.2 から自動更新）</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>詳細と自動チェック：<a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>。</p>
+<h2>プロジェクトを支援する</h2>
+<p>IP-TRX-CTRL は無料です。役に立ったと思われ、開発を支援したい場合は：<a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>。</p>
+<h2>ライセンス</h2>
+<p>IP-TRX-CTRL はフリーソフトウェアです。Copyright (C) 2026 Costantino Cerrotta IC8TEM。<strong>GNU Affero General Public License バージョン 3 以降</strong>（AGPL-3.0-or-later、ファイル <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>）のもと、無保証で配布されます。これはネットワーク経由で使われるプログラム向けの条項を 1 つ加えた GPL 3 です：プログラムを改変し、その改変版をネットワーク経由で他者に使わせる人（例えば «ブラウザーアクセス» ページ）は、その人たちにもソースコードを提供しなければなりません。0.3.6 から適用。0.3.5 までのバージョンは GPL 3.0 以降のままです。2 つのライセンスは組み合わせ可能なため、他のプロジェクトの GPL 3 コード（例えば wfview）も引き続き利用できます。サードパーティーのコンポーネントのライセンスは <code>THIRD-PARTY-NOTICES.txt</code> にあります。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook グループ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

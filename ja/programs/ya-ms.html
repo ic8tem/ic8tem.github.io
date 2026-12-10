@@ -71,49 +71,49 @@
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">このページはまだあなたの言語に翻訳されていません。英語の README を表示しています。</p>
-  <article class="md" lang="en">
+  <p class="note">このページは GitHub にあるプログラムの README の翻訳です。</p>
+  <article class="md">
 <h1>YA-MS</h1>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
-<p><strong>YA-MS</strong> computes, live and as a forecast, the efficiency of meteor showers for amateur-radio <strong>meteor scatter</strong> contacts (50–432 MHz): where the radiants are, which hot spots to use, when the path works best and how much signal arrives.
-By Costantino Cerrotta IC8TEM. Free, for Windows, Linux, Raspberry Pi and Mac. Interface in 37 languages (Slovak added on 27/11/2026), wiki and manuals in 36.</p>
-<p><img alt="Forecast calculation: sky view, path map and hot spots" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
-<h2>What it does</h2>
+<p><strong>YA-MS</strong> は、アマチュア無線の <strong>meteor scatter</strong>（流星散乱）交信（50～432 MHz）における流星群の効率を、リアルタイムおよび予測として計算します。輻射点の位置、使うべきホットスポット、パスが最もよく開く時間帯、そして届く信号の強さがわかります。
+作者は Costantino Cerrotta IC8TEM。無料で、Windows、Linux、Raspberry Pi、Mac に対応。インターフェースは 37 言語（2026/11/27 にスロバキア語を追加）、Wiki とマニュアルは 36 言語。</p>
+<p><img alt="予測計算：天空図、パスマップ、ホットスポット" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-1.png" /></p>
+<h2>機能</h2>
 <ul>
-<li><strong>Forecast calculation</strong>: sky view with the radiants, path map with Hot A / Hot B, antenna lobe, PREV zones and best headings; a summary strip with the efficiency at the chosen moment (date and hours from −12 to +36 h).</li>
-<li><strong>Efficiency calculation</strong> hour by hour for every shower, compared with the DH9GCD formula, with the ready-made settings <em>Cautious</em> (default) and <em>As DJ5HG</em>.</li>
-<li><strong>Geometry and path loss</strong>: path loss (McKinley, ITU-R P.843) and link budget with cautious values.</li>
-<li><strong>Live data</strong>: flux of the SKiYMET meteor radars (Collm, Sodankylä) with an estimate at 50/144/432 MHz, the GRAVES radar, collection of MS spots from DX cluster, Reverse Beacon Network and PSKReporter (also MQTT), live traffic on a map.</li>
-<li><strong>Technical documents</strong>: sources with comparisons, calculation manual and efficiency explanation with all the equations.</li>
+<li><strong>予測計算</strong>：輻射点を表示する天空図、Hot A / Hot B を示すパスマップ、アンテナのローブ、PREV ゾーンと最適なビーム方向。選んだ時刻（日付と −12～+36 時間）の効率を示すサマリー帯。</li>
+<li><strong>効率計算</strong>：すべての流星群について 1 時間ごとに計算し、DH9GCD の式と比較。設定プリセット <em>慎重</em>（デフォルト）と <em>DJ5HG 方式</em> を用意。</li>
+<li><strong>ジオメトリとパスロス</strong>：パスロス（McKinley、ITU-R P.843）と、慎重な値によるリンクバジェット。</li>
+<li><strong>ライブデータ</strong>：SKiYMET 流星レーダー（Collm、Sodankylä）のフラックスと 50/144/432 MHz での推定値、GRAVES レーダー、DX クラスター・Reverse Beacon Network・PSKReporter（MQTT も）からの MS スポット収集、地図上のライブトラフィック。</li>
+<li><strong>技術資料</strong>：比較付きの出典、計算マニュアル、すべての式を含む効率の解説。</li>
 </ul>
-<p><img alt="Hourly efficiency calculation" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
-<p><img alt="Meteor radar flux" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
-<h2>Installation</h2>
-<p>From the <strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> page:
-- <strong>Windows</strong>: <code>...-windows-x64-setup.exe</code> (32-bit: <code>...-windows-x86-setup.exe</code>, ARM/Snapdragon: <code>...-windows-arm64-setup.exe</code>) or the portable zip;
-- <strong>Linux</strong>: <code>ya-ms_..._amd64.deb</code> or <code>...-linux-x64.tar.gz</code>;
-- <strong>Fedora, openSUSE</strong>: <code>ya-ms-....x86_64.rpm</code> or <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code> (<code>sudo dnf install</code> / <code>sudo zypper install</code>);
-- <strong>Arch, Manjaro, Arch Linux ARM</strong>: <code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code> (<code>sudo pacman -U</code>);
-- <strong>Slackware64, Slackware ARM64</strong>: <code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code> (<code>installpkg</code>);
-- <strong>AppImage</strong>: <code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>;
-- <strong>Flatpak</strong> (Linux x86_64): <code>YA-MS-...-linux-x86_64.flatpak</code> (<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>; update by installing the new package);
-- <strong>FreeBSD amd64</strong> (experimental, untested): <code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code> (see <code>LEGGIMI-FREEBSD.txt</code>);
-- <strong>Alpine Linux</strong> (musl): <code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>;
-- <strong>Raspberry Pi</strong>: <code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> or the 64- and 32-bit tar.gz;
-- <strong>Linux ARM</strong> (e.g. Slackware ARM64, armv7l boards): <code>...-linux-arm64.tar.gz</code> or <code>...-linux-armv7l.tar.gz</code>;
-- <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> or <code>...-mac-intel.dmg</code> (or the app.zip). If macOS blocks the first launch: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>. On macOS 11-13: the <code>...-mac-legacy-...</code> packages (.NET 8).
-- <strong>Mac with Homebrew</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (installs to Applications/YA-MS);</p>
-<p>Data stay in the <code>data</code> folder next to the program. Full instructions in the <strong><a href="https://github.com/ic8tem/YA-MS/wiki">wiki</a></strong> and in <code>LEGGIMI.txt</code>.</p>
-<p>From 1.8.0 YA-MS checks GitHub for a new version by itself and updates with one click (<strong>Updates</strong> button at the bottom), keeping the <code>data</code> folder; if program files are missing it offers to download them again.</p>
-<h2>Main source</h2>
-<p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: how to reach all of Europe on VHF all year round without great means). The other sources are listed in the program and in the wiki.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) whenever the <code>release</code> branch is updated (version from the <code>VERSION</code> file). Locally: <code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>. The documents in all languages are rebuilt with <code>tools/build_documenti.sh</code>.</p>
-<p>Radar data belong to their owners (University of Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).</p>
-<h2>License</h2>
-<p>YA-MS is free of charge for any noncommercial use (personal, amateur radio, study and research, also by schools, associations and public bodies) under the PolyForm Noncommercial License 1.0.0 (file <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>; the English text is authoritative). Commercial use is not allowed without the author's permission. It is distributed without any warranty. Versions up to 1.8.27 remain under the GNU GPL-3.0. Notice and third-party parts: <a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>.</p>
-<h2>Support the project</h2>
-<p>YA-MS is free. If you find it useful, you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<p><img alt="1 時間ごとの効率計算" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-2.png" /></p>
+<p><img alt="流星レーダーのフラックス" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/readme/en-3.png" /></p>
+<h2>インストール</h2>
+<p><strong><a href="https://github.com/ic8tem/YA-MS/releases/latest">Releases</a></strong> ページから：
+- <strong>Windows</strong>：<code>...-windows-x64-setup.exe</code>（32 ビット：<code>...-windows-x86-setup.exe</code>、ARM/Snapdragon：<code>...-windows-arm64-setup.exe</code>）またはポータブル zip。
+- <strong>Linux</strong>：<code>ya-ms_..._amd64.deb</code> または <code>...-linux-x64.tar.gz</code>。
+- <strong>Fedora、openSUSE</strong>：<code>ya-ms-....x86_64.rpm</code> または <code>.aarch64.rpm</code> / <code>.armv7hl.rpm</code>（<code>sudo dnf install</code> / <code>sudo zypper install</code>）。
+- <strong>Arch、Manjaro、Arch Linux ARM</strong>：<code>ya-ms-...-x86_64.pkg.tar.zst</code> / <code>-aarch64.pkg.tar.zst</code>（<code>sudo pacman -U</code>）。
+- <strong>Slackware64、Slackware ARM64</strong>：<code>ya-ms-...-x86_64-1_ic8tem.txz</code> / <code>-aarch64-1_ic8tem.txz</code>（<code>installpkg</code>）。
+- <strong>AppImage</strong>：<code>YA-MS-...-x86_64.AppImage</code> / <code>-aarch64.AppImage</code>。
+- <strong>Flatpak</strong>（Linux x86_64）：<code>YA-MS-...-linux-x86_64.flatpak</code>（<code>flatpak install --user ./YA-MS-...-linux-x86_64.flatpak</code>。更新は新しいパッケージをインストール）。
+- <strong>FreeBSD amd64</strong>（実験的、未テスト）：<code>YA-MS-...-freebsd-amd64-sperimentale.tar.gz</code>（<code>LEGGIMI-FREEBSD.txt</code> を参照）。
+- <strong>Alpine Linux</strong>（musl）：<code>YA-MS-...-alpine-x64.tar.gz</code> / <code>-alpine-arm64.tar.gz</code>。
+- <strong>Raspberry Pi</strong>：<code>ya-ms_..._arm64.deb</code> / <code>_armhf.deb</code> または 64 ビット・32 ビットの tar.gz。
+- <strong>Linux ARM</strong>（例：Slackware ARM64、armv7l ボード）：<code>...-linux-arm64.tar.gz</code> または <code>...-linux-armv7l.tar.gz</code>。
+- <strong>Mac</strong>：<code>...-mac-apple-silicon.dmg</code> または <code>...-mac-intel.dmg</code>（または app.zip）。macOS が初回起動をブロックした場合：システム設定 &gt; プライバシーとセキュリティ &gt; <strong>このまま開く</strong>。macOS 11～13 では <code>...-mac-legacy-...</code> パッケージ（.NET 8）。
+- <strong>Homebrew を使う Mac</strong>：<code>brew tap ic8tem/tap</code>、<code>brew trust --cask ic8tem/tap/ya-ms</code>、<code>brew install --cask ic8tem/tap/ya-ms</code>（Applications/YA-MS にインストール）。</p>
+<p>データはプログラムの隣の <code>data</code> フォルダーに保存されます。詳しい手順は <strong><a href="https://github.com/ic8tem/YA-MS/wiki">Wiki</a></strong> と <code>LEGGIMI.txt</code> にあります。</p>
+<p>1.8.0 から YA-MS は GitHub で新しいバージョンを自動的に確認し、ワンクリックで更新します（下部の <strong>アップデート</strong> ボタン）。<code>data</code> フォルダーはそのまま残ります。プログラムのファイルが欠けている場合は、再ダウンロードを提案します。</p>
+<h2>主な出典</h2>
+<p>C. Cerrotta IC8TEM、G. Sartori IV3GTH、«METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026（Meteor scatter：大がかりな設備なしで一年中 VHF でヨーロッパ全域と交信する方法）。その他の出典はプログラム内と Wiki に記載しています。</p>
+<h2>ビルド</h2>
+<p>インストーラーは <code>release</code> ブランチが更新されるたびに GitHub Actions（<code>.github/workflows/build.yml</code>）で作成されます（バージョンは <code>VERSION</code> ファイルから）。ローカルでは：<code>dotnet publish YA-MS.csproj -c Release -r &lt;rid&gt; --self-contained true</code>。全言語の資料は <code>tools/build_documenti.sh</code> で再生成します。</p>
+<p>レーダーデータはそれぞれの所有者に帰属します（ライプツィヒ大学 / IAP Kühlungsborn、Sodankylä Geophysical Observatory）。</p>
+<h2>ライセンス</h2>
+<p>YA-MS は、PolyForm Noncommercial License 1.0.0（ファイル <a href="https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md">LICENSE.md</a>。英語の本文が正本）のもと、あらゆる非商用利用（個人、アマチュア無線、学習・研究。学校、団体、公的機関による利用も含む）に無料で使えます。作者の許可なく商用利用することはできません。無保証で配布されます。1.8.27 までのバージョンは引き続き GNU GPL-3.0 です。告知とサードパーティー部分：<a href="https://github.com/ic8tem/YA-MS/blob/main/NOTICE.md">NOTICE.md</a>。</p>
+<h2>プロジェクトを支援する</h2>
+<p>YA-MS は無料です。役に立ったと思われたら、<strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> でコーヒーを一杯ごちそうしてください。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook グループ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

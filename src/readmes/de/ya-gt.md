@@ -1,0 +1,25 @@
+<!-- src: 66179f479ff2 -->
+# YA-GT
+
+![YA-GT](assets/screenshot-linux.jpg)
+
+YA-GT zeigt auf einer Weltkarte, wer dein Rufzeichen hört und wen du hörst, mit einer **gut sichtbaren SNR-Blase** für jede Station, zusammen mit deinen QSOs aus LoTW, QLog und anderen Stationslogs, deinen UDP-Dekodierungen, der Greyline, der KC2G-Ausbreitung und der NOAA-Aurora. **Jede Funktion ist eine Kartenebene**, die sich ein- und ausschalten lässt.
+
+Oberfläche in **37 Sprachen** (dieselben wie in allen IC8TEM-Programmen): beim ersten Start die Systemsprache, danach wählbar unter *Einstellungen > Sprache*.
+
+Von **Costantino Cerrotta • IC8TEM** — ccerrotta@gmail.com · ic8tem@gmail.com · [qrz.com/db/ic8tem](https://www.qrz.com/db/ic8tem) · [ko-fi.com/ic8tem](https://ko-fi.com/ic8tem)
+
+- **Startfenster**: Rufzeichen und 6-stelliger Locator (Mittelpunkt der Azimutalkarte, Entfernung und Richtung jedes Spots).
+- **Karte**: Mercator oder mittabstandstreu azimutal mit deinem Locator als Mittelpunkt; Zoom mit dem Mausrad, Verschieben durch Ziehen, Doppelklick für die Gesamtansicht; Maus über eine Blase für Details. Auswahlliste **Datenaktualisierung**: 1, 3, 5, 10, 15 oder 30 Minuten.
+- **Ebenen**: hat mich gehört (rechteckige SNR-Blasen, blauer Rand) · ich habe gehört (violetter Rand) · meine UDP-Dekodierungen (ovale Gedankenblase, eine andere Form) · Großkreiswege · Maidenhead-Gitter · Greyline · KC2G MUF/foF2 · NOAA-Aurora (OVATION) · LoTW-Felder · QSOs aus QLog und anderen Logs.
+- **Quellen**: PSKReporter MQTT (plus HTTP-Verlauf der letzten Stunde), Reverse Beacon Network (Ports 7000/7001), DM4X-Telnet-Cluster `dm4x.ddns.net:8500`, zweiter Telnet-Cluster DXMAPS `dxmaps.com:7300` mit zuschaltbarem Skimmer-Netz, WSJT-X-UDP-Protokoll mit **UDP-Weiterleitung in beide Richtungen** an ein oder mehrere `host:port`-Ziele: Pakete gehen unverändert durch (geloggte QSOs eingeschlossen, so loggt QLog das QSO selbst) und Antworten gehen an das Digitalmode-Programm zurück.
+- **Stationspositionen**: die mitgelieferte, ca. 18 MB große **CALL3.TXT** (LIVETROPOVHF zusammengeführt mit den Locator-Datenbanken von MSHV-IC8TEM), eine universelle Datei; Korrekturen aus dem Web werden hineingeschrieben; automatische Abfragen (G7VRD) alle 6 Stunden; Landesposition aus cty.dat als letzte Möglichkeit.
+- **LoTW** (aus LoTW Grid Map v2): orange = gearbeitet, grün = über LoTW bestätigt, blau = nur QSL, grau = auf **jedem** der Bänder 80, 40, 30, 20, 17, 15, 12 und 10 m bestätigt (60 m ausgenommen); Gruppen Alle, KW 80-10 m, VHF, UHF und Einzelbänder. Das Passwort wird nie gespeichert.
+- **QLog**: liest eine Kopie von `qlog.db` (Tabelle `contacts`), verändert nie die Datei von QLog.
+- **UDP-Prüfung**: liest die UDP-Einstellungen von WSJT-X, JTDX, MSHV, MadModem, Aurora, N1MM Logger+, CQRLOG und QLog und korrigiert sie auf Wunsch (nur wenn diese geschlossen sind, nach einer Sicherungskopie); auch beim Start.
+- **Andere Stationslogs**: ADIF/ADX (WSJT-X, JTDX, MSHV, Logger32…), Cabrillo, SQLite (Log4OM 2/1, N1MM Logger+, KLog, MacLoggerDX), Access unter Windows (DXKeeper, ACLog, Swisslog, HRD), MySQL/MariaDB (CQRLOG, HRD), Wavelog/Cloudlog und QRZ-Logbook-APIs. Dateien anderer Programme werden nie verändert: Datenbanken werden aus einer Kopie gelesen.
+- **Reiter Ausbreitung (experimentell)**: Klicke auf eine Blase (oder gib einen Locator ein) für eine **VOACAP**-Vorhersage zu dieser Station, mit einer C#-Portierung von DVOACAP von VE3NEA (MIT), geprüft an dessen Testfällen. 24 UTC-Stunden × Bänder 160-10 m (Farbe = Zuverlässigkeit, Zahl = Median-SNR in 2500 Hz), Strecken-MUF, bestes Band pro Stunde; Short Path oder Long Path, ich sende oder ich empfange, Betriebsart mit erforderlichem SNR, Leistung, lokales Rauschen; tägliche eSSN von KC2G (vorhergesagte SSN der NOAA oder manuell als Ersatz) und NOAA-Kp; **Vorhersage vs. Gehörtes**: Spots der letzten Stunde korrigieren die Stunden um jetzt herum; deine Antenne aus fertigen Modellen (Dipol, Inverted V, λ/4- und 5/8-λ-Vertikalstrahler, Yagis mit 2-6 Elementen mit Strömen aus Gegenimpedanzen, Moxon, Quad, Delta-Loop) über dem gewählten Boden, VOACAP-Antennendateien (Typen 11, 13, 14), eine Antenne pro Band, oder **auf dem realen Gelände** (HFTA-artige Berechnung von YA-NEC auf einem Copernicus-GLO-30-Profil in Richtung der Station); **Export für voacapl** (`voacapx.dat`) und VOACAP für Windows (`.voa`), mit deiner Antenne als Datei vom Typ 14 (`ya-gt.ant`). Modell der Monatsmediane: kein Es, Scatter, Aurora, TEP, keine Greyline-Verstärkung und keine aktuellen Stürme.
+- **Automatische Updates** von GitHub alle 3 Minuten (signierte Pakete; YA-GT.ini, CALL3.TXT und Dati werden nie angetastet).
+- **Installation**: Windows 10/11 Setup oder portables Zip; Linux x86_64/aarch64 tar.gz oder Flatpak-Bundle (`flatpak install --user ./YA-GT-…-linux-x86_64.flatpak`); Mac (macOS 14+, Apple Silicon oder Intel) dmg/zip oder Homebrew `brew install --cask ic8tem/tap/ya-gt`; Windows-7-SP1/8.1-Pakete für .NET Framework 4.8. Alle Daten bleiben neben dem Programm, nichts in AppData.
+
+Danksagungen wie oben aufgeführt.

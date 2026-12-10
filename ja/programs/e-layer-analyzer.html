@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">このページはまだあなたの言語に翻訳されていません。英語の README を表示しています。</p>
-  <article class="md" lang="en">
+  <p class="note">このページは GitHub にあるプログラムの README の翻訳です。</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – E 層が関わる VHF 伝搬モードの解析：スポラディック E（マルチホップや大陸間も含む）、FAI、meteor scatter（YA-MS プログラムを内蔵）、そしてオーロラ伝搬。
+作者は Costantino Cerrotta IC8TEM。.NET 8 + Avalonia、YA-MS と同じ外観です。
+AppData にはデータを置きません。すべてプログラムの隣の <code>data</code> フォルダーに保存されます。</p>
+<h2>配布パッケージと更新</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>システム</th>
+<th>パッケージ（Releases ページ）</th>
+<th>自動更新</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 および 11：64 ビット、32 ビット、ARM64（Snapdragon）</td>
+<td><code>-win-x64-setup.exe</code>、<code>-win-x86-</code>、<code>-win-arm64-</code> またはポータブル zip</td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1、8 および 8.1（64 ビットと 32 ビット、.NET 6）</td>
+<td><code>-win7-x64-setup.exe</code>、<code>-win7-x86-</code> またはポータブル zip <code>-win7-...</code></td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon および Intel</td>
+<td><code>-osx-arm64.dmg</code>、<code>-osx-x64.dmg</code> または <code>-app.zip</code></td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>あらゆる Linux x86_64 および aarch64</td>
+<td><code>.AppImage</code> または <code>-linux-x64-portatile.tar.gz</code>、<code>-linux-arm64-portatile.tar.gz</code></td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
-<td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Raspberry Pi OS 64 ビットと 32 ビット、Linux armv7l</td>
+<td><code>-linux-arm64-</code>、<code>-linux-arm-</code>、<code>-linux-armv7l-portatile.tar.gz</code></td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
-<td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Alpine Linux（musl）x86_64 および aarch64</td>
+<td><code>-alpine-x64-portatile.tar.gz</code>、<code>-alpine-arm64-portatile.tar.gz</code></td>
+<td>あり</td>
 </tr>
 <tr>
-<td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
-<td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td>Debian、Ubuntu、Mint、Raspberry Pi OS</td>
+<td><code>_amd64.deb</code>、<code>_arm64.deb</code>、<code>_armhf.deb</code></td>
+<td><strong>なし</strong>：新しい <code>.deb</code> をインストール</td>
 </tr>
 <tr>
-<td>Fedora, openSUSE</td>
-<td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td>Fedora、openSUSE</td>
+<td><code>.x86_64.rpm</code>、<code>.aarch64.rpm</code>、<code>.armv7hl.rpm</code></td>
+<td><strong>なし</strong>：新しい <code>.rpm</code> をインストール</td>
 </tr>
 <tr>
-<td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
-<td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td>Arch、Manjaro、EndeavourOS、Arch Linux ARM</td>
+<td><code>-x86_64.pkg.tar.zst</code>、<code>-aarch64.pkg.tar.zst</code></td>
+<td><strong>なし</strong>：新しいパッケージをインストール</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
-<td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td>Slackware x86_64 および ARM64</td>
+<td><code>-x86_64-1_ic8tem.txz</code>、<code>-aarch64-1_ic8tem.txz</code></td>
+<td><strong>なし</strong>：新しいパッケージで <code>upgradepkg</code></td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code>（<strong>実験的、未テスト</strong>）</td>
+<td>あり（プログラムが起動すれば）</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>自動・サイレント更新は、<strong>システムのパッケージマネージャー用パッケージを除く</strong>（<code>.deb</code>、<code>.rpm</code>、Arch、Slackware）すべてのパッケージで動作します。これらの場合、プログラムは新バージョンを知らせるだけで、初回と同じように新しいパッケージでインストールします。
+Linux i686（32 ビット PC）と OpenBSD 用のバージョンはありません。これらのシステム向けの .NET が存在しないためです。</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>タブ</th>
+<th>内容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>正距方位図（シングルホップまたは最大距離）または矩形地図、両局の最初のホップを示すスポット、Maidenhead グリッド上の Es 雲、IK3XTV のホップ表、144 MHz ルール</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>ADIF ログ全体（他局のログも可）：日別・時間別の QSO、セクター別のスキップ、foEs、マルチホップのチェック、雲の移動</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>GIRO イオノゾンデからのリアルタイムの foEs、foF2、MUF(D)（15 分ごと）、24 時間チャート、1000～2400 km でのスポラディック E の MUF と開けるバンド、スポットから導いた foEs との比較</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>セッションのスポット、ADIF ログまたは CSV スポットから、1～4° のセル上に Es 雲を段階的に（5～15 分）表示、Chartier 2022 法による最小 foEs と NmE</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>50 MHz マルチホップチェーン</td>
+<td>SPORADIC-E 内の「マルチホップの前兆」：MUF が約 50 MHz の最初と最後の短いホップと中間ホップ（IC8TEM の条件）、自局 QTH からのチェーン、世界中の伝搬回廊と «雲を探す»（局がある場所のみ）、自局信号の投影（ピンクの点）、上部の警告、50 MHz BENCHMARK で CSV スポットによる確認。約 4700 km までの等しいダブルホップ（«2 =» ホップ、ITU-R P.534-6）</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>2 局間の散乱点の散乱トレイルと等反射曲線（IGRF-14）</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>YA-MS の完全版（最新バージョン）</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION オーバル、Kp、太陽風（NOAA SWPC）、オーロラ散乱トレイルと等反射、計算付きの <AU>/<AUR> スポット</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>telnet セッション 3 つ（任意のクラスター、RBN、PSKReporter 付き DM4X クラスター）、PSKReporter MQTT、WSJT-X UDP、収集したスポット、CALL3 アーカイブ</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>一般設定（局、言語、色、フォント、大陸、時刻、更新）と、フィルターおよび 1 行テストによるタブ間のスポット振り分け</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>交信済み・確認済みのグリッド、28 MHz 以上のバンドごと</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>プログラムで引用している出典</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>式と計算上の選択、詳細なユーザーマニュアル、選択についての技術レポート（Word に書き出し可能）</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>500～12000 km（100 km 刻み）で 50 MHz に必要なホップ数、各ホップの foEs と出典（Word に書き出し可能）</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>主な出典：G. Cerrotta IC8FAX、C. Cerrotta IC8TEM、"IL F.A.I., quello strano fenomeno del dopo E-sporadico"（2011）；
+https://qsl.net/ic8fax/page4.html；F. Egano IK3XTV による Es ホップ表。</p>
+<h2>ビルド</h2>
+<p>インストーラーは <code>release</code> ブランチが更新されるたびに GitHub Actions（<code>.github/workflows/build.yml</code>）で作成されます
+（バージョンは <code>VERSION</code> ファイルから）。<code>main</code> への push のたびに：Linux でのビルドチェック、ログは <code>ci-log</code> ブランチへ、
+タブのスクリーンショットは <code>ci-screenshots</code> ブランチへ。
+ローカルでは：<code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>。Linux パッケージは <code>installer/make-deb.sh</code>、<code>make-rpm.sh</code>、<code>make-arch.sh</code>、<code>make-txz.sh</code>、<code>make-appimage.sh</code> で作成します。
+Word 文書：<code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>。</p>
+<h2>謝辞</h2>
+<p>50 MHz スポラディック E の開発にあたって：Johan IW2DNI と Fabio IZ7NLJ。</p>
+<h2>ライセンス</h2>
+<p>E-LAYER ANALYZER はフリーソフトウェアです。GNU General Public License バージョン 3（<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>）の条件のもとで再配布・改変できます。これはプログラムに含まれる YA-MS と同じライセンスです。無保証で配布されます。外部ソースのデータは、それぞれの機関の所有物であり、各機関の条件に従います（例：GIRO イオノゾンデのデータは CC BY-NC-SA 4.0、非商用利用のみ）。一覧は SOURCES タブにあります。</p>
+<h3>ライセンスの確認（2026/11/23）</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>コード</strong>：GNU GPL-3.0。<code>COPYING</code> は Free Software Foundation の公式・無改変のテキストで、GitHub もライセンスを認識しています。</li>
+<li><strong>同梱ライブラリ</strong>：Avalonia 11.2.3（MIT）、Inter フォント（SIL Open Font License 1.1）、.NET ランタイム（MIT）：いずれも GPL-3.0 と互換。</li>
+<li><strong>パッケージに含まれるデータ</strong>：IGRF-14 係数（IAGA、著作権の対象とならない政府資料として NOAA NCEI が配布）；JTDX <code>call3.txt</code>（コールサイン → ロケーターのアーカイブ、出典 [21]）。</li>
+<li><strong>プログラム実行中にダウンロードされるデータ</strong>（パッケージには含まれない）：Natural Earth（パブリックドメイン）；NOAA SWPC（米国政府データ、パブリックドメイン）；GIRO イオノゾンデ（CC BY-NC-SA 4.0、非商用利用のみ）；APRS-IS は読み取り専用で、パスワードなし・パケット送信なし；公開 DX クラスター、RBN、PSKReporter のスポット。スポットのアーカイブはユーザーのコンピューター上に保存されます。</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>プロジェクトを支援する</h2>
+<p>E-LAYER ANALYZER は無料です。役に立ったと思われたら、<strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> でコーヒーを一杯ごちそうしてください。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook グループ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

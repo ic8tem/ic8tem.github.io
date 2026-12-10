@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">यह पृष्ठ अभी आपकी भाषा में अनूदित नहीं है: यह अंग्रेज़ी README है।</p>
-  <article class="md" lang="en">
+  <p class="note">यह पृष्ठ GitHub पर प्रोग्राम के README का अनुवाद है।</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – E लेयर से जुड़े VHF प्रोपेगेशन मोड का विश्लेषण: स्पोरेडिक-E (मल्टी-हॉप और अंतरमहाद्वीपीय भी), FAI, मीटियोर स्कैटर (YA-MS प्रोग्राम अंतर्निहित) और रेडियो ऑरोरा।
+लेखक: Costantino Cerrotta IC8TEM। .NET 8 + Avalonia, YA-MS जैसा ही रूप।
+AppData में कोई डेटा नहीं: सब कुछ प्रोग्राम के पास वाले <code>data</code> फ़ोल्डर में रहता है।</p>
+<h2>डिस्ट्रीब्यूशन और अपडेट</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>सिस्टम</th>
+<th>पैकेज (Releases पेज)</th>
+<th>स्वचालित अपडेट</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 और 11: 64 बिट, 32 बिट, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> या पोर्टेबल zip</td>
+<td>हाँ</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 और 8.1 (64 और 32 बिट, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> या पोर्टेबल zip <code>-win7-...</code></td>
+<td>हाँ</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon और Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> या <code>-app.zip</code></td>
+<td>हाँ</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>कोई भी Linux x86_64 और aarch64</td>
+<td><code>.AppImage</code> या <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>हाँ</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 और 32 बिट, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>हाँ</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 और aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>हाँ</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>नहीं</strong>: नया <code>.deb</code> इंस्टॉल करें</td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>नहीं</strong>: नया <code>.rpm</code> इंस्टॉल करें</td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>नहीं</strong>: नया पैकेज इंस्टॉल करें</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 और ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>नहीं</strong>: नए पैकेज के साथ <code>upgradepkg</code></td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>प्रायोगिक, परीक्षण नहीं किया गया</strong>)</td>
+<td>हाँ, यदि प्रोग्राम शुरू हो जाए</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>स्वचालित, मौन अपडेट हर पैकेज के साथ काम करते हैं <strong>सिवाय सिस्टम पैकेज मैनेजरों वाले पैकेजों के</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): वहाँ प्रोग्राम नए संस्करण की सूचना देता है, जिसे आप पहली बार की तरह नए पैकेज से इंस्टॉल करते हैं।
+Linux i686 (32-बिट PC) और OpenBSD के लिए कोई संस्करण नहीं है, क्योंकि उन सिस्टमों के लिए .NET मौजूद नहीं है।</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>टैब</th>
+<th>सामग्री</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>अज़ीमुथल मानचित्र (एकल हॉप या अधिकतम दूरी) या आयताकार मानचित्र, दोनों स्टेशनों के पहले हॉप के साथ स्पॉट, Maidenhead वर्गों पर Es बादल, IK3XTV की हॉप तालिका, 144 MHz नियम</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>एक पूरा ADIF लॉग (अन्य स्टेशनों का भी): दिन और घंटे के अनुसार QSO, सेक्टर के अनुसार स्किप, foEs, मल्टी-हॉप जाँच, बादलों की गति</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>GIRO आयनोसोंडों से लाइव foEs, foF2 और MUF(D) (हर 15 मिनट), 24-घंटे का चार्ट, 1000-2400 km पर स्पोरेडिक-E MUF खुलने वाले बैंडों के साथ, स्पॉट से प्राप्त foEs से तुलना</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>1-4° सेलों पर क़दम-दर-क़दम (5-15 मिनट) Es बादल, Chartier 2022 विधि से न्यूनतम foEs और NmE, सत्र के स्पॉट, किसी ADIF लॉग या CSV स्पॉट से</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>50 MHz मल्टी-हॉप शृंखलाएँ</td>
+<td>SPORADIC-E के अंदर, Multi-hop precursors: लगभग 50 MHz की MUF वाले पहले और अंतिम छोटे हॉप और केंद्रीय हॉप (IC8TEM की शर्तें), आपके QTH से शृंखलाएँ, पूरी दुनिया में गलियारे और «बादल खोजें» (केवल जहाँ स्टेशन हैं), आपके अपने सिग्नल का प्रक्षेपण (गुलाबी बिंदु), ऊपर चेतावनी, CSV स्पॉट के साथ 50 MHz BENCHMARK में जाँच; लगभग 4700 km तक समान डबल हॉप («2 =» हॉप, ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>स्टेशनों की एक जोड़ी के लिए स्कैटर बिंदुओं की स्कैटर ट्रेल और आइसो-रिफ़्लेक्शन वक्र (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>पूरा YA-MS (नवीनतम संस्करण)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>OVATION ओवल, Kp, सौर वायु (NOAA SWPC), ऑरोरल स्कैटर ट्रेल और आइसो-रिफ़्लेक्शन, गणना के साथ <AU>/<AUR> स्पॉट</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 telnet सत्र (आपकी पसंद का cluster, RBN, PSKReporter के साथ DM4X cluster), PSKReporter MQTT, WSJT-X UDP, एकत्रित स्पॉट, CALL3 आर्काइव</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>सामान्य विकल्प (स्टेशन, भाषा, रंग, फ़ॉन्ट, महाद्वीप, समय, अपडेट) और टैबों के बीच स्पॉट की छँटाई, फ़िल्टरों और एक-पंक्ति परीक्षण के साथ</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>वर्क किए गए और कन्फ़र्म वर्ग, 28 MHz से ऊपर बैंड-दर-बैंड</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>प्रोग्राम द्वारा उद्धृत स्रोत</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>सूत्र और गणना के विकल्प, विस्तृत उपयोगकर्ता मैनुअल, विकल्पों पर तकनीकी रिपोर्ट (Word में निर्यात योग्य)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>500 से 12000 km (100 km के क़दम) तक 50 MHz पर कितने हॉप चाहिए, हर हॉप के foEs और स्रोतों के साथ (Word में निर्यात योग्य)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>मुख्य स्रोत: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; F. Egano IK3XTV की Es हॉप तालिका।</p>
+<h2>बिल्ड करना</h2>
+<p>इंस्टॉलर GitHub Actions (<code>.github/workflows/build.yml</code>) द्वारा <code>release</code> ब्रांच के हर अपडेट पर बनाए जाते हैं
+(संस्करण <code>VERSION</code> फ़ाइल से)। <code>main</code> पर हर push पर: Linux पर जाँच बिल्ड, <code>ci-log</code> ब्रांच पर लॉग
+और <code>ci-screenshots</code> ब्रांच पर टैबों के स्क्रीनशॉट।
+स्थानीय रूप से: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux पैकेज <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code> से।
+Word दस्तावेज़: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>।</p>
+<h2>धन्यवाद</h2>
+<p>50 MHz स्पोरेडिक-E के विकास के लिए: Johan IW2DNI और Fabio IZ7NLJ।</p>
+<h2>लाइसेंस</h2>
+<p>E-LAYER ANALYZER फ़्री सॉफ़्टवेयर है: आप इसे GNU General Public License संस्करण 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>) की शर्तों के तहत पुनर्वितरित और संशोधित कर सकते हैं, YA-MS की तरह, जो इस प्रोग्राम में शामिल है। यह बिना किसी वारंटी के वितरित किया जाता है। बाहरी स्रोतों का डेटा उनके संबंधित निकायों की संपत्ति बना रहता है, उनकी अपनी शर्तों के तहत (उदाहरण के लिए GIRO आयनोसोंड डेटा, CC BY-NC-SA 4.0, केवल गैर-व्यावसायिक उपयोग); सूची SOURCES टैब में है।</p>
+<h3>लाइसेंस जाँच (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>कोड</strong>: GNU GPL-3.0; <code>COPYING</code> Free Software Foundation का आधिकारिक, अपरिवर्तित पाठ है, और GitHub लाइसेंस को पहचानता है।</li>
+<li><strong>शामिल लाइब्रेरी</strong>: Avalonia 11.2.3 (MIT), Inter फ़ॉन्ट (SIL Open Font License 1.1), .NET runtime (MIT): सभी GPL-3.0 के साथ संगत।</li>
+<li><strong>पैकेज में शामिल डेटा</strong>: IGRF-14 गुणांक (IAGA, NOAA NCEI द्वारा कॉपीराइट से मुक्त सरकारी सामग्री के रूप में वितरित); JTDX <code>call3.txt</code> (कॉलसाइन → लोकेटर आर्काइव, स्रोत [21])।</li>
+<li><strong>प्रोग्राम चलते समय डाउनलोड किया गया डेटा</strong> (पैकेज में शामिल नहीं): Natural Earth (सार्वजनिक डोमेन); NOAA SWPC (अमेरिकी सरकारी डेटा, सार्वजनिक डोमेन); GIRO आयनोसोंड (CC BY-NC-SA 4.0, केवल गैर-व्यावसायिक उपयोग); APRS-IS केवल पढ़ने के लिए, बिना पासवर्ड और बिना पैकेट भेजे; सार्वजनिक DX cluster, RBN और PSKReporter स्पॉट। स्पॉट आर्काइव उपयोगकर्ता के कंप्यूटर पर ही रहता है।</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>प्रोजेक्ट का समर्थन करें</h2>
+<p>E-LAYER ANALYZER निःशुल्क है। यदि आपको यह उपयोगी लगे तो आप मुझे <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong> पर एक कॉफ़ी पिला सकते हैं।</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook समूह</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
