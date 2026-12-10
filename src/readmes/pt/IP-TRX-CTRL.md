@@ -49,7 +49,7 @@ A partir da **0.3.2** o programa atualiza-se sozinho. No arranque e depois a cad
 
 Atualizam-se sozinhos: o instalador e o zip portátil do Windows, os arquivos tar.gz portáteis (Linux, Raspberry Pi, Alpine), o AppImage, IP-TRX-CTRL.app no Mac (movido para Aplicações ou para outra pasta onde o utilizador possa escrever).
 
-Os pacotes dos gestores de pacotes do sistema **não** se atualizam sozinhos: **.deb** (Debian, Ubuntu, Mint, Raspberry Pi OS), **.rpm** (Fedora, openSUSE), **Arch** e **Slackware**. São instalados pelo root em `/opt` e pertencem ao gestor de pacotes: o programa só mostra o aviso de nova versão, e instalas-la com o mesmo comando da primeira vez. Se quiseres atualizações automáticas, usa o AppImage ou o tar.gz portátil.
+Os pacotes dos gestores de pacotes do sistema **não** se atualizam sozinhos: **.deb** (Debian, Ubuntu, Mint, Raspberry Pi OS), **.rpm** (Fedora, openSUSE), **Arch** e **Slackware**. São instalados pelo root em `/opt` e pertencem ao gestor de pacotes: o programa só mostra o aviso de nova versão, e instala-la com o mesmo comando da primeira vez. Se quiseres atualizações automáticas, usa o AppImage ou o tar.gz portátil.
 
 Podem ser desativadas em **Definições › Janela principal** (caixa «Atualizações automáticas»): o aviso mantém-se, com o botão «Atualizar agora». As versões 0.3.0 e 0.3.1 não se atualizam sozinhas: instala a 0.3.2 à mão uma vez, e as versões seguintes chegam sozinhas. As novas versões do mesmo protocolo comunicam com as anteriores; se um dia o protocolo mudar, os dois PC alinham-se na primeira verificação (no arranque ou dentro de 6 horas).
 
