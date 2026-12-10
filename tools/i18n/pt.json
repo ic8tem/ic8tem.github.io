@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novidades",
+"nyarot050_p": "YA-ROT 0.5.0: atualização automática com aviso. O programa verifica sozinho no GitHub se há versões novas; no Windows descarrega o setup, verifica-o com impressão SHA-256 e assinatura digital e pergunta «Instalar agora / Mais tarde», depois reabre atualizado com definições e dados intactos. Corrigido também: o clique em «Mapa» a partir da barra fechava o programa. Com a 0.4.0, instala a 0.5.0 à mão uma última vez.",
+"nyarot050_w": "Novidades",
+"nyarot050_k": "Wiki",
 "nyarot040_p": "YA-ROT 0.4.0: a barra horizontal ajusta-se em altura e largura arrastando as margens e move-se para onde quiseres (encaixa junto às margens superior e inferior); os botões ficam sempre visíveis, também em ecrãs 4K, e o clique direito oferece «Fechar o YA-ROT»; passar da barra para o mapa já não fecha o programa; corrigido o registo das definições; traduções completadas nas 37 línguas; ajuda e wiki em italiano, inglês, alemão, francês e espanhol.",
 "nyarot040_w": "Novidades",
 "nyarot040_k": "Wiki",

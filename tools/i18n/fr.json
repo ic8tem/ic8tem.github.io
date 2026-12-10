@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Nouveautés",
+"nyarot050_p": "YA-ROT 0.5.0 : mise à jour automatique avec avertissement. Le programme vérifie seul sur GitHub s'il y a une nouvelle version ; sous Windows il télécharge le setup, le contrôle par empreinte SHA-256 et signature numérique et demande «Installer maintenant / Plus tard», puis se rouvre à jour avec paramètres et données intacts. Corrigé aussi : le clic sur «Carte» depuis le bandeau fermait le programme. Avec la 0.4.0, installez la 0.5.0 à la main une dernière fois.",
+"nyarot050_w": "Nouveautés",
+"nyarot050_k": "Wiki",
 "nyarot040_p": "YA-ROT 0.4.0 : le bandeau horizontal se redimensionne en hauteur et largeur en faisant glisser ses bords et se déplace où l'on veut (il s'accroche près des bords haut et bas) ; les boutons restent toujours visibles, même sur écran 4K, et le clic droit propose «Fermer YA-ROT» ; passer du bandeau à la carte ne ferme plus le programme ; enregistrement des paramètres corrigé ; traductions complétées dans les 37 langues ; aide et wiki en italien, anglais, allemand, français et espagnol.",
 "nyarot040_w": "Nouveautés",
 "nyarot040_k": "Wiki",
