@@ -18,3 +18,15 @@ Il workflow `.github/workflows/aggiorna-link.yml` gira ogni 3 ore (e a mano da A
 6. `tools/build.py` rigenera le pagine e, se qualcosa è cambiato, il workflow pubblica.
 
 Le notizie nelle 10 lingue restano da scrivere a mano.
+
+## Ringraziamenti
+
+NBMODES-IC8TEM cresce beta dopo beta grazie ai radioamatori che lo mettono alla prova in aria, con segnalazioni, misure e consigli preziosi. Un grazie sincero a:
+
+**IW1DQS · IZ0JNY · IU1TKT · DK5EW · IZ7NLJ · IK7FPV · IU6PPX**
+
+Un ringraziamento tutto speciale a **IK0NHT** (ex IU0DHV) per lo sviluppo costante a ogni beta.
+
+> ℹ️ La versione pubblica non è ancora disponibile: i collaudi in corso sono molti e il programma uscirà quando sarà davvero pronto.
+
+73 de Costantino, IC8TEM
