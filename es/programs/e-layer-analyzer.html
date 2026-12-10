@@ -71,169 +71,169 @@
     <a class="btn" href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Esta página aún no está traducida a tu idioma: aquí está el README en inglés.</p>
-  <article class="md" lang="en">
+  <p class="note">Esta página es la traducción del README del programa en GitHub.</p>
+  <article class="md">
 <h1>E-LAYER ANALYZER</h1>
-<p><strong>E-LAYER ANALYZER</strong> – analysis of the VHF propagation modes that involve the E layer: sporadic-E (also multi-hop and intercontinental), FAI, meteor scatter (with the YA-MS program built in) and radio aurora.
-By Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, same look as YA-MS.
-No data in AppData: everything stays in the <code>data</code> folder next to the program.</p>
-<h2>Distributions and updates</h2>
+<p><strong>E-LAYER ANALYZER</strong> – análisis de los modos de propagación VHF en los que interviene la capa E: esporádica E (también multisalto e intercontinental), FAI, meteor scatter (con el programa YA-MS integrado) y aurora radio.
+De Costantino Cerrotta IC8TEM. .NET 8 + Avalonia, con el mismo aspecto que YA-MS.
+Ningún dato en AppData: todo se queda en la carpeta <code>data</code>, junto al programa.</p>
+<h2>Distribuciones y actualizaciones</h2>
 <table>
 <thead>
 <tr>
-<th>System</th>
-<th>Package (Releases page)</th>
-<th>Automatic update</th>
+<th>Sistema</th>
+<th>Paquete (página Releases)</th>
+<th>Actualización automática</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Windows 10 and 11: 64 bit, 32 bit, ARM64 (Snapdragon)</td>
-<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> or the portable zips</td>
-<td>yes</td>
+<td>Windows 10 y 11: 64 bits, 32 bits, ARM64 (Snapdragon)</td>
+<td><code>-win-x64-setup.exe</code>, <code>-win-x86-</code>, <code>-win-arm64-</code> o los zip portables</td>
+<td>sí</td>
 </tr>
 <tr>
-<td>Windows 7 SP1, 8 and 8.1 (64 and 32 bit, .NET 6)</td>
-<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> or the portable zips <code>-win7-...</code></td>
-<td>yes</td>
+<td>Windows 7 SP1, 8 y 8.1 (64 y 32 bits, .NET 6)</td>
+<td><code>-win7-x64-setup.exe</code>, <code>-win7-x86-</code> o los zip portables <code>-win7-...</code></td>
+<td>sí</td>
 </tr>
 <tr>
-<td>Mac Apple Silicon and Intel</td>
-<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> or <code>-app.zip</code></td>
-<td>yes</td>
+<td>Mac Apple Silicon e Intel</td>
+<td><code>-osx-arm64.dmg</code>, <code>-osx-x64.dmg</code> o <code>-app.zip</code></td>
+<td>sí</td>
 </tr>
 <tr>
-<td>Any Linux x86_64 and aarch64</td>
-<td><code>.AppImage</code> or <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>Cualquier Linux x86_64 y aarch64</td>
+<td><code>.AppImage</code> o <code>-linux-x64-portatile.tar.gz</code>, <code>-linux-arm64-portatile.tar.gz</code></td>
+<td>sí</td>
 </tr>
 <tr>
-<td>Raspberry Pi OS 64 and 32 bit, Linux armv7l</td>
+<td>Raspberry Pi OS 64 y 32 bits, Linux armv7l</td>
 <td><code>-linux-arm64-</code>, <code>-linux-arm-</code>, <code>-linux-armv7l-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>sí</td>
 </tr>
 <tr>
-<td>Alpine Linux (musl) x86_64 and aarch64</td>
+<td>Alpine Linux (musl) x86_64 y aarch64</td>
 <td><code>-alpine-x64-portatile.tar.gz</code>, <code>-alpine-arm64-portatile.tar.gz</code></td>
-<td>yes</td>
+<td>sí</td>
 </tr>
 <tr>
 <td>Debian, Ubuntu, Mint, Raspberry Pi OS</td>
 <td><code>_amd64.deb</code>, <code>_arm64.deb</code>, <code>_armhf.deb</code></td>
-<td><strong>no</strong>: install the new <code>.deb</code></td>
+<td><strong>no</strong>: instale el nuevo <code>.deb</code></td>
 </tr>
 <tr>
 <td>Fedora, openSUSE</td>
 <td><code>.x86_64.rpm</code>, <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code></td>
-<td><strong>no</strong>: install the new <code>.rpm</code></td>
+<td><strong>no</strong>: instale el nuevo <code>.rpm</code></td>
 </tr>
 <tr>
 <td>Arch, Manjaro, EndeavourOS, Arch Linux ARM</td>
 <td><code>-x86_64.pkg.tar.zst</code>, <code>-aarch64.pkg.tar.zst</code></td>
-<td><strong>no</strong>: install the new package</td>
+<td><strong>no</strong>: instale el nuevo paquete</td>
 </tr>
 <tr>
-<td>Slackware x86_64 and ARM64</td>
+<td>Slackware x86_64 y ARM64</td>
 <td><code>-x86_64-1_ic8tem.txz</code>, <code>-aarch64-1_ic8tem.txz</code></td>
-<td><strong>no</strong>: <code>upgradepkg</code> with the new package</td>
+<td><strong>no</strong>: <code>upgradepkg</code> con el nuevo paquete</td>
 </tr>
 <tr>
 <td>FreeBSD amd64</td>
-<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, not tested</strong>)</td>
-<td>yes, if the program starts</td>
+<td><code>-freebsd-amd64-sperimentale.tar.gz</code> (<strong>experimental, no probado</strong>)</td>
+<td>sí, si el programa arranca</td>
 </tr>
 </tbody>
 </table>
-<p>Automatic, silent updates work with every package <strong>except the system package managers' ones</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): there the program announces the new version, which you install with the new package, as the first time.
-There are no versions for Linux i686 (32-bit PCs) and OpenBSD, because .NET doesn't exist for those systems.</p>
+<p>Las actualizaciones automáticas y silenciosas funcionan con todos los paquetes <strong>excepto los de los gestores de paquetes del sistema</strong> (<code>.deb</code>, <code>.rpm</code>, Arch, Slackware): en ellos el programa avisa de la nueva versión, que se instala con el nuevo paquete, como la primera vez.
+No hay versiones para Linux i686 (PC de 32 bits) ni para OpenBSD, porque .NET no existe para esos sistemas.</p>
 <p><a href="https://ko-fi.com/ic8tem"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&amp;logoColor=white" /></a></p>
 <table>
 <thead>
 <tr>
-<th>Tab</th>
-<th>Contents</th>
+<th>Pestaña</th>
+<th>Contenido</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>SPORADIC-E</td>
-<td>azimuthal map (single hop or maximum distance) or rectangular map, spots with the first hops of both stations, Es clouds on the Maidenhead squares, IK3XTV's hop table, 144 MHz rule</td>
+<td>mapa azimutal (salto único o distancia máxima) o mapa rectangular, spots con los primeros saltos de ambas estaciones, nubes Es sobre los cuadrados Maidenhead, tabla de saltos de IK3XTV, regla de 144 MHz</td>
 </tr>
 <tr>
 <td>BENCHMARK Es</td>
-<td>a whole ADIF log (also of other stations): QSOs by day and hour, skip by sector, foEs, multi-hop check, movement of the clouds</td>
+<td>un log ADIF completo (también de otras estaciones): QSO por día y hora, skip por sector, foEs, comprobación de multisalto, movimiento de las nubes</td>
 </tr>
 <tr>
 <td>IONOSONDES</td>
-<td>foEs, foF2 and MUF(D) live from the GIRO ionosondes (every 15 minutes), 24-hour chart, sporadic-E MUF at 1000-2400 km with the bands that open, comparison with the foEs derived from the spots</td>
+<td>foEs, foF2 y MUF(D) en directo desde las ionosondas GIRO (cada 15 minutos), gráfico de 24 horas, MUF de esporádica E a 1000-2400 km con las bandas que se abren, comparación con la foEs derivada de los spots</td>
 </tr>
 <tr>
 <td>Es CLOUDS OVER TIME</td>
-<td>Es clouds step by step (5-15 minutes) on 1-4° cells, minimum foEs and NmE with the Chartier 2022 method, from session spots, an ADIF log or CSV spots</td>
+<td>nubes Es paso a paso (5-15 minutos) en celdas de 1-4°, foEs mínima y NmE con el método Chartier 2022, a partir de los spots de la sesión, de un log ADIF o de spots CSV</td>
 </tr>
 <tr>
-<td>50 MHz multi-hop chains</td>
-<td>inside SPORADIC-E, Multi-hop precursors: first and last short hop with a MUF around 50 MHz and central hops (IC8TEM's conditions), chains from your QTH, corridors all over the world and «find the cloud» (only where there are stations), projection of your own signal (pink dots), warning at the top, check in the 50 MHz BENCHMARK with CSV spots; equal double hop up to about 4700 km («2 =» hops, ITU-R P.534-6)</td>
+<td>Cadenas multisalto en 50 MHz</td>
+<td>dentro de SPORADIC-E, Multi-hop precursors: primer y último salto corto con una MUF en torno a 50 MHz y saltos centrales (condiciones de IC8TEM), cadenas desde su QTH, corredores en todo el mundo y «encontrar la nube» (solo donde hay estaciones), proyección de su propia señal (puntos rosas), aviso en la parte superior, comprobación en el BENCHMARK de 50 MHz con spots CSV; doble salto igual hasta unos 4700 km (saltos «2 =», ITU-R P.534-6)</td>
 </tr>
 <tr>
 <td>FAI</td>
-<td>scatter trail of the scatter points for a pair of stations and iso-reflection curves (IGRF-14)</td>
+<td>traza de dispersión de los puntos de scatter para un par de estaciones y curvas de isorreflexión (IGRF-14)</td>
 </tr>
 <tr>
 <td>METEOR SCATTER</td>
-<td>the complete YA-MS (latest version)</td>
+<td>el YA-MS completo (última versión)</td>
 </tr>
 <tr>
 <td>AURORA</td>
-<td>OVATION oval, Kp, solar wind (NOAA SWPC), auroral scatter trail and iso-reflection, <AU>/<AUR> spots with the calculation</td>
+<td>óvalo OVATION, Kp, viento solar (NOAA SWPC), traza de dispersión auroral e isorreflexión, spots <AU>/<AUR> con el cálculo</td>
 </tr>
 <tr>
 <td>DATA COLLECTION</td>
-<td>3 telnet sessions (cluster of your choice, RBN, DM4X cluster with PSKReporter), PSKReporter MQTT, WSJT-X UDP, collected spots, CALL3 archive</td>
+<td>3 sesiones telnet (cluster a elección, RBN, cluster DM4X con PSKReporter), PSKReporter MQTT, WSJT-X UDP, spots recogidos, archivo CALL3</td>
 </tr>
 <tr>
 <td>SETTINGS</td>
-<td>general options (station, language, colours, font, continent, time, updates) and sorting of the spots between the tabs, with the filters and a one-line test</td>
+<td>opciones generales (estación, idioma, colores, fuente, continente, hora, actualizaciones) y reparto de los spots entre las pestañas, con los filtros y una prueba de una línea</td>
 </tr>
 <tr>
 <td>ADIF LOG</td>
-<td>worked and confirmed squares, band by band from 28 MHz up</td>
+<td>cuadrados trabajados y confirmados, banda por banda desde 28 MHz hacia arriba</td>
 </tr>
 <tr>
 <td>SOURCES</td>
-<td>sources cited by the program</td>
+<td>fuentes citadas por el programa</td>
 </tr>
 <tr>
 <td>SUMMARY OF CALCULATION CHOICES / USER MANUAL / TECHNICAL REPORT</td>
-<td>formulas and calculation choices, detailed user manual, technical report on the choices (exportable to Word)</td>
+<td>fórmulas y elecciones de cálculo, manual de usuario detallado, informe técnico sobre las elecciones (exportable a Word)</td>
 </tr>
 <tr>
 <td>HOP TABLE</td>
-<td>how many hops are needed on 50 MHz from 500 to 12000 km (100 km steps), with the foEs of each hop and the sources (exportable to Word)</td>
+<td>cuántos saltos hacen falta en 50 MHz de 500 a 12000 km (pasos de 100 km), con la foEs de cada salto y las fuentes (exportable a Word)</td>
 </tr>
 </tbody>
 </table>
-<p>Main sources: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
-https://qsl.net/ic8fax/page4.html; Es hop table by F. Egano IK3XTV.</p>
-<h2>Building</h2>
-<p>The installers are produced by GitHub Actions (<code>.github/workflows/build.yml</code>) at every update of the <code>release</code> branch
-(version from the <code>VERSION</code> file). At every push to <code>main</code>: check build on Linux, log on the <code>ci-log</code> branch
-and screenshots of the tabs on the <code>ci-screenshots</code> branch.
-Locally: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; Linux packages with <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
-Word documents: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
-<h2>Thanks</h2>
-<p>For the development of 50 MHz sporadic-E: Johan IW2DNI and Fabio IZ7NLJ.</p>
-<h2>License</h2>
-<p>E-LAYER ANALYZER is free software: you can redistribute it and modify it under the terms of the GNU General Public License version 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), the same as YA-MS, which the program contains. It is distributed without any warranty. The data of external sources remain the property of their respective bodies, under their own terms (for example the GIRO ionosonde data, CC BY-NC-SA 4.0, non-commercial use only); the list is in the SOURCES tab.</p>
-<h3>License check (23/11/2026)</h3>
+<p>Fuentes principales: G. Cerrotta IC8FAX, C. Cerrotta IC8TEM, "IL F.A.I., quello strano fenomeno del dopo E-sporadico" (2011);
+https://qsl.net/ic8fax/page4.html; tabla de saltos Es de F. Egano IK3XTV.</p>
+<h2>Compilación</h2>
+<p>Los instaladores los genera GitHub Actions (<code>.github/workflows/build.yml</code>) en cada actualización de la rama <code>release</code>
+(versión tomada del archivo <code>VERSION</code>). En cada push a <code>main</code>: compilación de comprobación en Linux, log en la rama <code>ci-log</code>
+y capturas de pantalla de las pestañas en la rama <code>ci-screenshots</code>.
+En local: <code>dotnet publish E-LAYER-ANALYZER.csproj -c Release -r win-x64|win-x86|win-arm64|linux-x64|linux-arm64|linux-arm|linux-musl-x64|linux-musl-arm64|osx-arm64|osx-x64 --self-contained true</code>; paquetes Linux con <code>installer/make-deb.sh</code>, <code>make-rpm.sh</code>, <code>make-arch.sh</code>, <code>make-txz.sh</code>, <code>make-appimage.sh</code>.
+Documentos Word: <code>python3 tools/txt2docx.py data/ela_documento_tecnico.txt data/ela_documento_tecnico.docx</code>.</p>
+<h2>Agradecimientos</h2>
+<p>Por el desarrollo de la esporádica E en 50 MHz: Johan IW2DNI y Fabio IZ7NLJ.</p>
+<h2>Licencia</h2>
+<p>E-LAYER ANALYZER es software libre: puede redistribuirlo y modificarlo según los términos de la GNU General Public License versión 3 (<a href="https://github.com/ic8tem/E-LAYER-ANALYZER/blob/main/COPYING">COPYING</a>), la misma de YA-MS, que el programa contiene. Se distribuye sin ninguna garantía. Los datos de fuentes externas siguen siendo propiedad de sus respectivos organismos, bajo sus propias condiciones (por ejemplo los datos de las ionosondas GIRO, CC BY-NC-SA 4.0, solo uso no comercial); la lista está en la pestaña SOURCES.</p>
+<h3>Verificación de la licencia (23/11/2026)</h3>
 <ul>
-<li><strong>Code</strong>: GNU GPL-3.0; <code>COPYING</code> is the official, unaltered Free Software Foundation text, and GitHub recognises the license.</li>
-<li><strong>Included libraries</strong>: Avalonia 11.2.3 (MIT), Inter font (SIL Open Font License 1.1), .NET runtime (MIT): all compatible with GPL-3.0.</li>
-<li><strong>Data included in the package</strong>: IGRF-14 coefficients (IAGA, distributed by NOAA NCEI as government material not subject to copyright); JTDX <code>call3.txt</code> (callsign → locator archive, source [21]).</li>
-<li><strong>Data downloaded while the program runs</strong> (not included in the package): Natural Earth (public domain); NOAA SWPC (US government data, public domain); GIRO ionosondes (CC BY-NC-SA 4.0, non-commercial use only); APRS-IS read-only, without a password and without sending packets; public DX cluster, RBN and PSKReporter spots. The spot archive stays on the user's computer.</li>
+<li><strong>Código</strong>: GNU GPL-3.0; <code>COPYING</code> es el texto oficial e inalterado de la Free Software Foundation, y GitHub reconoce la licencia.</li>
+<li><strong>Bibliotecas incluidas</strong>: Avalonia 11.2.3 (MIT), fuente Inter (SIL Open Font License 1.1), runtime .NET (MIT): todas compatibles con GPL-3.0.</li>
+<li><strong>Datos incluidos en el paquete</strong>: coeficientes IGRF-14 (IAGA, distribuidos por NOAA NCEI como material gubernamental no sujeto a copyright); <code>call3.txt</code> de JTDX (archivo indicativo → locator, fuente [21]).</li>
+<li><strong>Datos descargados durante la ejecución del programa</strong> (no incluidos en el paquete): Natural Earth (dominio público); NOAA SWPC (datos del gobierno de EE. UU., dominio público); ionosondas GIRO (CC BY-NC-SA 4.0, solo uso no comercial); APRS-IS en solo lectura, sin contraseña y sin enviar paquetes; spots públicos de DX cluster, RBN y PSKReporter. El archivo de spots se queda en el ordenador del usuario.</li>
 </ul>
-<h2>Support the project</h2>
-<p>E-LAYER ANALYZER is free. If you find it useful you can buy me a coffee on <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
+<h2>Apoye el proyecto</h2>
+<p>E-LAYER ANALYZER es gratuito. Si le resulta útil, puede invitarme a un café en <strong><a href="https://ko-fi.com/ic8tem">Ko-fi</a></strong>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
