@@ -37,6 +37,7 @@ PAGE = open("tools/program.tpl.html", encoding="utf-8").read()
 for fname, repo, slug, title, tag in PROGS:
     md = open(f"src/readmes/{fname}.md", encoding="utf-8").read()
     md = re.sub(r"(?m)^\[Italiano\]\(README\.md\).*\n", "", md)       # language switcher of the README
+    md = re.sub(r"(?m)^!\[[^\]]*\]\([^)]*splash[^)]*\)\s*\n", "", md)  # niente immagine di avvio (splash) nelle pagine: solo schermate vere
     md = fix_links(md, repo)
     body = markdown.markdown(md, extensions=["tables", "fenced_code", "md_in_html", "sane_lists"])
     note = ("<p class=\"note\">This page is an English translation of the program's README, which on GitHub is in Italian.</p>"
