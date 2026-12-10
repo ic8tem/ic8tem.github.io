@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">Ця сторінка ще не перекладена вашою мовою: ось README англійською.</p>
-  <article class="md" lang="en">
+  <p class="note">Ця сторінка — переклад README програми на GitHub.</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>Дистанційне керування КХ-трансивером через інтернет: двосторонній звук із шифруванням AES-256 (Opus з 0.3.6, PCM 8 кГц у попередніх версіях і в браузері), CAT-керування через Hamlib або TCI (також звук трансивера через TCI, без звукових карт і кабелів), PTT (CAT, RTS, DTR, VOX, TCI), кейер із WAV-повідомленнями в SSB і текстовими макросами в CW, водоспад і декодер CW, VFO B зі split, потужність передавача, доступ також із браузера телефона, планшета чи ПК без жодного встановлення (з 0.3.1), захист за КСХ (попередження та блокування передачі), максимальний час передачі, пріоритет тому, хто сидить біля трансивера, клієнти лише для прослуховування, органи керування трансивером (NR, NB, Notch, ATT, preamp, AGC, компресор, шумоподавлювач, ALC), діапазони, крок і пам'яті, панорамний адаптер трансивера (Icom через CI-V, SDR через TCI), вимкнення звуку звукових карт сервера. На клієнті: цифрові програми (WSJT-X, JTDX, fldigi…) з локальним rigctld і віртуальними аудіокабелями, ножна педаль PTT і механічний CW-ключ на послідовному порту, USB- і MIDI-ключі CW (VBand, Vail) з ямбічним кейером, лог QSO, що надсилається через UDP до програм ведення апаратного журналу (GridTracker, JTAlert, Log4OM), та експорт ADIF. На сервері: кілька слухачів одночасно, поки один працює в ефірі, і мережеві трансивери Icom (IC-7610, IC-9700, IC-705…) без USB-кабелів, як у wfview (з 0.3.6). З 0.3.9: декодування CW нейромережею DeepCW (також під рівнем шуму, з автоматичним точним підстроюванням), водоспад CW у стилі SkyRoof (VE3NEA) з контрастом і палітрами, менше оперативної пам'яті й жодного марного навантаження на процесор на пошук роутера. З 0.3.8: зашифроване (TLS) з'єднання з MQTT-брокерами, ефемерні ключі для кожного сеансу та глобальне обмеження спроб введення коду. З 0.3.7: нейромережеве шумозаглушення (HamNoise) для голосу та CW, VOX кнопкою поруч із PTT, голосовий шумоподавлювач, нотатки між оператором і слухачами, запис QSO, пряме з'єднання IPv6 з PCP, сервер без вікна (headless Raspberry Pi, служба systemd) та емуляція WinKeyer для програм ведення журналу. Порти відкриваються через UPnP і перевіряються ззовні, зворотне з'єднання та звук через UDP, коли це можливо.</p>
+<p>Одна програма для обох ПК: <strong>сервер</strong> (сюди підключено трансивер) і <strong>клієнт</strong> (оператор). Ролі вибираються під час першого запуску, і їх можна поміняти місцями.</p>
+<p>Версії: Windows 10/11 64 і 32 біт та ARM, Windows 7 SP1, 8 і 8.1 (64 і 32 біт), Linux (Debian і похідні, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage для всіх), Raspberry Pi 64 і 32 біт, macOS Apple Silicon та Intel.</p>
+<h2>Завантаження</h2>
+<p>Файли розміщено на сторінці <strong>Releases</strong>; угорі кожного релізу є таблиця «Завантажте версію для своєї системи» з прямим посиланням на кожен пакет.</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>Дистрибутив</th>
+<th>Файл для завантаження</th>
+<th>Оновлюється сам</th>
+<th>Примітки</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64 біт</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (портативна: <code>…-win-x64-portatile.zip</code>)</td>
+<td>так</td>
+<td>Hamlib включено; інсталятор також пропонує віртуальний аудіокабель VB-CABLE для цифрових програм</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32 біт</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (портативна: <code>…-win-x86-portatile.zip</code>)</td>
+<td>так</td>
+<td>Hamlib включено</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 і 32 біт)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> або <code>…-win7-x86-setup.exe</code> (портативна: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>так</td>
+<td>з 0.3.5, з .NET 6 (останнім, що працює на цих версіях Windows); Hamlib включено. Пакети <code>-win-</code> потребують Windows 10 або 11</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (портативна: <code>…-win-arm64-portatile.zip</code>)</td>
+<td>так</td>
+<td>Hamlib включено (rigctld x64, який виконується емуляцією Windows 11)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>ні, повідомляє</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> також встановлює Hamlib</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (або <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>ні, повідомляє</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> або <code>sudo zypper install ./&lt;file&gt;.rpm</code>; рекомендовано Hamlib (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (або <code>-aarch64</code>)</td>
+<td>ні, повідомляє</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> також встановлює Hamlib</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 і ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (або <code>-aarch64-</code>)</td>
+<td>ні, повідомляє</td>
+<td>від root <code>installpkg &lt;file&gt;.txz</code> (наступні версії: <code>upgradepkg</code>); Hamlib зі SlackBuilds</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>Будь-який Linux</strong> (x86_64 і ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (або <code>-aarch64</code>)</td>
+<td>так</td>
+<td>один файл: зробіть його виконуваним і запустіть; Hamlib і ALSA із системи</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 портативна</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>так</td>
+<td>розпакуйте й запустіть; Hamlib з менеджера пакетів</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong> (32 біт)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>недоступно: .NET 8, на якому побудовано програму, не існує для 32-бітного Linux на ПК</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 і ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (або <code>-linux-musl-arm64-</code>)</td>
+<td>так</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 біт) або <code>…_armhf.deb</code> (32 біт)</td>
+<td>ні, повідомляє</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> також встановлює Hamlib; для автоматичних оновлень є портативна <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> або <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>портативна — так</td>
+<td>Hamlib зі SlackBuilds (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> або <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>портативна — так</td>
+<td>32-бітний ARM; Hamlib з менеджера пакетів</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>недоступно: .NET 8 не має офіційної версії для FreeBSD (лише збірки спільноти, непридатні для програми, що керує передавачем)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) або <code>…-osx-x64.dmg</code> (Intel); лише застосунок: <code>…-app.zip</code></td>
+<td>так, якщо застосунок у Applications або іншій папці з правом запису</td>
+<td>Hamlib через <code>brew install hamlib</code>; під час першого запуску клацніть правою кнопкою на застосунку › Відкрити</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>Встановлення через менеджер пакетів</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon та Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 і ARM64), щойно Microsoft прийме пакет (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">запит</a>).</p>
+<h2>Автоматичні оновлення</h2>
+<p>З <strong>0.3.2</strong> програма оновлюється сама. Під час запуску, а потім кожні 6 годин вона перевіряє останню версію, опубліковану тут на GitHub; якщо вона новіша, програма завантажує пакет для цього ПК, перевіряє його розмір і відбиток SHA-256 та перезапускається в новій версії. Вона робить це <strong>лише тоді, коли немає активного сеансу й нічого не передається</strong>: якщо сеанс відкрито, нова версія чекає і встановлюється, щойно він завершиться. Залишений увімкненим сервер оновлюється й перезапускається сам, з тими самими налаштуваннями. Налаштування, ключі, сполучення та журнали не змінюються.</p>
+<p>Самі оновлюються: інсталятор і портативний zip для Windows, портативні архіви tar.gz (Linux, Raspberry Pi, Alpine), AppImage, IP-TRX-CTRL.app на Mac (переміщений в Applications або іншу папку, в яку користувач може записувати).</p>
+<p>Пакети системних менеджерів пакетів <strong>не</strong> оновлюються самі: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> і <strong>Slackware</strong>. Їх встановлює root в <code>/opt</code>, і вони належать менеджеру пакетів: програма лише показує повідомлення про нову версію, а ви встановлюєте її тією самою командою, що й першого разу. Якщо вам потрібні автоматичні оновлення, використовуйте AppImage або портативний tar.gz.</p>
+<p>Їх можна вимкнути в <strong>Налаштування › Головне вікно</strong> (прапорець «Автоматичні оновлення»): повідомлення залишається, з кнопкою «Оновити зараз». 0.3.0 і 0.3.1 не оновлюються самі: один раз встановіть 0.3.2 вручну, а наступні версії надходитимуть самі. Нові версії того самого протоколу працюють із попередніми; якщо одного дня протокол зміниться, обидва ПК вирівняються під час першої перевірки (під час запуску або протягом 6 годин).</p>
+<p>Також можна користуватися <strong>браузером</strong> без жодного встановлення (з 0.3.1): див. <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
+<h2>Помилки та журнали</h2>
+<p>Програма записує помилки в <code>errori.log</code>, а журнал з'єднань — у <code>sessioni.log</code>, у папці даних:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, введіть шлях і натисніть Enter)</li>
+<li>Linux і Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>З програми: <strong>Налаштування › Відкрити папку даних</strong>. Щоб повідомити про проблему, відкрийте <strong>Issue</strong> і додайте <code>errori.log</code> (і <code>sessioni.log</code> у разі проблем зі з'єднанням). Подробиці в <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
+<p>Документація знаходиться в папці <code>docs</code>. Ліцензійні примітки сторонніх компонентів — у <code>THIRD-PARTY-NOTICES.txt</code> і у вікні програми «Про програму та ліцензії».</p>
+<p>Заявлене використання: радіоаматорська діяльність.</p>
+<h2>Сумісні версії</h2>
+<p>Сервер і клієнт повинні мати версії одного протоколу:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>Версії</th>
+<th>Протокол</th>
+<th>Сумісні з</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>лише 0.1.x</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>усі 0.2.x (деякі функції потребують мінімальної версії на обох ПК)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>лише 0.3.x (10-значний номер, фіксований код сервера, кілька клієнтів на сервері, безпека передачі, панорамний адаптер; з 0.3.1 доступ із браузера; з 0.3.2 автоматичні оновлення)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>Подробиці та автоматична перевірка: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
+<h2>Підтримайте проєкт</h2>
+<p>IP-TRX-CTRL безкоштовна. Якщо вона вам корисна і ви хочете підтримати її розвиток: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
+<h2>Ліцензія</h2>
+<p>IP-TRX-CTRL — вільне програмне забезпечення, Copyright (C) 2026 Costantino Cerrotta IC8TEM, що поширюється на умовах <strong>GNU Affero General Public License версії 3 або пізнішої</strong> (AGPL-3.0-or-later, файл <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), без будь-яких гарантій. Це GPL 3 з одним додатковим пунктом для програм, що використовуються через мережу: той, хто змінює програму й дає іншим користуватися своєю версією через мережу (наприклад, сторінкою «Доступ із браузера»), повинен надати їм і вихідний код. З 0.3.6; версії до 0.3.5 включно залишаються під GPL 3.0 або пізнішою. Код GPL 3 з інших проєктів (наприклад, wfview) і далі можна використовувати, бо ці дві ліцензії можна поєднувати. Ліцензії сторонніх компонентів — у <code>THIRD-PARTY-NOTICES.txt</code>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Група у Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

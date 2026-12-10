@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">यह पृष्ठ अभी आपकी भाषा में अनूदित नहीं है: यह अंग्रेज़ी README है।</p>
-  <article class="md" lang="en">
+  <p class="note">यह पृष्ठ GitHub पर प्रोग्राम के README का अनुवाद है।</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>इंटरनेट के माध्यम से HF रेडियो का रिमोट कंट्रोल: AES-256 एन्क्रिप्शन के साथ दो-तरफ़ा ऑडियो (0.3.6 से Opus, पिछले संस्करणों और ब्राउज़र के साथ 8 kHz PCM), Hamlib या TCI के साथ CAT कंट्रोल (TCI पर रेडियो का ऑडियो भी, बिना साउंड कार्ड या केबल के), PTT (CAT, RTS, DTR, VOX, TCI), SSB में WAV संदेशों और CW में टेक्स्ट मैक्रो के साथ कीयर, CW वॉटरफ़ॉल और डिकोडर, split के साथ VFO B, TX पावर, कुछ भी इंस्टॉल किए बिना फ़ोन, टैबलेट या PC के ब्राउज़र से भी पहुँच (0.3.1 से), SWR सुरक्षा (चेतावनी और ट्रांसमिट लॉक), अधिकतम ट्रांसमिट समय, रेडियो के पास मौजूद व्यक्ति को प्राथमिकता, केवल सुनने वाले क्लाइंट, रेडियो नियंत्रण (NR, NB, Notch, ATT, प्रीएम्प, AGC, कंप्रेसर, स्क्वेल्च, ALC), बैंड, स्टेप और मेमोरी, रेडियो का पैनएडैप्टर (CI-V के माध्यम से Icom, TCI के माध्यम से SDR), सर्वर के साउंड कार्डों का म्यूट। क्लाइंट पर: स्थानीय rigctld और वर्चुअल ऑडियो केबल के साथ डिजिटल प्रोग्राम (WSJT-X, JTDX, fldigi…), सीरियल पोर्ट पर PTT फ़ुट स्विच और मैकेनिकल CW की, iambic कीयर के साथ USB और MIDI CW की (VBand, Vail), लॉगिंग प्रोग्रामों (GridTracker, JTAlert, Log4OM) को UDP पर भेजा गया QSO लॉग और ADIF निर्यात। सर्वर पर: एक व्यक्ति के ऑपरेट करते समय एक साथ कई श्रोता, और नेटवर्क से जुड़े Icom रेडियो (IC-7610, IC-9700, IC-705…) बिना USB केबल के, wfview की तरह (0.3.6 से)। 0.3.9 से: DeepCW न्यूरल नेटवर्क के साथ CW डिकोडिंग (नॉइज़ के नीचे भी, स्वचालित फ़ाइन ट्यूनिंग के साथ), कंट्रास्ट और पैलेट के साथ SkyRoof-शैली (VE3NEA) CW वॉटरफ़ॉल, कम RAM और राउटर खोजने में CPU की कोई बर्बादी नहीं। 0.3.8 से: MQTT ब्रोकरों से एन्क्रिप्टेड (TLS) लिंक, हर सत्र के लिए अस्थायी (ephemeral) कुंजियाँ और कोड प्रयासों पर एक वैश्विक सीमा। 0.3.7 से: आवाज़ और CW के लिए न्यूरल नॉइज़ रिडक्शन (HamNoise), PTT के बगल वाले बटन से VOX, वॉइस स्क्वेल्च, ऑपरेटर और श्रोताओं के बीच नोट्स, QSO रिकॉर्डिंग, PCP के साथ सीधा IPv6 कनेक्शन, बिना विंडो वाला सर्वर (headless Raspberry Pi, systemd सेवा) और लॉगिंग प्रोग्रामों के लिए WinKeyer एम्युलेशन। UPnP से खोले गए और बाहर से जाँचे गए पोर्ट, रिवर्स कनेक्शन और जहाँ संभव हो UDP पर ऑडियो।</p>
+<p>दोनों PC के लिए एक ही प्रोग्राम: <strong>सर्वर</strong> (रेडियो यहाँ जुड़ा है) और <strong>क्लाइंट</strong> (ऑपरेटर)। भूमिकाएँ पहली बार शुरू करने पर चुनी जाती हैं और बदली जा सकती हैं।</p>
+<p>संस्करण: Windows 10/11 64 और 32 बिट और ARM, Windows 7 SP1, 8 और 8.1 (64 और 32 बिट), Linux (Debian और व्युत्पन्न, Fedora, openSUSE, Arch, Slackware, Alpine, सभी के लिए AppImage), Raspberry Pi 64 और 32 बिट, macOS Apple Silicon और Intel।</p>
+<h2>डाउनलोड</h2>
+<p>फ़ाइलें <strong>Releases</strong> पेज पर हैं; हर रिलीज़ के शीर्ष पर «अपने सिस्टम के लिए संस्करण डाउनलोड करें» तालिका है जिसमें हर पैकेज का सीधा लिंक है।</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>डिस्ट्रीब्यूशन</th>
+<th>डाउनलोड करने के लिए फ़ाइल</th>
+<th>स्वयं अपडेट होता है</th>
+<th>टिप्पणियाँ</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64 बिट</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (पोर्टेबल: <code>…-win-x64-portatile.zip</code>)</td>
+<td>हाँ</td>
+<td>Hamlib शामिल; सेटअप डिजिटल प्रोग्रामों के लिए VB-CABLE वर्चुअल ऑडियो केबल भी प्रदान करता है</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32 बिट</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (पोर्टेबल: <code>…-win-x86-portatile.zip</code>)</td>
+<td>हाँ</td>
+<td>Hamlib शामिल</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 और 32 बिट)</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> या <code>…-win7-x86-setup.exe</code> (पोर्टेबल: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
+<td>हाँ</td>
+<td>0.3.5 से, .NET 6 के साथ (इन Windows संस्करणों पर चलने वाला अंतिम); Hamlib शामिल। <code>-win-</code> पैकेजों के लिए Windows 10 या 11 आवश्यक है</td>
 </tr>
 <tr>
 <td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (पोर्टेबल: <code>…-win-arm64-portatile.zip</code>)</td>
+<td>हाँ</td>
+<td>Hamlib शामिल (x64 rigctld, Windows 11 एम्युलेशन द्वारा चलाया जाता है)</td>
 </tr>
 <tr>
 <td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>नहीं, सूचना देता है</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> Hamlib भी इंस्टॉल करता है</td>
 </tr>
 <tr>
 <td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code> (या <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
+<td>नहीं, सूचना देता है</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> या <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib अनुशंसित (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (या <code>-aarch64</code>)</td>
+<td>नहीं, सूचना देता है</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> Hamlib भी इंस्टॉल करता है</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong> (x86_64 और ARM64)</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (या <code>-aarch64-</code>)</td>
+<td>नहीं, सूचना देता है</td>
+<td>root के रूप में <code>installpkg &lt;file&gt;.txz</code> (बाद के संस्करण: <code>upgradepkg</code>); Hamlib SlackBuilds से</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>कोई भी Linux</strong> (x86_64 और ARM64)</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (या <code>-aarch64</code>)</td>
+<td>हाँ</td>
+<td>एक ही फ़ाइल: इसे executable बनाएँ और चलाएँ; Hamlib और ALSA सिस्टम से</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 पोर्टेबल</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>हाँ</td>
+<td>अनपैक करें और चलाएँ; Hamlib पैकेज मैनेजर से</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong> (32 बिट)</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>उपलब्ध नहीं: .NET 8, जिस पर प्रोग्राम बना है, PC पर 32-बिट Linux के लिए मौजूद नहीं है</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong> (musl, x86_64 और ARM64)</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (या <code>-linux-musl-arm64-</code>)</td>
+<td>हाँ</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 बिट) या <code>…_armhf.deb</code> (32 बिट)</td>
+<td>नहीं, सूचना देता है</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> Hamlib भी इंस्टॉल करता है; स्वचालित अपडेट के लिए पोर्टेबल <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code> है</td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> या <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>पोर्टेबल वाला होता है</td>
+<td>Hamlib SlackBuilds से (<code>hamlib</code>)</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> या <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>पोर्टेबल वाला होता है</td>
+<td>32-बिट ARM; Hamlib पैकेज मैनेजर से</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>उपलब्ध नहीं: .NET 8 का कोई आधिकारिक FreeBSD संस्करण नहीं है (केवल समुदाय बिल्ड, जो ट्रांसमीटर को नियंत्रित करने वाले प्रोग्राम के लिए उपयुक्त नहीं हैं)</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code> (Apple Silicon) या <code>…-osx-x64.dmg</code> (Intel); केवल ऐप: <code>…-app.zip</code></td>
+<td>हाँ, यदि ऐप Applications या किसी अन्य लिखने योग्य फ़ोल्डर में है</td>
+<td>Hamlib <code>brew install hamlib</code> से; पहली बार शुरू करने पर ऐप पर राइट-क्लिक › Open</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>पैकेज मैनेजर से इंस्टॉल करें</h3>
+<p><strong>macOS — Homebrew</strong> (Apple Silicon और Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 और ARM64), जैसे ही Microsoft पैकेज स्वीकार कर ले (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">अनुरोध</a>)।</p>
+<h2>स्वचालित अपडेट</h2>
+<p><strong>0.3.2</strong> से प्रोग्राम स्वयं अपडेट होता है। शुरू होने पर और फिर हर 6 घंटे में यह यहाँ GitHub पर प्रकाशित नवीनतम संस्करण की जाँच करता है; यदि वह नया है, तो PC के लिए पैकेज डाउनलोड करता है, उसका आकार और SHA-256 फ़िंगरप्रिंट जाँचता है और नए संस्करण में रीस्टार्ट होता है। यह ऐसा <strong>केवल तब करता है जब कोई सत्र नहीं चल रहा हो और कुछ भी ट्रांसमिट नहीं हो रहा हो</strong>: यदि कोई सत्र खुला है, तो नया संस्करण प्रतीक्षा करता है और सत्र समाप्त होते ही इंस्टॉल हो जाता है। चालू छोड़ा गया सर्वर उन्हीं सेटिंग्स के साथ स्वयं अपडेट और रीस्टार्ट होता है। सेटिंग्स, कुंजियाँ, पेयरिंग और लॉग को छुआ नहीं जाता।</p>
+<p>ये स्वयं अपडेट होते हैं: Windows इंस्टॉलर और पोर्टेबल zip, पोर्टेबल tar.gz आर्काइव (Linux, Raspberry Pi, Alpine), AppImage, Mac पर IP-TRX-CTRL.app (Applications या किसी अन्य फ़ोल्डर में ले जाया गया जिसमें उपयोगकर्ता लिख सकता है)।</p>
+<p>सिस्टम पैकेज मैनेजरों के पैकेज स्वयं अपडेट <strong>नहीं</strong> होते: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> और <strong>Slackware</strong>। ये root द्वारा <code>/opt</code> में इंस्टॉल किए जाते हैं और पैकेज मैनेजर के होते हैं: प्रोग्राम केवल नए संस्करण की सूचना दिखाता है, और आप उसे पहली बार वाले उसी कमांड से इंस्टॉल करते हैं। यदि आप स्वचालित अपडेट चाहते हैं, तो AppImage या पोर्टेबल tar.gz का उपयोग करें।</p>
+<p>इन्हें <strong>Settings › Main window</strong> («Automatic updates» बॉक्स) में बंद किया जा सकता है: सूचना बनी रहती है, «Update now» बटन के साथ। 0.3.0 और 0.3.1 स्वयं अपडेट नहीं होते: 0.3.2 को एक बार हाथ से इंस्टॉल करें, और बाद के संस्करण अपने आप आ जाएँगे। एक ही प्रोटोकॉल के नए संस्करण पुराने संस्करणों से बात करते हैं; यदि किसी दिन प्रोटोकॉल बदलता है, तो दोनों PC पहली जाँच पर (शुरू होने पर या 6 घंटे के भीतर) स्वयं को एक जैसा कर लेते हैं।</p>
+<p>आप कुछ भी इंस्टॉल किए बिना <strong>ब्राउज़र</strong> का भी उपयोग कर सकते हैं (0.3.1 से): देखें <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>।</p>
+<h2>त्रुटियाँ और लॉग</h2>
+<p>प्रोग्राम त्रुटियाँ <code>errori.log</code> में और कनेक्शन लॉग <code>sessioni.log</code> में लिखता है, डेटा फ़ोल्डर में:</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, पाथ टाइप करें और Enter दबाएँ)</li>
+<li>Linux और Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
 <li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>प्रोग्राम से: <strong>Settings › Open data folder</strong>। किसी समस्या की रिपोर्ट करने के लिए एक <strong>Issue</strong> खोलें और <code>errori.log</code> संलग्न करें (और कनेक्शन समस्याओं के लिए <code>sessioni.log</code>)। विवरण <code>docs/Registri-e-risoluzione-problemi.md</code> में।</p>
+<p>दस्तावेज़ीकरण <code>docs</code> फ़ोल्डर में है। तृतीय-पक्ष घटकों के लाइसेंस नोट <code>THIRD-PARTY-NOTICES.txt</code> में और प्रोग्राम की «About and licenses» विंडो में हैं।</p>
+<p>घोषित उपयोग: एमेच्योर रेडियो गतिविधि।</p>
+<h2>संगत संस्करण</h2>
+<p>सर्वर और क्लाइंट के संस्करण एक ही प्रोटोकॉल के होने चाहिए:</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>संस्करण</th>
+<th>प्रोटोकॉल</th>
+<th>किसके साथ संगत</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>केवल 0.1.x</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>सभी 0.2.x (कुछ फ़ंक्शनों के लिए दोनों PC पर न्यूनतम संस्करण आवश्यक है)</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>केवल 0.3.x (10-अंकीय संख्या, स्थिर सर्वर कोड, सर्वर पर कई क्लाइंट, ट्रांसमिट सुरक्षा, पैनएडैप्टर; 0.3.1 से ब्राउज़र पहुँच; 0.3.2 से स्वचालित अपडेट)</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>विवरण और स्वचालित जाँच: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>।</p>
+<h2>प्रोजेक्ट का समर्थन करें</h2>
+<p>IP-TRX-CTRL निःशुल्क है। यदि आपको यह उपयोगी लगे और आप इसके विकास का समर्थन करना चाहें: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>।</p>
+<h2>लाइसेंस</h2>
+<p>IP-TRX-CTRL फ़्री सॉफ़्टवेयर है, Copyright (C) 2026 Costantino Cerrotta IC8TEM, <strong>GNU Affero General Public License संस्करण 3 या बाद के</strong> (AGPL-3.0-or-later, फ़ाइल <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>) के तहत वितरित, बिना किसी वारंटी के। यह नेटवर्क पर उपयोग किए जाने वाले प्रोग्रामों के लिए एक अतिरिक्त धारा के साथ GPL 3 है: जो कोई प्रोग्राम को संशोधित करता है और दूसरों को अपना संस्करण नेटवर्क पर उपयोग करने देता है (उदाहरण के लिए «Browser access» पेज), उसे उन्हें सोर्स कोड भी देना होगा। 0.3.6 से; 0.3.5 तक के संस्करण GPL 3.0 या बाद के तहत बने रहते हैं। अन्य प्रोजेक्टों का GPL 3 कोड (उदाहरण के लिए wfview) अब भी उपयोग किया जा सकता है, क्योंकि दोनों लाइसेंसों को मिलाया जा सकता है। तृतीय-पक्ष घटकों के लाइसेंस <code>THIRD-PARTY-NOTICES.txt</code> में हैं।</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook समूह</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>

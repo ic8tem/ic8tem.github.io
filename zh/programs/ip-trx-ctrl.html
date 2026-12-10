@@ -71,184 +71,184 @@
     <a class="btn" href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本页尚未翻译成你的语言：以下为英文 README。</p>
-  <article class="md" lang="en">
+  <p class="note">本页是 GitHub 上该程序 README 的译文。</p>
+  <article class="md">
 <h1>IP-TRX-CTRL</h1>
-<p>Remote control of an HF radio over the internet: two-way audio with AES-256 encryption (Opus from 0.3.6, 8 kHz PCM with earlier versions and the browser), CAT control with Hamlib or TCI (also the radio's audio over TCI, without sound cards or cables), PTT (CAT, RTS, DTR, VOX, TCI), keyer with WAV messages in SSB and text macros in CW, CW waterfall and decoder, VFO B with split, TX power, access also from the browser of a phone, tablet or PC without installing anything (from 0.3.1), SWR protection (warning and transmit lock), maximum transmit time, priority to whoever is at the radio, listen-only clients, radio controls (NR, NB, Notch, ATT, preamp, AGC, compressor, squelch, ALC), bands, step and memories, the radio's panadapter (Icom via CI-V, SDR via TCI), mute of the server's sound cards. On the client: digital programs (WSJT-X, JTDX, fldigi…) with a local rigctld and virtual audio cables, PTT foot switch and mechanical CW key on a serial port, USB and MIDI CW keys (VBand, Vail) with an iambic keyer, QSO log sent over UDP to logging programs (GridTracker, JTAlert, Log4OM) and ADIF export. On the server: several listeners at the same time while one operates, and network-connected Icom radios (IC-7610, IC-9700, IC-705…) without USB cables, like wfview (from 0.3.6). From 0.3.9: CW decoding with the DeepCW neural network (also below the noise, with automatic fine tuning), SkyRoof-style CW waterfall (VE3NEA) with contrast and palettes, less RAM and no CPU wasted searching for the router. From 0.3.8: encrypted (TLS) link to the MQTT brokers, ephemeral keys for every session and a global limit on code attempts. From 0.3.7: neural noise reduction (HamNoise) for voice and CW, VOX with the button next to PTT, voice squelch, notes between operator and listeners, QSO recording, direct IPv6 connection with PCP, windowless server (headless Raspberry Pi, systemd service) and WinKeyer emulation for logging programs. Ports opened with UPnP and checked from outside, reverse connection and audio over UDP when possible.</p>
-<p>A single program for both PCs: <strong>server</strong> (the radio is connected here) and <strong>client</strong> (the operator). The roles are chosen at first start and can be swapped.</p>
-<p>Versions: Windows 10/11 64 and 32 bit and ARM, Windows 7 SP1, 8 and 8.1 (64 and 32 bit), Linux (Debian and derivatives, Fedora, openSUSE, Arch, Slackware, Alpine, AppImage for all), Raspberry Pi 64 and 32 bit, macOS Apple Silicon and Intel.</p>
-<h2>Download</h2>
-<p>The files are on the <strong>Releases</strong> page; at the top of every release there is the table «Download the version for your system» with a direct link to every package.</p>
+<p>通过互联网远程控制 HF 电台：采用 AES-256 加密的双向音频（从 0.3.6 起使用 Opus，早期版本和浏览器使用 8 kHz PCM），通过 Hamlib 或 TCI 进行 CAT 控制（也可通过 TCI 传输电台音频，无需声卡或连接线），PTT（CAT、RTS、DTR、VOX、TCI），SSB 下播放 WAV 消息、CW 下发送文本宏的电子键，CW 瀑布图和解码器，带异频 (split) 的 VFO B，发射功率，也可在手机、平板或 PC 的浏览器中访问而无需安装任何软件（从 0.3.1 起），驻波比保护（警告和发射锁定），最长发射时间，电台旁操作者优先，仅收听客户端，电台控制（NR、NB、Notch、ATT、前置放大、AGC、压缩器、静噪、ALC），波段、步进和存储，电台的全景频谱 (panadapter)（Icom 通过 CI-V，SDR 通过 TCI），服务器声卡静音。客户端：数字模式程序（WSJT-X、JTDX、fldigi…）配合本地 rigctld 和虚拟音频线，串口上的 PTT 脚踏开关和机械 CW 电键，USB 和 MIDI CW 电键（VBand、Vail）配合 iambic 电子键，QSO 日志通过 UDP 发送到日志程序（GridTracker、JTAlert、Log4OM）以及 ADIF 导出。服务器端：一人操作时可多人同时收听，并像 wfview 一样支持无需 USB 线的联网 Icom 电台（IC-7610、IC-9700、IC-705…）（从 0.3.6 起）。从 0.3.9 起：使用 DeepCW 神经网络进行 CW 解码（也能解出噪声以下的信号，并自动微调），SkyRoof 风格的 CW 瀑布图（VE3NEA），带对比度和调色板，占用更少内存，不再浪费 CPU 搜索路由器。从 0.3.8 起：与 MQTT 代理之间的加密 (TLS) 连接、每次会话使用临时密钥以及对代码尝试次数的全局限制。从 0.3.7 起：用于语音和 CW 的神经网络降噪 (HamNoise)、PTT 旁的 VOX 按钮、语音静噪、操作者与收听者之间的留言、QSO 录音、通过 PCP 直接进行 IPv6 连接、无窗口服务器（无头 Raspberry Pi、systemd 服务）以及为日志程序提供 WinKeyer 仿真。通过 UPnP 打开端口并从外部检查，可能时使用反向连接和 UDP 音频。</p>
+<p>同一个程序用于两台 PC：<strong>服务器</strong>（电台连接在此）和<strong>客户端</strong>（操作者）。角色在首次启动时选择，之后可以互换。</p>
+<p>版本：Windows 10/11 64 位、32 位和 ARM，Windows 7 SP1、8 和 8.1（64 位和 32 位），Linux（Debian 及其衍生版、Fedora、openSUSE、Arch、Slackware、Alpine，以及适用于所有发行版的 AppImage），Raspberry Pi 64 位和 32 位，macOS Apple Silicon 和 Intel。</p>
+<h2>下载</h2>
+<p>文件位于 <strong>Releases</strong> 页面；每个发布版本顶部都有«下载适合你系统的版本»表格，其中有每个软件包的直接链接。</p>
 <table>
 <thead>
 <tr>
-<th>Distribution</th>
-<th>File to download</th>
-<th>Updates itself</th>
-<th>Notes</th>
+<th>发行版</th>
+<th>要下载的文件</th>
+<th>自动更新</th>
+<th>备注</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Windows 64 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code> (portable: <code>…-win-x64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included; the setup also offers the VB-CABLE virtual audio cable for digital programs</td>
+<td><strong>Windows 64 位</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x64-setup.exe</code>（便携版：<code>…-win-x64-portatile.zip</code>）</td>
+<td>是</td>
+<td>已含 Hamlib；安装程序还提供用于数字模式程序的 VB-CABLE 虚拟音频线</td>
 </tr>
 <tr>
-<td><strong>Windows 32 bit</strong></td>
-<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code> (portable: <code>…-win-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included</td>
+<td><strong>Windows 32 位</strong></td>
+<td><code>IP-TRX-CTRL-…-win-x86-setup.exe</code>（便携版：<code>…-win-x86-portatile.zip</code>）</td>
+<td>是</td>
+<td>已含 Hamlib</td>
 </tr>
 <tr>
-<td><strong>Windows 7 SP1, 8, 8.1</strong> (64 and 32 bit)</td>
-<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> or <code>…-win7-x86-setup.exe</code> (portable: <code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code>)</td>
-<td>yes</td>
-<td>from 0.3.5, with .NET 6 (the last one that runs on these Windows versions); Hamlib included. The <code>-win-</code> packages require Windows 10 or 11</td>
+<td><strong>Windows 7 SP1、8、8.1</strong>（64 位和 32 位）</td>
+<td><code>IP-TRX-CTRL-…-win7-x64-setup.exe</code> 或 <code>…-win7-x86-setup.exe</code>（便携版：<code>…-win7-x64-portatile.zip</code>、<code>…-win7-x86-portatile.zip</code>）</td>
+<td>是</td>
+<td>从 0.3.5 起，使用 .NET 6（能在这些 Windows 版本上运行的最后一个版本）；已含 Hamlib。<code>-win-</code> 软件包需要 Windows 10 或 11</td>
 </tr>
 <tr>
-<td><strong>Windows ARM</strong> (Snapdragon)</td>
-<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code> (portable: <code>…-win-arm64-portatile.zip</code>)</td>
-<td>yes</td>
-<td>Hamlib included (x64 rigctld, run by Windows 11 emulation)</td>
+<td><strong>Windows ARM</strong>（骁龙）</td>
+<td><code>IP-TRX-CTRL-…-win-arm64-setup.exe</code>（便携版：<code>…-win-arm64-portatile.zip</code>）</td>
+<td>是</td>
+<td>已含 Hamlib（x64 rigctld，由 Windows 11 仿真运行）</td>
 </tr>
 <tr>
-<td><strong>Debian, Ubuntu, Mint</strong> (x86_64)</td>
+<td><strong>Debian、Ubuntu、Mint</strong>（x86_64）</td>
 <td><code>ip-trx-ctrl_…_amd64.deb</code></td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib</td>
+<td>否，会提示</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> 同时安装 Hamlib</td>
 </tr>
 <tr>
-<td><strong>Fedora, openSUSE, RHEL</strong></td>
-<td><code>ip-trx-ctrl-….x86_64.rpm</code> (or <code>.aarch64.rpm</code>, <code>.armv7hl.rpm</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> or <code>sudo zypper install ./&lt;file&gt;.rpm</code>; Hamlib recommended (<code>hamlib</code>)</td>
+<td><strong>Fedora、openSUSE、RHEL</strong></td>
+<td><code>ip-trx-ctrl-….x86_64.rpm</code>（或 <code>.aarch64.rpm</code>、<code>.armv7hl.rpm</code>）</td>
+<td>否，会提示</td>
+<td><code>sudo dnf install ./&lt;file&gt;.rpm</code> 或 <code>sudo zypper install ./&lt;file&gt;.rpm</code>；建议安装 Hamlib（<code>hamlib</code>）</td>
 </tr>
 <tr>
-<td><strong>Arch, Manjaro, EndeavourOS, Arch Linux ARM</strong></td>
-<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code> (or <code>-aarch64</code>)</td>
-<td>no, it notifies</td>
-<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> also installs Hamlib</td>
+<td><strong>Arch、Manjaro、EndeavourOS、Arch Linux ARM</strong></td>
+<td><code>ip-trx-ctrl-…-x86_64.pkg.tar.zst</code>（或 <code>-aarch64</code>）</td>
+<td>否，会提示</td>
+<td><code>sudo pacman -U ./&lt;file&gt;.pkg.tar.zst</code> 同时安装 Hamlib</td>
 </tr>
 <tr>
-<td><strong>Slackware</strong> (x86_64 and ARM64)</td>
-<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code> (or <code>-aarch64-</code>)</td>
-<td>no, it notifies</td>
-<td>as root <code>installpkg &lt;file&gt;.txz</code> (later versions: <code>upgradepkg</code>); Hamlib from SlackBuilds</td>
+<td><strong>Slackware</strong>（x86_64 和 ARM64）</td>
+<td><code>ip-trx-ctrl-…-x86_64-1_ic8tem.txz</code>（或 <code>-aarch64-</code>）</td>
+<td>否，会提示</td>
+<td>以 root 身份执行 <code>installpkg &lt;file&gt;.txz</code>（后续版本：<code>upgradepkg</code>）；Hamlib 来自 SlackBuilds</td>
 </tr>
 <tr>
-<td><strong>Any Linux</strong> (x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code> (or <code>-aarch64</code>)</td>
-<td>yes</td>
-<td>a single file: make it executable and run it; Hamlib and ALSA from the system</td>
+<td><strong>任意 Linux</strong>（x86_64 和 ARM64）</td>
+<td><code>IP-TRX-CTRL-…-x86_64.AppImage</code>（或 <code>-aarch64</code>）</td>
+<td>是</td>
+<td>单个文件：赋予可执行权限后运行；Hamlib 和 ALSA 使用系统自带的</td>
 </tr>
 <tr>
-<td><strong>Linux x86_64 portable</strong></td>
+<td><strong>Linux x86_64 便携版</strong></td>
 <td><code>IP-TRX-CTRL-…-linux-x64-portatile.tar.gz</code></td>
-<td>yes</td>
-<td>unpack and run; Hamlib from the package manager</td>
+<td>是</td>
+<td>解压后运行；Hamlib 通过包管理器安装</td>
 </tr>
 <tr>
-<td><strong>Linux i686</strong> (32 bit)</td>
+<td><strong>Linux i686</strong>（32 位）</td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8, on which the program is built, does not exist for 32-bit Linux on PCs</td>
+<td>不提供：程序所基于的 .NET 8 没有适用于 PC 上 32 位 Linux 的版本</td>
 </tr>
 <tr>
-<td><strong>Alpine Linux</strong> (musl, x86_64 and ARM64)</td>
-<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code> (or <code>-linux-musl-arm64-</code>)</td>
-<td>yes</td>
+<td><strong>Alpine Linux</strong>（musl，x86_64 和 ARM64）</td>
+<td><code>IP-TRX-CTRL-…-linux-musl-x64-portatile.tar.gz</code>（或 <code>-linux-musl-arm64-</code>）</td>
+<td>是</td>
 <td><code>apk add libstdc++ fontconfig libx11 libice libsm alsa-lib hamlib</code></td>
 </tr>
 <tr>
-<td><strong>Raspberry Pi (ARM)</strong></td>
-<td><code>ip-trx-ctrl_…_arm64.deb</code> (Raspberry Pi OS 64 bit) or <code>…_armhf.deb</code> (32 bit)</td>
-<td>no, it notifies</td>
-<td><code>sudo apt install ./&lt;file&gt;.deb</code> also installs Hamlib; for automatic updates there is the portable <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
+<td><strong>Raspberry Pi（ARM）</strong></td>
+<td><code>ip-trx-ctrl_…_arm64.deb</code>（Raspberry Pi OS 64 位）或 <code>…_armhf.deb</code>（32 位）</td>
+<td>否，会提示</td>
+<td><code>sudo apt install ./&lt;file&gt;.deb</code> 同时安装 Hamlib；如需自动更新，可使用便携版 <code>…-linux-arm64-</code> / <code>…-linux-arm-portatile.tar.gz</code></td>
 </tr>
 <tr>
 <td><strong>Raspberry Pi Slackware ARM64</strong></td>
-<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> or <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>Hamlib from SlackBuilds (<code>hamlib</code>)</td>
+<td><code>ip-trx-ctrl-…-aarch64-1_ic8tem.txz</code> 或 <code>IP-TRX-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+<td>便携版可以</td>
+<td>Hamlib 来自 SlackBuilds（<code>hamlib</code>）</td>
 </tr>
 <tr>
 <td><strong>Linux armv7l</strong></td>
-<td><code>ip-trx-ctrl_…_armhf.deb</code>, <code>ip-trx-ctrl-….armv7hl.rpm</code> or <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
-<td>the portable one does</td>
-<td>32-bit ARM; Hamlib from the package manager</td>
+<td><code>ip-trx-ctrl_…_armhf.deb</code>、<code>ip-trx-ctrl-….armv7hl.rpm</code> 或 <code>IP-TRX-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+<td>便携版可以</td>
+<td>32 位 ARM；Hamlib 通过包管理器安装</td>
 </tr>
 <tr>
 <td><strong>FreeBSD amd64</strong></td>
 <td>—</td>
 <td>—</td>
-<td>not available: .NET 8 has no official FreeBSD version (only community builds, not suitable for a program that controls a transmitter)</td>
+<td>不提供：.NET 8 没有官方 FreeBSD 版本（只有社区构建版，不适合用于控制发射机的程序）</td>
 </tr>
 <tr>
 <td><strong>macOS</strong></td>
-<td><code>…-osx-arm64.dmg</code> (Apple Silicon) or <code>…-osx-x64.dmg</code> (Intel); app only: <code>…-app.zip</code></td>
-<td>yes, if the app is in Applications or another writable folder</td>
-<td>Hamlib with <code>brew install hamlib</code>; at first start right-click the app › Open</td>
+<td><code>…-osx-arm64.dmg</code>（Apple Silicon）或 <code>…-osx-x64.dmg</code>（Intel）；仅应用：<code>…-app.zip</code></td>
+<td>是，前提是应用位于“应用程序”或其他可写文件夹中</td>
+<td>Hamlib 通过 <code>brew install hamlib</code> 安装；首次启动时右键点击应用 › 打开</td>
 </tr>
 </tbody>
 </table>
-<h3>Install with a package manager</h3>
-<p><strong>macOS — Homebrew</strong> (Apple Silicon and Intel, <a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>):</p>
+<h3>使用包管理器安装</h3>
+<p><strong>macOS — Homebrew</strong>（Apple Silicon 和 Intel，<a href="https://github.com/ic8tem/homebrew-tap">ic8tem/homebrew-tap</a>）：</p>
 <pre><code class="language-sh">brew tap ic8tem/tap
 brew trust --cask ic8tem/tap/ip-trx-ctrl
 brew install --cask ic8tem/tap/ip-trx-ctrl
 </code></pre>
-<p><strong>Windows — winget</strong>: <code>winget install ic8tem.IP-TRX-CTRL</code> (x64, x86 and ARM64), as soon as Microsoft accepts the package (<a href="https://github.com/microsoft/winget-pkgs/pull/494933">request</a>).</p>
-<h2>Automatic updates</h2>
-<p>From <strong>0.3.2</strong> the program updates itself. At start-up and then every 6 hours it checks the latest version published here on GitHub; if it is newer, it downloads the package for the PC, checks its size and SHA-256 fingerprint and restarts in the new version. It does so <strong>only when no session is running and nothing is being transmitted</strong>: if a session is open, the new version waits and is installed as soon as it ends. A server left on updates and restarts by itself, with the same settings. Settings, keys, pairings and logs are not touched.</p>
-<p>These update themselves: the Windows installer and portable zip, the portable tar.gz archives (Linux, Raspberry Pi, Alpine), the AppImage, IP-TRX-CTRL.app on the Mac (moved to Applications or another folder the user can write to).</p>
-<p>The system package managers' packages do <strong>not</strong> update themselves: <strong>.deb</strong> (Debian, Ubuntu, Mint, Raspberry Pi OS), <strong>.rpm</strong> (Fedora, openSUSE), <strong>Arch</strong> and <strong>Slackware</strong>. They are installed by root in <code>/opt</code> and belong to the package manager: the program only shows the new-version notice, and you install it with the same command as the first time. If you want automatic updates, use the AppImage or the portable tar.gz.</p>
-<p>They can be turned off in <strong>Settings › Main window</strong> («Automatic updates» box): the notice stays, with the «Update now» button. 0.3.0 and 0.3.1 do not update themselves: install 0.3.2 by hand once, and later versions arrive by themselves. New versions of the same protocol talk to earlier ones; if one day the protocol changes, the two PCs align themselves at the first check (at start-up or within 6 hours).</p>
-<p>You can also use the <strong>browser</strong> without installing anything (from 0.3.1): see <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>.</p>
-<h2>Errors and logs</h2>
-<p>The program writes errors to <code>errori.log</code> and the connection log to <code>sessioni.log</code>, in the data folder:</p>
+<p><strong>Windows — winget</strong>：<code>winget install ic8tem.IP-TRX-CTRL</code>（x64、x86 和 ARM64），待 Microsoft 接受该软件包后即可使用（<a href="https://github.com/microsoft/winget-pkgs/pull/494933">请求</a>）。</p>
+<h2>自动更新</h2>
+<p>从 <strong>0.3.2</strong> 起程序会自动更新。启动时以及之后每 6 小时，它会检查 GitHub 上此处发布的最新版本；如果更新，它会下载适合该 PC 的软件包，检查其大小和 SHA-256 指纹，然后以新版本重新启动。它<strong>只在没有会话进行且没有发射时</strong>才这样做：如果有会话打开，新版本会等待，并在会话结束后立即安装。一直开着的服务器会自动更新和重启，保持相同的设置。设置、密钥、配对和日志不受影响。</p>
+<p>以下版本会自动更新：Windows 安装版和便携版 zip、便携版 tar.gz 归档（Linux、Raspberry Pi、Alpine）、AppImage、Mac 上的 IP-TRX-CTRL.app（需移至“应用程序”或用户可写的其他文件夹）。</p>
+<p>系统包管理器的软件包<strong>不会</strong>自动更新：<strong>.deb</strong>（Debian、Ubuntu、Mint、Raspberry Pi OS）、<strong>.rpm</strong>（Fedora、openSUSE）、<strong>Arch</strong> 和 <strong>Slackware</strong>。它们由 root 安装在 <code>/opt</code> 中并归包管理器管理：程序只显示新版本提示，你需要用与第一次相同的命令安装。如果想要自动更新，请使用 AppImage 或便携版 tar.gz。</p>
+<p>可在 <strong>设置 › 主窗口</strong> 中关闭自动更新（«自动更新» 复选框）：提示仍会保留，并带有 «立即更新» 按钮。0.3.0 和 0.3.1 不会自动更新：请手动安装一次 0.3.2，之后的版本会自动到来。同一协议的新版本可以与旧版本通信；如果将来协议发生变化，两台 PC 会在第一次检查时（启动时或 6 小时内）自动对齐。</p>
+<p>你也可以使用<strong>浏览器</strong>而无需安装任何软件（从 0.3.1 起）：见 <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Accesso-dal-browser.md">docs/Accesso-dal-browser.md</a>。</p>
+<h2>错误与日志</h2>
+<p>程序将错误写入 <code>errori.log</code>，将连接日志写入 <code>sessioni.log</code>，均位于数据文件夹中：</p>
 <ul>
-<li>Windows: <code>%APPDATA%\IP-TRX-CTRL</code> (Win+R, type the path and press Enter)</li>
-<li>Linux and Raspberry Pi: <code>~/.config/IP-TRX-CTRL</code></li>
-<li>macOS: <code>~/.config/IP-TRX-CTRL</code></li>
+<li>Windows：<code>%APPDATA%\IP-TRX-CTRL</code>（Win+R，输入路径并按回车）</li>
+<li>Linux 和 Raspberry Pi：<code>~/.config/IP-TRX-CTRL</code></li>
+<li>macOS：<code>~/.config/IP-TRX-CTRL</code></li>
 </ul>
-<p>From the program: <strong>Settings › Open data folder</strong>. To report a problem open an <strong>Issue</strong> and attach <code>errori.log</code> (and <code>sessioni.log</code> for connection problems). Details in <code>docs/Registri-e-risoluzione-problemi.md</code>.</p>
-<p>The documentation is in the <code>docs</code> folder. The license notes of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code> and in the program's «About and licenses» window.</p>
-<p>Declared use: amateur radio activity.</p>
-<h2>Compatible versions</h2>
-<p>Server and client must have versions of the same protocol:</p>
+<p>在程序中：<strong>设置 › 打开数据文件夹</strong>。如需报告问题，请提交 <strong>Issue</strong> 并附上 <code>errori.log</code>（连接问题还需附上 <code>sessioni.log</code>）。详情见 <code>docs/Registri-e-risoluzione-problemi.md</code>。</p>
+<p>文档位于 <code>docs</code> 文件夹中。第三方组件的许可证说明见 <code>THIRD-PARTY-NOTICES.txt</code> 和程序的 «关于和许可证» 窗口。</p>
+<p>声明用途：业余无线电活动。</p>
+<h2>兼容版本</h2>
+<p>服务器和客户端的版本必须使用相同的协议：</p>
 <table>
 <thead>
 <tr>
-<th>Versions</th>
-<th>Protocol</th>
-<th>Compatible with</th>
+<th>版本</th>
+<th>协议</th>
+<th>兼容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>0.1.0 – 0.1.3</td>
 <td>1</td>
-<td>only 0.1.x</td>
+<td>仅 0.1.x</td>
 </tr>
 <tr>
 <td>0.2.0 – 0.2.8</td>
 <td>2</td>
-<td>all 0.2.x (some functions require a minimum version on both PCs)</td>
+<td>所有 0.2.x（某些功能要求两台 PC 都达到最低版本）</td>
 </tr>
 <tr>
 <td>0.3.0 – 0.3.9</td>
 <td>3</td>
-<td>only 0.3.x (10-digit number, fixed server code, several clients on the server, transmit safety, panadapter; from 0.3.1 browser access; from 0.3.2 automatic updates)</td>
+<td>仅 0.3.x（10 位数字、固定的服务器代码、服务器上可连接多个客户端、发射安全、全景频谱；从 0.3.1 起支持浏览器访问；从 0.3.2 起支持自动更新）</td>
 </tr>
 </tbody>
 </table>
-<p>Details and automatic check: <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>.</p>
-<h2>Support the project</h2>
-<p>IP-TRX-CTRL is free. If you find it useful and want to support its development: <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>.</p>
-<h2>License</h2>
-<p>IP-TRX-CTRL is free software, Copyright (C) 2026 Costantino Cerrotta IC8TEM, distributed under the <strong>GNU Affero General Public License version 3 or later</strong> (AGPL-3.0-or-later, file <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>), without any warranty. It is the GPL 3 with one more clause for programs used over a network: whoever modifies the program and lets others use their version over the network (for example the «Browser access» page) must offer them the source code too. From 0.3.6; versions up to 0.3.5 remain under GPL 3.0 or later. GPL 3 code from other projects (for example wfview) can still be used, because the two licenses can be combined. The licenses of third-party components are in <code>THIRD-PARTY-NOTICES.txt</code>.</p>
+<p>详情和自动检查：<a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/docs/Versioni-compatibili.md">docs/Versioni-compatibili.md</a>。</p>
+<h2>支持本项目</h2>
+<p>IP-TRX-CTRL 是免费的。如果你觉得它有用并想支持其开发：<a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a>。</p>
+<h2>许可证</h2>
+<p>IP-TRX-CTRL 是自由软件，Copyright (C) 2026 Costantino Cerrotta IC8TEM，依据 <strong>GNU Affero 通用公共许可证第 3 版或更高版本</strong>（AGPL-3.0-or-later，文件 <a href="https://github.com/ic8tem/IP-TRX-CTRL/blob/main/LICENSE"><code>LICENSE</code></a>）发布，不提供任何担保。它是在 GPL 3 基础上为通过网络使用的程序增加了一项条款：任何人修改本程序并让他人通过网络使用其版本（例如 «浏览器访问» 页面），都必须同时向他们提供源代码。自 0.3.6 起生效；0.3.5 及以前的版本仍适用 GPL 3.0 或更高版本。其他项目的 GPL 3 代码（例如 wfview）仍可使用，因为这两种许可证可以结合。第三方组件的许可证见 <code>THIRD-PARTY-NOTICES.txt</code>。</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 群组</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
