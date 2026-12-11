@@ -49,5 +49,5 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 ## Ringraziamenti
 
 - IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
-- IK7FPV Pino e IK7IMK Nicola per i primi test.
-- IU5HIU Simona per le prove su Linux.
+- IK7FPV Giuseppe (Pino) e IK7IMK Nicola per i primi test e per l'aiuto.
+- IU5HIU Simona per le prove su Linux e per l'aiuto: grazie a lei YA-ROT ha l'elenco delle porte seriali che si aggiorna da solo, host e porta di rotctld nella prima configurazione, i parametri da riga di comando (--help, --version, --view-cfg, --force-setup), l'avviso quando le impostazioni non si possono salvare e la prova automatica con clic veri del mouse.

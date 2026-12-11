@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT，洲际地图](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## 致谢
 
 - IU6PPX Cristian 和 IC8FAX Giacobbe 感谢提出想法并请求开发本程序.
-- IK7FPV Pino 和 IK7IMK Nicola 感谢最早的测试.
-- IU5HIU Simona 感谢在 Linux 上的测试.
+- IK7FPV Giuseppe (Pino) 和 IK7IMK Nicola：感谢最早期的测试和帮助。
+- IU5HIU Simona：感谢在 Linux 上的测试和帮助。多亏了她，YA-ROT 有了自动刷新的串口列表、首次设置中的 rotctld 主机和端口、命令行选项（--help, --version, --view-cfg, --force-setup）、设置无法保存时的警告，以及使用真实鼠标点击的自动测试。

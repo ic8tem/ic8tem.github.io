@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, hartă continentală](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Toate datele (setări, hărți, CALL3.TXT, TLE-uri, orizont, log) se află în f
 ## Mulțumiri
 
 - IU6PPX Cristian și IC8FAX Giacobbe pentru idee și cererea programului.
-- IK7FPV Pino și IK7IMK Nicola pentru primele teste.
-- IU5HIU Simona pentru testele pe Linux.
+- IK7FPV Giuseppe (Pino) și IK7IMK Nicola pentru primele teste și pentru ajutor.
+- IU5HIU Simona pentru testele pe Linux și pentru ajutor: datorită ei, YA-ROT are lista porturilor seriale care se actualizează singură, gazda și portul rotctld în prima configurare, opțiunile din linia de comandă (--help, --version, --view-cfg, --force-setup), avertismentul când setările nu pot fi salvate și testul automat cu clicuri reale de mouse.

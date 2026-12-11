@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, ηπειρωτικός χάρτης](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## Ευχαριστίες
 
 - IU6PPX Cristian και IC8FAX Giacobbe για την ιδέα και το αίτημα για το πρόγραμμα.
-- IK7FPV Pino και IK7IMK Nicola για τις πρώτες δοκιμές.
-- IU5HIU Simona για τις δοκιμές σε Linux.
+- IK7FPV Giuseppe (Pino) και IK7IMK Nicola για τις πρώτες δοκιμές και τη βοήθειά τους.
+- IU5HIU Simona για τις δοκιμές σε Linux και τη βοήθειά της: χάρη σε αυτήν το YA-ROT έχει λίστα σειριακών θυρών που ανανεώνεται μόνη της, διακομιστή και θύρα rotctld στην πρώτη ρύθμιση, επιλογές γραμμής εντολών (--help, --version, --view-cfg, --force-setup), προειδοποίηση όταν οι ρυθμίσεις δεν αποθηκεύονται και αυτόματη δοκιμή με πραγματικά κλικ ποντικιού.

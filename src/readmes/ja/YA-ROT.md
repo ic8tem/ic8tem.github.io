@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT、大陸地図](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## 謝辞
 
 - IU6PPX Cristian と IC8FAX Giacobbe アイデアとプログラムの要望に.
-- IK7FPV Pino と IK7IMK Nicola 最初期のテストに.
-- IU5HIU Simona Linux でのテストに.
+- IK7FPV Giuseppe (Pino) と IK7IMK Nicola：最初期のテストと協力に感謝します。
+- IU5HIU Simona：Linux でのテストと協力に感謝します。彼女のおかげで YA-ROT には自動更新されるシリアルポート一覧、初回設定での rotctld ホストとポート、コマンドラインオプション（--help, --version, --view-cfg, --force-setup）、設定を保存できないときの警告、実際のマウスクリックによる自動テストが加わりました。

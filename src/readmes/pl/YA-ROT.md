@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, mapa kontynentalna](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Wszystkie dane (ustawienia, mapy, CALL3.TXT, TLE, horyzont, log) znajdują się 
 ## Podziękowania
 
 - IU6PPX Cristian i IC8FAX Giacobbe za pomysł i prośbę o program.
-- IK7FPV Pino i IK7IMK Nicola za pierwsze testy.
-- IU5HIU Simona za testy w Linuksie.
+- IK7FPV Giuseppe (Pino) i IK7IMK Nicola za pierwsze testy i pomoc.
+- IU5HIU Simona za testy na Linuksie i pomoc: dzięki niej YA-ROT ma samoodświeżającą się listę portów szeregowych, host i port rotctld w pierwszej konfiguracji, opcje wiersza poleceń (--help, --version, --view-cfg, --force-setup), ostrzeżenie, gdy nie można zapisać ustawień, oraz automatyczny test z prawdziwymi kliknięciami myszy.

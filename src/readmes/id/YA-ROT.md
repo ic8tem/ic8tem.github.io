@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, peta kontinental](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Semua data (pengaturan, peta, CALL3.TXT, TLE, cakrawala, log) berada di folder `
 ## Terima kasih
 
 - IU6PPX Cristian dan IC8FAX Giacobbe atas ide dan permintaan programnya.
-- IK7FPV Pino dan IK7IMK Nicola atas uji coba paling awal.
-- IU5HIU Simona atas uji coba di Linux.
+- IK7FPV Giuseppe (Pino) dan IK7IMK Nicola atas pengujian paling awal dan bantuannya.
+- IU5HIU Simona atas pengujian di Linux dan bantuannya: berkat dia, YA-ROT punya daftar port serial yang memperbarui diri, host dan port rotctld di pengaturan pertama, opsi baris perintah (--help, --version, --view-cfg, --force-setup), peringatan saat pengaturan tidak bisa disimpan, dan uji otomatis dengan klik mouse sungguhan.

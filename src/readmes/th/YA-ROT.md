@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, แผนที่ระดับทวีป](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## ขอบคุณ
 
 - IU6PPX Cristian และ IC8FAX Giacobbe สำหรับแนวคิดและการขอให้สร้างโปรแกรม.
-- IK7FPV Pino และ IK7IMK Nicola สำหรับการทดสอบช่วงแรกสุด.
-- IU5HIU Simona สำหรับการทดสอบบน Linux.
+- IK7FPV Giuseppe (Pino) และ IK7IMK Nicola สำหรับการทดสอบช่วงแรกสุดและความช่วยเหลือ
+- IU5HIU Simona สำหรับการทดสอบบน Linux และความช่วยเหลือ: ด้วยเธอ YA-ROT จึงมีรายการพอร์ตอนุกรมที่รีเฟรชเอง โฮสต์และพอร์ต rotctld ในการตั้งค่าครั้งแรก ตัวเลือกบรรทัดคำสั่ง (--help, --version, --view-cfg, --force-setup) คำเตือนเมื่อบันทึกการตั้งค่าไม่ได้ และการทดสอบอัตโนมัติด้วยการคลิกเมาส์จริง

@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, continentale kaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Alle gegevens (instellingen, kaarten, CALL3.TXT, TLE's, horizon, log) staan in d
 ## Dank
 
 - IU6PPX Cristian en IC8FAX Giacobbe voor het idee en de vraag naar het programma.
-- IK7FPV Pino en IK7IMK Nicola voor de allereerste tests.
-- IU5HIU Simona voor de tests op Linux.
+- IK7FPV Giuseppe (Pino) en IK7IMK Nicola voor de allereerste tests en hun hulp.
+- IU5HIU Simona voor het testen op Linux en haar hulp: dankzij haar heeft YA-ROT de zichzelf verversende lijst met seriële poorten, host en poort van rotctld in de eerste configuratie, de opdrachtregelopties (--help, --version, --view-cfg, --force-setup), de waarschuwing als instellingen niet kunnen worden opgeslagen en de automatische test met echte muisklikken.

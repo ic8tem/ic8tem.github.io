@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinentální mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Všechna data (nastavení, mapy, CALL3.TXT, TLE, horizont, log) jsou ve složce 
 ## Poděkování
 
 - IU6PPX Cristian a IC8FAX Giacobbe za nápad a žádost o program.
-- IK7FPV Pino a IK7IMK Nicola za úplně první testy.
-- IU5HIU Simona za testy v Linuxu.
+- IK7FPV Giuseppe (Pino) a IK7IMK Nicola za úplně první testy a pomoc.
+- IU5HIU Simona za testy na Linuxu a pomoc: díky ní má YA-ROT samoobnovující se seznam sériových portů, hostitele a port rotctld v prvním nastavení, volby příkazové řádky (--help, --version, --view-cfg, --force-setup), upozornění, když nelze uložit nastavení, a automatický test se skutečnými kliknutími myši.

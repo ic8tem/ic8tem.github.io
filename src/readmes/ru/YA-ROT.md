@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, континентальная карта](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## Благодарности
 
 - IU6PPX Cristian и IC8FAX Giacobbe за идею и просьбу о программе.
-- IK7FPV Pino и IK7IMK Nicola за самые первые испытания.
-- IU5HIU Simona за испытания в Linux.
+- IK7FPV Giuseppe (Pino) и IK7IMK Nicola — за самые первые тесты и помощь.
+- IU5HIU Simona — за тесты в Linux и помощь: благодаря ей в YA-ROT появились самообновляющийся список последовательных портов, хост и порт rotctld при первой настройке, параметры командной строки (--help, --version, --view-cfg, --force-setup), предупреждение, если настройки не удаётся сохранить, и автоматический тест с настоящими щелчками мыши.

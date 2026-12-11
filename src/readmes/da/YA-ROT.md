@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinentalt kort](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Alle data (indstillinger, kort, CALL3.TXT, TLE'er, horisont, log) ligger i mappe
 ## Tak
 
 - IU6PPX Cristian og IC8FAX Giacobbe for idéen og ønsket om programmet.
-- IK7FPV Pino og IK7IMK Nicola for de allerførste tests.
-- IU5HIU Simona for testene på Linux.
+- IK7FPV Giuseppe (Pino) og IK7IMK Nicola for de allerførste test og deres hjælp.
+- IU5HIU Simona for testene på Linux og hendes hjælp: takket være hende har YA-ROT en liste over serielle porte, der opdaterer sig selv, rotctld-vært og port i første opsætning, kommandolinjeindstillingerne (--help, --version, --view-cfg, --force-setup), advarslen når indstillingerne ikke kan gemmes, og den automatiske test med rigtige museklik.

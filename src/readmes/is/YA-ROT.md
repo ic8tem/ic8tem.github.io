@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kort af heimsálfu](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Handbókin (á ítölsku) er í [wiki](https://github.com/ic8tem/YA-ROT/wiki): u
 ## Þakkir
 
 - IU6PPX Cristian og IC8FAX Giacobbe fyrir hugmyndina og beiðnina um forritið.
-- IK7FPV Pino og IK7IMK Nicola fyrir allra fyrstu prófanirnar.
-- IU5HIU Simona fyrir prófanir á Linux.
+- IK7FPV Giuseppe (Pino) og IK7IMK Nicola fyrir allra fyrstu prófanirnar og hjálpina.
+- IU5HIU Simona fyrir prófanir á Linux og hjálpina: henni að þakka hefur YA-ROT lista yfir raðtengi sem uppfærist sjálfur, vél og gátt rotctld í fyrstu uppsetningu, skipanalínuvalkostina (--help, --version, --view-cfg, --force-setup), viðvörun þegar ekki er hægt að vista stillingar og sjálfvirka prófun með raunverulegum músarsmellum.

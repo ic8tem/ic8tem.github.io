@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinentālā karte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Visi dati (iestatījumi, kartes, CALL3.TXT, TLE, horizonts, žurnāls) atrodas m
 ## Pateicības
 
 - IU6PPX Cristian un IC8FAX Giacobbe par ideju un programmas lūgumu.
-- IK7FPV Pino un IK7IMK Nicola par pašiem pirmajiem testiem.
-- IU5HIU Simona par testiem Linux vidē.
+- IK7FPV Giuseppe (Pino) un IK7IMK Nicola par pašiem pirmajiem testiem un palīdzību.
+- IU5HIU Simona par testiem Linux vidē un palīdzību: pateicoties viņai, YA-ROT ir pašatjaunojošs seriālo portu saraksts, rotctld resursdators un ports pirmajā iestatīšanā, komandrindas opcijas (--help, --version, --view-cfg, --force-setup), brīdinājums, ja iestatījumus nevar saglabāt, un automātiskais tests ar īstiem peles klikšķiem.

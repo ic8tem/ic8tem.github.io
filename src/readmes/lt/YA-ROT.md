@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, žemyno žemėlapis](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Visi duomenys (nustatymai, žemėlapiai, CALL3.TXT, TLE, horizontas, žurnalas) 
 ## Padėkos
 
 - IU6PPX Cristian ir IC8FAX Giacobbe už idėją ir programos prašymą.
-- IK7FPV Pino ir IK7IMK Nicola už pačius pirmuosius bandymus.
-- IU5HIU Simona už bandymus su Linux.
+- IK7FPV Giuseppe (Pino) ir IK7IMK Nicola už pačius pirmuosius bandymus ir pagalbą.
+- IU5HIU Simona už bandymus Linux sistemoje ir pagalbą: jos dėka YA-ROT turi savaime atsinaujinantį nuosekliųjų prievadų sąrašą, rotctld adresą ir prievadą pirmojoje sąrankoje, komandinės eilutės parinktis (--help, --version, --view-cfg, --force-setup), įspėjimą, kai nustatymų nepavyksta išsaugoti, ir automatinį bandymą su tikrais pelės paspaudimais.

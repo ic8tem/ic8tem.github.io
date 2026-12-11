@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinental na mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Lahat ng data (mga setting, mapa, CALL3.TXT, mga TLE, horizon, log) ay nasa fold
 ## Pasasalamat
 
 - IU6PPX Cristian at IC8FAX Giacobbe sa ideya at sa paghiling ng programa.
-- IK7FPV Pino at IK7IMK Nicola sa pinakaunang mga pagsubok.
-- IU5HIU Simona sa mga pagsubok sa Linux.
+- IK7FPV Giuseppe (Pino) at IK7IMK Nicola para sa pinakaunang mga pagsubok at sa kanilang tulong.
+- IU5HIU Simona para sa mga pagsubok sa Linux at sa kanyang tulong: dahil sa kanya, may YA-ROT na listahan ng serial port na kusang nag-a-update, host at port ng rotctld sa unang setup, mga opsyon sa command line (--help, --version, --view-cfg, --force-setup), babala kapag hindi ma-save ang mga setting at awtomatikong pagsubok na may totoong pag-click ng mouse.

@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, mandrikaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Kõik andmed (seaded, kaardid, CALL3.TXT, TLE-d, horisont, logi) asuvad programm
 ## Tänusõnad
 
 - IU6PPX Cristian ja IC8FAX Giacobbe idee ja programmi soovi eest.
-- IK7FPV Pino ja IK7IMK Nicola kõige esimeste testide eest.
-- IU5HIU Simona Linuxi testide eest.
+- IK7FPV Giuseppe (Pino) ja IK7IMK Nicola kõige esimeste testide ja abi eest.
+- IU5HIU Simona Linuxi testide ja abi eest: tänu temale on YA-ROT-il ise uuenev jadaportide loend, rotctld host ja port esmasel seadistamisel, käsurea valikud (--help, --version, --view-cfg, --force-setup), hoiatus, kui seadeid ei saa salvestada, ja automaattest päris hiireklõpsudega.

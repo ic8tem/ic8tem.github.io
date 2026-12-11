@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, महाद्वीपीय मानचित्र](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## आभार
 
 - IU6PPX Cristian और IC8FAX Giacobbe विचार और प्रोग्राम के अनुरोध के लिए.
-- IK7FPV Pino और IK7IMK Nicola बिल्कुल शुरुआती परीक्षणों के लिए.
-- IU5HIU Simona Linux पर परीक्षण के लिए.
+- IK7FPV Giuseppe (Pino) और IK7IMK Nicola को सबसे पहले परीक्षणों और मदद के लिए।
+- IU5HIU Simona को Linux पर परीक्षण और मदद के लिए: उनकी बदौलत YA-ROT में अपने-आप ताज़ा होने वाली सीरियल पोर्ट सूची, पहली सेटिंग में rotctld का होस्ट और पोर्ट, कमांड-लाइन विकल्प (--help, --version, --view-cfg, --force-setup), सेटिंग्स सहेजी न जा सकने पर चेतावनी और असली माउस क्लिक वाला स्वचालित परीक्षण आया।

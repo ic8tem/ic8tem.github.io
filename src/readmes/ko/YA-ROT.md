@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, 대륙 지도](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## 감사의 말
 
 - IU6PPX Cristian 및 IC8FAX Giacobbe 아이디어와 프로그램 요청에 대해.
-- IK7FPV Pino 및 IK7IMK Nicola 초기 테스트에 대해.
-- IU5HIU Simona Linux 테스트에 대해.
+- IK7FPV Giuseppe (Pino)와 IK7IMK Nicola: 맨 처음 테스트와 도움에 감사드립니다.
+- IU5HIU Simona: Linux 테스트와 도움에 감사드립니다. 그녀 덕분에 YA-ROT에 스스로 갱신되는 시리얼 포트 목록, 첫 설정의 rotctld 호스트와 포트, 명령줄 옵션(--help, --version, --view-cfg, --force-setup), 설정을 저장할 수 없을 때의 경고, 실제 마우스 클릭을 사용하는 자동 테스트가 생겼습니다.

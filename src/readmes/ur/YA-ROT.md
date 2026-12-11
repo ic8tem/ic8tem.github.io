@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT، براعظمی نقشہ](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ azimuthal نقشے کے ساتھ اینٹینا روٹیٹر کنٹرول، Wind
 ## اظہارِ تشکر
 
 - IU6PPX Cristian اور IC8FAX Giacobbe خیال اور پروگرام کی فرمائش کے لیے.
-- IK7FPV Pino اور IK7IMK Nicola بالکل ابتدائی جانچ کے لیے.
-- IU5HIU Simona Linux پر جانچ کے لیے.
+- IK7FPV Giuseppe (Pino) اور IK7IMK Nicola کا ابتدائی ٹیسٹوں اور مدد کے لیے شکریہ۔
+- IU5HIU Simona کا لینکس پر ٹیسٹوں اور مدد کے لیے شکریہ: ان کی بدولت YA-ROT میں خود تازہ ہونے والی سیریل پورٹ فہرست، پہلی ترتیب میں rotctld کا ہوسٹ اور پورٹ، کمانڈ لائن آپشنز (--help, --version, --view-cfg, --force-setup)، ترتیبات محفوظ نہ ہونے پر انتباہ اور ماؤس کے حقیقی کلکس کے ساتھ خودکار ٹیسٹ شامل ہوئے۔

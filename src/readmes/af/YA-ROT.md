@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinentale kaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Alle data (instellings, kaarte, CALL3.TXT, TLE's, horison, log) is in die `Dati`
 ## Dankie
 
 - IU6PPX Cristian en IC8FAX Giacobbe vir die idee en die versoek om die program.
-- IK7FPV Pino en IK7IMK Nicola vir die heel eerste toetse.
-- IU5HIU Simona vir die toetse op Linux.
+- IK7FPV Giuseppe (Pino) en IK7IMK Nicola vir die heel eerste toetse en hul hulp.
+- IU5HIU Simona vir die toetse op Linux en haar hulp: danksy haar het YA-ROT 'n lys seriële poorte wat self verfris, rotctld-gasheer en -poort in die eerste opstelling, die opdragreël-opsies (--help, --version, --view-cfg, --force-setup), die waarskuwing wanneer instellings nie gestoor kan word nie en die outomatiese toets met regte muisklikke.

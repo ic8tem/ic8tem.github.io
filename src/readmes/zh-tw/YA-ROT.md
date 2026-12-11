@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT，洲際地圖](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## 致謝
 
 - IU6PPX Cristian 和 IC8FAX Giacobbe 感謝提出想法並請求開發本程式.
-- IK7FPV Pino 和 IK7IMK Nicola 感謝最早的測試.
-- IU5HIU Simona 感謝在 Linux 上的測試.
+- IK7FPV Giuseppe (Pino) 和 IK7IMK Nicola：感謝最早期的測試和幫助。
+- IU5HIU Simona：感謝在 Linux 上的測試和幫助。多虧了她，YA-ROT 有了自動更新的序列埠清單、首次設定中的 rotctld 主機和連接埠、命令列選項（--help, --version, --view-cfg, --force-setup）、設定無法儲存時的警告，以及使用真實滑鼠點擊的自動測試。

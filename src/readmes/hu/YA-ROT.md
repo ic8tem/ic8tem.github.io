@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kontinentális térkép](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Minden adat (beállítások, térképek, CALL3.TXT, TLE-k, horizont, napló) a p
 ## Köszönet
 
 - IU6PPX Cristian és IC8FAX Giacobbe az ötletért és a program kéréséért.
-- IK7FPV Pino és IK7IMK Nicola a legelső tesztekért.
-- IU5HIU Simona a linuxos tesztekért.
+- IK7FPV Giuseppe (Pino) és IK7IMK Nicola a legelső tesztekért és a segítségért.
+- IU5HIU Simona a linuxos tesztekért és a segítségért: neki köszönhetően a YA-ROT-ban magától frissülő soros port lista, rotctld gép és port az első beállításban, parancssori kapcsolók (--help, --version, --view-cfg, --force-setup), figyelmeztetés, ha a beállítások nem menthetők, és automatikus teszt valódi egérkattintásokkal van.

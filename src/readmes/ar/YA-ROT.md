@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT، الخريطة القارية](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## شكر وتقدير
 
 - IU6PPX Cristian و IC8FAX Giacobbe على الفكرة وطلب البرنامج.
-- IK7FPV Pino و IK7IMK Nicola على الاختبارات الأولى.
-- IU5HIU Simona على الاختبارات على Linux.
+- IK7FPV Giuseppe (Pino) وIK7IMK Nicola على الاختبارات الأولى وعلى مساعدتهما.
+- IU5HIU Simona على الاختبارات على لينكس وعلى مساعدتها: بفضلها أصبح في YA-ROT قائمة منافذ تسلسلية تتحدّث تلقائيًا، وعنوان ومنفذ rotctld في الإعداد الأول، وخيارات سطر الأوامر (--help, --version, --view-cfg, --force-setup)، وتنبيه عند تعذّر حفظ الإعدادات، واختبار آلي بنقرات فأرة حقيقية.

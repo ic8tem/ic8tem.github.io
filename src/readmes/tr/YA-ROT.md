@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, kıtasal harita](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@ Tüm veriler (ayarlar, haritalar, CALL3.TXT, TLE'ler, ufuk, log) programın yan�
 ## Teşekkürler
 
 - IU6PPX Cristian ve IC8FAX Giacobbe fikir ve program isteği için.
-- IK7FPV Pino ve IK7IMK Nicola ilk testler için.
-- IU5HIU Simona Linux'taki testler için.
+- IK7FPV Giuseppe (Pino) ve IK7IMK Nicola'ya ilk testler ve yardımları için.
+- IU5HIU Simona'ya Linux testleri ve yardımı için: onun sayesinde YA-ROT'ta kendini yenileyen seri port listesi, ilk kurulumda rotctld sunucu ve portu, komut satırı seçenekleri (--help, --version, --view-cfg, --force-setup), ayarlar kaydedilemediğinde uyarı ve gerçek fare tıklamalarıyla otomatik test var.

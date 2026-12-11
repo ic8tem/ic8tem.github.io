@@ -1,4 +1,4 @@
-<!-- src: fe9c693e4d6e -->
+<!-- src: f80959d40a2e -->
 # YA-ROT
 
 ![YA-ROT, מפה יבשתית](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -53,5 +53,5 @@
 ## תודות
 
 - IU6PPX Cristian ו IC8FAX Giacobbe על הרעיון ועל הבקשה לתוכנה.
-- IK7FPV Pino ו IK7IMK Nicola על הבדיקות הראשונות.
-- IU5HIU Simona על הבדיקות בלינוקס.
+- IK7FPV Giuseppe (Pino) ו-IK7IMK Nicola על הבדיקות הראשונות ועל העזרה.
+- IU5HIU Simona על הבדיקות בלינוקס ועל העזרה: בזכותה יש ב-YA-ROT רשימת יציאות טוריות שמתעדכנת מעצמה, מארח ויציאה של rotctld בהגדרה הראשונה, אפשרויות שורת פקודה (--help, --version, --view-cfg, --force-setup), אזהרה כשאי אפשר לשמור את ההגדרות ובדיקה אוטומטית עם לחיצות עכבר אמיתיות.
