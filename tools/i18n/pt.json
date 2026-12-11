@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Novidades",
+"nyarot073_p": "YA-ROT 0.7.3: parâmetros de linha de comandos propostos por IU5HIU Simona: --help, --version, --view-cfg (onde estão definições, registos e dados, e as portas série encontradas) e --force-setup (volta a abrir a configuração inicial).",
+"nyarot073_w": "Novidades",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2: ícone com o azimute na área de notificação (Windows, Linux, Mac); mapa no primeiro arranque com janela lateral opcional, também móvel; 6 botões de apontamento à escolha e memórias criadas a partir da janela; cidades do próprio país como botões; controlo externo rotctld para o Gpredict e programas Hamlib; Prosistel com overlap; atualização a cada 5 minutos com reinício automático; as 37 línguas completas. Na 0.7.1: lista de portas série que se atualiza sozinha (também ttyUSB/ttyACM no Linux) e endereço e porta do rotctld logo no primeiro arranque. Na 0.7.2: corrigido o bloqueio do mapa após a configuração inicial no Linux KDE e adicionado «Refazer a configuração inicial».",
 "nyarot070_w": "Novidades",
 "nyarot070_k": "Wiki",

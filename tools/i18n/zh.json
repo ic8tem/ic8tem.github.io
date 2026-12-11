@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "新内容",
+"nyarot073_p": "YA-ROT 0.7.3：采纳 IU5HIU Simona 建议的命令行参数：--help、--version、--view-cfg（显示设置、日志和数据的位置，以及找到的串口）和 --force-setup（重新打开首次设置）。",
+"nyarot073_w": "新功能",
+"nyarot073_k": "维基",
 "nyarot070_p": "YA-ROT 0.7.2：通知区域显示方位角图标（Windows、Linux、Mac）；首次启动显示地图，可选侧边窗口，也可移动；6 个自选指向按钮，可直接在窗口中创建存储；本国城市按钮；为 Gpredict 和 Hamlib 程序提供 rotctld 外部控制；Prosistel 支持重叠角；每 5 分钟检查更新并自动重启；37 种语言全部完成。 0.7.1：串口列表自动刷新（Linux 上也包括 ttyUSB/ttyACM），首次启动即可设置 rotctld 地址和端口。 0.7.2：修复 Linux KDE 首次设置后地图卡住的问题，新增“重新进行首次设置”。",
 "nyarot070_w": "新功能",
 "nyarot070_k": "维基",

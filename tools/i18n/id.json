@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Yang baru",
+"nyarot073_p": "YA-ROT 0.7.3: opsi baris perintah usulan IU5HIU Simona: --help, --version, --view-cfg (lokasi pengaturan, log, dan data, serta port serial yang ditemukan) dan --force-setup (membuka lagi pengaturan awal).",
+"nyarot073_w": "Yang baru",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2: ikon dengan azimut di area notifikasi (Windows, Linux, Mac); peta saat pertama dijalankan dengan jendela samping opsional yang juga bisa dipindah; 6 tombol arah pilihan sendiri dan memori dari jendela; kota-kota negara sendiri sebagai tombol; kendali eksternal rotctld untuk Gpredict dan program Hamlib; Prosistel dengan overlap; pemeriksaan pembaruan tiap 5 menit dengan mulai ulang otomatis; semua 37 bahasa lengkap. Di 0.7.1: daftar port serial yang diperbarui sendiri (juga ttyUSB/ttyACM di Linux) serta alamat dan port rotctld sejak pertama dijalankan. Di 0.7.2: perbaikan peta yang macet setelah pengaturan awal di Linux KDE dan tambahan «Ulangi pengaturan awal».",
 "nyarot070_w": "Yang baru",
 "nyarot070_k": "Wiki",

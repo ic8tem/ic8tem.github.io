@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Neuigkeiten",
+"nyarot073_p": "YA-ROT 0.7.3: Befehlszeilenparameter auf Vorschlag von IU5HIU Simona: --help, --version, --view-cfg (wo Einstellungen, Logs und Daten liegen, dazu die gefundenen seriellen Ports) und --force-setup (öffnet die Ersteinrichtung erneut).",
+"nyarot073_w": "Neuheiten",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2: Symbol mit dem Azimut im Infobereich (Windows, Linux, Mac); Karte beim ersten Start mit optionalem, auch verschiebbarem Seitenfenster; 6 frei belegbare Richtungstasten und Speicher direkt aus dem Fenster; Städte des eigenen Landes als Schaltflächen; externe Steuerung über rotctld für Gpredict und Hamlib-Programme; Prosistel mit Overlap; Update-Prüfung alle 5 Minuten mit automatischem Neustart; alle 37 Sprachen vollständig. In 0.7.1: Liste der seriellen Ports, die sich selbst aktualisiert (auch ttyUSB/ttyACM unter Linux), sowie Adresse und Port von rotctld schon beim ersten Start. In 0.7.2: Einfrieren der Karte nach der Ersteinrichtung unter Linux KDE behoben, dazu «Ersteinrichtung wiederholen».",
 "nyarot070_w": "Neuheiten",
 "nyarot070_k": "Wiki",

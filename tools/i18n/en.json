@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "What's new",
+"nyarot073_p": "YA-ROT 0.7.3: command-line options suggested by IU5HIU Simona: --help, --version, --view-cfg (where settings, logs and data are, plus the serial ports found) and --force-setup (reopens the first setup).",
+"nyarot073_w": "What's new",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2: azimuth icon in the notification area (Windows, Linux, Mac); map at first start with an optional side window, also movable; 6 user pointing buttons and memories created from the window; cities of your own country as pills; rotctld external control for Gpredict and Hamlib programs; Prosistel with overlap; update check every 5 minutes with automatic restart; all 37 languages complete. In 0.7.1: serial port list that refreshes by itself (also ttyUSB/ttyACM on Linux) and rotctld address and port already at first start. In 0.7.2: fixed the map freezing after the first setup on Linux KDE and added «Redo the first setup».",
 "nyarot070_w": "What's new",
 "nyarot070_k": "Wiki",

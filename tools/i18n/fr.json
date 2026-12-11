@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "Nouveautés",
+"nyarot073_p": "YA-ROT 0.7.3 : options de ligne de commande proposées par IU5HIU Simona : --help, --version, --view-cfg (emplacement des réglages, journaux et données, et ports série trouvés) et --force-setup (rouvre la configuration initiale).",
+"nyarot073_w": "Nouveautés",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2 : icône avec l'azimut dans la zone de notification (Windows, Linux, Mac) ; carte au premier démarrage avec fenêtre latérale facultative, aussi mobile ; 6 boutons de pointage au choix et mémoires créées depuis la fenêtre ; villes de votre pays en boutons ; contrôle externe rotctld pour Gpredict et les programmes Hamlib ; Prosistel avec overlap ; mise à jour vérifiée toutes les 5 minutes avec redémarrage automatique ; les 37 langues complètes. Dans la 0.7.1 : liste des ports série qui se met à jour toute seule (aussi ttyUSB/ttyACM sous Linux) et adresse et port de rotctld dès le premier démarrage. Dans la 0.7.2 : corrigé le blocage de la carte après la configuration initiale sous Linux KDE et ajouté «Refaire la configuration initiale».",
 "nyarot070_w": "Nouveautés",
 "nyarot070_k": "Wiki",

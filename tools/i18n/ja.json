@@ -1,5 +1,8 @@
 {
 "nyanec1111_w": "新着",
+"nyarot073_p": "YA-ROT 0.7.3：IU5HIU Simona の提案によるコマンドラインオプション：--help、--version、--view-cfg（設定・ログ・データの場所と検出したシリアルポート）、--force-setup（初期設定を再表示）。",
+"nyarot073_w": "新機能",
+"nyarot073_k": "Wiki",
 "nyarot070_p": "YA-ROT 0.7.2：通知領域に方位アイコン（Windows、Linux、Mac）。初回起動は地図ウィンドウで、移動もできるサイドウィンドウを選択可能。自由に設定できる 6 つの指向ボタンとウィンドウからのメモリー作成。自国の都市ボタン。Gpredict や Hamlib 対応ソフト向けの rotctld 外部制御。オーバーラップ付き Prosistel。5 分ごとの更新確認と自動再起動。37 言語すべて完成。 0.7.1：シリアルポート一覧が自動更新（Linux では ttyUSB/ttyACM も）、初回起動で rotctld のアドレスとポートを設定可能。 0.7.2：Linux KDE で初期設定後に地図が固まる問題を修正し、「初期設定をやり直す」を追加。",
 "nyarot070_w": "新機能",
 "nyarot070_k": "Wiki",
