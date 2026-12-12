@@ -186,6 +186,18 @@ for pl in sorted(pls):
     if s in (400, 404): problems.append(f"playlist non trovata: https://www.youtube.com/playlist?list={pl}")
 save("src/videos.json", vid)
 
+# Claude: 12/12/2026, controllo dei link alle release nelle notizie: ogni releases/tag/vX deve esistere
+# e i pulsanti ⬇️ devono andare a releases/latest senza numero di versione (così restano sull'ultima release)
+tpl = open("tools/index.tpl.html", encoding="utf-8").read()
+for repo, tag in sorted(set(re.findall(r"github\.com/ic8tem/([\w.-]+)/releases/tag/(v[\d.]+)", tpl))):
+    try: get(f"https://api.github.com/repos/{OWNER}/{repo}/releases/tags/{tag}", api=True)
+    except urllib.error.HTTPError as e:
+        if e.code == 404: problems.append(f"release inesistente: https://github.com/{OWNER}/{repo}/releases/tag/{tag}")
+    except Exception: pass
+for href, label in re.findall(r'<a href="(https://github\.com/ic8tem/[\w.-]+/releases[^"]*)">(⬇️[^<]*)</a>', tpl):
+    if not href.endswith("/releases/latest") or re.search(r"\d+\.\d+", label):
+        problems.append(f"pulsante di scaricamento non sull'ultima release: {label} → {href}")
+
 # ---------- esito ----------
 out = []
 if changes: out += ["### Aggiornamenti", *[f"- {c}" for c in changes]]
