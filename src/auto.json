@@ -1,6 +1,20 @@
 {
  "_note": "Configurazione dell'aggiornamento automatico (tools/update.py, lanciato da .github/workflows/aggiorna-link.yml). readme: file del README inglese da copiare nel sito (null = README tradotto a mano, non si tocca). main: espressioni dei file principali, se diverse da quelle predefinite (YA-GT non ha AppImage: per Linux il tar.gz). exclude: file da non mettere nei download. readme \"README.md#english\": solo la parte inglese di un README bilingue. readmes: README dell'autore in altre lingue, copiati in src/readmes/<lingua>/ per le pagine dei programmi in quella lingua (le altre lingue sono traduzioni fatte a mano, con l'impronta del README inglese da cui vengono).",
  "programs": {
+  "NBMODES-IC8TEM": {
+   "readme": "README.md#english",
+   "main": [
+    "-windows-x64-setup\\.exe$",
+    "-x86_64\\.AppImage$",
+    "macos-arm64\\.dmg$",
+    "macos-x86_64\\.dmg$"
+   ],
+   "exclude": "\\.(sha256|sig|nbmpkg)$",
+   "readme_head": "# NBMODES-IC8TEM\n\n",
+   "readmes": {
+    "it": "README.md#^english"
+   }
+  },
   "YA-NEC": {
    "readme": "README.en.md",
    "readmes": {

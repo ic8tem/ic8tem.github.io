@@ -1,0 +1,78 @@
+<!-- orig -->
+# NBMODES-IC8TEM
+
+NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di **Costantino Cerrotta • IC8TEM**.
+
+> **Versione 1.9.0 (11/12/2026): prima release ufficiale.** Si scarica dalla pagina [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases): Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb e AppImage). I pacchetti diversi da Windows 64 bit sono i primi e vanno ancora provati.
+>
+> **Q65 e JT65** ci sono ma sono spenti di serie, perché non ancora collaudati in aria: si sbloccano dopo un avviso. Chi vuole collaborare può scrivere a ic8tem@gmail.com o sostenere il progetto su [Ko-fi](https://ko-fi.com/ic8tem).
+
+## Versione modificata di WSJT-X
+
+NBMODES-IC8TEM è **basato su WSJT-X 3.3.0-beta8** (Joe Taylor K1JT e WSJT Development Group) ed è una sua **versione modificata**, sviluppata da IC8TEM **dal 26 novembre 2026**.
+
+- **Non è il WSJT-X ufficiale** e non è approvato né supportato dal WSJT Development Team. I problemi di questa versione vanno segnalati a IC8TEM, **non** agli autori di WSJT-X.
+- WSJT-X™, MAP65™ e QMAP™ sono marchi del WSJT Development Team (vedi [TRADEMARK.md](TRADEMARK.md)). Per questo il programma, gli eseguibili (`nbmodes`, `nbmodes-decoder`, `nbmodes-wsprd`) e l'installatore hanno il nome NBMODES-IC8TEM.
+- Le modifiche principali sono descritte in [docs/REQUISITI-IC8TEM.md](docs/REQUISITI-IC8TEM.md) e nelle note di ogni versione. Nel sorgente le parti nuove o modificate sono segnate con `NBMODES-IC8TEM` (o `NBMODES`).
+- Il README originale di WSJT-X è conservato in [README.WSJT-X.md](README.WSJT-X.md).
+- Le installazioni di NBMODES-IC8TEM **non** sono firmate con il certificato del progetto WSJT-X (SignPath): quella firma riguarda solo le release ufficiali di WSJT-X.
+
+## Licenza
+
+NBMODES-IC8TEM è software libero distribuito con la **GNU General Public License versione 3** (vedi [COPYING](COPYING)), come WSJT-X da cui deriva. Ogni versione pubblicata viene compilata da GitHub Actions a partire dal sorgente di questo repository, che resta disponibile per ogni versione. Nessuna garanzia.
+
+- WSJT-X — Copyright © 2001-2026 Joe Taylor K1JT, Bill Somerville G4WJS e WSJT Development Group — GPLv3.
+- Modifiche e parti nuove — Copyright © 2026 Costantino Cerrotta IC8TEM — GPLv3.
+
+## Codici di altri programmi
+
+| Che cosa | Da | Licenza | Uso |
+|---|---|---|---|
+| Base del programma, decoder ed encoder | WSJT-X 3.3.0-beta8 — K1JT e WSJT Development Group — <https://github.com/WSJTX/wsjtx> | GPLv3 | base |
+| Decoder FT8 multithread (`lib/ft8var`) | JTDX — UA3DJY, ES1JA e team JTDX — <https://sourceforge.net/projects/jtdx/> | GPLv3 | già nella beta8 |
+| Codice LDPC(174,91) e CRC-14 del protocollo FT8 | Steve Franke K9AN e Joe Taylor K1JT («The FT4 and FT8 Communication Protocols», QEX) | — | codice del protocollo, invariato |
+| Decoder LDPC BP e OSD (`lib/ft8/`, `lib/ft8var/`) | WSJT-X (K9AN, K1JT) e varianti JTDX (UA3DJY) | GPLv3 | già nella beta8 |
+| superldpc, passaggio LDPC in più per FT8 (`lib/superldpc`) | Decodium 4.0 Core Shannon — <https://github.com/iu8lmc/Decodium-4.0-Core-Shannon>. Scritto da Martino Merola IU8LMC (da agosto 2026 come «fastldpc», rinominato il 17/09), con assistenza di Claude (Anthropic); revisione esterna dei sorgenti del 17/09 (licenze e attribuzioni corrette); revisioni del codice del 17/11 (OSD (174,77), cancello sul margine, correzioni del ponte); versione SSE2 di IU8LMC il 25/11; integrazione e rilasci di Salvatore Raccampo 9H1SR (elisir80). Tabelle verificate bit per bit su `constants.c` di ft8_lib (Karlis Goba YL3JG, MIT); ricerca a coppie modellata su `osd174_91` di WSJT-X | GPLv3 | file copiati, vedi `lib/superldpc/ORIGINE.txt`; adattamento a NBMODES (scelta AVX2/SSE2, innesto nel decoder multithread, controllo di coerenza AP) di IC8TEM |
+| Fase tardiva FT8/FT4, terza fonte (`decodium/nbmodes-decodium.exe`) | Decodium 4.0 Core Shannon — Martino Merola IU8LMC — <https://github.com/iu8lmc/Decodium-4.0-Core-Shannon>, commit 94c6f44 | GPLv3 | programma `jt9` compilato a parte con Qt6 dalla CI, con la piccola modifica di `tools/decodium-jt9-patch.py` (symspec_ su symspec_update, decodedtext.cpp nel bersaglio); eseguito come processo separato |
+| Recupero del drift FT8/FT4 (`lib/nbm_ftdrift.hpp`, `lib/nbm_ft8drift.cpp`) | MadModem — Lucian-Ioan Papadopol IZ6NNH — <https://github.com/l-papadopol/MM> | GPLv3 | algoritmo, parametri e routine DSP portati; grazie a IZ6NNH anche per la condivisione di idee |
+| Display meteor scatter, noise blanker, importazione delle impostazioni; decoder e generatori dei modi JTMS, FSK441, FSK315, ISCAT, JT6M e decoder FT8/FT4 per i canali SDR (`mshv/`) | MSHV — Hrisimir Hristov LZ2HV — <https://sourceforge.net/projects/mshv/>; MSHV-IC8TEM — <https://github.com/ic8tem/MSHV-IC8TEM> | GPLv3 | codice copiato (vedi `mshv/LEGGIMI.md`, `mshv/COPYING-MSHV.txt`) e comportamento ripresi |
+| Lettura dell'I/Q dell'IC-7610 dalla porta [USB 2] (`Audio/NbmSdrIcomD3xx.cpp`) | ic7610ftdi — Christoph Berg DF7CB — <https://github.com/df7cb/ic7610ftdi> | MIT | protocollo ripreso |
+| Controllo delle radio | Hamlib — The Hamlib Group — <https://hamlib.github.io> | LGPL 2.1 o successiva | libreria |
+| Grafici | QCustomPlot — Emanuel Eichhammer | GPLv3 | già in WSJT-X |
+| Funzioni della Caccia W&P+ (Pounce, coda di priorità, Auto CQ/Auto Answer, Auto Call Next, RR73 rapido) | WSJT-Z — SQ9FVE e collaboratori (SpudGunMan, sblanchard, alanmimms) — <https://github.com/sq9fve/wsjt-z> | GPLv3 | funzioni studiate e riscritte per NBMODES (`widgets/NbmHunt.*`) |
+| Comportamenti di JTDX (colori e filtri delle decodifiche, regole dell'auto-sequenza, notifiche, TCI robusto, importazione delle impostazioni) | JTDX — UA3DJY, ES1JA e team JTDX; JTDX-VU di VU2CPL | GPLv3 | comportamento ripreso e riscritto per NBMODES (nessun file copiato) |
+| Funzioni di base e idee | mshv-macos-port e jtdx-vu — Manoj Kumar R VU2CPL | GPLv3 | idee riprese |
+| Strumenti contro il rumore dell'MSK144 (`mshv/HvDecoderMs/hvmsknoise.h`) | blanker a predizione lineare: `alt_noise_blanking()` del firmware UHSDR (mcHF) — Michael Wild DL2FW; blanker d'impulsi: idea del NB2 di WDSP — Warren Pratt NR0V | GPLv3; GPLv2 o successiva | port del codice di DL2FW (doppia precisione, C++ semplice, soglia robusta) e idea di NR0V, in MSHV-IC8TEM |
+| Collegamento di rete alle radio Icom (`Audio/NbmIcomLan.*`) | protocollo come documentato da wfview (W6EL, M0VSE e collaboratori, GPLv3) e kappanhang (HA2NON, MIT) | — | nucleo da MSHV-IC8TEM di IC8TEM, nessun codice copiato |
+| Noise blanker «smart» sull'I/Q dell'SDR (`Audio/NbmSmartBlanker.hpp`) | idea del blanker di Linrad — Leif Åsbrink SM5BSZ | — | solo l'idea, codice scritto per NBMODES |
+| FSK441: somma dei ping deboli e vincolo del QSO (voce 150, ramo non ancora unito) | FSK441-PLUS — Nythbran23 / GW4WND — <https://github.com/Nythbran23/FSK441-PLUS> | MIT | idee riscritte in C++, nessuna riga copiata |
+| Invio a Club Log più accorto (voce 152, ramo non ancora unito) | Club Log Universal Listener — IK2JUB — <https://github.com/ik2jub/Club-Log-Universal-Listener> | MIT | idee riscritte, nessuna riga copiata |
+| Tema scuro di base (`contrib/QDarkStyleSheet`) | QDarkStyleSheet — Colin Duquesnoy e collaboratori | MIT (immagini CC-BY 4.0) | già in WSJT-X |
+| Caratteri Inter (`fonts/`) | Inter — The Inter Project Authors (Rasmus Andersson) | SIL Open Font License 1.1 (vedi `fonts/LICENSE-Inter.txt`) | caratteri inclusi |
+| Calcolo FFT | FFTW — Matteo Frigo e Steven G. Johnson | GPLv2 o successiva | libreria |
+| Interfaccia grafica | Qt 5.15 — The Qt Company | LGPLv3 | libreria |
+| Traduzioni di Qt (`translations/qtbase/`) | qttranslations 5.15 — The Qt Company e traduttori | LGPLv3 / GPLv2+ (vedi `translations/qtbase/LEGGIMI.md`) | file copiati |
+| Librerie di supporto | Boost | Boost Software License 1.0 (vedi `doc/BOOST-LICENSE.txt`) | libreria |
+
+## Ricevitori SDR
+
+NBMODES-IC8TEM può ricevere da un SDR al posto della scheda audio (la trasmissione resta sulla radio). Due strade:
+
+- **SDR comandati direttamente da NBMODES-IC8TEM**: SDRplay RSP (tutta la famiglia), Icom IC-7610 dalla porta I/Q [USB 2], SDR con flusso I/Q via TCI (ExpertSDR, SunSDR), DLL ExtIO **a 64 bit**, file WAV I/Q.
+- **Tutti gli altri SDR tramite SDRangel** (F4EXB, <https://github.com/f4exb/sdrangel>, GPLv3): programma separato, **non incluso**, che NBMODES-IC8TEM comanda con la sua API e da cui riceve il segnale (in preparazione). SDRangel non carica le DLL ExtIO; per le ExtIO a 32 bit è previsto un programma ponte.
+
+Librerie e driver dei costruttori **non inclusi** in NBMODES-IC8TEM, da installare dai siti dei costruttori e caricati solo se presenti: API SDRplay (licenza SDRplay, <https://www.sdrplay.com/api/>), driver FTDI D3XX del pacchetto USB I/Q di Icom, DLL ExtIO dei rispettivi autori. Elenco degli apparecchi e della strada per ciascuno: [docs/CENSIMENTO-RICEVITORI.md](docs/CENSIMENTO-RICEVITORI.md).
+
+**Dati scaricati o inclusi:** CALL3.TXT (WSJT-X Improved DG2YCB, W7GJ, JTDX), ALLCALL7.TXT (JTDX, già in WSJT-X), cty.dat (AD1C, vedi `cty.dat_copyright.txt`), state_data.bin con gli stati USA per locatore (team JTDX, <https://sourceforge.net/projects/jtdx/files/>), elenco utenti LoTW (ARRL), locatori G7VRD, report PSKReporter (N1DQ). Restano dei rispettivi autori.
+
+**Servizi in rete usati (non inclusi):** PSKReporter (N1DQ), Club Log, QRZ.com, HamQTH, DX Summit, cluster DM4X e altri DX cluster, chat ON4KST, LoTW ed eQSL, dati degli aerei di airplanes.live e OpenSky. Ognuno ha le sue condizioni d'uso.
+
+**Tutto il resto è lavoro di IC8TEM** (scritto con l'aiuto di Claude, Anthropic): Multi Answer a slot simultanei, fase tardiva, Caccia W&P+, viste e disposizioni, filtri, TCI, temi, ricezione da SDR, FT8 Activity, Hound automatico, aggancio e molto altro. Nel sorgente le parti di IC8TEM sono segnate `NBMODES-IC8TEM` o `IC8TEM`. L'elenco completo, file per file, con le licenze e il confronto con le condizioni sull'uso dei nomi FT8 e FT4: [docs/PROVENIENZA.md](docs/PROVENIENZA.md).
+
+Se trovi un tuo lavoro qui senza il giusto riconoscimento, scrivi a IC8TEM: verrà corretto.
+
+## Contatti
+
+ccerrotta@gmail.com · ic8tem@gmail.com · [qrz.com/db/ic8tem](https://www.qrz.com/db/ic8tem) · [ko-fi.com/ic8tem](https://ko-fi.com/ic8tem)
+
+---

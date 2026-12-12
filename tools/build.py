@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 PROGS = [  # file, repo, slug, title, tagline
+    ("NBMODES-IC8TEM", "NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "Narrow-band digital modes – modified WSJT-X"),
     ("YA-NEC", "YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC – NEC-2 antenna simulator"),
     ("YA-MS", "YA-MS", "ya-ms", "YA-MS", "Yet Another MS – meteor scatter"),
     ("YAEC", "YAEC", "yaec", "YAEC", "Yet Another EME Calc"),
@@ -80,8 +81,9 @@ def classify(n):
     if re.search(r"-win(dows)?-x64", s): return ["win64"], kind
     if re.search(r"-win(dows)?-x86", s): return ["win32"], kind
     if re.search(r"-win(dows)?-arm64", s): return ["winarm"], kind
-    if "apple-silicon" in s or "osx-arm64" in s: return ["mac_arm"], kind
-    if "mac-intel" in s or "osx-x64" in s: return ["mac_intel"], kind
+    if "apple-silicon" in s or "osx-arm64" in s or "macos-arm64" in s: return ["mac_arm"], kind
+    if "mac-intel" in s or "osx-x64" in s or "macos-x86_64" in s: return ["mac_intel"], kind
+    if re.search(r"-x86_64-portatile\.tar\.gz$", s): return ["lin64"], kind  # NBMODES-IC8TEM
     if s.endswith("_amd64.deb"): return ["deb64"], kind
     if s.endswith("_arm64.deb"): return ["rpi64"], kind
     if s.endswith("_armhf.deb"): return ["rpi32", "armv7"], kind
@@ -184,6 +186,7 @@ def main_files(repo):
     pats = AUTO.get(repo, {}).get("main") or [r"-win(dows)?-x64-setup\.exe$", r"-x86_64\.AppImage$", r"(apple-silicon|osx-arm64)\.dmg$", r"(mac-intel|osx-x64)\.dmg$"]
     return [(lab, f) for lab, f in ((lab, pick(p)) for lab, p in zip(("Windows", "Linux", "macOS Apple Silicon", "macOS Intel"), pats)) if f], tag
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
+    ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
     ("YAEC", "yaec", "YAEC", "Yet Another EME Calc", "d_yaec", [("https://github.com/ic8tem/YAEC/wiki/Manuals", "yaec_manuals")]),
@@ -196,6 +199,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
 BANDPLAN = {  # repo: (from, to, colour, label key, badge)
+    "NBMODES-IC8TEM": (0, 11, "#c0392b", "w_nbm", "1.8 MHz → QO-100"),
     "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
     "YA-MS": (3, 7, "#0e9f74", "w_yams", "50 → 432 MHz"),
     "YAEC": (3, 12, "#7b52e0", "w_yaec", "50 MHz → 24 GHz"),
