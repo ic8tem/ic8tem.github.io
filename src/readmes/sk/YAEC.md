@@ -59,6 +59,7 @@ Chyby, lepšie údaje, preklady: ccerrotta@gmail.com · ic8tem@gmail.com · www.
 
 Verzie pred 1.0 sa nazývajú beta.
 
+- 1.9.20 - Hlavná obrazovka: rámček Dgrd má teraz nadpis DEGRADÁCIA, väčší a tučný, namiesto OBLOHA A GEOMETRIA.
 - 1.9.19 - macOS: YAEC sa teraz dá nainštalovať aj cez Homebrew (brew install --cask ic8tem/tap/yaec, spolu s Mono a XQuartz); s natívnym Mono pre Apple Silicon, ako je to z Homebrew, sa YAEC zatvoril hneď po zobrazení okna (chyba Mono v XGetIMValues): spúšťač teraz vypína vstupnú metódu XIM, ktorú jazyky s latinkou nepotrebujú.
 - 1.9.18 - macOS: inštalácia jedným príkazom v Termináli (nainštaluje aj Mono, XQuartz a v prípade potreby Rosettu); spúšťač YAEC.app hľadá aktualizácie a inštaluje ich pred spustením Mono, aj keď sa nainštalovaná verzia nespustí; ak sa YAEC pri spustení zastaví, jedným kliknutím sa autorovi odošle hlásenie o chybe (na GitHube alebo e-mailom), ktoré si pred odoslaním prečítate a ktoré neobsahuje používateľské meno.
 - 1.9.17 - Poďakovanie Randolf DL6KAI za pomoc pri vývoji verzie pre macOS, na karte KONTAKTY NA AUTORA A POĎAKOVANIA.

@@ -59,6 +59,7 @@ YAEC 是免費的；授權條款文字見檔案 LICENSE_zh-TW.txt 以及程式�
 
 1.0 之前的版本稱為 beta 版。
 
+- 1.9.20 - 主畫面：Dgrd 方框的標題改為「劣化」，字體更大並加粗，取代「天空與幾何」。
 - 1.9.19 - macOS：YAEC 也可以用 Homebrew 安裝（brew install --cask ic8tem/tap/yaec，同時安裝 Mono 和 XQuartz）；使用 Apple Silicon 原生 Mono（例如 Homebrew 提供的）時，YAEC 在視窗出現時立即關閉（Mono 在 XGetIMValues 中出錯）：啟動器現在會關閉 XIM 輸入法，拉丁字母語言不需要它。
 - 1.9.18 - macOS：只要在「終端機」執行一條指令即可安裝（同時安裝 Mono、XQuartz，必要時安裝 Rosetta）；YAEC.app 的啟動器會在啟動 Mono 之前尋找並安裝更新，即使已安裝的版本無法啟動；如果 YAEC 在啟動時停止，按一下即可向作者傳送錯誤報告（透過 GitHub 或電子郵件），傳送前可先閱讀，報告中不含使用者名稱。
 - 1.9.17 - 在「作者聯絡方式與致謝」分頁中感謝 Randolf DL6KAI 協助開發 macOS 版本。

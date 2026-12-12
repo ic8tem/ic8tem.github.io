@@ -59,6 +59,7 @@ Fouten, betere gegevens, vertalingen: ccerrotta@gmail.com · ic8tem@gmail.com ·
 
 Versies vóór 1.0 heten bèta.
 
+- 1.9.20 - Hoofdscherm: het Dgrd-vak heet nu DEGRADATIE, groter en vet, in plaats van HEMEL EN GEOMETRIE.
 - 1.9.19 - macOS: YAEC kan nu ook met Homebrew worden geïnstalleerd (brew install --cask ic8tem/tap/yaec, met Mono en XQuartz); met de native Mono voor Apple Silicon, zoals die van Homebrew, sloot YAEC zodra het venster verscheen (Mono-fout in XGetIMValues): het startprogramma schakelt nu de XIM-invoermethode uit, die talen met het Latijnse schrift niet nodig hebben.
 - 1.9.18 - macOS: installatie met één Terminal-opdracht (die ook Mono, XQuartz en zo nodig Rosetta installeert); het startprogramma van YAEC.app zoekt updates en installeert ze voordat Mono start, ook als de geïnstalleerde versie niet start; als YAEC bij het starten stopt, stuurt één klik de auteur een foutrapport (op GitHub of per e-mail), dat je vóór het versturen leest en dat je gebruikersnaam niet bevat.
 - 1.9.17 - Dank aan Randolf DL6KAI voor de hulp bij de ontwikkeling van de macOS-versie, op het tabblad CONTACT MET DE AUTEUR EN DANKWOORD.

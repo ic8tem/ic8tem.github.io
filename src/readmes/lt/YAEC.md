@@ -59,6 +59,7 @@ Klaidos, geresni duomenys, vertimai: ccerrotta@gmail.com · ic8tem@gmail.com · 
 
 Versijos iki 1.0 vadinamos beta.
 
+- 1.9.20 - Pagrindinis ekranas: Dgrd langelio pavadinimas dabar yra PABLOGĖJIMAS, didesnis ir paryškintas, vietoj DANGUS IR GEOMETRIJA.
 - 1.9.19 - macOS: YAEC dabar galima įdiegti ir su Homebrew (brew install --cask ic8tem/tap/yaec, kartu su Mono ir XQuartz); su vietiniu Apple Silicon Mono, pavyzdžiui, Homebrew, YAEC užsidarydavo vos pasirodžius langui (Mono klaida XGetIMValues): paleidiklis dabar išjungia XIM įvesties metodą, kurio lotyniško rašto kalboms nereikia.
 - 1.9.18 - macOS: įdiegimas viena Terminalo komanda (ji įdiegia ir Mono, XQuartz bei, jei reikia, Rosetta); YAEC.app paleidiklis ieško atnaujinimų ir juos įdiegia prieš paleisdamas Mono, net jei įdiegta versija nepasileidžia; jei YAEC sustoja paleidžiant, vienu spustelėjimu autoriui išsiunčiama klaidos ataskaita (per GitHub arba el. paštu), kurią galima perskaityti prieš siunčiant ir kurioje nėra naudotojo vardo.
 - 1.9.17 - Padėka Randolf DL6KAI už pagalbą kuriant macOS versiją, kortelėje AUTORIAUS KONTAKTAI IR PADĖKOS.

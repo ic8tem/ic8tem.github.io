@@ -59,6 +59,7 @@ Fejl, bedre data, oversættelser: ccerrotta@gmail.com · ic8tem@gmail.com · www
 
 Versionerne før 1.0 hedder beta.
 
+- 1.9.20 - Hovedskærm: Dgrd-feltet hedder nu FORRINGELSE, større og med fed skrift, i stedet for HIMMEL OG GEOMETRI.
 - 1.9.19 - macOS: YAEC kan nu også installeres med Homebrew (brew install --cask ic8tem/tap/yaec, med Mono og XQuartz); med den native Mono til Apple Silicon, som Homebrews, lukkede YAEC, så snart vinduet kom frem (Mono-fejl i XGetIMValues): startprogrammet slår nu inputmetoden XIM fra, som sprog med latinsk alfabet ikke har brug for.
 - 1.9.18 - macOS: installation med én Terminal-kommando (den installerer også Mono, XQuartz og om nødvendigt Rosetta); startprogrammet i YAEC.app søger efter opdateringer og installerer dem, før Mono starter, også når den installerede version ikke starter; hvis YAEC stopper ved opstart, sender ét klik en fejlrapport til forfatteren (på GitHub eller pr. e-mail), som du læser, før den sendes, og som ikke indeholder dit brugernavn.
 - 1.9.17 - Tak til Randolf DL6KAI for hjælpen med udviklingen af macOS-versionen, i fanen FORFATTERENS KONTAKTOPLYSNINGER OG TAK.

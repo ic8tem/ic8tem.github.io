@@ -2,6 +2,12 @@
  "_note": "Video del sito. 'manual': scritti a mano (i {segnaposto} vengono da tools/i18n). 'auto': aggiunti da tools/update.py dal canale YouTube. Per nascondere un video aggiungere il suo ID a 'ignore'.",
  "auto": [
   {
+   "id": "e-_BMDn0vjw",
+   "title": "YA-NEC 1.11.2 – Doppia polarizzazione: distanza migliore / Dual polarisation: best spacing",
+   "sub": "2026-12-12",
+   "published": "2026-12-12T07:00:03+00:00"
+  },
+  {
    "id": "N4Yxdnq1YHA",
    "title": "YA-NEC 1.11.1 – Novità / What's new (scheda PDF, doppia polarizzazione)",
    "sub": "2026-12-10",

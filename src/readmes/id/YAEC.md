@@ -59,6 +59,7 @@ Kesalahan, data yang lebih baik, terjemahan: ccerrotta@gmail.com · ic8tem@gmail
 
 Versi sebelum 1.0 disebut beta.
 
+- 1.9.20 - Layar utama: kotak Dgrd kini berjudul DEGRADASI, lebih besar dan tebal, menggantikan LANGIT DAN GEOMETRI.
 - 1.9.19 - macOS: YAEC kini juga bisa dipasang dengan Homebrew (brew install --cask ic8tem/tap/yaec, bersama Mono dan XQuartz); dengan Mono asli untuk Apple Silicon, seperti milik Homebrew, YAEC tertutup begitu jendelanya muncul (galat Mono di XGetIMValues): peluncur kini mematikan metode input XIM, yang tidak diperlukan untuk bahasa beraksara Latin.
 - 1.9.18 - macOS: instalasi dengan satu perintah di Terminal (sekaligus memasang Mono, XQuartz, dan bila perlu Rosetta); peluncur YAEC.app mencari pembaruan dan memasangnya sebelum menjalankan Mono, bahkan jika versi yang terpasang tidak mau berjalan; jika YAEC berhenti saat dimulai, satu klik mengirim laporan galat kepada penulis (di GitHub atau lewat e-mail), yang bisa dibaca sebelum dikirim dan tidak memuat nama pengguna.
 - 1.9.17 - Terima kasih kepada Randolf DL6KAI atas bantuannya dalam pengembangan versi macOS, di tab KONTAK PENULIS DAN UCAPAN TERIMA KASIH.
