@@ -1,6 +1,8 @@
 <!-- orig -->
 # NBMODES-IC8TEM
 
+**Italiano** · [English](#english)
+
 NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di **Costantino Cerrotta • IC8TEM**.
 
 > **Versione 1.9.0 (11/12/2026): prima release ufficiale.** Si scarica dalla pagina [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases): Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb e AppImage). I pacchetti diversi da Windows 64 bit sono i primi e vanno ancora provati.
