@@ -120,6 +120,16 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.</p>
 <li>IK7FPV Giuseppe (Pino) e IK7IMK Nicola per i primi test e per l'aiuto.</li>
 <li>IU5HIU Simona per le prove su Linux e per l'aiuto: grazie a lei YA-ROT ha l'elenco delle porte seriali che si aggiorna da solo, host e porta di rotctld nella prima configurazione, i parametri da riga di comando (--help, --version, --view-cfg, --force-setup), l'avviso quando le impostazioni non si possono salvare e la prova automatica con clic veri del mouse.</li>
 </ul>
+<h2>Le prove su Linux di IU5HIU Simona</h2>
+<p>Le prove di Simona su Arch Linux con KDE hanno portato queste modifiche:</p>
+<ul>
+<li><strong>0.7.1</strong> · l'elenco delle porte seriali si aggiorna da solo e trova anche /dev/ttyUSB e /dev/ttyACM; se manca il permesso compare il suggerimento di aggiungere l'utente al gruppo <code>dialout</code>.</li>
+<li><strong>0.7.1</strong> · nella prima configurazione, con il protocollo rotctld, si scelgono host e porta TCP.</li>
+<li><strong>0.7.2</strong> · nella prima configurazione è tornata la scelta della vista; le finestre di dialogo vengono portate in primo piano; nelle impostazioni c'è «Rifai la prima configurazione…» e il percorso del file delle impostazioni.</li>
+<li><strong>0.7.3</strong> · parametri da riga di comando: <code>--help</code>, <code>--version</code>, <code>--view-cfg</code> (dove sono impostazioni, registri e dati, con le porte seriali trovate) e <code>--force-setup</code> (riapre la prima configurazione).</li>
+<li><strong>0.7.4</strong> (in preparazione) · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.</li>
+</ul>
+<p>Grazie Simona per l'aiuto.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p></div></footer>
