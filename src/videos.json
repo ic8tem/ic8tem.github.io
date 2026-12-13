@@ -2,6 +2,12 @@
  "_note": "Video del sito. 'manual': scritti a mano (i {segnaposto} vengono da tools/i18n). 'auto': aggiunti da tools/update.py dal canale YouTube. Per nascondere un video aggiungere il suo ID a 'ignore'.",
  "auto": [
   {
+   "id": "6CBg7iPzFQU",
+   "title": "LIVETROPOVHF 1.7.3 – What's new since 1.5: bands, weather, ducts, TINITALY, air column",
+   "sub": "2026-12-13",
+   "published": "2026-12-13T08:21:28+00:00"
+  },
+  {
    "id": "PElaopscY40",
    "title": "LIVETROPOVHF 1.7.3 – Le novità dalla 1.5: bande, meteo, condotti, TINITALY, colonna d'aria",
    "sub": "2026-12-12",
