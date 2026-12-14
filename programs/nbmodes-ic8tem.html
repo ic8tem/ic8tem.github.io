@@ -77,7 +77,7 @@
 <p><strong>Italiano</strong> · <a href="#english">English</a></p>
 <p>NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di <strong>Costantino Cerrotta • IC8TEM</strong>.</p>
 <blockquote>
-<p><strong>Versione 1.9.0 (11/12/2026): prima release ufficiale.</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb e AppImage). I pacchetti diversi da Windows 64 bit sono i primi e vanno ancora provati.</p>
+<p><strong>Versione 1.10.0 (13/12/2026).</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.</p>
 <p><strong>Q65 e JT65</strong> ci sono ma sono spenti di serie, perché non ancora collaudati in aria: si sbloccano dopo un avviso. Chi vuole collaborare può scrivere a ic8tem@gmail.com o sostenere il progetto su <a href="https://ko-fi.com/ic8tem">Ko-fi</a>.</p>
 </blockquote>
 <h2>Versione modificata di WSJT-X</h2>
@@ -132,13 +132,13 @@
 </tr>
 <tr>
 <td>superldpc, passaggio LDPC in più per FT8 (<code>lib/superldpc</code>)</td>
-<td>Decodium 4.0 Core Shannon — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>. Scritto da Martino Merola IU8LMC (da agosto 2026 come «fastldpc», rinominato il 17/09), con assistenza di Claude (Anthropic); revisione esterna dei sorgenti del 17/09 (licenze e attribuzioni corrette); revisioni del codice del 17/11 (OSD (174,77), cancello sul margine, correzioni del ponte); versione SSE2 di IU8LMC il 25/11; integrazione e rilasci di Salvatore Raccampo 9H1SR (elisir80). Tabelle verificate bit per bit su <code>constants.c</code> di ft8_lib (Karlis Goba YL3JG, MIT); ricerca a coppie modellata su <code>osd174_91</code> di WSJT-X</td>
+<td>Decodium 4.0 Core Shannon — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>. Decoder scritto da Martino Merola IU8LMC (da agosto 2026 come «fastldpc», rinominato il 17/09; revisioni del 17/11; versione SSE2 il 25/11). Di Salvatore Raccampo 9H1SR, manutentore di Decodium con IU8LMC: unità AVX2 separata con ricaduta sul decoder generico e versione NEON per ARM64 (Decodium 1.0.599), correzione del crash sulle CPU senza AVX2 (1.0.638 e 1.0.1009). Codice LDPC(174,91), CRC-14 e decoder BP+OSD di partenza: Steve Franke K9AN, Bill Somerville G4WJS e Joe Taylor K1JT (WSJT-X, QEX 2020); ricerca a coppie modellata su <code>osd174_91</code> di WSJT-X; tabelle verificate bit per bit su <code>constants.c</code> di ft8_lib (Karlis Goba YL3JG, MIT)</td>
 <td>GPLv3</td>
 <td>file copiati, vedi <code>lib/superldpc/ORIGINE.txt</code>; adattamento a NBMODES (scelta AVX2/SSE2, innesto nel decoder multithread, controllo di coerenza AP) di IC8TEM</td>
 </tr>
 <tr>
 <td>Fase tardiva FT8/FT4, terza fonte (<code>decodium/nbmodes-decodium.exe</code>)</td>
-<td>Decodium 4.0 Core Shannon — Martino Merola IU8LMC — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>, commit 94c6f44</td>
+<td>Decodium 4.0 Core Shannon — Martino Merola IU8LMC e Salvatore Raccampo 9H1SR — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>, commit 94c6f44</td>
 <td>GPLv3</td>
 <td>programma <code>jt9</code> compilato a parte con Qt6 dalla CI, con la piccola modifica di <code>tools/decodium-jt9-patch.py</code> (symspec_ su symspec_update, decodedtext.cpp nel bersaglio); eseguito come processo separato</td>
 </tr>
@@ -209,6 +209,12 @@
 <td>solo l'idea, codice scritto per NBMODES</td>
 </tr>
 <tr>
+<td>Funzioni della banda larga e dell'SDR (voci 392-394: pausa delle decodifiche SDR in TX, correzione ppm, soglia del blanker, colori e avvisi, server cluster DX, UDP e ALL_WIDE, uscita I/Q per QMAP/MAP65; <code>Audio/NbmSdrCal.hpp</code>, <code>Audio/NbmIqOut.hpp</code>, <code>widgets/NbmWideWatch.*</code>, <code>widgets/NbmWideFeeds.hpp</code>, <code>widgets/NbmSpotFormat.hpp</code>, <code>widgets/NbmWideModes.hpp</code>)</td>
+<td>JTSkimmer — Alex Shovkoplyas VE3NEA — <a href="https://github.com/VE3NEA/JTSkimmer">https://github.com/VE3NEA/JTSkimmer</a></td>
+<td>GPLv3</td>
+<td>idee riscritte in C++, nessuna riga copiata</td>
+</tr>
+<tr>
 <td>FSK441: somma dei ping deboli e vincolo del QSO (voce 150, ramo non ancora unito)</td>
 <td>FSK441-PLUS — Nythbran23 / GW4WND — <a href="https://github.com/Nythbran23/FSK441-PLUS">https://github.com/Nythbran23/FSK441-PLUS</a></td>
 <td>MIT</td>
@@ -269,6 +275,9 @@
 <p><strong>Servizi in rete usati (non inclusi):</strong> PSKReporter (N1DQ), Club Log, QRZ.com, HamQTH, DX Summit, cluster DM4X e altri DX cluster, chat ON4KST, LoTW ed eQSL, dati degli aerei di airplanes.live e OpenSky. Ognuno ha le sue condizioni d'uso.</p>
 <p><strong>Tutto il resto è lavoro di IC8TEM</strong> (scritto con l'aiuto di Claude, Anthropic): Multi Answer a slot simultanei, fase tardiva, Caccia W&amp;P+, viste e disposizioni, filtri, TCI, temi, ricezione da SDR, FT8 Activity, Hound automatico, aggancio e molto altro. Nel sorgente le parti di IC8TEM sono segnate <code>NBMODES-IC8TEM</code> o <code>IC8TEM</code>. L'elenco completo, file per file, con le licenze e il confronto con le condizioni sull'uso dei nomi FT8 e FT4: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>.</p>
 <p>Se trovi un tuo lavoro qui senza il giusto riconoscimento, scrivi a IC8TEM: verrà corretto.</p>
+<h2>Ringraziamenti</h2>
+<p>Un grazie speciale ai tester IK0NHT (Pierluigi) · IK7FPV (Giuseppe) · IW2DNI · IZ7NLJ (Fabio).</p>
+<p>Grazie anche a IU2SLB (Davide) · DK5EW · IW1DQS · IU1TKT · IZ0JNY (Ivan) · IU6PPX · IT9FTP · IZ8DSX · IU5HIU (Simona) · IQ6TC · IC8FAX · IU8RYQ · IU1DOF · IK0CHU, e a tutti i radioamatori che provano le versioni di prova e mandano i loro registri.</p>
 <h2>Contatti</h2>
 <p>ccerrotta@gmail.com · ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">qrz.com/db/ic8tem</a> · <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
 <hr />
