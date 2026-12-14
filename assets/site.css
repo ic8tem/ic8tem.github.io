@@ -179,3 +179,16 @@ h2.big{font-size:clamp(36px,5vw,60px);line-height:1.04;letter-spacing:-.03em;mar
 .bbadge{display:inline-block;margin-left:8px;font-family:var(--mono);font-size:13px;font-weight:500;background:#13273a;color:var(--tramonto);border-radius:6px;padding:3px 8px;vertical-align:middle}
 @media (prefers-reduced-motion:reduce){.bp-prog,.show{transition:none}}
 .bp-row>.bp-lab{position:sticky;left:0;z-index:1;background:var(--cielo);padding-right:8px;align-self:stretch;display:flex;align-items:center}
+
+/* Siti amici (aggiunta Claude) */
+.amici{background:var(--cielo2);border-bottom:1px solid var(--riga);padding:18px 0 22px}
+.amici h2{margin:0 0 12px;font-size:20px}
+.amici-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+.amico{display:flex;align-items:center;gap:16px;padding:12px 16px;border:1px solid var(--riga);border-radius:10px;background:var(--cielo);color:var(--txt);text-decoration:none;transition:border-color .15s,transform .15s}
+.amico:hover{border-color:var(--tramonto);transform:translateY(-2px)}
+.amico img{flex:none;height:96px;width:auto}
+.amico.ft8 img{height:100px;max-width:55%;object-fit:contain}
+.amico strong{display:block;font-size:19px}
+.amico .url{display:block;color:var(--tramonto);font-weight:600}
+.amico small{display:block;color:var(--mut);font-size:15px;line-height:1.35;margin-top:2px}
+@media (max-width:520px){.amico{flex-direction:column;text-align:center}.amico.ft8 img{max-width:100%}}

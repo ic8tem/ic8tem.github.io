@@ -199,7 +199,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
 BANDPLAN = {  # repo: (from, to, colour, label key, badge)
-    "NBMODES-IC8TEM": (0, 11, "#c0392b", "w_nbm", "1.8 MHz → QO-100"),
+    "NBMODES-IC8TEM": (0, 15, "#c0392b", "w_nbm", "1.8 MHz → µW"),  # tutte le bande (richiesta utente)
     "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
     "YA-MS": (3, 7, "#0e9f74", "w_yams", "50 → 432 MHz"),
     "YAEC": (3, 12, "#7b52e0", "w_yaec", "50 MHz → 24 GHz"),

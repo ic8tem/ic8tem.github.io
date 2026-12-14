@@ -51,7 +51,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=13">
+<link rel="stylesheet" href="../assets/site.css?v=14">
 </head>
 <body>
 
@@ -82,6 +82,21 @@
   </div></div>
 </div>
 
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<section class="amici" aria-label="Befreundete Seiten"><div class="wrap">
+  <h2>Befreundete Seiten</h2>
+  <div class="amici-grid">
+    <a class="amico" href="https://vhfesuperiori.eu/" target="_blank" rel="noopener">
+      <img src="../assets/img/vhfesuperiori-logo.png" width="96" height="96" alt="VHF e Superiori">
+      <div><strong>VHF e Superiori</strong><span class="url">vhfesuperiori.eu</span><small>Monatlicher Amateurfunk-Flashmob auf VHF und höheren Bändern</small></div>
+    </a>
+    <a class="amico ft8" href="https://ft8activity.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
+      <div><span class="url">ft8activity.it</span><small>FT8-Aktivität auf VHF, UHF und SHF: Regeln, Ergebnisse und Log-Upload</small></div>
+    </a>
+  </div>
+</div></section>
+
 <main class="wrap">
 
 <section id="bande">
@@ -90,7 +105,7 @@
   <p class="sub">Wähle das Band: Die Programme, die es abdecken, leuchten auf.</p>
   <div class="bandplan"><div class="bp-in">
     <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="11"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/14;background:#c0392b">Digitalbetriebsarten</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">Digitalbetriebsarten</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">Antennen, alle Bänder</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">Meteorscatter</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
@@ -107,11 +122,11 @@
   <h2>Programme</h2>
   <p class="sub">Alle kostenlos. Für andere Systeme (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) nutzen Sie unten die Dateisuche für Ihr System.</p>
   <div class="shows">
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="11">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Schmalband-Digitalbetriebsarten (FT8, FT4, MSK144, FSK441) <span class="ver">1.10.0</span> <span class="bbadge">1.8 MHz → QO-100</span></div>
+        <div class="tag">Schmalband-Digitalbetriebsarten (FT8, FT4, MSK144, FSK441) <span class="ver">1.10.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
         <p>Schmalband-Digitalbetriebsarten, eine veränderte Version von WSJT-X 3.3 (nicht das offizielle WSJT-X): FT8/FT4 mit einem späten Dekodierdurchgang und leichten neuronalen Netzen, MSK144 mit zwei Engines, FSK441 mit Summierung schwacher Pings, JT6M, ISCAT und JTMS; Empfang über SDR (SDRplay, I/Q des IC-7610, TCI, ExtIO). Läuft auch auf alten PCs: Windows 7, 4 GB RAM, 2 Kerne. Lizenz GPLv3.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.10.0/NBMODES-IC8TEM-1.10.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.10.0/NBMODES-IC8TEM-1.10.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.10.0/NBMODES-IC8TEM-1.10.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.10.0/NBMODES-IC8TEM-1.10.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Alle Systeme</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">Vollständige Beschreibung (Englisch)</a><a href="?p=NBMODES-IC8TEM#download">Alle Dateien</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
