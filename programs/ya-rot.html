@@ -95,41 +95,6 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.</p>
 <li>i file di stato <code>wsjtx_status.txt</code> (WSJT-X, JTDX, NBMODES-IC8TEM) e <code>mshv_status.txt</code> (MSHV): quando scegli una stazione nel programma FT8, l'antenna gira verso di lei, se i limiti lo permettono.</li>
 <li><strong>CALL3.TXT</strong>: ricerca nominativo → locatore e aggiornamento dalle stesse fonti di LIVETROPOVHF. Le voci a mano restano in cima.</li>
 </ul>
-<table>
-<thead>
-<tr>
-<th></th>
-<th></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><img alt="Più rotori, ognuno con la sua lancetta" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png" /></td>
-<td><img alt="Meteor scatter: punto caldo e percorso lungo" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png" /></td>
-</tr>
-<tr>
-<td>Più rotori, ognuno con la sua lancetta</td>
-<td>Meteor scatter: punto caldo e percorso lungo</td>
-</tr>
-<tr>
-<td><img alt="Rosa grande a schermo intero" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png" /></td>
-<td><img alt="Pagina web dal telefono" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png" /></td>
-</tr>
-<tr>
-<td>Rosa grande a schermo intero</td>
-<td>Pagina web dal telefono</td>
-</tr>
-<tr>
-<td><img alt="Tema notte" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png" /></td>
-<td><img alt="Parametri del controllore Prosistel" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png" /></td>
-</tr>
-<tr>
-<td>Tema notte</td>
-<td>Parametri del controllore Prosistel</td>
-</tr>
-</tbody>
-</table>
-<p>📄 <a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">Guida Raspberry (PDF)</a> · <a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">Guida Arduino/ESP32 (PDF)</a></p>
 <h2>Compilare</h2>
 <p>Serve il <a href="https://dotnet.microsoft.com/download">.NET 8 SDK</a>.</p>
 <ul>
@@ -149,6 +114,58 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.</p>
 <li>Messaggi Win-Test/AirScout: <a href="https://github.com/dl2alf/AirScout">AirScout</a> di DL2ALF.</li>
 <li>Luna, Sole e radiosorgenti: YAEC di IC8TEM.</li>
 </ul>
+<h2>Schermate</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="Più rotori insieme, ognuno con la sua lancetta" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png" /></td>
+<td><img alt="Meteor scatter: punto caldo e percorso lungo" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png" /></td>
+</tr>
+<tr>
+<td>Più rotori: lancette colorate, «Comanda», scostamento 180°</td>
+<td>Meteor scatter: punto caldo (MS HOT) e percorso lungo (LP)</td>
+</tr>
+<tr>
+<td><img alt="Tema notte rosso su nero" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png" /></td>
+<td><img alt="Rosa grande a schermo intero" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png" /></td>
+</tr>
+<tr>
+<td>Tema notte al volo (🌙)</td>
+<td>Rosa grande a schermo intero (◎)</td>
+</tr>
+<tr>
+<td><img alt="Parametri del controllore Prosistel" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png" /></td>
+<td><img alt="Pagina web dal telefono" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png" /></td>
+</tr>
+<tr>
+<td>Parametri del controllore Prosistel</td>
+<td>Pagina web dal telefono</td>
+</tr>
+</tbody>
+</table>
+<p>Le immagini sono schermate vere, fatte su Linux a ogni modifica.</p>
+<h2>Novità della 1.0</h2>
+<ul>
+<li><strong>Più rotori</strong> (fino a 4) su porte diverse, mossi insieme o uno alla volta con «Comanda», ognuno con il suo scostamento e la sua lancetta colorata.</li>
+<li><strong>Server per la rete e per il Raspberry</strong>: <code>YA-ROT --server</code> senza finestre, un rotctld per rotore, UDP compatibile PstRotator, <strong>pagina web</strong> con mappa e password per il telefono.</li>
+<li><strong>Rete TCP per tutti i protocolli</strong> e <strong>libreria Hamlib</strong> (Hamlib 4 di serie, Hamlib 5 facoltativa).</li>
+<li><strong>Prosistel secondo il documento ufficiale</strong>: STOP 977/999, lettura e scrittura dei parametri del controllore.</li>
+<li><strong>Meteor scatter</strong>: puntamento sul punto caldo (HOT geometrico W8WN con quota dal radar di Collm, o tabella AMS).</li>
+<li><strong>Sicurezza</strong> (STOP se il rotore non si muove o gira troppo a lungo), percorso lungo dalla mappa, percorsi a tappe, cronologia, rosa grande, tema notte, tre viste, avvio con il sistema operativo, importazione da PstRotator.</li>
+<li>Tutte le voci nuove tradotte nelle <strong>37 lingue</strong>. Note complete nella <a href="https://github.com/ic8tem/YA-ROT/releases/latest">pagina della release</a>.</li>
+</ul>
+<h2>Guide in PDF</h2>
+<ul>
+<li><a href="https://github.com/ic8tem/YA-ROT/blob/main/docs/YA-ROT-Raspberry-server.pdf">Raspberry Pi come server dei rotori</a>: YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, protocolli del server, più rotori, telefono, accesso da remoto con VPN, diagnostica.</li>
+<li><a href="https://github.com/ic8tem/YA-ROT/blob/main/docs/YA-ROT-Arduino-ESP32.pdf">Interfacce Arduino ed ESP32 per i rotori</a>: ponte Prosistel in rete, interfaccia GS-232 per rotori senza seriale, rotctld su ESP32 — come è fatto un controllore, protocolli, lettura del potenziometro, comando dei motori, collaudo e impostazioni di YA-ROT.</li>
+</ul>
+<p>Le due guide citano i progetti che le hanno ispirate (IW7DMH, SpMakris, janakj, DL2SBA, EA1NK, timbornemann, PianetaRadio, Stephaneshm, Libre Space Foundation, microHAM, PRO.SIS.TEL., Hamlib): nessun codice è stato copiato.</p>
 <h2>Ringraziamenti</h2>
 <ul>
 <li>IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.</li>
@@ -162,7 +179,7 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.</p>
 <li><strong>0.7.1</strong> · nella prima configurazione, con il protocollo rotctld, si scelgono host e porta TCP.</li>
 <li><strong>0.7.2</strong> · nella prima configurazione è tornata la scelta della vista; le finestre di dialogo vengono portate in primo piano; nelle impostazioni c'è «Rifai la prima configurazione…» e il percorso del file delle impostazioni.</li>
 <li><strong>0.7.3</strong> · parametri da riga di comando: <code>--help</code>, <code>--version</code>, <code>--view-cfg</code> (dove sono impostazioni, registri e dati, con le porte seriali trovate) e <code>--force-setup</code> (riapre la prima configurazione).</li>
-<li><strong>0.7.4</strong> (in preparazione) · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.</li>
+<li><strong>0.7.4</strong> · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.</li>
 </ul>
 <p>Grazie Simona per l'aiuto.</p>
   </article>

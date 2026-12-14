@@ -23,17 +23,6 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.
   - i file di stato `wsjtx_status.txt` (WSJT-X, JTDX, NBMODES-IC8TEM) e `mshv_status.txt` (MSHV): quando scegli una stazione nel programma FT8, l'antenna gira verso di lei, se i limiti lo permettono.
 - **CALL3.TXT**: ricerca nominativo → locatore e aggiornamento dalle stesse fonti di LIVETROPOVHF. Le voci a mano restano in cima.
 
-| | |
-|---|---|
-| ![Più rotori, ognuno con la sua lancetta](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: punto caldo e percorso lungo](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
-| Più rotori, ognuno con la sua lancetta | Meteor scatter: punto caldo e percorso lungo |
-| ![Rosa grande a schermo intero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) | ![Pagina web dal telefono](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
-| Rosa grande a schermo intero | Pagina web dal telefono |
-| ![Tema notte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Parametri del controllore Prosistel](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
-| Tema notte | Parametri del controllore Prosistel |
-
-📄 [Guida Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Guida Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf)
-
 ## Compilare
 
 Serve il [.NET 8 SDK](https://dotnet.microsoft.com/download).
@@ -57,6 +46,36 @@ Tutti i dati (impostazioni, mappe, CALL3.TXT, TLE, orizzonte, registro) stanno n
 - Messaggi Win-Test/AirScout: [AirScout](https://github.com/dl2alf/AirScout) di DL2ALF.
 - Luna, Sole e radiosorgenti: YAEC di IC8TEM.
 
+## Schermate
+
+| | |
+|---|---|
+| ![Più rotori insieme, ognuno con la sua lancetta](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: punto caldo e percorso lungo](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Più rotori: lancette colorate, «Comanda», scostamento 180° | Meteor scatter: punto caldo (MS HOT) e percorso lungo (LP) |
+| ![Tema notte rosso su nero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Rosa grande a schermo intero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) |
+| Tema notte al volo (🌙) | Rosa grande a schermo intero (◎) |
+| ![Parametri del controllore Prosistel](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) | ![Pagina web dal telefono](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Parametri del controllore Prosistel | Pagina web dal telefono |
+
+Le immagini sono schermate vere, fatte su Linux a ogni modifica.
+
+## Novità della 1.0
+
+- **Più rotori** (fino a 4) su porte diverse, mossi insieme o uno alla volta con «Comanda», ognuno con il suo scostamento e la sua lancetta colorata.
+- **Server per la rete e per il Raspberry**: `YA-ROT --server` senza finestre, un rotctld per rotore, UDP compatibile PstRotator, **pagina web** con mappa e password per il telefono.
+- **Rete TCP per tutti i protocolli** e **libreria Hamlib** (Hamlib 4 di serie, Hamlib 5 facoltativa).
+- **Prosistel secondo il documento ufficiale**: STOP 977/999, lettura e scrittura dei parametri del controllore.
+- **Meteor scatter**: puntamento sul punto caldo (HOT geometrico W8WN con quota dal radar di Collm, o tabella AMS).
+- **Sicurezza** (STOP se il rotore non si muove o gira troppo a lungo), percorso lungo dalla mappa, percorsi a tappe, cronologia, rosa grande, tema notte, tre viste, avvio con il sistema operativo, importazione da PstRotator.
+- Tutte le voci nuove tradotte nelle **37 lingue**. Note complete nella [pagina della release](https://github.com/ic8tem/YA-ROT/releases/latest).
+
+## Guide in PDF
+
+- [Raspberry Pi come server dei rotori](docs/YA-ROT-Raspberry-server.pdf): YA-ROT senza finestre o rotctld di Hamlib, servizio systemd, protocolli del server, più rotori, telefono, accesso da remoto con VPN, diagnostica.
+- [Interfacce Arduino ed ESP32 per i rotori](docs/YA-ROT-Arduino-ESP32.pdf): ponte Prosistel in rete, interfaccia GS-232 per rotori senza seriale, rotctld su ESP32 — come è fatto un controllore, protocolli, lettura del potenziometro, comando dei motori, collaudo e impostazioni di YA-ROT.
+
+Le due guide citano i progetti che le hanno ispirate (IW7DMH, SpMakris, janakj, DL2SBA, EA1NK, timbornemann, PianetaRadio, Stephaneshm, Libre Space Foundation, microHAM, PRO.SIS.TEL., Hamlib): nessun codice è stato copiato.
+
 ## Ringraziamenti
 
 - IU6PPX Cristian e IC8FAX Giacobbe per l'idea e la richiesta del programma.
@@ -71,6 +90,6 @@ Le prove di Simona su Arch Linux con KDE hanno portato queste modifiche:
 - **0.7.1** · nella prima configurazione, con il protocollo rotctld, si scelgono host e porta TCP.
 - **0.7.2** · nella prima configurazione è tornata la scelta della vista; le finestre di dialogo vengono portate in primo piano; nelle impostazioni c'è «Rifai la prima configurazione…» e il percorso del file delle impostazioni.
 - **0.7.3** · parametri da riga di comando: `--help`, `--version`, `--view-cfg` (dove sono impostazioni, registri e dati, con le porte seriali trovate) e `--force-setup` (riapre la prima configurazione).
-- **0.7.4** (in preparazione) · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.
+- **0.7.4** · su Linux i pulsanti in alto della finestra con la mappa non rispondevano: la mappa e l'orologio azimutale si prendevano i clic di tutta la finestra, ora solo quelli dentro i loro confini; la barra di stato non resta più ferma su «Scarico le frequenze da SatNOGS…» ma dice quanti satelliti ha caricato; se le impostazioni non si possono salvare (per esempio programma in /opt senza permessi di scrittura) compare un avviso con il percorso e il motivo; a ogni modifica la CI su Linux clicca davvero con il mouse (xdotool) i pulsanti della finestra con la mappa e controlla nel registro che i clic arrivino.
 
 Grazie Simona per l'aiuto.
