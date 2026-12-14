@@ -1,4 +1,4 @@
-<!-- src: f80959d40a2e -->
+<!-- src: 28d6a72ebc82 -->
 # YA-ROT
 
 ![YA-ROT، الخريطة القارية](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -26,6 +26,15 @@
 - **CALL3.TXT**: البحث نداء → محدد موقع، يُحدَّث من نفس مصادر LIVETROPOVHF. الإدخالات اليدوية تبقى في الأعلى.
 
 ![YA-ROT، الخريطة العالمية مع تتبع القمر](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png)
+
+| | |
+|---|---|
+| ![Several rotators, each with its own needle](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: hot spot and long path](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Several rotators, each with its own needle | Meteor scatter: hot spot and long path |
+| ![Big full-screen compass](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) | ![Web page from the phone](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Big full-screen compass | Web page from the phone |
+| ![Night theme](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Prosistel controller parameters](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
+| Night theme | Prosistel controller parameters |
 
 ## الدليل
 

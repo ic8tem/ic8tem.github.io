@@ -26,6 +26,15 @@ By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.
 
 ![YA-ROT, worldwide map with Moon tracking](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png)
 
+| | |
+|---|---|
+| ![Several rotators, each with its own needle](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: hot spot and long path](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Several rotators, each with its own needle | Meteor scatter: hot spot and long path |
+| ![Big full-screen compass](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) | ![Web page from the phone](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Big full-screen compass | Web page from the phone |
+| ![Night theme](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Prosistel controller parameters](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
+| Night theme | Prosistel controller parameters |
+
 ## Manual
 
 The manual (in Italian) is in the [wiki](https://github.com/ic8tem/YA-ROT/wiki): installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.

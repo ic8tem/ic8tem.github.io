@@ -23,6 +23,15 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.
   - i file di stato `wsjtx_status.txt` (WSJT-X, JTDX, NBMODES-IC8TEM) e `mshv_status.txt` (MSHV): quando scegli una stazione nel programma FT8, l'antenna gira verso di lei, se i limiti lo permettono.
 - **CALL3.TXT**: ricerca nominativo → locatore e aggiornamento dalle stesse fonti di LIVETROPOVHF. Le voci a mano restano in cima.
 
+| | |
+|---|---|
+| ![Più rotori, ognuno con la sua lancetta](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: punto caldo e percorso lungo](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Più rotori, ognuno con la sua lancetta | Meteor scatter: punto caldo e percorso lungo |
+| ![Rosa grande a schermo intero](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) | ![Pagina web dal telefono](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Rosa grande a schermo intero | Pagina web dal telefono |
+| ![Tema notte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Parametri del controllore Prosistel](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
+| Tema notte | Parametri del controllore Prosistel |
+
 ## Compilare
 
 Serve il [.NET 8 SDK](https://dotnet.microsoft.com/download).

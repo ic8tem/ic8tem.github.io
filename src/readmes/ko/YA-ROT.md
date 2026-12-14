@@ -1,4 +1,4 @@
-<!-- src: f80959d40a2e -->
+<!-- src: 28d6a72ebc82 -->
 # YA-ROT
 
 ![YA-ROT, 대륙 지도](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -26,6 +26,15 @@
 - **CALL3.TXT**: 호출부호 → 로케이터 조회, LIVETROPOVHF와 같은 출처에서 업데이트됩니다. 직접 입력한 항목은 맨 위에 유지됩니다.
 
 ![YA-ROT, 달 추적이 표시된 세계 지도](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/02-mappa-mondiale-luna.png)
+
+| | |
+|---|---|
+| ![Several rotators, each with its own needle](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/30-piu-rotori.png) | ![Meteor scatter: hot spot and long path](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/31-meteor-scatter.png) |
+| Several rotators, each with its own needle | Meteor scatter: hot spot and long path |
+| ![Big full-screen compass](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/33-rosa-grande.png) | ![Web page from the phone](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/35-pagina-web.png) |
+| Big full-screen compass | Web page from the phone |
+| ![Night theme](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Prosistel controller parameters](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
+| Night theme | Prosistel controller parameters |
 
 ## 매뉴얼
 
