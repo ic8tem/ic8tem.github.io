@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, mandrikaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Autor Costantino Cerrotta IC8TEM, litsents GPL-3.0-or-later. Esimene avalik vers
 ## Käsiraamat
 
 Käsiraamat (itaalia keeles) on [wikis](https://github.com/ic8tem/YA-ROT/wiki): paigaldamine, esimene käivitus, rootorid, piirangud ja overlap, kaart, jälgimine, teised programmid, CALL3.TXT, andmed ja failid.
+
+📄 [Raspberry juhend (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 juhend (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Kompileerimine
 

@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, แผนที่ระดับทวีป](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## คู่มือ
 
 คู่มือ (ภาษาอิตาลี) อยู่ใน[วิกิ](https://github.com/ic8tem/YA-ROT/wiki): การติดตั้ง การเริ่มต้นครั้งแรก โรเตเตอร์ ขีดจำกัดและ overlap แผนที่ การติดตาม โปรแกรมอื่น CALL3.TXT ข้อมูลและไฟล์
+
+📄 [คู่มือ Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [คู่มือ Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## การคอมไพล์
 

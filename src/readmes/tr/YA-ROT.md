@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kıtasal harita](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Hazırlayan: Costantino Cerrotta IC8TEM, lisans GPL-3.0-or-later. İlk genel sü
 ## Kılavuz
 
 Kılavuz (İtalyanca) [wiki](https://github.com/ic8tem/YA-ROT/wiki)'dedir: kurulum, ilk açılış, rotorlar, sınırlar ve overlap, harita, takip, diğer programlar, CALL3.TXT, veriler ve dosyalar.
+
+📄 [Raspberry kılavuzu (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 kılavuzu (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Derleme
 

@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, ηπειρωτικός χάρτης](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## Εγχειρίδιο
 
 Το εγχειρίδιο (στα ιταλικά) βρίσκεται στο [wiki](https://github.com/ic8tem/YA-ROT/wiki): εγκατάσταση, πρώτη εκκίνηση, περιστροφείς, όρια και overlap, χάρτης, παρακολούθηση, άλλα προγράμματα, CALL3.TXT, δεδομένα και αρχεία.
+
+📄 [Οδηγός Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Οδηγός Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Μεταγλώττιση
 

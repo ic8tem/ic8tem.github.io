@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT，洲际地图](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## 手册
 
 手册（意大利语）位于 [wiki](https://github.com/ic8tem/YA-ROT/wiki) 中：安装、首次启动、旋转器、限位与重叠、地图、跟踪、其他程序、CALL3.TXT、数据和文件。
+
+📄 [Raspberry 指南（PDF）](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 指南（PDF）](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## 编译
 

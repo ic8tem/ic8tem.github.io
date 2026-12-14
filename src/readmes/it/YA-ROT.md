@@ -32,6 +32,8 @@ Di Costantino Cerrotta IC8TEM, licenza GPL-3.0-or-later.
 | ![Tema notte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/32-tema-notte.png) | ![Parametri del controllore Prosistel](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/34-parametri-prosistel.png) |
 | Tema notte | Parametri del controllore Prosistel |
 
+📄 [Guida Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Guida Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf)
+
 ## Compilare
 
 Serve il [.NET 8 SDK](https://dotnet.microsoft.com/download).

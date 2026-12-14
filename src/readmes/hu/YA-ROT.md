@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinentális térkép](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Készítette: Costantino Cerrotta IC8TEM, licenc: GPL-3.0-or-later. Első nyilv�
 ## Kézikönyv
 
 A kézikönyv (olaszul) a [wikiben](https://github.com/ic8tem/YA-ROT/wiki) található: telepítés, első indítás, forgatók, korlátok és átfedés, térkép, követés, más programok, CALL3.TXT, adatok és fájlok.
+
+📄 [Raspberry-útmutató (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32-útmutató (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Fordítás
 

@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinentālā karte](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Autors: Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. Pirmā publiskā v
 ## Rokasgrāmata
 
 Rokasgrāmata (itāļu valodā) atrodas [wiki](https://github.com/ic8tem/YA-ROT/wiki): instalēšana, pirmā palaišana, rotatori, ierobežojumi un overlap, karte, sekošana, citas programmas, CALL3.TXT, dati un faili.
+
+📄 [Raspberry rokasgrāmata (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 rokasgrāmata (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Kompilēšana
 

@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT، براعظمی نقشہ](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ azimuthal نقشے کے ساتھ اینٹینا روٹیٹر کنٹرول، Wind
 ## مینوئل
 
 مینوئل (اطالوی میں) [wiki](https://github.com/ic8tem/YA-ROT/wiki) میں ہے: انسٹالیشن، پہلا آغاز، روٹیٹرز، حدود اور overlap، نقشہ، ٹریکنگ، دوسرے پروگرام، CALL3.TXT، ڈیٹا اور فائلیں۔
+
+📄 [Raspberry رہنما (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 رہنما (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## بنانا
 

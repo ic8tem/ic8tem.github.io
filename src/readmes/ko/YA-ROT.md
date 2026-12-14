@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, 대륙 지도](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## 매뉴얼
 
 매뉴얼(이탈리아어)은 [위키](https://github.com/ic8tem/YA-ROT/wiki)에 있습니다: 설치, 첫 실행, 로테이터, 제한과 오버랩, 지도, 추적, 다른 프로그램, CALL3.TXT, 데이터와 파일.
+
+📄 [Raspberry 가이드(PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 가이드(PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## 빌드
 

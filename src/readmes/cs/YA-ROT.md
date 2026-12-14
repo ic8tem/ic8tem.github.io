@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinentální mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Autor: Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. První veřejná ve
 ## Příručka
 
 Příručka (v italštině) je ve [wiki](https://github.com/ic8tem/YA-ROT/wiki): instalace, první spuštění, rotátory, limity a overlap, mapa, sledování, jiné programy, CALL3.TXT, data a soubory.
+
+📄 [Průvodce Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Průvodce Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Sestavení
 

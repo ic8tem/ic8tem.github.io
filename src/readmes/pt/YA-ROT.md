@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, mapa continental](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ De Costantino Cerrotta IC8TEM, licença GPL-3.0-or-later. Primeira versão públ
 ## Manual
 
 O manual (em italiano) está na [wiki](https://github.com/ic8tem/YA-ROT/wiki): instalação, primeiro arranque, rotores, limites e overlap, mapa, seguimento, outros programas, CALL3.TXT, dados e ficheiros.
+
+📄 [Guia Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Guia Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Compilação
 

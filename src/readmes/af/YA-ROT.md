@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinentale kaart](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Deur Costantino Cerrotta IC8TEM, lisensie GPL-3.0-or-later. Eerste publieke weer
 ## Handleiding
 
 Die handleiding (in Italiaans) is in die [wiki](https://github.com/ic8tem/YA-ROT/wiki): installasie, eerste begin, rotors, limiete en oorvleueling, kaart, volg, ander programme, CALL3.TXT, data en lêers.
+
+📄 [Raspberry-gids (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32-gids (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Bou
 

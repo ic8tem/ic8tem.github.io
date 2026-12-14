@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, žemyno žemėlapis](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Autorius – Costantino Cerrotta IC8TEM, licencija GPL-3.0-or-later. Pirmoji vie
 ## Vadovas
 
 Vadovas (italų kalba) yra [wiki](https://github.com/ic8tem/YA-ROT/wiki): diegimas, pirmasis paleidimas, rotatoriai, ribos ir persidengimas, žemėlapis, sekimas, kitos programos, CALL3.TXT, duomenys ir failai.
+
+📄 [Raspberry vadovas (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 vadovas (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Kompiliavimas
 

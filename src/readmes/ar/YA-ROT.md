@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT، الخريطة القارية](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## الدليل
 
 الدليل (بالإيطالية) موجود في [الويكي](https://github.com/ic8tem/YA-ROT/wiki): التثبيت، التشغيل الأول، الدوّارات، الحدود والتداخل، الخريطة، التتبع، البرامج الأخرى، CALL3.TXT، البيانات والملفات.
+
+📄 [دليل Raspberry ‏(PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [دليل Arduino/ESP32 ‏(PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## البناء
 

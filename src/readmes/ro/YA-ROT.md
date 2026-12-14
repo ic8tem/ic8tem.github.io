@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, hartă continentală](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ De Costantino Cerrotta IC8TEM, licență GPL-3.0-or-later. Prima versiune public
 ## Manual
 
 Manualul (în italiană) se află în [wiki](https://github.com/ic8tem/YA-ROT/wiki): instalare, prima pornire, rotoare, limite și overlap, hartă, urmărire, alte programe, CALL3.TXT, date și fișiere.
+
+📄 [Ghid Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Ghid Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Compilare
 

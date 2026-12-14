@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinental karta](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Av Costantino Cerrotta IC8TEM, licens GPL-3.0-or-later. Första offentliga versi
 ## Manual
 
 Manualen (på italienska) finns i [wikin](https://github.com/ic8tem/YA-ROT/wiki): installation, första start, rotorer, gränser och overlap, karta, följning, andra program, CALL3.TXT, data och filer.
+
+📄 [Raspberry-guide (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32-guide (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Bygga
 

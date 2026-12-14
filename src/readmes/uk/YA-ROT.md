@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, континентальна карта](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## Посібник
 
 Посібник (італійською) знаходиться у [wiki](https://github.com/ic8tem/YA-ROT/wiki): встановлення, перший запуск, поворотні пристрої, обмеження та перекриття, карта, супровід, інші програми, CALL3.TXT, дані та файли.
+
+📄 [Посібник Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Посібник Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Збирання
 

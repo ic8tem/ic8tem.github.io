@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, peta kontinental](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Oleh Costantino Cerrotta IC8TEM, lisensi GPL-3.0-or-later. Versi publik pertama 
 ## Manual
 
 Manual (dalam bahasa Italia) ada di [wiki](https://github.com/ic8tem/YA-ROT/wiki): instalasi, menjalankan pertama kali, rotator, batas dan overlap, peta, pelacakan, program lain, CALL3.TXT, data dan file.
+
+📄 [Panduan Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Panduan Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Membangun
 

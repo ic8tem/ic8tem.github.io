@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kontinental na mapa](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Gawa ni Costantino Cerrotta IC8TEM, lisensyang GPL-3.0-or-later. Unang pampublik
 ## Manwal
 
 Ang manwal (sa Italyano) ay nasa [wiki](https://github.com/ic8tem/YA-ROT/wiki): pag-install, unang pagbukas, mga rotator, mga limitasyon at overlap, mapa, tracking, ibang programa, CALL3.TXT, data at mga file.
+
+📄 [Gabay sa Raspberry (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Gabay sa Arduino/ESP32 (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Pag-build
 

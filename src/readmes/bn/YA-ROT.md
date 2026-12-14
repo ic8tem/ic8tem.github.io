@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, মহাদেশীয় মানচিত্র](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## ম্যানুয়াল
 
 ম্যানুয়ালটি (ইতালীয় ভাষায়) [উইকিতে](https://github.com/ic8tem/YA-ROT/wiki) আছে: ইনস্টলেশন, প্রথমবার চালু, রোটেটর, সীমা ও ওভারল্যাপ, মানচিত্র, ট্র্যাকিং, অন্য প্রোগ্রাম, CALL3.TXT, ডেটা ও ফাইল।
+
+📄 [Raspberry নির্দেশিকা (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 নির্দেশিকা (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## বিল্ড
 

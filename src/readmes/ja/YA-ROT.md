@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT、大陸地図](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@
 ## マニュアル
 
 マニュアル（イタリア語）は [Wiki](https://github.com/ic8tem/YA-ROT/wiki) にあります：インストール、初回起動、ローテーター、制限とオーバーラップ、地図、追尾、他のプログラム、CALL3.TXT、データとファイル。
+
+📄 [Raspberry ガイド（PDF）](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 ガイド（PDF）](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## ビルド
 

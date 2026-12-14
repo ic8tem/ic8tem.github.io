@@ -1,4 +1,4 @@
-<!-- src: 28d6a72ebc82 -->
+<!-- src: a9cc81ba4067 -->
 # YA-ROT
 
 ![YA-ROT, kort af heimsálfu](https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png)
@@ -39,6 +39,8 @@ Eftir Costantino Cerrotta IC8TEM, leyfi GPL-3.0-or-later. Fyrsta opinbera útgá
 ## Handbók
 
 Handbókin (á ítölsku) er í [wiki](https://github.com/ic8tem/YA-ROT/wiki): uppsetning, fyrsta ræsing, rotorar, mörk og skörun, kort, rakning, önnur forrit, CALL3.TXT, gögn og skrár.
+
+📄 [Raspberry-leiðbeiningar (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32-leiðbeiningar (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
 
 ## Smíði
 

@@ -39,6 +39,8 @@ By Costantino Cerrotta IC8TEM, licence GPL-3.0-or-later. First public version 0.
 
 The manual (in Italian) is in the [wiki](https://github.com/ic8tem/YA-ROT/wiki): installation, first start, rotators, limits and overlap, map, tracking, other programs, CALL3.TXT, data and files.
 
+📄 [Raspberry guide (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf) · [Arduino/ESP32 guide (PDF)](https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf) (🇮🇹)
+
 ## Building
 
 You need the [.NET 8 SDK](https://dotnet.microsoft.com/download).
