@@ -174,7 +174,7 @@
 </tr>
 <tr>
 <td>Funzioni della Caccia W&amp;P+ (Pounce, coda di priorità, Auto CQ/Auto Answer, Auto Call Next, RR73 rapido)</td>
-<td>WSJT-Z — SQ9FVE e collaboratori (SpudGunMan, sblanchard, alanmimms) — <a href="https://github.com/sq9fve/wsjt-z">https://github.com/sq9fve/wsjt-z</a></td>
+<td>WSJT-Z — SQ9FVE e collaboratori (SpudGunMan, sblanchard, alanmimms) — <a href="https://github.com/sq9fve/wsjt-z">https://github.com/sq9fve/wsjt-z</a>; idee anche di F5UKW</td>
 <td>GPLv3</td>
 <td>funzioni studiate e riscritte per NBMODES (<code>widgets/NbmHunt.*</code>)</td>
 </tr>
@@ -195,6 +195,12 @@
 <td>blanker a predizione lineare: <code>alt_noise_blanking()</code> del firmware UHSDR (mcHF) — Michael Wild DL2FW; blanker d'impulsi: idea del NB2 di WDSP — Warren Pratt NR0V</td>
 <td>GPLv3; GPLv2 o successiva</td>
 <td>port del codice di DL2FW (doppia precisione, C++ semplice, soglia robusta) e idea di NR0V, in MSHV-IC8TEM</td>
+</tr>
+<tr>
+<td>Filtri della riga «Segnale»: NB2 (impulsi, «con e senza», FT8, FT4, Q65 e MSK144) e ZAP (portanti fisse, MSK144) (<code>lib/nbm_blank.f90</code>, <code>lib/ft8_decode.f90</code>, <code>lib/nbm_mscleaner.*</code>)</td>
+<td>NB2: noise blanker NB2 di WDSP — Warren Pratt NR0V; secondo passaggio «con e senza»: MSHV-IC8TEM di IC8TEM (su MSHV di LZ2HV); riparazione a predizione lineare facoltativa: blanker di UHSDR — Michael Wild DL2FW. ZAP: lo ZAP del vecchio WSJT — Joe Taylor K1JT e WSJT Development Group</td>
+<td>GPLv2 o successiva (WDSP); GPLv3</td>
+<td>solo idee, codice scritto per NBMODES (voce 467)</td>
 </tr>
 <tr>
 <td>Collegamento di rete alle radio Icom (<code>Audio/NbmIcomLan.*</code>)</td>
@@ -267,17 +273,19 @@
 <h2>Ricevitori SDR</h2>
 <p>NBMODES-IC8TEM può ricevere da un SDR al posto della scheda audio (la trasmissione resta sulla radio). Due strade:</p>
 <ul>
-<li><strong>SDR comandati direttamente da NBMODES-IC8TEM</strong>: SDRplay RSP (tutta la famiglia), Icom IC-7610 dalla porta I/Q [USB 2], SDR con flusso I/Q via TCI (ExpertSDR, SunSDR), DLL ExtIO <strong>a 64 bit</strong>, file WAV I/Q.</li>
+<li><strong>SDR comandati direttamente da NBMODES-IC8TEM</strong>: SDRplay RSP (tutta la famiglia), Icom IC-7610 dalla porta I/Q [USB 2], SDR con flusso I/Q via TCI (ExpertSDR, SunSDR), DLL ExtIO della <strong>stessa architettura del programma</strong> (64 bit con la versione a 64 bit, 32 bit con quella a 32 bit), file WAV I/Q.</li>
 <li><strong>Tutti gli altri SDR tramite SDRangel</strong> (F4EXB, <a href="https://github.com/f4exb/sdrangel">https://github.com/f4exb/sdrangel</a>, GPLv3): programma separato, <strong>non incluso</strong>, che NBMODES-IC8TEM comanda con la sua API e da cui riceve il segnale (in preparazione). SDRangel non carica le DLL ExtIO; per le ExtIO a 32 bit è previsto un programma ponte.</li>
 </ul>
 <p>Librerie e driver dei costruttori <strong>non inclusi</strong> in NBMODES-IC8TEM, da installare dai siti dei costruttori e caricati solo se presenti: API SDRplay (licenza SDRplay, <a href="https://www.sdrplay.com/api/">https://www.sdrplay.com/api/</a>), driver FTDI D3XX del pacchetto USB I/Q di Icom, DLL ExtIO dei rispettivi autori. Elenco degli apparecchi e della strada per ciascuno: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/CENSIMENTO-RICEVITORI.md">docs/CENSIMENTO-RICEVITORI.md</a>.</p>
-<p><strong>Dati scaricati o inclusi:</strong> CALL3.TXT (WSJT-X Improved DG2YCB, W7GJ, JTDX), ALLCALL7.TXT (JTDX, già in WSJT-X), cty.dat (AD1C, vedi <code>cty.dat_copyright.txt</code>), state_data.bin con gli stati USA per locatore (team JTDX, <a href="https://sourceforge.net/projects/jtdx/files/">https://sourceforge.net/projects/jtdx/files/</a>), elenco utenti LoTW (ARRL), locatori G7VRD, report PSKReporter (N1DQ). Restano dei rispettivi autori.</p>
-<p><strong>Servizi in rete usati (non inclusi):</strong> PSKReporter (N1DQ), Club Log, QRZ.com, HamQTH, DX Summit, cluster DM4X e altri DX cluster, chat ON4KST, LoTW ed eQSL, dati degli aerei di airplanes.live e OpenSky. Ognuno ha le sue condizioni d'uso.</p>
+<p><strong>Dati scaricati o inclusi:</strong> CALL3.TXT (WSJT-X Improved DG2YCB, W7GJ, JTDX), ALLCALL7.TXT (JTDX, già in WSJT-X), cty.dat (AD1C, vedi <code>cty.dat_copyright.txt</code>), state_data.bin con gli stati USA per locatore (team JTDX, <a href="https://sourceforge.net/projects/jtdx/files/">https://sourceforge.net/projects/jtdx/files/</a>), elenco utenti LoTW (ARRL), locatori G7VRD, report PSKReporter (N1DQ). Letti dai file di LIVETROPOVHF, se c'è: quote del terreno Copernicus GLO-30 (« produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved ») e profili GFS (NOAA, pubblico dominio) nel formato di Open-Meteo (« Weather data by Open-Meteo.com », CC BY 4.0). Restano dei rispettivi autori.</p>
+<p><strong>Servizi in rete usati (non inclusi):</strong> PSKReporter (N1DQ), Club Log, QRZ.com, HamQTH, DX Summit, cluster DM4X e altri DX cluster, chat ON4KST, LoTW ed eQSL, dati degli aerei di airplanes.live e OpenSky, calendario delle DXpedition DXCAL di KK7DS (dagli annunci NG3K ADXO). Ognuno ha le sue condizioni d'uso.</p>
 <p><strong>Tutto il resto è lavoro di IC8TEM</strong> (scritto con l'aiuto di Claude, Anthropic): Multi Answer a slot simultanei, fase tardiva, Caccia W&amp;P+, viste e disposizioni, filtri, TCI, temi, ricezione da SDR, FT8 Activity, Hound automatico, aggancio e molto altro. Nel sorgente le parti di IC8TEM sono segnate <code>NBMODES-IC8TEM</code> o <code>IC8TEM</code>. L'elenco completo, file per file, con le licenze e il confronto con le condizioni sull'uso dei nomi FT8 e FT4: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>.</p>
 <p>Se trovi un tuo lavoro qui senza il giusto riconoscimento, scrivi a IC8TEM: verrà corretto.</p>
 <h2>Ringraziamenti</h2>
-<p>Un grazie speciale ai tester IK0NHT (Pierluigi) · IK7FPV (Giuseppe) · IW2DNI · IZ7NLJ (Fabio).</p>
-<p>Grazie anche a IU2SLB (Davide) · DK5EW · IW1DQS · IU1TKT · IZ0JNY (Ivan) · IU6PPX · IT9FTP · IZ8DSX · IU5HIU (Simona) · IQ6TC · IC8FAX · IU8RYQ · IU1DOF · IK0CHU, e a tutti i radioamatori che provano le versioni di prova e mandano i loro registri.</p>
+<p>Un grazie speciale ai tester IK0NHT (Pierluigi, ex IU0DHV) · IK7FPV (Giuseppe) · IW2DNI (Johan) · IZ7NLJ (Fabio).</p>
+<p>Grazie anche a IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, prove e programmi su Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Ermanno) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni), e a tutti i radioamatori che provano le versioni di prova e mandano i loro registri.</p>
+<p>Filtri della riga «Segnale» (voce 467; solo idee, codice scritto per NBMODES): <strong>NB2</strong>, il blanker che azzera gli impulsi, segue il noise blanker NB2 di WDSP di Warren Pratt, NR0V (GPLv2 o successiva), con il secondo passaggio «con e senza» di MSHV-IC8TEM (IC8TEM, su MSHV di LZ2HV) e la riparazione a predizione lineare, facoltativa, come nel blanker di UHSDR di Michael Wild, DL2FW (GPLv3); <strong>ZAP</strong>, che toglie le portanti fisse, segue lo ZAP del vecchio WSJT di Joe Taylor, K1JT, e del WSJT Development Group.</p>
+<p>Idee per singole voci (solo idee, codice scritto da capo): Hristo, LZ2HV (Multi Answer a slot simultanei: idea uguale a quella di MSHV), F5UKW (Caccia W&amp;P+, con le idee di WSJT-Z), VU3EXH (TX nel buco libero, maschera delle portanti fisse), F4NJU (tratta aperta, DXCC non confermati), SQ5WBW (ascolto a rotazione delle bande), KF0OZX (controllo della stazione), WA1HCO (blocco della TX fra istanze), KK7GWY (pacchetto per l'assistenza, spot POTA), JK1VUZ (FTX-1 con due NBMODES, solo manuale), PA1HD (QO-100: frequenza RX esatta nel log, frequenza TX nella finestra Log QSO). Dettagli in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>. Chi prova, segnala o propone, con ruolo e voci: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/COLLABORATORI.md">docs/COLLABORATORI.md</a>.</p>
 <h2>Contatti</h2>
 <p>ccerrotta@gmail.com · ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">qrz.com/db/ic8tem</a> · <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
 <hr />
