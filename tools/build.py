@@ -11,6 +11,7 @@ PROGS = [  # file, repo, slug, title, tagline
     ("NBMODES-IC8TEM", "NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "Narrow-band digital modes – modified WSJT-X"),
     ("YA-NEC", "YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC – NEC-2 antenna simulator"),
     ("YA-MS", "YA-MS", "ya-ms", "YA-MS", "Yet Another MS – meteor scatter"),
+    ("YA-PING", "YA-PING", "ya-ping", "YA-PING", "Meteor scatter MSK144, FSK441, JTMS, ISCAT, JT6M – MSHV view and YA-MS"),
     ("YAEC", "YAEC", "yaec", "YAEC", "Yet Another EME Calc"),
     ("E-LAYER-ANALYZER", "E-LAYER-ANALYZER", "e-layer-analyzer", "E-LAYER ANALYZER", "VHF propagation via the E layer"),
     ("IP-TRX-CTRL", "IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "Remote control of your HF radio"),
@@ -18,7 +19,7 @@ PROGS = [  # file, repo, slug, title, tagline
     ("ya-gt", "ya-gt", "ya-gt", "YA-GT", "Spots of your callsign, LoTW and logs on a layered map"),
     ("YA-ROT", "YA-ROT", "ya-rot", "YA-ROT", "Antenna rotator control with an azimuthal map"),
 ]
-TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT"}
+TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT", "YA-PING"}
 
 def fix_links(md, repo):
     blob = f"https://github.com/ic8tem/{repo}/blob/main/"
@@ -189,6 +190,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
+    ("YA-PING", "ya-ping", "YA-PING", "MSK144 · FSK441 · JTMS · ISCAT · JT6M", "d_yaping", []),
     ("YAEC", "yaec", "YAEC", "Yet Another EME Calc", "d_yaec", [("https://github.com/ic8tem/YAEC/wiki/Manuals", "yaec_manuals")]),
     ("E-LAYER-ANALYZER", "e-layer-analyzer", "E-LAYER ANALYZER", "@tag_ela", "d_ela", []),
     ("IP-TRX-CTRL", "ip-trx-ctrl", "IP-TRX-CTRL", "@tag_ip", "d_ip", []),
@@ -202,6 +204,7 @@ BANDPLAN = {  # repo: (from, to, colour, label key, badge)
     "NBMODES-IC8TEM": (0, 15, "#c0392b", "w_nbm", "1.8 MHz → µW"),  # tutte le bande (richiesta utente)
     "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
     "YA-MS": (3, 7, "#0e9f74", "w_yams", "50 → 432 MHz"),
+    "YA-PING": (1, 7, "#c08a12", "w_yaping", "28 → 432 MHz"),
     "YAEC": (3, 12, "#7b52e0", "w_yaec", "50 MHz → 24 GHz"),
     "E-LAYER-ANALYZER": (1, 5, "#d4601c", "w_ela", "28 → 144 MHz"),
     "LIVETROPOVHF": (5, 11, "#0a8aa8", "w_ltv", "144 MHz → 10 GHz"),
