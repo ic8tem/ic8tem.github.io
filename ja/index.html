@@ -82,7 +82,7 @@
   </div></div>
 </div>
 
-<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="友好サイト"><div class="wrap">
   <h2>友好サイト</h2>
   <div class="amici-grid">
@@ -94,7 +94,12 @@
       <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
       <div><span class="url">ft8activity.it</span><small>VHF・UHF・SHFのFT8アクティビティ:規約、結果、ログ提出</small></div>
     </a>
+    <a class="amico" href="https://www.iz0jny.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/iz0jny-eme.svg" width="96" height="96" alt="IZØJNY">
+      <div><strong>IZØJNY</strong><span class="url">iz0jny.it</span><small>マイクロ波EME（10・24・47 GHz）：局設備、プロジェクト、144 MHz FAIキャンペーン</small></div>
+    </a>
   </div>
+  <a class="amici-fai" href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta" target="_blank" rel="noopener">📡 <strong>144 MHzのFAI：2027-2028年データ収集</strong> — データ収集に参加する →</a>
 </div></section>
 
 <main class="wrap">
@@ -231,6 +236,12 @@
   <p class="sub">最新のお知らせ。Facebook のグループとページと同じ内容です。</p>
   <div class="news">
     <article class="item">
+      <time>20/12/2026</time>
+      <h3>📡 144 MHzのFAI：2027-2028年データ収集</h3>
+      <p>友好サイトIZØJNYで、144 MHzにおけるFAI（Field-Aligned Irregularities）観測キャンペーン2027-2028のデータ収集が始まりました。VHFで活動するアマチュア無線家の参加を募集しています（受信のみの局も歓迎）：5月中旬から8月中旬（6月が最適）、夕方17〜22 UTC、アンテナを散乱ゾーンに向けて。ページには3Dモデル、計算ツール、QSOアーカイブ、ログ送信用のフォームとCSVテンプレートがあります。オープニングの分析にはE-LAYER ANALYZERも役立ちます。</p>
+      <div class="links"><a href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta">データ収集に参加する</a><a href="https://www.iz0jny.it/">IZØJNY</a><a href="programs/e-layer-analyzer.html">E-LAYER ANALYZER</a></div>
+    </article>
+    <article class="item">
       <time>19/12/2026</time>
       <h3>☄️ YA-PING 0.2.0</h3>
       <p>新しいプログラム：YA-PING 0.2.0、MSK144・FSK441・JTMS・ISCAT・JT6M の流星散乱。YA-MS のすべてと NBMODES の MS 部分をひとつにしました。起動時は MSHV ビュー、ピングをクリックしてデコード、ZAP と NB2。「YA-MS」ピルで同じウィンドウに予測のすべてを表示します。デコーダーは MSHV（LZ2HV）から移植し、同じ結果を確認済み。現在は受信のみで、送信は次の段階で対応します。Windows（7 も）、Linux、Raspberry Pi、macOS。ライセンス GPL v3。</p>
@@ -244,9 +255,21 @@
     </article>
     <article class="item">
       <time>18/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
+      <p>IP-DESK-CTRL 0.6.7（0.6.1以降）、私のリモートデスクトップ：自動画質では映像の帯域が回線の実力に追従し（4Gや混在回線で遅延が溜まって止まることがなくなりました）、解像度に応じた下限より下がらないため画像は鮮明なまま；キューを短縮し、UDPがないときも音声が遅れません；モバイル回線でもカーソルが動きます；Windows x64ではプログラムを新しい仮想モニターに移し、ビューアーのウィンドウで開けます（倍率が異なってもポインターは正確）；キャリアのCGNAT越しでもスマホから接続可能；フォルダーへのドラッグでファイルがその中に入ります（双方向）；「このPCは操作されています…」枠は移動・縮小可能；Androidアプリの突然の終了を修正。</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">新機能</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>18/12/2026</time>
       <h3>📡 YA-NEC 1.11.3</h3>
       <p>YA-NEC 1.11.3：設定を安全に。config.ini はバックアップ（config.ini.bak）付きで保存されます。保存中のクラッシュや停電で壊れても、YA-NEC はバックアップから再開し、ログに記録します。計算結果は変わりません。</p>
       <div class="links"><a href="https://github.com/ic8tem/YA-NEC">GitHub YA-NEC</a><a href="https://github.com/ic8tem/YA-NEC/releases/tag/v1.11.3">新着</a><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC 1.11.3</a></div>
+    </article>
+    <article class="item">
+      <time>17/12/2026</time>
+      <h3>📻 IP-TRX-CTRL 0.5.4</h3>
+      <p>IP-TRX-CTRL 0.5.4（0.4.0以降）：サーバーPCを介さずネットワーク対応無線機を直接操作する新しいクライアント：Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705、IC-905とKenwood TS-890S（KNS）に対応し、音声、CAT、PTT、CW、無線機のスコープによるパンアダプター、無線機ごとのLANプロファイルを備えます；ネットワーク上のIcomは自動認識（機種とCI-Vアドレス、IC-7300MK2で確認）。クライアントにTCIサーバー：JTDX、WSJT-X improved、MSHVが仮想オーディオケーブルなしで接続できます。0.4.0では.NET 10、正しい署名がある場合のみの自動更新、Flatpak・Homebrew・wingetパッケージ。macOS版パッケージも復活。</p>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">0.5.4 の新機能（ノート）</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 0.4.0 の新機能（Wiki）</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>

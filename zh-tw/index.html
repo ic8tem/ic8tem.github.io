@@ -82,7 +82,7 @@
   </div></div>
 </div>
 
-<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="友站"><div class="wrap">
   <h2>友站</h2>
   <div class="amici-grid">
@@ -94,7 +94,12 @@
       <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
       <div><span class="url">ft8activity.it</span><small>VHF、UHF與SHF的FT8活動:規則、結果與日誌上傳</small></div>
     </a>
+    <a class="amico" href="https://www.iz0jny.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/iz0jny-eme.svg" width="96" height="96" alt="IZØJNY">
+      <div><strong>IZØJNY</strong><span class="url">iz0jny.it</span><small>微波EME（10、24和47 GHz）：電台、專案及144 MHz FAI觀測活動</small></div>
+    </a>
   </div>
+  <a class="amici-fai" href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta" target="_blank" rel="noopener">📡 <strong>144 MHz FAI：2027-2028年資料收集</strong> — 參與資料收集 →</a>
 </div></section>
 
 <main class="wrap">
@@ -231,6 +236,12 @@
   <p class="sub">最新消息，與 Facebook 社團和粉絲專頁相同。</p>
   <div class="news">
     <article class="item">
+      <time>20/12/2026</time>
+      <h3>📡 144 MHz FAI：2027-2028年資料收集</h3>
+      <p>友站IZØJNY已開放144 MHz FAI（Field-Aligned Irregularities，場向不規則體）2027-2028年觀測活動的資料收集。歡迎活躍於VHF的業餘無線電愛好者參與，僅接收的電台也可以：5月中旬至8月中旬（6月最佳），傍晚17至22 UTC，天線指向散射區。頁面提供3D模型、計算器、QSO檔案，以及提交日誌的表單和CSV範本。E-LAYER ANALYZER也有助於研究傳播開通。</p>
+      <div class="links"><a href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta">參與資料收集</a><a href="https://www.iz0jny.it/">IZØJNY</a><a href="programs/e-layer-analyzer.html">E-LAYER ANALYZER</a></div>
+    </article>
+    <article class="item">
       <time>19/12/2026</time>
       <h3>☄️ YA-PING 0.2.0</h3>
       <p>新程式：YA-PING 0.2.0，MSK144、FSK441、JTMS、ISCAT 與 JT6M 流星散射。它把 YA-MS 的全部與 NBMODES 的 MS 部分合而為一：啟動時為 MSHV 檢視，點一下 ping 即可解碼，具 ZAP 與 NB2；「YA-MS」藥丸在同一視窗中顯示完整的預測。解碼器移植自 MSHV（LZ2HV），結果相同。目前僅接收：發射將在下一階段加入。支援 Windows（包括 7）、Linux、Raspberry Pi 與 macOS。GPL v3 授權。</p>
@@ -244,9 +255,21 @@
     </article>
     <article class="item">
       <time>18/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
+      <p>IP-DESK-CTRL 0.6.7（自0.6.1起），我的遠端桌面：自動畫質下影像頻寬跟隨線路的實際能力（4G和混合連線不再累積延遲直到卡住），且不低於與解析度相關的下限，畫面保持清晰；佇列更短，沒有UDP時音訊不再延遲；行動網路下游標也能移動；在Windows x64上可將程式移到新的虛擬螢幕，並在檢視器視窗中開啟，不同縮放比例下指標依然精準；在電信業者CGNAT之後也能從手機連線；拖到資料夾上的檔案會放進該資料夾，雙向皆可；「此電腦正被控制…」框可移動和收合；修正Android應用程式突然關閉的問題。</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">新功能</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>18/12/2026</time>
       <h3>📡 YA-NEC 1.11.3</h3>
       <p>YA-NEC 1.11.3：設定更安全。config.ini 檔案儲存時附有備份副本（config.ini.bak）：若儲存時因當機或斷電而損壞，YA-NEC 會從備份重新開始，並記錄在日誌中。計算結果不變。</p>
       <div class="links"><a href="https://github.com/ic8tem/YA-NEC">GitHub YA-NEC</a><a href="https://github.com/ic8tem/YA-NEC/releases/tag/v1.11.3">新功能</a><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC 1.11.3</a></div>
+    </article>
+    <article class="item">
+      <time>17/12/2026</time>
+      <h3>📻 IP-TRX-CTRL 0.5.4</h3>
+      <p>IP-TRX-CTRL 0.5.4（自0.4.0起）：全新的網路電台直連用戶端，無需中間的伺服器電腦：支援Icom IC-9700、IC-7610、IC-7760、IC-7300MK2、IC-705、IC-905和Kenwood TS-890S（KNS），提供音訊、CAT、PTT、CW、來自電台頻譜儀的全景顯示，以及每台電台的LAN設定檔；網路上的Icom電台可自動辨識（型號和CI-V位址，已在IC-7300MK2上測試）。用戶端內建TCI伺服器：JTDX、WSJT-X improved和MSHV無需虛擬音訊線即可連線。0.4.0起：.NET 10，僅在簽章有效時安裝自動更新，提供Flatpak、Homebrew和winget套件。macOS套件回歸。</p>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">0.5.4 新功能（說明）</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 0.4.0 新功能（wiki）</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>

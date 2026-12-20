@@ -82,7 +82,7 @@
   </div></div>
 </div>
 
-<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="Baráti oldalak"><div class="wrap">
   <h2>Baráti oldalak</h2>
   <div class="amici-grid">
@@ -94,7 +94,12 @@
       <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
       <div><span class="url">ft8activity.it</span><small>FT8-aktivitás VHF, UHF és SHF sávon: szabályok, eredmények és naplóbeküldés</small></div>
     </a>
+    <a class="amico" href="https://www.iz0jny.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/iz0jny-eme.svg" width="96" height="96" alt="IZØJNY">
+      <div><strong>IZØJNY</strong><span class="url">iz0jny.it</span><small>Mikrohullámú EME (10, 24 és 47 GHz): állomás, projektek és 144 MHz-es FAI-kampány</small></div>
+    </a>
   </div>
+  <a class="amici-fai" href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta" target="_blank" rel="noopener">📡 <strong>FAI 144 MHz-en: adatgyűjtés 2027-2028</strong> — Részvétel az adatgyűjtésben →</a>
 </div></section>
 
 <main class="wrap">
@@ -231,6 +236,12 @@
   <p class="sub">A legfrissebb hírek, ugyanazok, mint a Facebook-csoportban és -oldalon.</p>
   <div class="news">
     <article class="item">
+      <time>20/12/2026</time>
+      <h3>📡 FAI 144 MHz-en: adatgyűjtés 2027-2028</h3>
+      <p>IZØJNY baráti oldalán elindult a 144 MHz-es FAI (Field-Aligned Irregularities) megfigyelési kampány 2027-2028 adatgyűjtése. A VHF-en aktív rádióamatőrök részvételét kérik, a csak vevő állomásokét is: május közepétől augusztus közepéig (a június a legjobb), esténként 17 és 22 UTC között, az antennát a szórási zónára irányítva. Az oldalon megtalálható a 3D modell, a kalkulátor, a QSO-archívum, valamint az űrlap és a CSV-sablon a naplók beküldéséhez. A nyitások tanulmányozásában az E-LAYER ANALYZER is segít.</p>
+      <div class="links"><a href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta">Részvétel az adatgyűjtésben</a><a href="https://www.iz0jny.it/">IZØJNY</a><a href="programs/e-layer-analyzer.html">E-LAYER ANALYZER</a></div>
+    </article>
+    <article class="item">
       <time>19/12/2026</time>
       <h3>☄️ YA-PING 0.2.0</h3>
       <p>Új program: YA-PING 0.2.0, meteor scatter MSK144, FSK441, JTMS, ISCAT és JT6M módban. Egyesíti a teljes YA-MS-t az NBMODES MS részével: induláskor MSHV nézet, kattintás egy pingre a dekódoláshoz, ZAP és NB2; a „YA-MS” gomb ugyanabban az ablakban mutatja a teljes előrejelzést. A dekóderek az MSHV-ből (LZ2HV) átültetve, azonos eredménnyel. Egyelőre csak vétel: az adás a következő szakaszban érkezik. Windows (7 is), Linux, Raspberry Pi és macOS. GPL v3 licenc.</p>
@@ -244,9 +255,21 @@
     </article>
     <article class="item">
       <time>18/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
+      <p>IP-DESK-CTRL 0.6.7 (a 0.6.1 óta), a távoli asztalom: automatikus minőségben a videó sávszélessége követi a vonal valódi teljesítményét (4G-n és vegyes kapcsolaton nincs többé lefagyásig gyűlő késés), de nem esik a felbontáshoz kötött küszöb alá, így a kép éles marad; rövidebb sorok és késés nélküli hang, ha nincs UDP; a kurzor mobilhálózaton is mozog; Windows x64-en egy program új virtuális monitorra tehető, amely a megjelenítő ablakában nyílik meg, eltérő méretezésnél is pontos mutatóval; kapcsolódás telefonról a szolgáltatói CGNAT mögül is; a mappára húzott fájlok bekerülnek a mappába, mindkét irányban; az „Ezt a PC-t vezérli…” keret mozgatható és összecsukható; javítva az Android-alkalmazás hirtelen bezáródása.</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>18/12/2026</time>
       <h3>📡 YA-NEC 1.11.3</h3>
       <p>YA-NEC 1.11.3: biztonságban a beállítások. A config.ini fájl biztonsági másolattal (config.ini.bak) mentődik: ha mentés közben összeomlás vagy áramszünet miatt megsérül, a YA-NEC a másolatból indul újra, és ezt a naplóba is beírja. A számítások nem változnak.</p>
       <div class="links"><a href="https://github.com/ic8tem/YA-NEC">GitHub YA-NEC</a><a href="https://github.com/ic8tem/YA-NEC/releases/tag/v1.11.3">Újdonságok</a><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC 1.11.3</a></div>
+    </article>
+    <article class="item">
+      <time>17/12/2026</time>
+      <h3>📻 IP-TRX-CTRL 0.5.4</h3>
+      <p>IP-TRX-CTRL 0.5.4 (a 0.4.0 óta): új közvetlen kliens hálózati rádiókhoz, köztes szerver-PC nélkül: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 és Kenwood TS-890S (KNS), hanggal, CAT-tel, PTT-vel, CW-vel, a rádió scope-jából származó panadapterrel és rádiónként LAN-profillal; a hálózati Icomokat magától felismeri (típus és CI-V-cím, IC-7300MK2-n kipróbálva). TCI-szerver a kliensben: a JTDX, a WSJT-X improved és az MSHV virtuális hangkábel nélkül csatlakozik. A 0.4.0-val: .NET 10, automatikus frissítés csak érvényes aláírással, Flatpak-, Homebrew- és winget-csomagok. Visszatértek a macOS-csomagok.</p>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Újdonságok a 0.5.4-ben (jegyzetek)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 Újdonságok a 0.4.0-ben (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>

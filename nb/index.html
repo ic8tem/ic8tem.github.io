@@ -82,7 +82,7 @@
   </div></div>
 </div>
 
-<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="Vennlige nettsteder"><div class="wrap">
   <h2>Vennlige nettsteder</h2>
   <div class="amici-grid">
@@ -94,7 +94,12 @@
       <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
       <div><span class="url">ft8activity.it</span><small>FT8-aktivitet på VHF, UHF og SHF: regler, resultater og loggopplasting</small></div>
     </a>
+    <a class="amico" href="https://www.iz0jny.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/iz0jny-eme.svg" width="96" height="96" alt="IZØJNY">
+      <div><strong>IZØJNY</strong><span class="url">iz0jny.it</span><small>Mikrobølge-EME (10, 24 og 47 GHz): stasjon, prosjekter og FAI-kampanjen på 144 MHz</small></div>
+    </a>
   </div>
+  <a class="amici-fai" href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta" target="_blank" rel="noopener">📡 <strong>FAI på 144 MHz: datainnsamling 2027-2028</strong> — Delta i datainnsamlingen →</a>
 </div></section>
 
 <main class="wrap">
@@ -231,6 +236,12 @@
   <p class="sub">De siste nyhetene, de samme som i Facebook-gruppen og på siden.</p>
   <div class="news">
     <article class="item">
+      <time>20/12/2026</time>
+      <h3>📡 FAI på 144 MHz: datainnsamling 2027-2028</h3>
+      <p>Vennesiden til IZØJNY har åpnet datainnsamlingen for observasjonskampanjen FAI (Field-Aligned Irregularities) på 144 MHz 2027-2028. Radioamatører som er aktive på VHF, oppfordres til å delta, også rene lyttestasjoner: fra midten av mai til midten av august (juni er beste måned), om kvelden mellom 17 og 22 UTC, med antennen rettet mot spredningssonen. På siden finnes 3D-modellen, kalkulatoren, QSO-arkivet, skjemaet og CSV-malen for å sende inn logger. E-LAYER ANALYZER hjelper også med å studere åpningene.</p>
+      <div class="links"><a href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta">Delta i datainnsamlingen</a><a href="https://www.iz0jny.it/">IZØJNY</a><a href="programs/e-layer-analyzer.html">E-LAYER ANALYZER</a></div>
+    </article>
+    <article class="item">
       <time>19/12/2026</time>
       <h3>☄️ YA-PING 0.2.0</h3>
       <p>Nytt program: YA-PING 0.2.0, meteor scatter i MSK144, FSK441, JTMS, ISCAT og JT6M. Det samler hele YA-MS med MS-delen av NBMODES: MSHV-visningen ved oppstart, klikk på en ping for å dekode den, ZAP og NB2; knappen «YA-MS» viser de fullstendige prognosene i samme vindu. Dekodere overført fra MSHV (LZ2HV) med samme resultater. Foreløpig bare mottak: sending kommer i neste etappe. Windows (også 7), Linux, Raspberry Pi og macOS. Lisens GPL v3.</p>
@@ -244,9 +255,21 @@
     </article>
     <article class="item">
       <time>18/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
+      <p>IP-DESK-CTRL 0.6.7 (siden 0.6.1), mitt fjernskrivebord: i automatisk kvalitet følger videobåndbredden det linjen faktisk klarer (på 4G og blandede forbindelser bygges det ikke lenger opp forsinkelse til frys) uten å gå under en terskel knyttet til oppløsningen, så bildet forblir skarpt; kortere køer og lyd uten forsinkelse når UDP mangler; markøren beveger seg også på mobilnett; på Windows x64 kan et program flyttes til en ny virtuell skjerm som åpnes i et visningsvindu, med presis peker også ved ulik skalering; tilkobling fra telefonen også bak operatørenes CGNAT; filer dratt til en mappe havner i den, begge veier; boksen «Denne PC-en styres av…» kan flyttes og felles sammen; rettet en plutselig krasj i Android-appen.</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Nyheter</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>18/12/2026</time>
       <h3>📡 YA-NEC 1.11.3</h3>
       <p>YA-NEC 1.11.3: innstillingene i sikkerhet. Filen config.ini lagres med en sikkerhetskopi (config.ini.bak): blir den ødelagt av et krasj eller strømbrudd under lagringen, starter YA-NEC på nytt fra kopien og noterer det i loggen. Beregningene endres ikke.</p>
       <div class="links"><a href="https://github.com/ic8tem/YA-NEC">GitHub YA-NEC</a><a href="https://github.com/ic8tem/YA-NEC/releases/tag/v1.11.3">Nyheter</a><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC 1.11.3</a></div>
+    </article>
+    <article class="item">
+      <time>17/12/2026</time>
+      <h3>📻 IP-TRX-CTRL 0.5.4</h3>
+      <p>IP-TRX-CTRL 0.5.4 (siden 0.4.0): ny direkteklient for nettverksradioer, uten en server-PC imellom: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 og Kenwood TS-890S (KNS), med lyd, CAT, PTT, CW, panadapter fra radioens scope og en LAN-profil for hver radio; Icom på nettet gjenkjennes automatisk (modell og CI-V-adresse, testet på IC-7300MK2). TCI-server i klienten: JTDX, WSJT-X improved og MSHV kobler seg til uten virtuelle lydkabler. Med 0.4.0: .NET 10, automatiske oppdateringer bare med gyldig signatur, Flatpak-, Homebrew- og winget-pakker. macOS-pakkene er tilbake.</p>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Nytt i 0.5.4 (notater)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 Nytt i 0.4.0 (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>

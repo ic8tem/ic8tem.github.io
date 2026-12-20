@@ -189,6 +189,8 @@ h2.big{font-size:clamp(36px,5vw,60px);line-height:1.04;letter-spacing:-.03em;mar
 .amico img{flex:none;height:96px;width:auto}
 .amico.ft8 img{height:100px;max-width:55%;object-fit:contain}
 .amico strong{display:block;font-size:19px}
+.amici-fai{display:inline-block;margin-top:12px;padding:8px 14px;border:1px solid var(--tramonto);border-radius:10px;color:var(--txt);text-decoration:none}
+.amici-fai:hover{background:var(--cielo)}
 .amico .url{display:block;color:var(--tramonto);font-weight:600}
 .amico small{display:block;color:var(--mut);font-size:15px;line-height:1.35;margin-top:2px}
 @media (max-width:520px){.amico{flex-direction:column;text-align:center}.amico.ft8 img{max-width:100%}}

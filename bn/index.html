@@ -82,7 +82,7 @@
   </div></div>
 </div>
 
-<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu e ft8activity.it, ben visibili in prima pagina -->
+<!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="বন্ধু সাইট"><div class="wrap">
   <h2>বন্ধু সাইট</h2>
   <div class="amici-grid">
@@ -94,7 +94,12 @@
       <img src="../assets/img/ft8activity-banner.png" width="280" height="100" alt="FT8 Activity – www.FT8Activity.it">
       <div><span class="url">ft8activity.it</span><small>VHF, UHF ও SHF-এ FT8 কার্যক্রম: নিয়ম, ফলাফল ও লগ আপলোড</small></div>
     </a>
+    <a class="amico" href="https://www.iz0jny.it/" target="_blank" rel="noopener">
+      <img src="../assets/img/iz0jny-eme.svg" width="96" height="96" alt="IZØJNY">
+      <div><strong>IZØJNY</strong><span class="url">iz0jny.it</span><small>মাইক্রোওয়েভ EME (10, 24 ও 47 GHz): স্টেশন, প্রকল্প ও 144 MHz FAI অভিযান</small></div>
+    </a>
   </div>
+  <a class="amici-fai" href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta" target="_blank" rel="noopener">📡 <strong>144 MHz-এ FAI: তথ্য সংগ্রহ 2027-2028</strong> — তথ্য সংগ্রহে অংশ নিন →</a>
 </div></section>
 
 <main class="wrap">
@@ -231,6 +236,12 @@
   <p class="sub">সর্বশেষ খবর, ফেসবুক গ্রুপ ও পেজের মতোই।</p>
   <div class="news">
     <article class="item">
+      <time>20/12/2026</time>
+      <h3>📡 144 MHz-এ FAI: তথ্য সংগ্রহ 2027-2028</h3>
+      <p>বন্ধু সাইট IZØJNY 144 MHz-এ FAI (Field-Aligned Irregularities) পর্যবেক্ষণ অভিযান 2027-2028-এর তথ্য সংগ্রহ শুরু করেছে। VHF-এ সক্রিয় রেডিও অ্যামেচারদের অংশ নিতে অনুরোধ করা হচ্ছে, শুধু শোনার স্টেশনও: মে মাসের মাঝামাঝি থেকে আগস্টের মাঝামাঝি (জুন সেরা মাস), সন্ধ্যায় 17 থেকে 22 UTC-র মধ্যে, অ্যান্টেনা বিক্ষেপণ অঞ্চলের দিকে রেখে। পাতায় আছে 3D মডেল, ক্যালকুলেটর, QSO আর্কাইভ, ফর্ম ও লগ পাঠানোর CSV টেমপ্লেট। ওপেনিং বিশ্লেষণে E-LAYER ANALYZER-ও সাহায্য করে।</p>
+      <div class="links"><a href="https://www.iz0jny.it/rd/fai-144-mhz/#raccolta">তথ্য সংগ্রহে অংশ নিন</a><a href="https://www.iz0jny.it/">IZØJNY</a><a href="programs/e-layer-analyzer.html">E-LAYER ANALYZER</a></div>
+    </article>
+    <article class="item">
       <time>19/12/2026</time>
       <h3>☄️ YA-PING 0.2.0</h3>
       <p>নতুন প্রোগ্রাম: YA-PING 0.2.0, MSK144, FSK441, JTMS, ISCAT ও JT6M-এ মিটিয়র স্ক্যাটার। এটি পুরো YA-MS-কে NBMODES-এর MS অংশের সাথে একত্র করে: শুরুতে MSHV ভিউ, ডিকোড করতে পিং-এ ক্লিক, ZAP ও NB2; "YA-MS" বোতাম একই উইন্ডোতে সম্পূর্ণ পূর্বাভাস দেখায়। ডিকোডার MSHV (LZ2HV) থেকে পোর্ট করা, একই ফলাফল। আপাতত শুধু রিসেপশন: ট্রান্সমিশন আসবে পরের ধাপে। Windows (7-ও), Linux, Raspberry Pi ও macOS। লাইসেন্স GPL v3।</p>
@@ -244,9 +255,21 @@
     </article>
     <article class="item">
       <time>18/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
+      <p>IP-DESK-CTRL 0.6.7 (0.6.1 থেকে), আমার রিমোট ডেস্কটপ: স্বয়ংক্রিয় মানে ভিডিওর ব্যান্ডউইথ লাইনের প্রকৃত ক্ষমতা অনুসরণ করে (4G ও মিশ্র সংযোগে আর আটকে যাওয়া পর্যন্ত বিলম্ব জমে না), তবে রেজোলিউশনের সাথে যুক্ত সীমার নিচে নামে না, তাই ছবি পরিষ্কার থাকে; ছোট সারি এবং UDP না থাকলে বিলম্বহীন অডিও; মোবাইল নেটওয়ার্কেও কার্সর চলে; Windows x64-এ কোনো প্রোগ্রামকে নতুন ভার্চুয়াল মনিটরে সরানো যায়, যা ভিউয়ারের উইন্ডোতে খোলে, ভিন্ন স্কেলেও নির্ভুল পয়েন্টারসহ; অপারেটরের CGNAT-এর পেছন থেকেও ফোন থেকে সংযোগ; ফোল্ডারের ওপর টেনে আনা ফাইল তার ভেতরে যায়, দুই দিকেই; «এই PC নিয়ন্ত্রণ করছে…» বাক্স সরানো ও গুটানো যায়; Android অ্যাপের হঠাৎ বন্ধ হওয়া ঠিক করা হয়েছে।</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">নতুন কী</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>18/12/2026</time>
       <h3>📡 YA-NEC 1.11.3</h3>
       <p>YA-NEC 1.11.3: সেটিংস নিরাপদ। config.ini ফাইলটি একটি ব্যাকআপ কপি (config.ini.bak)সহ সংরক্ষিত হয়: সংরক্ষণের সময় ক্র্যাশ বা বিদ্যুৎ চলে যাওয়ায় নষ্ট হলে YA-NEC ব্যাকআপ থেকে আবার শুরু হয় এবং লগে তা লিখে রাখে। হিসাব বদলায় না।</p>
       <div class="links"><a href="https://github.com/ic8tem/YA-NEC">GitHub YA-NEC</a><a href="https://github.com/ic8tem/YA-NEC/releases/tag/v1.11.3">নতুন কী</a><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC 1.11.3</a></div>
+    </article>
+    <article class="item">
+      <time>17/12/2026</time>
+      <h3>📻 IP-TRX-CTRL 0.5.4</h3>
+      <p>IP-TRX-CTRL 0.5.4 (0.4.0 থেকে): নেটওয়ার্ক রেডিওর জন্য নতুন সরাসরি ক্লায়েন্ট, মাঝখানে সার্ভার PC ছাড়াই: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 ও Kenwood TS-890S (KNS), অডিও, CAT, PTT, CW, রেডিওর স্কোপ থেকে প্যানাডাপ্টার এবং প্রতিটি রেডিওর জন্য LAN প্রোফাইলসহ; নেটওয়ার্কে Icom নিজে থেকেই শনাক্ত হয় (মডেল ও CI-V ঠিকানা, IC-7300MK2-তে পরীক্ষিত)। ক্লায়েন্টে TCI সার্ভার: JTDX, WSJT-X improved ও MSHV ভার্চুয়াল অডিও কেবল ছাড়াই যুক্ত হয়। 0.4.0-এর সাথে: .NET 10, কেবল বৈধ স্বাক্ষর থাকলে স্বয়ংক্রিয় আপডেট, Flatpak, Homebrew ও winget প্যাকেজ। macOS প্যাকেজ আবার এসেছে।</p>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">0.5.4-এ নতুন কী (নোট)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 0.4.0-এ নতুন (উইকি)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>
