@@ -15,9 +15,10 @@ Runs on Windows 10/11 and Windows 7 SP1 (4 GB, 2 cores), Linux x86_64 and ARM (R
 
 ![YA-PING, the YA-MS pill](docs/ya-ping/foto/vista-yams-1024x768.png)
 
-## Version 0.2 (stage 1)
-Receive only: audio from the radio, meteor scatter display, decoding at the end of the period (15/30 s) or by clicking on a ping, WAV files, YA-MS forecasts.
-It does not transmit: transmission never starts by itself, and CAT/PTT/sequencing come with stage 2.
+## Version 0.3
+Receive: audio from the radio, meteor scatter display, decoding at the end of the period (15/30 s) or by clicking on a ping, WAV files, YA-MS forecasts.
+Transmit in all five modes with the MSHV generators: PTT via VOX, RTS/DTR or CAT (Hamlib rigctld), Auto Seq, watchdog, ADIF log.
+Transmission never starts by itself: "Enable TX" must be pressed by the operator.
 
 ## Download
 [Releases](https://github.com/ic8tem/YA-PING/releases) page: installers and archives for every system.
