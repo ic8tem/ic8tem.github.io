@@ -118,6 +118,20 @@
    "readmes": {
     "it": "README.md"
    }
+  },
+  "YA-PROP": {
+   "readme": "README.md#english",
+   "main": [
+    "-windows-x64-setup\\.exe$",
+    "-linux-x64\\.tar\\.gz$",
+    "apple-silicon\\.dmg$",
+    "mac-intel\\.dmg$"
+   ],
+   "exclude": "\\.(sha256|sig)$",
+   "readme_head": "# YA-PROP\n\n![YA-PROP](docs/screenshots/mappa.png)\n\n",
+   "readmes": {
+    "it": "README.md#^english"
+   }
   }
  },
  "youtube": {

@@ -136,6 +136,7 @@
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">對流層</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">報告與地圖</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">天線旋轉器</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">短波傳播</span></div>
     <div class="bp-hint">點選頻段以標示程式；再點一次可清除選擇。 · <span id="bp-state" data-none="未選擇頻段" data-sel="頻段">未選擇頻段</span></div>
   </div></div>
 </section>
@@ -244,6 +245,16 @@
         <div class="links"><a href="programs/ya-rot.html">完整說明</a><a href="?p=YA-ROT#download">所有檔案</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Raspberry 指南（PDF） (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32 指南（PDF） (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-prop" data-b0="0" data-b1="3">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-prop.jpg" alt="YA-PROP"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-PROP</h3>
+        <div class="tag">地圖上的 VOACAP 短波傳播 <span class="ver">1.2.2</span> <span class="bbadge">1.8 → 50 MHz</span></div>
+        <p>以 VOACAP 計算你電台的短波傳播,並顯示在分層地圖上:各波段的品質、用你自己天線的「我能到哪裡」、SNR、可靠度、MUF 與最佳波段、24 小時動畫;最高 50 MHz 的偶發 E 層;對某個網格或呼號的預報;現成天線或來自 YA-NEC 的場型,置於真實地形之上;用周邊的 FT8 活動比對並校正預報。也支援 Windows 7。</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-linux-x64.tar.gz">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-PROP#download">所有系統</a></div>
+        <div class="links"><a href="programs/ya-prop.html">完整說明</a><a href="?p=YA-PROP#download">所有檔案</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -251,6 +262,13 @@
   <h2>最新消息</h2>
   <p class="sub">最新消息，與 Facebook 社團和粉絲專頁相同。</p>
   <div class="news">
+    <article class="item">
+      <time>23/12/2026</time>
+      <h3>🌍 YA-PROP 1.2.2</h3>
+      <p>新程式:YA-PROP 1.2.2,以 VOACAP 計算你電台的短波傳播,並顯示在分層地圖上。它源自 YA-GT,但這裡的 spot 只用於比對與校正預報:分波段地圖與「我能到哪裡」、偶發 E 層、對某個網格的 24 小時預報、你的天線(也可來自 YA-NEC)置於有 360° 地平線的真實地形之上。1.2.2 中,山後的遠方區域不再被誤顯示為開通。適用於 Windows(含 7)、Linux 與 Mac。</p>
+      <img loading="lazy" src="../assets/shots/ya-prop.jpg" alt="YA-PROP 1.2.2" style="max-width:100%;height:auto;border-radius:8px;margin:10px 0;display:block">
+      <div class="links"><a href="programs/ya-prop.html">YA-PROP</a><a href="https://github.com/ic8tem/YA-PROP">GitHub YA-PROP</a><a href="https://github.com/ic8tem/YA-PROP/releases/tag/v1.2.2">新功能</a><a href="https://github.com/ic8tem/homebrew-tap">🍺 Homebrew</a><a href="https://github.com/ic8tem/YA-PROP/releases/latest">⬇️ YA-PROP 1.2.2</a></div>
+    </article>
     <article class="item">
       <time>23/12/2026</time>
       <h3>更輕量的 NBMODES：更少的 CPU、GPU 和記憶體</h3>

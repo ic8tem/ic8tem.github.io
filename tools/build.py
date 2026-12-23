@@ -18,6 +18,7 @@ PROGS = [  # file, repo, slug, title, tagline
     ("LIVETROPOVHF", "LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropospheric propagation"),
     ("ya-gt", "ya-gt", "ya-gt", "YA-GT", "Spots of your callsign, LoTW and logs on a layered map"),
     ("YA-ROT", "YA-ROT", "ya-rot", "YA-ROT", "Antenna rotator control with an azimuthal map"),
+    ("YA-PROP", "YA-PROP", "ya-prop", "YA-PROP", "HF propagation from your station with VOACAP on a layered map"),
 ]
 TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT", "YA-PING"}
 
@@ -232,6 +233,7 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("LIVETROPOVHF", "livetropovhf", "LIVETROPOVHF", "Live VHF/UHF tropo", "d_ltv", [("https://www.youtube.com/playlist?list=PLbNitGQIwVXQ", "ltv_course")]),
     ("ya-gt", "ya-gt", "YA-GT", "@tag_yagt", "d_yagt", []),
     ("YA-ROT", "ya-rot", "YA-ROT", "@tag_yarot", "d_yarot", []),
+    ("YA-PROP", "ya-prop", "YA-PROP", "@tag_yaprop", "d_yaprop", []),
 ]
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
@@ -246,6 +248,7 @@ BANDPLAN = {  # repo: (from, to, colour, label key, badge)
     "IP-TRX-CTRL": (0, 8, "#4b5d78", "w_ip", "0 → 1296 MHz"),
     "ya-gt": (0, 8, "#b8456b", "w_yagt", "HF → 1296 MHz"),
     "YA-ROT": (0, 15, "#8a6d2f", "w_yarot", "0 MHz → µW"),
+    "YA-PROP": (0, 3, "#2f7d6d", "w_yaprop", "1.8 → 50 MHz"),
 }
 VID = json.load(open("src/videos.json", encoding="utf-8"))
 VIDS = ([(f"https://youtu.be/{v['id']}", v["id"], v["title"].replace("{", "{{").replace("}", "}}"), v.get("sub", "").replace("{", "{{").replace("}", "}}"))

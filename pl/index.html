@@ -136,6 +136,7 @@
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">troposfera</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spoty i mapa</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">rotator anteny</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">propagacja KF</span></div>
     <div class="bp-hint">Kliknij pasmo, aby wyróżnić programy; ponowne kliknięcie usuwa wybór. · <span id="bp-state" data-none="nie wybrano pasma" data-sel="pasmo">nie wybrano pasma</span></div>
   </div></div>
 </section>
@@ -244,6 +245,16 @@
         <div class="links"><a href="programs/ya-rot.html">Pełny opis</a><a href="?p=YA-ROT#download">Wszystkie pliki</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Przewodnik Raspberry (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Przewodnik Arduino/ESP32 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-prop" data-b0="0" data-b1="3">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-prop.jpg" alt="YA-PROP"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-PROP</h3>
+        <div class="tag">Propagacja KF z VOACAP na mapie <span class="ver">1.2.2</span> <span class="bbadge">1.8 → 50 MHz</span></div>
+        <p>Propagacja KF z twojej stacji na warstwowej mapie, liczona przez VOACAP: jakość na każdym paśmie, «Dokąd docieram» z twoją anteną, SNR, niezawodność, MUF i najlepsze pasmo, animacja 24 godzin; sporadyczne E do 50 MHz; prognoza do lokatora lub znaku; gotowe anteny lub charakterystyki z YA-NEC nad prawdziwym terenem; aktywność FT8 w okolicy do porównania i korekty prognozy. Także dla Windows 7.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-linux-x64.tar.gz">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-PROP/releases/download/v1.2.2/YA-PROP-1.2.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-PROP#download">Wszystkie systemy</a></div>
+        <div class="links"><a href="programs/ya-prop.html">Pełny opis</a><a href="?p=YA-PROP#download">Wszystkie pliki</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -251,6 +262,13 @@
   <h2>Aktualności</h2>
   <p class="sub">Najnowsze wiadomości, te same co w grupie i na stronie na Facebooku.</p>
   <div class="news">
+    <article class="item">
+      <time>23/12/2026</time>
+      <h3>🌍 YA-PROP 1.2.2</h3>
+      <p>Nowy program: YA-PROP 1.2.2, propagacja KF z twojej stacji na warstwowej mapie, liczona przez VOACAP. Wywodzi się z YA-GT, ale tu spoty służą tylko do porównania i korekty prognozy: mapy dla pasm i «Dokąd docieram», sporadyczne E, prognoza 24-godzinna do lokatora, twoja antena (także z YA-NEC) nad prawdziwym terenem z horyzontem 360°. W 1.2.2 odległe obszary za górą nie są już błędnie pokazywane jako otwarte. Dla Windows (także 7), Linux i Mac.</p>
+      <img loading="lazy" src="../assets/shots/ya-prop.jpg" alt="YA-PROP 1.2.2" style="max-width:100%;height:auto;border-radius:8px;margin:10px 0;display:block">
+      <div class="links"><a href="programs/ya-prop.html">YA-PROP</a><a href="https://github.com/ic8tem/YA-PROP">GitHub YA-PROP</a><a href="https://github.com/ic8tem/YA-PROP/releases/tag/v1.2.2">Co nowego</a><a href="https://github.com/ic8tem/homebrew-tap">🍺 Homebrew</a><a href="https://github.com/ic8tem/YA-PROP/releases/latest">⬇️ YA-PROP 1.2.2</a></div>
+    </article>
     <article class="item">
       <time>23/12/2026</time>
       <h3>Lżejszy NBMODES: mniej CPU, GPU i RAM</h3>
