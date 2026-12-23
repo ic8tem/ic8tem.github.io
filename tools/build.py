@@ -179,6 +179,21 @@ for fname, repo, slug, title, tag in PROGS:
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         open(dest, "w", encoding="utf-8").write(out)
     print("programs/%s.html" % slug, "x", len(LANGS))
+# ---------- articoli (italiano e inglese; dalle altre lingue si apre quello inglese) ----------
+# testo in src/articles/<slug>.<it|en>.html, titolo e riassunto nelle chiavi i18n
+ARTICLES = [("nbmodes-ottimizzazioni", "ott_t", "ott_p")]
+ART = open("tools/article.tpl.html", encoding="utf-8").read()
+for slug, tk, dk in ARTICLES:
+    for l in ("it", "en"):
+        t = I[l]; path = "" if l == "it" else f"{l}/"; up = "../" if l == "it" else "../../"
+        opts = "".join(f'<option value="{up}{"" if x == "it" else x + "/"}articoli/{slug}.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in ("it", "en"))
+        alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}articoli/{slug}.html">' for x in ("it", "en"))
+        out = (ART.replace("{{TITLE}}", html.escape(t[tk])).replace("{{DESC}}", html.escape(t[dk])).replace("{{SLUG}}", slug)
+                  .replace("{{LANG}}", l).replace("{{DIR}}", "ltr").replace("{{PATH}}", path).replace("{{ROOT}}", up).replace("{{FONTS}}", "")
+                  .replace("{{LANGOPTS}}", opts).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", open(f"src/articles/{slug}.{l}.html", encoding="utf-8").read()))
+        out = re.sub(r"\{\{(\w+)\}\}", lambda m: html.escape(t[m.group(1)], quote=False), out)
+        os.makedirs(f"{path}articoli", exist_ok=True)
+        open(f"{path}articoli/{slug}.html", "w", encoding="utf-8").write(out)
 ver = {NAME.get(p, p): t.lstrip("v") for p, (t, _) in rel.items()}
 AUTO = json.load(open("src/auto.json", encoding="utf-8"))["programs"]
 def main_files(repo):
@@ -207,8 +222,8 @@ def manual_links(slug, l, root, e):
     return "".join(out)
 
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
-    ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
+    ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
     ("YA-PING", "ya-ping", "YA-PING", "MSK144 · FSK441 · JTMS · ISCAT · JT6M", "d_yaping", []),
     ("YAEC", "yaec", "YAEC", "Yet Another EME Calc", "d_yaec", [("https://github.com/ic8tem/YAEC/wiki/Manuals", "yaec_manuals")]),
@@ -272,7 +287,8 @@ for l in LANGS:
             "uk": "&family=Noto+Sans:wght@400;600"}.get(l, "")
     fontlink = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
                 f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fam}&display=swap">')
-    rep = {"fontlink": fontlink, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT}
+    rep = {"fontlink": fontlink, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT,
+           "art_ott": "articoli/nbmodes-ottimizzazioni.html" if l == "it" else root + "en/articoli/nbmodes-ottimizzazioni.html"}
     for k, v in rep.items(): out = out.replace("{{" + k + "}}", v)
     def sub(m):
         k = m.group(1)

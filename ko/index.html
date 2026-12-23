@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IC8TEM'S SOFTWARE FARM – 아마추어 무선사를 위한 무료 소프트웨어</title>
-<meta name="description" content="Costantino Cerrotta IC8TEM의 아마추어 무선 무료 소프트웨어: YA-NEC, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
+<meta name="description" content="Costantino Cerrotta IC8TEM의 아마추어 무선 무료 소프트웨어: YA-NEC, NBMODES-IC8TEM, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ic8tem.github.io/ko/">
 <meta property="og:title" content="IC8TEM'S SOFTWARE FARM">
-<meta property="og:description" content="Observe · Calculate · Share – Costantino Cerrotta IC8TEM의 아마추어 무선 무료 소프트웨어: YA-NEC, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
+<meta property="og:description" content="Observe · Calculate · Share – Costantino Cerrotta IC8TEM의 아마추어 무선 무료 소프트웨어: YA-NEC, NBMODES-IC8TEM, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="it" href="https://ic8tem.github.io/">
@@ -51,7 +51,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=14">
+<link rel="stylesheet" href="../assets/site.css?v=15">
 </head>
 <body>
 
@@ -82,6 +82,22 @@
   </div></div>
 </div>
 
+<!-- voce 735 di NBMODES, richiesta di IC8TEM del 23/12/2026: YA-NEC e NBMODES sono i prodotti di punta, poi l'articolo in evidenza -->
+<section class="punta" aria-label="대표 프로그램"><div class="wrap">
+  <h2>대표 프로그램</h2>
+  <div class="punta-grid">
+    <a class="punta-card" href="#p-ya-nec">
+      <img src="../assets/shots/ya-nec.jpg" alt="">
+      <strong>YA-NEC</strong><small>아마추어 무선사를 위한 NEC-2 안테나 시뮬레이터: 와이어 안테나, 다이폴과 트랩, HF 빔, 수신 안테나, VHF/UHF 야기, 스택과 G/T, 최적화기, 실제 지형. NEC2, MMANA, AutoEZ/MultiNEC, EZNEC 파일을 엽니다. 32강 동영상 강좌.</small>
+    </a>
+    <a class="punta-card" href="#p-nbmodes-ic8tem">
+      <img src="../assets/shots/nbmodes-ic8tem.jpg" alt="">
+      <strong>NBMODES-IC8TEM</strong><small>협대역 디지털 모드, WSJT-X 3.3의 수정판(공식 WSJT-X가 아님): 지연 디코딩 단계와 가벼운 신경망을 갖춘 FT8/FT4, 듀얼 엔진 MSK144, 약한 핑을 합산하는 FSK441, JT6M, ISCAT, JTMS; SDR 수신(SDRplay, IC-7610 I/Q, TCI, ExtIO). 오래된 PC에서도 동작: Windows 7, RAM 4 GB, 2코어. GPLv3 라이선스.</small>
+    </a>
+  </div>
+  <a class="punta-art" href="../en/articoli/nbmodes-ottimizzazioni.html"><strong>더 가벼워진 NBMODES: CPU, GPU, RAM 사용 감소</strong><span>오래된 PC에서도 NBMODES가 잘 돌아가도록 1.9.0부터 1.13.0까지 바뀐 점을 전후 측정값과 함께 소개합니다.</span><em>글 읽기(영어) →</em></a>
+</div></section>
+
 <!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="우호 사이트"><div class="wrap">
   <h2>우호 사이트</h2>
@@ -110,8 +126,8 @@
   <p class="sub">밴드를 고르면 그 밴드를 다루는 프로그램이 켜집니다.</p>
   <div class="bandplan"><div class="bp-in">
     <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">디지털 모드</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">안테나, 모든 밴드</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">디지털 모드</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">유성 산란</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">유성 산란</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
@@ -128,16 +144,6 @@
   <h2>프로그램</h2>
   <p class="sub">모두 무료입니다. 다른 시스템(Windows 7, ARM, Raspberry Pi, .deb, .rpm…)은 아래에서 시스템별 파일 찾기를 사용하세요.</p>
   <div class="shows">
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
-      <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
-      <div class="txt">
-        <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">협대역 디지털 모드 (FT8, FT4, MSK144, FSK441) <span class="ver">1.12.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
-        <p>협대역 디지털 모드, WSJT-X 3.3의 수정판(공식 WSJT-X가 아님): 지연 디코딩 단계와 가벼운 신경망을 갖춘 FT8/FT4, 듀얼 엔진 MSK144, 약한 핑을 합산하는 FSK441, JT6M, ISCAT, JTMS; SDR 수신(SDRplay, IC-7610 I/Q, TCI, ExtIO). 오래된 PC에서도 동작: Windows 7, RAM 4 GB, 2코어. GPLv3 라이선스.</p>
-        <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">모든 시스템</a></div>
-        <div class="links"><a href="programs/nbmodes-ic8tem.html">전체 설명</a><a href="?p=NBMODES-IC8TEM#download">모든 파일</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 사용 설명서 (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce 설명서 (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 모드 디코딩 방식 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
-      </div>
-    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -146,6 +152,16 @@
         <p>아마추어 무선사를 위한 NEC-2 안테나 시뮬레이터: 와이어 안테나, 다이폴과 트랩, HF 빔, 수신 안테나, VHF/UHF 야기, 스택과 G/T, 최적화기, 실제 지형. NEC2, MMANA, AutoEZ/MultiNEC, EZNEC 파일을 엽니다. 32강 동영상 강좌.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">모든 시스템</a></div>
         <div class="links"><a href="programs/ya-nec.html">전체 설명</a><a href="?p=YA-NEC#download">모든 파일</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">동영상 강좌 (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">동영상 강좌 (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 사용 설명서 (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 계산 및 출처 설명서 (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 인용 문헌 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
+      <div class="txt">
+        <h3 class="pname">NBMODES-IC8TEM</h3>
+        <div class="tag">협대역 디지털 모드 (FT8, FT4, MSK144, FSK441) <span class="ver">1.12.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <p>협대역 디지털 모드, WSJT-X 3.3의 수정판(공식 WSJT-X가 아님): 지연 디코딩 단계와 가벼운 신경망을 갖춘 FT8/FT4, 듀얼 엔진 MSK144, 약한 핑을 합산하는 FSK441, JT6M, ISCAT, JTMS; SDR 수신(SDRplay, IC-7610 I/Q, TCI, ExtIO). 오래된 PC에서도 동작: Windows 7, RAM 4 GB, 2코어. GPLv3 라이선스.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">모든 시스템</a></div>
+        <div class="links"><a href="programs/nbmodes-ic8tem.html">전체 설명</a><a href="?p=NBMODES-IC8TEM#download">모든 파일</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 사용 설명서 (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce 설명서 (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 모드 디코딩 방식 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
@@ -235,6 +251,12 @@
   <h2>소식</h2>
   <p class="sub">Facebook 그룹 및 페이지와 같은 최신 소식입니다.</p>
   <div class="news">
+    <article class="item">
+      <time>23/12/2026</time>
+      <h3>더 가벼워진 NBMODES: CPU, GPU, RAM 사용 감소</h3>
+      <p>오래된 PC에서도 NBMODES가 잘 돌아가도록 1.9.0부터 1.13.0까지 바뀐 점을 전후 측정값과 함께 소개합니다.</p>
+      <div class="links"><a href="../en/articoli/nbmodes-ottimizzazioni.html">글 읽기(영어)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+    </article>
     <article class="item">
       <time>23/12/2026</time>
       <h3>📄 사이트의 PDF 설명서</h3>

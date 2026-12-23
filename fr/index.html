@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IC8TEM'S SOFTWARE FARM – logiciels gratuits pour radioamateurs</title>
-<meta name="description" content="Logiciels gratuits pour radioamateurs de Costantino Cerrotta IC8TEM : YA-NEC, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
+<meta name="description" content="Logiciels gratuits pour radioamateurs de Costantino Cerrotta IC8TEM : YA-NEC, NBMODES-IC8TEM, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ic8tem.github.io/fr/">
 <meta property="og:title" content="IC8TEM'S SOFTWARE FARM">
-<meta property="og:description" content="Observe · Calculate · Share – Logiciels gratuits pour radioamateurs de Costantino Cerrotta IC8TEM : YA-NEC, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
+<meta property="og:description" content="Observe · Calculate · Share – Logiciels gratuits pour radioamateurs de Costantino Cerrotta IC8TEM : YA-NEC, NBMODES-IC8TEM, YA-MS, YAEC, E-LAYER ANALYZER, IP-TRX-CTRL, LIVETROPOVHF.">
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="it" href="https://ic8tem.github.io/">
@@ -51,7 +51,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=14">
+<link rel="stylesheet" href="../assets/site.css?v=15">
 </head>
 <body>
 
@@ -82,6 +82,22 @@
   </div></div>
 </div>
 
+<!-- voce 735 di NBMODES, richiesta di IC8TEM del 23/12/2026: YA-NEC e NBMODES sono i prodotti di punta, poi l'articolo in evidenza -->
+<section class="punta" aria-label="Logiciels phares"><div class="wrap">
+  <h2>Logiciels phares</h2>
+  <div class="punta-grid">
+    <a class="punta-card" href="#p-ya-nec">
+      <img src="../assets/shots/ya-nec.jpg" alt="">
+      <strong>YA-NEC</strong><small>Simulateur d'antennes NEC-2 pour radioamateurs : antennes filaires, dipôles et trappes, directives HF, antennes de réception, Yagi VHF/UHF, groupements et G/T, optimiseur, terrain réel. Ouvre les fichiers NEC2, MMANA, AutoEZ/MultiNEC et EZNEC. Cours vidéo en 32 leçons.</small>
+    </a>
+    <a class="punta-card" href="#p-nbmodes-ic8tem">
+      <img src="../assets/shots/nbmodes-ic8tem.jpg" alt="">
+      <strong>NBMODES-IC8TEM</strong><small>Modes numériques à bande étroite, version modifiée de WSJT-X 3.3 (ce n'est pas le WSJT-X officiel) : FT8/FT4 avec une passe de décodage tardive et des réseaux neuronaux légers, MSK144 à double moteur, FSK441 avec sommation des pings faibles, JT6M, ISCAT et JTMS ; réception depuis des SDR (SDRplay, I/Q de l'IC-7610, TCI, ExtIO). Fonctionne aussi sur de vieux PC : Windows 7, 4 Go de RAM, 2 cœurs. Licence GPLv3.</small>
+    </a>
+  </div>
+  <a class="punta-art" href="../en/articoli/nbmodes-ottimizzazioni.html"><strong>NBMODES plus léger : moins de CPU, GPU et RAM</strong><span>Ce qui a changé de la 1.9.0 à la 1.13.0 pour que NBMODES tourne bien aussi sur les vieux PC, avec les mesures avant et après.</span><em>Lire l'article (anglais) →</em></a>
+</div></section>
+
 <!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="Sites amis"><div class="wrap">
   <h2>Sites amis</h2>
@@ -110,8 +126,8 @@
   <p class="sub">Choisissez la bande : les programmes qui la couvrent s'allument.</p>
   <div class="bandplan"><div class="bp-in">
     <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">modes numériques</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">antennes, toutes les bandes</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">modes numériques</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">meteor scatter</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteor scatter</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
@@ -128,16 +144,6 @@
   <h2>Logiciels</h2>
   <p class="sub">Tous gratuits. Pour les autres systèmes (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) utilisez la recherche du fichier pour votre système ci-dessous.</p>
   <div class="shows">
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
-      <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
-      <div class="txt">
-        <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Modes numériques à bande étroite (FT8, FT4, MSK144, FSK441) <span class="ver">1.12.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
-        <p>Modes numériques à bande étroite, version modifiée de WSJT-X 3.3 (ce n'est pas le WSJT-X officiel) : FT8/FT4 avec une passe de décodage tardive et des réseaux neuronaux légers, MSK144 à double moteur, FSK441 avec sommation des pings faibles, JT6M, ISCAT et JTMS ; réception depuis des SDR (SDRplay, I/Q de l'IC-7610, TCI, ExtIO). Fonctionne aussi sur de vieux PC : Windows 7, 4 Go de RAM, 2 cœurs. Licence GPLv3.</p>
-        <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Tous les systèmes</a></div>
-        <div class="links"><a href="programs/nbmodes-ic8tem.html">Description complète (anglais)</a><a href="?p=NBMODES-IC8TEM#download">Tous les fichiers</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-fr.pdf">📄 Manuel d'utilisation (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Manuel Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Comment les modes sont décodés (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
-      </div>
-    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -146,6 +152,16 @@
         <p>Simulateur d'antennes NEC-2 pour radioamateurs : antennes filaires, dipôles et trappes, directives HF, antennes de réception, Yagi VHF/UHF, groupements et G/T, optimiseur, terrain réel. Ouvre les fichiers NEC2, MMANA, AutoEZ/MultiNEC et EZNEC. Cours vidéo en 32 leçons.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.11.4/YA-NEC-1.11.4-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">Tous les systèmes</a></div>
         <div class="links"><a href="programs/ya-nec.html">Description complète (anglais)</a><a href="?p=YA-NEC#download">Tous les fichiers</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">Cours vidéo (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">Cours vidéo (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Manuel d'utilisation (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Manuel de calcul et des sources (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Citations (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
+      <div class="txt">
+        <h3 class="pname">NBMODES-IC8TEM</h3>
+        <div class="tag">Modes numériques à bande étroite (FT8, FT4, MSK144, FSK441) <span class="ver">1.12.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <p>Modes numériques à bande étroite, version modifiée de WSJT-X 3.3 (ce n'est pas le WSJT-X officiel) : FT8/FT4 avec une passe de décodage tardive et des réseaux neuronaux légers, MSK144 à double moteur, FSK441 avec sommation des pings faibles, JT6M, ISCAT et JTMS ; réception depuis des SDR (SDRplay, I/Q de l'IC-7610, TCI, ExtIO). Fonctionne aussi sur de vieux PC : Windows 7, 4 Go de RAM, 2 cœurs. Licence GPLv3.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.12.0/NBMODES-IC8TEM-1.12.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Tous les systèmes</a></div>
+        <div class="links"><a href="programs/nbmodes-ic8tem.html">Description complète (anglais)</a><a href="?p=NBMODES-IC8TEM#download">Tous les fichiers</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-fr.pdf">📄 Manuel d'utilisation (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Manuel Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Comment les modes sont décodés (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
@@ -235,6 +251,12 @@
   <h2>Nouveautés</h2>
   <p class="sub">Les dernières nouvelles, les mêmes que dans le groupe et la Page Facebook.</p>
   <div class="news">
+    <article class="item">
+      <time>23/12/2026</time>
+      <h3>NBMODES plus léger : moins de CPU, GPU et RAM</h3>
+      <p>Ce qui a changé de la 1.9.0 à la 1.13.0 pour que NBMODES tourne bien aussi sur les vieux PC, avec les mesures avant et après.</p>
+      <div class="links"><a href="../en/articoli/nbmodes-ottimizzazioni.html">Lire l'article (anglais)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+    </article>
     <article class="item">
       <time>23/12/2026</time>
       <h3>📄 Manuels PDF sur le site</h3>

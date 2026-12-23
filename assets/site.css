@@ -149,7 +149,9 @@ html[lang=en] [data-en]{display:revert}
   .langsel{max-width:120px;font-size:14px}
     body{font-size:16px}
   h2{font-size:32px}
-  .item{grid-template-columns:1fr}
+  .item{grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+  .brand{white-space:nowrap;font-size:17px}
+  .langsel{max-width:104px}
   .item time{grid-row:auto;padding:0}
   .show,.show:nth-child(even){grid-template-columns:1fr;gap:22px;padding:40px 0}
   .show:nth-child(even) .screen{order:0}
@@ -194,3 +196,17 @@ h2.big{font-size:clamp(36px,5vw,60px);line-height:1.04;letter-spacing:-.03em;mar
 .amico .url{display:block;color:var(--tramonto);font-weight:600}
 .amico small{display:block;color:var(--mut);font-size:15px;line-height:1.35;margin-top:2px}
 @media (max-width:520px){.amico{flex-direction:column;text-align:center}.amico.ft8 img{max-width:100%}}
+
+/* Programmi di punta e articolo in evidenza (23/12/2026) */
+.punta{padding:28px 0 26px;border-bottom:1px solid var(--riga)}
+.punta h2{margin:0 0 16px;font-size:30px}
+.punta-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+.punta-card{display:flex;flex-direction:column;border:1px solid var(--riga);border-radius:12px;overflow:hidden;background:var(--cielo);color:var(--txt);text-decoration:none;transition:border-color .15s}
+.punta-card:hover{border-color:var(--tramonto);color:var(--txt)}
+.punta-card img{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;object-position:top}
+.punta-card strong{font-size:28px;line-height:1.1;padding:16px 18px 0;color:#f1f5fa}
+.punta-card small{font-size:16px;line-height:1.45;padding:6px 18px 18px;color:#b6c3d4}
+.punta-art{display:grid;gap:4px;margin-top:18px;padding:18px 20px;border:2px solid var(--tramonto);border-radius:12px;background:var(--cielo2);color:var(--txt);text-decoration:none}
+.punta-art:hover{background:var(--cielo);color:var(--txt)}
+.punta-art strong{font-size:23px;line-height:1.2;color:#f1f5fa}
+.punta-art em{font-style:normal;font-weight:600;color:var(--tramonto)}

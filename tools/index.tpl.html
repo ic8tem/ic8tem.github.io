@@ -14,7 +14,7 @@
 {{alternates}}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 {{fontlink}}
-<link rel="stylesheet" href="{{root}}assets/site.css?v=14">
+<link rel="stylesheet" href="{{root}}assets/site.css?v=15">
 </head>
 <body>
 
@@ -44,6 +44,22 @@
     </div>
   </div></div>
 </div>
+
+<!-- voce 735 di NBMODES, richiesta di IC8TEM del 23/12/2026: YA-NEC e NBMODES sono i prodotti di punta, poi l'articolo in evidenza -->
+<section class="punta" aria-label="{{punta_h}}"><div class="wrap">
+  <h2>{{punta_h}}</h2>
+  <div class="punta-grid">
+    <a class="punta-card" href="#p-ya-nec">
+      <img src="{{root}}assets/shots/ya-nec.jpg" alt="">
+      <strong>YA-NEC</strong><small>{{d_yanec}}</small>
+    </a>
+    <a class="punta-card" href="#p-nbmodes-ic8tem">
+      <img src="{{root}}assets/shots/nbmodes-ic8tem.jpg" alt="">
+      <strong>NBMODES-IC8TEM</strong><small>{{d_nbm}}</small>
+    </a>
+  </div>
+  <a class="punta-art" href="{{art_ott}}"><strong>{{ott_t}}</strong><span>{{ott_p}}</span><em>{{ott_r}} →</em></a>
+</div></section>
 
 <!-- Siti amici (aggiunta Claude): vhfesuperiori.eu, ft8activity.it e iz0jny.it (con la raccolta dati FAI), ben visibili in prima pagina -->
 <section class="amici" aria-label="{{fr_title}}"><div class="wrap">
@@ -90,6 +106,12 @@
   <h2>{{nav_news}}</h2>
   <p class="sub">{{news_sub}}</p>
   <div class="news">
+    <article class="item">
+      <time>23/12/2026</time>
+      <h3>{{ott_t}}</h3>
+      <p>{{ott_p}}</p>
+      <div class="links"><a href="{{art_ott}}">{{ott_r}}</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+    </article>
     <article class="item">
       <time>23/12/2026</time>
       <h3>📄 {{nman_t}}</h3>
