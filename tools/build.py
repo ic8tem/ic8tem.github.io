@@ -186,6 +186,26 @@ def main_files(repo):
     pick = lambda pat: next((n for n in names if re.search(pat, n)), None)   # un file mancante (per es. Mac non compilato) si salta
     pats = AUTO.get(repo, {}).get("main") or [r"-win(dows)?-x64-setup\.exe$", r"-x86_64\.AppImage$", r"(apple-silicon|osx-arm64)\.dmg$", r"(mac-intel|osx-x64)\.dmg$"]
     return [(lab, f) for lab, f in ((lab, pick(p)) for lab, p in zip(("Windows", "Linux", "macOS Apple Silicon", "macOS Intel"), pats)) if f], tag
+# Manuali PDF copiati nel sito (assets/manuali/<slug>/), aggiunta Claude 23/12/2026.
+# slug: [(chiave dell'etichetta, {lingua del manuale: file})]; si sceglie la lingua della pagina,
+# poi l'inglese, poi l'italiano; se la lingua è diversa da quella della pagina si aggiunge (EN) / (IT).
+_NBM = "ca da de en es et fr hr hu it ja lv pl pt pt_BR ru sv tr uk zh zh_TW".split()
+MANUALS = {
+    "nbmodes-ic8tem": [("man_user", {m.replace("_", "-").lower(): f"NBMODES-manuale-{m}.pdf" for m in _NBM}),
+                       ("man_wp", {"en": "NBMODES-manuale-wp-en.pdf", "it": "NBMODES-manuale-wp-it.pdf"}),
+                       ("man_dec", {"it": "DECODIFICA-MODI.pdf"})],
+    "ya-nec": [("man_user", {"it": "Manuale_d_uso.pdf"}), ("man_calc", {"it": "Manuale_di_calcolo_e_delle_fonti.pdf"}),
+               ("man_cit", {"it": "Citazioni.pdf"})],
+    "ya-rot": [("nyarot100_r", {"it": "YA-ROT-Raspberry-server.pdf"}), ("nyarot100_a", {"it": "YA-ROT-Arduino-ESP32.pdf"})],
+}
+def manual_links(slug, l, root, e):
+    out = []
+    for key, files in MANUALS.get(slug, []):
+        ml = l if l in files else ("en" if "en" in files else "it")
+        suf = "" if ml == l else f" ({ml.upper()})"
+        out.append(f'<a class="pdf" href="{root}assets/manuali/{slug}/{files[ml]}">📄 {e(key)}{suf}</a>')
+    return "".join(out)
+
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
     ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
@@ -227,7 +247,7 @@ for l in LANGS:
         dl = "".join(f'<a href="https://github.com/ic8tem/{repo}/releases/download/{rtag}/{f}">⬇️ {lab}</a>' for lab, f in files)
         allsys = e("ela_bsd") if repo == "E-LAYER-ANALYZER" else e("all_sys")
         links = (f'<a href="programs/{slug}.html">{e("full_desc")}</a><a href="?p={repo}#download">{e("all_files")}</a><a href="https://github.com/ic8tem/{repo}">GitHub</a>'
-                 + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
+                 + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + manual_links(slug, l, root, e) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
         img = f'<img loading="lazy" src="{root}assets/shots/{slug}.jpg" alt="{name}">'
         b0, b1, _, _, badge = BANDPLAN[repo]
         cards.append(f'    <article class="show" id="p-{slug}" data-b0="{b0}" data-b1="{b1}">\n      <figure class="screen">{img}</figure>\n      <div class="txt">\n'
