@@ -49,7 +49,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Sans+KR:wght@400;700&display=swap">
-<link rel="stylesheet" href="../../assets/site.css?v=14">
+<link rel="stylesheet" href="../../assets/site.css?v=15">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -91,6 +91,179 @@
 <h3>License</h3>
 <p>Free software under the <strong>GNU General Public License version 3</strong> (see <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/COPYING">COPYING</a>), like WSJT-X. Every published version is built by GitHub Actions from the source in this repository, which stays available for every version. No warranty.</p>
 <p>WSJT-X © 2001-2026 K1JT, G4WJS and the WSJT Development Group (GPLv3); changes and new code © 2026 Costantino Cerrotta IC8TEM (GPLv3). Third-party code and data: see the table above (JTDX, Decodium, MadModem, MSHV, UHSDR noise blanker by DL2FW (GPLv3), WSJT-Z ideas, VU2CPL ports, ic7610ftdi by DF7CB (MIT), FSK441-PLUS by GW4WND (MIT, ideas), JTSkimmer by VE3NEA (GPLv3, ideas), Club Log Universal Listener by IK2JUB (MIT, ideas), Hamlib, Qt, FFTW, Boost, QCustomPlot, QDarkStyleSheet (MIT), Inter fonts (SIL OFL 1.1); CALL3.TXT, cty.dat, state_data.bin (JTDX), LoTW, G7VRD, PSKReporter). Everything else is IC8TEM's own work (written with the help of Claude, Anthropic); the full file-by-file list, with licences and a check against the conditions on the use of the names FT8 and FT4, is in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a> (Italian).</p>
+<h3>CPU, GPU and RAM optimizations</h3>
+<p>NBMODES-IC8TEM is designed for old PCs too: Windows 7, 4 GB of RAM, 2 cores. These are the optimizations measured from 1.9.0 to 1.13.0.</p>
+<h4>CPU</h4>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>What</th>
+<th>Before → after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.9.0</td>
+<td>MSK144 idle with the MS display</td>
+<td>20.8 → 7.9% of one core</td>
+</tr>
+<tr>
+<td>1.9.0</td>
+<td>JT6M with real audio</td>
+<td>111 → 9.7% of one core</td>
+</tr>
+<tr>
+<td>1.10.0</td>
+<td>Window idle</td>
+<td>1.9 → 1.65% of one core</td>
+</tr>
+<tr>
+<td>1.10.0</td>
+<td>Window in FT8 with audio</td>
+<td>8.3 → 8.0% of one core</td>
+</tr>
+<tr>
+<td>1.11.0</td>
+<td>Start-up with a CALL3.TXT of 1.3 million lines</td>
+<td>18.4 → 5.2 s of CPU</td>
+</tr>
+<tr>
+<td>1.12.0</td>
+<td>Decoder files, rewritten only when they change</td>
+<td>−88% of the time</td>
+</tr>
+<tr>
+<td>1.12.0</td>
+<td>Decoder timer</td>
+<td>−93% per call</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>MSHV engine in FT8, same lines found</td>
+<td>55.0 → 38.2 s (−31%)</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Decodium turned off by itself when it adds nothing</td>
+<td>−95% of its time, 0.2% of lines lost</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>New line with a full Band Activity panel</td>
+<td>8.8 → 0.9 ms</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Program start-up</td>
+<td>20.4 → 15.6 s of CPU</td>
+</tr>
+</tbody>
+</table>
+<h4>GPU and waterfall</h4>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>What</th>
+<th>Before → after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.9.0</td>
+<td>Below 6 GB of RAM the processor draws the waterfall</td>
+<td>the graphics card is no longer needed</td>
+</tr>
+<tr>
+<td>1.11.0</td>
+<td>Graphics card detected at start-up</td>
+<td>0.7-0.9 s → 12-14 ms</td>
+</tr>
+<tr>
+<td>1.11.0</td>
+<td>Graphics driver that leaks memory (case study)</td>
+<td>the processor takes over the waterfall by itself</td>
+</tr>
+<tr>
+<td>1.12.0</td>
+<td>Mouse over a waterfall drawn by the processor</td>
+<td>about 1.5 → 0.04 ms (−97%)</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Full redraw of the waterfall</td>
+<td>440-960 → 63 ms</td>
+</tr>
+</tbody>
+</table>
+<h4>RAM</h4>
+<table>
+<thead>
+<tr>
+<th>Version</th>
+<th>What</th>
+<th>Before → after</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.9.0</td>
+<td>MSK144 and JT6M</td>
+<td>about −63 MB</td>
+</tr>
+<tr>
+<td>1.10.0</td>
+<td>Callsigns of the late decode pass</td>
+<td>about −120 MB</td>
+</tr>
+<tr>
+<td>1.10.0</td>
+<td>Callsign information with 50,000 QSOs</td>
+<td>26 → less than 1 MB</td>
+</tr>
+<tr>
+<td>1.11.0</td>
+<td>Window in FT8 (committed)</td>
+<td>336 → 257 MB</td>
+</tr>
+<tr>
+<td>1.11.0</td>
+<td>Lines in the panels on 4 GB PCs</td>
+<td>5000 → 2000 lines</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Decoder waiting (committed)</td>
+<td>139 → 47 MB</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Decoder working in FT8 (committed)</td>
+<td>257 → 163 MB</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>Window after the first TX (committed)</td>
+<td>221.7 → 170.4 MB</td>
+</tr>
+<tr>
+<td>1.13.0</td>
+<td>CALL3.TXT update, peak</td>
+<td>611 → 187 MB</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Case study.</strong> Windows PC with a 4-core processor, 8 GB of RAM and Intel UHD Graphics, running FT8. With the waterfall drawn by the graphics card, the driver leaked about 35 MB of memory per period, up to 5.8 GB committed. The same drawing stays stable on a PC with Intel HD 630. Since 1.11.0 NBMODES measures how fast memory grows: if it grows too fast, the processor takes over the waterfall and, in Automatic, NBMODES remembers it for 7 days.</p>
+<p><strong>How to read the table</strong></p>
+<ul>
+<li><strong>The rows do not add up.</strong> Each one is a separate test, in different conditions.</li>
+<li><strong>Committed memory</strong> is what the system reserves for the program. Where the table says "committed", the RAM actually in use stayed almost the same.</li>
+<li><strong>Test PC.</strong> Measured on an Intel i7-7700, often limited to 2 cores and busy with other work: the ratio between before and after matters, not the number itself. They have not yet been repeated on a real Windows 7 PC with 4 GB.</li>
+<li><strong>One extra cost.</strong> Since 1.11.0 decoding goes up to 4000 Hz, with about 11% more CPU in FT8. If the PC cannot keep up, NBMODES goes back to 3000 Hz by itself.</li>
+<li><strong>Decodium</strong> is only in the Windows packages.</li>
+</ul>
+<p>The same text on its own page: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/OPTIMIZATIONS.md">docs/OPTIMIZATIONS.md</a>.</p>
 <h3>Thanks</h3>
 <p>Special thanks to the testers IK0NHT (Pierluigi, ex IU0DHV) · IK7FPV (Giuseppe) · IW2DNI (Johan) · IZ7NLJ (Fabio).</p>
 <p>Thanks also to IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, tests and programs on Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Ermanno) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni) · IK2JUG (Stefano) · IT9SVJ (Salvo) · IZ8EDJ (Oreste) · IZ5MMT (Luca) · I2SVA · DV6YDG (Rick) · IZ1KGY (Carlo) · I5MZY (Massimo) · CE3SX (Felipe), and to all the radio amateurs who try the test versions and send their logs.</p>
