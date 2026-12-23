@@ -40,7 +40,7 @@ Die Daten bleiben im Ordner `data` neben dem Programm. Vollständige Anleitung i
 Ab 1.8.0 prüft YA-MS selbst auf GitHub, ob es eine neue Version gibt, und aktualisiert sich mit einem Klick (Schaltfläche **Aktualisierungen** unten), wobei der Ordner `data` erhalten bleibt; fehlen Programmdateien, bietet es an, sie erneut herunterzuladen.
 
 ## Hauptquelle
-C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteorscatter: ganz Europa auf UKW das ganze Jahr ohne großen Aufwand). Die weiteren Quellen stehen im Programm und im Wiki.
+C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026, 1/2027 (Meteorscatter: ganz Europa auf UKW das ganze Jahr ohne großen Aufwand). Die weiteren Quellen stehen im Programm und im Wiki.
 
 ## Kompilieren
 Die Installationsprogramme erstellt GitHub Actions (`.github/workflows/build.yml`) bei jeder Aktualisierung des Zweigs `release` (Version aus der Datei `VERSION`). Lokal: `dotnet publish YA-MS.csproj -c Release -r <rid> --self-contained true`. Die Dokumente in allen Sprachen werden mit `tools/build_documenti.sh` neu erzeugt.

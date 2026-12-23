@@ -40,7 +40,7 @@ Os dados ficam na pasta `data` ao lado do programa. Instruções completas no **
 A partir da 1.8.0, o YA-MS verifica sozinho no GitHub se há uma versão nova e atualiza-se com um clique (botão **Atualizações** em baixo), mantendo a pasta `data`; se faltarem ficheiros do programa, propõe descarregá-los de novo.
 
 ## Fonte principal
-C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: como ligar toda a Europa em VHF durante todo o ano sem grandes meios). As outras fontes estão listadas no programa e no wiki.
+C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026, 1/2027 (Meteor scatter: como ligar toda a Europa em VHF durante todo o ano sem grandes meios). As outras fontes estão listadas no programa e no wiki.
 
 ## Compilação
 Os instaladores são produzidos pelo GitHub Actions (`.github/workflows/build.yml`) a cada atualização do ramo `release` (versão do ficheiro `VERSION`). Localmente: `dotnet publish YA-MS.csproj -c Release -r <rid> --self-contained true`. Os documentos em todas as línguas regeneram-se com `tools/build_documenti.sh`.
