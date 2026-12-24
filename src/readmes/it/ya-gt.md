@@ -9,7 +9,7 @@
 
 YA-GT mostra su una mappa del mondo chi riceve il tuo nominativo e chi ricevi tu, con un **fumetto ben visibile con il valore SNR** per ogni stazione, insieme ai tuoi QSO di LoTW, di QLog e degli altri log di stazione, alle tue decodifiche UDP, alla greyline, alla propagazione KC2G e all'aurora del NOAA. **Ogni funzione è un livello della mappa** e si accende o si spegne a scelta.
 
-Interfaccia in **37 lingue** (le stesse di tutti i programmi IC8TEM): al primo avvio quella del sistema, poi si sceglie in *Impostazioni > Lingua*.
+Interfaccia in **38 lingue** (le stesse di tutti i programmi IC8TEM): al primo avvio quella del sistema, poi si sceglie in *Impostazioni > Lingua*.
 
 A cura di **Costantino Cerrotta • IC8TEM** — ccerrotta@gmail.com · ic8tem@gmail.com · [qrz.com/db/ic8tem](https://www.qrz.com/db/ic8tem) · [ko-fi.com/ic8tem](https://ko-fi.com/ic8tem)
 
@@ -140,6 +140,8 @@ Come YA-NEC, YA-GT controlla ogni 3 minuti se su GitHub c'è una versione nuova;
 
 - **Windows 10 e 11**: `YA-GT-…-windows-x64-setup.exe` (installa in `C:\YA-GT`) oppure lo zip portatile.
 - **Linux** x86_64 e aarch64: archivio `tar.gz` con .NET incluso; si estrae e si avvia `YA-GT/YA-GT`. Il database di QLog si cerca in `~/.local/share/hamradio/QLog/qlog.db`.
+- **Debian, Ubuntu, Mint, Raspberry Pi OS a 64 bit**: `sudo apt install ./ya-gt_…_amd64.deb` (o `_arm64.deb`).
+- **Arch Linux, Manjaro, EndeavourOS** (x86_64 e aarch64): `sudo pacman -U ya-gt-…-1-x86_64.pkg.tar.zst`; si avvia dal menu o con `ya-gt`. Il programma sta in `/opt/YA-GT`, impostazioni e dati in `/opt/YA-GT/data`; si aggiorna installando il pacchetto nuovo (YA-GT avvisa quando esce).
 - **Linux con Flatpak** (Mint, Fedora, Steam Deck…, x86_64): `YA-GT-…-linux-x86_64.flatpak`, si installa con `flatpak install --user ./YA-GT-…-linux-x86_64.flatpak` e si aggiorna installando il pacchetto nuovo (YA-GT avvisa quando esce). Impostazioni e dati in `~/.var/app/io.github.ic8tem.YA_GT/data/YA-GT`.
 - **Mac** (macOS 14 Sonoma o più recente; Apple Silicon M1-M4 o Intel): `YA-GT-…-mac-apple-silicon.dmg` o `-mac-intel.dmg`, si apre e si fa doppio clic su *Installa YA-GT.command* (installa in `~/YA-GT` e toglie il blocco di "scaricato da Internet"); oppure con Homebrew `brew tap ic8tem/tap`, `brew trust --cask ic8tem/tap/ya-gt`, `brew install --cask ic8tem/tap/ya-gt` (installa in `/Applications/YA-GT`; il programma non è notarizzato da Apple: al primo avvio *Impostazioni di Sistema › Privacy e sicurezza › Apri comunque*). `YA-GT.ini` e la cartella `Dati` stanno accanto a `YA-GT.app`; quando esce una versione nuova YA-GT avvisa e la si installa nello stesso modo.
 - **winget, Scoop, Chocolatey** (Windows 10/11): a ogni versione la Release contiene le descrizioni pronte (`…-gestori-winget-scoop-chocolatey.zip`); finché non sono accettate nei registri si usa il setup.

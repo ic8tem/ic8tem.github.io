@@ -4,9 +4,9 @@
 
 🍎 **Thanks to Randolf DL6KAI** for his help in developing the macOS version. · **Grazie a Randolf DL6KAI** per l'aiuto nello sviluppo della versione per macOS.
 
-Moon position, pointing windows, EME link budget, sky and solar noise calculator for radio amateurs, in 37 languages. Windows, Linux and macOS (Linux and macOS with Mono).
+Moon position, pointing windows, EME link budget, sky and solar noise calculator for radio amateurs, in 38 languages. Windows, Linux and macOS (Linux and macOS with Mono).
 
-Posizione della Luna, finestre di puntamento, budget del collegamento EME, rumore del cielo e del Sole per radioamatori, in 37 lingue. Windows, Linux e macOS (Linux e macOS con Mono).
+Posizione della Luna, finestre di puntamento, budget del collegamento EME, rumore del cielo e del Sole per radioamatori, in 38 lingue. Windows, Linux e macOS (Linux e macOS con Mono).
 
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-ic8tem-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/ic8tem)
 
@@ -17,11 +17,11 @@ Posizione della Luna, finestre di puntamento, budget del collegamento EME, rumor
 | [▶ What YAEC calculates](docs/video/YAEC_presentation_en.mp4) (2 min) · [subtitles](docs/video/YAEC_presentation_en.srt) | A tour of the calculation tabs | Le linguette di calcolo |
 | [▶ Getting started](docs/video/YAEC_getting_started_en.mp4) (5 min) · [subtitles](docs/video/YAEC_getting_started_en.srt) | A first EME evening step by step | Una prima serata EME passo passo |
 
-## README in 37 languages
+## README in 38 languages
 
-[English](lingue/README_en.txt) · [Italiano](lingue/README_it.txt) · [Deutsch](lingue/README_de.txt) · [Français](lingue/README_fr.txt) · [Español](lingue/README_es.txt) · [Português](lingue/README_pt.txt) · [Português (Brasil)](lingue/README_pt-BR.txt) · [Nederlands](lingue/README_nl.txt) · [Svenska](lingue/README_sv.txt) · [Norsk](lingue/README_nb.txt) · [Dansk](lingue/README_da.txt) · [Íslenska](lingue/README_is.txt) · [Eesti](lingue/README_et.txt) · [Latviešu](lingue/README_lv.txt) · [Lietuvių](lingue/README_lt.txt) · [Polski](lingue/README_pl.txt) · [Čeština](lingue/README_cs.txt) · [Slovenčina](lingue/README_sk.txt) · [Magyar](lingue/README_hu.txt) · [Română](lingue/README_ro.txt) · [Ελληνικά](lingue/README_el.txt) · [Русский](lingue/README_ru.txt) · [Українська](lingue/README_uk.txt) · [Türkçe](lingue/README_tr.txt) · [Afrikaans](lingue/README_af.txt) · [العربية](lingue/README_ar.txt) · [עברית](lingue/README_he.txt) · [اردو](lingue/README_ur.txt) · [हिन्दी](lingue/README_hi.txt) · [বাংলা](lingue/README_bn.txt) · [Bahasa Indonesia](lingue/README_id.txt) · [Tagalog](lingue/README_tl.txt) · [ไทย](lingue/README_th.txt) · [中文 (简体)](lingue/README_zh.txt) · [中文 (繁體)](lingue/README_zh-TW.txt) · [日本語](lingue/README_ja.txt) · [한국어](lingue/README_ko.txt)
+[English](lingue/README_en.txt) · [Italiano](lingue/README_it.txt) · [Deutsch](lingue/README_de.txt) · [Français](lingue/README_fr.txt) · [Español](lingue/README_es.txt) · [Português](lingue/README_pt.txt) · [Português (Brasil)](lingue/README_pt-BR.txt) · [Nederlands](lingue/README_nl.txt) · [Svenska](lingue/README_sv.txt) · [Norsk](lingue/README_nb.txt) · [Dansk](lingue/README_da.txt) · [Íslenska](lingue/README_is.txt) · [Eesti](lingue/README_et.txt) · [Latviešu](lingue/README_lv.txt) · [Lietuvių](lingue/README_lt.txt) · [Polski](lingue/README_pl.txt) · [Čeština](lingue/README_cs.txt) · [Slovenčina](lingue/README_sk.txt) · [Slovenščina](lingue/README_sl.txt) · [Magyar](lingue/README_hu.txt) · [Română](lingue/README_ro.txt) · [Ελληνικά](lingue/README_el.txt) · [Русский](lingue/README_ru.txt) · [Українська](lingue/README_uk.txt) · [Türkçe](lingue/README_tr.txt) · [Afrikaans](lingue/README_af.txt) · [العربية](lingue/README_ar.txt) · [עברית](lingue/README_he.txt) · [اردو](lingue/README_ur.txt) · [हिन्दी](lingue/README_hi.txt) · [বাংলা](lingue/README_bn.txt) · [Bahasa Indonesia](lingue/README_id.txt) · [Tagalog](lingue/README_tl.txt) · [ไทย](lingue/README_th.txt) · [中文 (简体)](lingue/README_zh.txt) · [中文 (繁體)](lingue/README_zh-TW.txt) · [日本語](lingue/README_ja.txt) · [한국어](lingue/README_ko.txt)
 
-The program, its two manuals and the licence are in the same 37 languages; the language is chosen at the top of the main screen.
+The program and the licence are in the same 38 languages, its two manuals in 37 (in Slovenian they are shown in English); the language is chosen at the top of the main screen.
 
 ## Download
 
@@ -125,11 +125,13 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.21** – New language: Slovenian (38 in total).
 - **1.9.20** – Main screen: the Dgrd box is now titled DEGRADATION, larger and in bold, instead of SKY AND GEOMETRY.
 - **1.9.19** – macOS: YAEC can also be installed with Homebrew (brew install --cask ic8tem/tap/yaec, with Mono and XQuartz); with the native Apple Silicon Mono, such as Homebrew's, YAEC closed as soon as its window appeared (Mono error in XGetIMValues): the launcher now turns off the XIM input method, which Latin-script languages do not need.
 - **1.9.18** – macOS: installation with a single Terminal command (it also installs Mono, XQuartz and, if needed, Rosetta); the YAEC.app launcher looks for updates and installs them before starting Mono, even when the installed version does not start; if YAEC stops at startup, one click sends the author an error report (on GitHub or by e-mail), which you read before sending and which does not contain your user name.
 
 **Italiano**
+- **1.9.21** – Nuova lingua: sloveno (38 in tutto).
 - **1.9.20** – Schermata principale: il riquadro della Dgrd ha ora il titolo DEGRADAZIONE, più grande e in grassetto, al posto di CIELO E GEOMETRIA.
 - **1.9.19** – macOS: YAEC si installa anche con Homebrew (brew install --cask ic8tem/tap/yaec, con Mono e XQuartz); con il Mono nativo per Apple Silicon, come quello di Homebrew, YAEC si chiudeva appena compariva la finestra (errore di Mono in XGetIMValues): il lanciatore ora spegne il metodo di input XIM, che per le lingue latine non serve.
 - **1.9.18** – macOS: installazione con un solo comando nel Terminale (installa anche Mono, XQuartz e, se serve, Rosetta); il lanciatore di YAEC.app cerca gli aggiornamenti e li installa prima di avviare Mono, anche quando la versione installata non parte; se YAEC si ferma all'avvio, un clic manda all'autore un rapporto d'errore (su GitHub o per e-mail), che si legge prima dell'invio e non contiene il nome utente.
