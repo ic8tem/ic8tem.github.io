@@ -1,0 +1,30 @@
+May I count the visits?
+With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same.
+Decline
+Accept
+Privacy and cookies
+Change your cookie choice
+This site uses Google Analytics only if you accept it. There are no ads, sign-ups or forms to fill in.
+Last updated
+Who handles the data
+Costantino Cerrotta IC8TEM, author of the site. For any request:
+What I record if you accept
+It helps me know where the programs are used and which systems are worth working on. Google Analytics records:
+the pages you visit and the site you came from;
+your country and approximate area, derived from the IP address;
+the type of device, the operating system, the browser and the language;
+downloads: program, version, system and file type.
+I do not receive your name or callsign, and I do not use the data for advertising. The legal basis is your consent.
+Cookies and browser storage
+Google Analytics cookies, only if you accept. They tell one visitor from another and last up to 2 years.
+Your cookie choice: it stays in your browser and is valid for 180 days.
+The language you chose: it stays in your browser.
+How to change your mind
+You can accept or decline at any time, also from the link at the bottom of every page. If you withdraw your consent, the statistics stop and the Google Analytics cookies are deleted from your browser.
+Who receives the data and for how long
+The statistics are handled by Google Ireland Limited on my behalf. The data may also be processed in the United States, under the EU-US Data Privacy Framework. Data tied to an individual visitor stays in Google Analytics for no more than 14 months.
+Google's privacy policy
+Content that comes from other sites
+The site is hosted by GitHub, which receives the IP address of its visitors. Video previews come from YouTube and some images from GitHub and shields.io: to show them, your browser connects to those services. Downloads also come from GitHub.
+Your rights
+You can ask me to access your data, correct it, delete it, restrict its use or receive a copy. You can also lodge a complaint with the supervisory authority:

@@ -1,0 +1,30 @@
+Mohu počítat návštěvy?
+Díky cookies Google Analytics vidím, ze kterých zemí návštěvy přicházejí a které programy se stahují. Zapnu je jen s vaším souhlasem. Pokud odmítnete, web i stahování fungují stejně.
+Odmítnout
+Přijmout
+Soukromí a cookies
+Změnit volbu cookies
+Web používá Google Analytics jen s vaším souhlasem. Nejsou zde reklamy, registrace ani formuláře k vyplnění.
+Poslední aktualizace
+Kdo údaje zpracovává
+Costantino Cerrotta IC8TEM, autor webu. S jakoukoli žádostí:
+Co zaznamenávám, pokud souhlasíte
+Pomáhá mi to zjistit, kde se programy používají a na kterých systémech má smysl pracovat. Google Analytics zaznamenává:
+navštívené stránky a web, ze kterého přicházíte;
+zemi a přibližnou oblast odvozenou z IP adresy;
+typ zařízení, operační systém, prohlížeč a jazyk;
+stahování: program, verzi, systém a typ souboru.
+Nezískávám vaše jméno ani volací značku a údaje nepoužívám k reklamě. Právním základem je váš souhlas.
+Cookies a paměť prohlížeče
+cookies Google Analytics, jen s vaším souhlasem. Odlišují jednoho návštěvníka od druhého a trvají až 2 roky.
+Vaše volba cookies: zůstává ve vašem prohlížeči a platí 180 dní.
+Zvolený jazyk: zůstává ve vašem prohlížeči.
+Jak změnit názor
+Souhlasit nebo odmítnout můžete kdykoli, také odkazem dole na každé stránce. Pokud souhlas odvoláte, statistiky se zastaví a cookies Google Analytics se z vašeho prohlížeče smažou.
+Kdo údaje dostává a na jak dlouho
+Statistiky pro mě spravuje Google Ireland Limited. Údaje mohou být zpracovány také ve Spojených státech na základě Data Privacy Framework mezi EU a USA. Údaje o jednotlivém návštěvníkovi zůstávají v Google Analytics nejvýše 14 měsíců.
+Zásady ochrany soukromí Google
+Obsah z jiných webů
+Web je umístěn na GitHubu, který získává IP adresu návštěvníků. Náhledy videí pocházejí z YouTube a některé obrázky z GitHubu a shields.io: aby je prohlížeč zobrazil, připojí se k těmto službám. Také stahované soubory jsou na GitHubu.
+Vaše práva
+Můžete mě požádat o přístup ke svým údajům, jejich opravu, výmaz, omezení použití nebo kopii. Můžete také podat stížnost u dozorového úřadu:

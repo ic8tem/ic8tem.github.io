@@ -1,0 +1,30 @@
+Puis-je compter les visites ?
+Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon.
+Refuser
+Accepter
+Confidentialité et cookies
+Modifier votre choix sur les cookies
+Ce site n'utilise Google Analytics que si vous l'acceptez. Il n'y a ni publicité, ni inscription, ni formulaire à remplir.
+Dernière mise à jour
+Qui traite les données
+Costantino Cerrotta IC8TEM, auteur du site. Pour toute demande :
+Ce que j'enregistre si vous acceptez
+Cela me permet de savoir où les programmes sont utilisés et sur quels systèmes il vaut la peine de travailler. Google Analytics enregistre :
+les pages visitées et le site d'où vous venez ;
+le pays et la zone approximative, déduits de l'adresse IP ;
+le type d'appareil, le système d'exploitation, le navigateur et la langue ;
+les téléchargements : programme, version, système et type de fichier.
+Je ne reçois ni votre nom ni votre indicatif, et je n'utilise pas les données pour la publicité. La base juridique est votre consentement.
+Cookies et mémoire du navigateur
+cookies de Google Analytics, uniquement si vous acceptez. Ils distinguent un visiteur d'un autre et durent jusqu'à 2 ans.
+Votre choix sur les cookies : il reste dans votre navigateur et vaut 180 jours.
+La langue choisie : elle reste dans votre navigateur.
+Comment changer d'avis
+Vous pouvez accepter ou refuser à tout moment, y compris depuis le lien en bas de chaque page. Si vous retirez votre consentement, les statistiques s'arrêtent et les cookies de Google Analytics sont supprimés de votre navigateur.
+Qui reçoit les données et pendant combien de temps
+Les statistiques sont gérées par Google Ireland Limited pour mon compte. Les données peuvent aussi être traitées aux États-Unis, sur la base du Data Privacy Framework entre l'Union européenne et les États-Unis. Les données liées à un visiteur restent dans Google Analytics 14 mois au maximum.
+Règles de confidentialité de Google
+Contenus provenant d'autres sites
+Le site est hébergé par GitHub, qui reçoit l'adresse IP des visiteurs. Les aperçus des vidéos viennent de YouTube et certaines images de GitHub et shields.io : pour les afficher, le navigateur se connecte à ces services. Les téléchargements partent aussi de GitHub.
+Vos droits
+Vous pouvez me demander d'accéder à vos données, de les corriger, de les effacer, d'en limiter l'usage ou d'en recevoir une copie. Vous pouvez aussi déposer une réclamation auprès de l'autorité de contrôle :

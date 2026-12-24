@@ -1,0 +1,30 @@
+Må jeg tælle besøgene?
+Med cookies fra Google Analytics kan jeg se, hvilke lande besøgene kommer fra, og hvilke programmer der hentes. Jeg slår dem kun til, hvis du accepterer. Hvis du afviser, fungerer siden og downloads på samme måde.
+Afvis
+Accepter
+Privatliv og cookies
+Skift dit cookievalg
+Siden bruger kun Google Analytics, hvis du accepterer det. Der er ingen reklamer, tilmeldinger eller formularer.
+Sidst opdateret
+Hvem der behandler oplysningerne
+Costantino Cerrotta IC8TEM, sidens forfatter. Ved alle henvendelser:
+Hvad jeg registrerer, hvis du accepterer
+Det hjælper mig med at vide, hvor programmerne bruges, og hvilke systemer det er værd at arbejde på. Google Analytics registrerer:
+de besøgte sider og det websted, du kommer fra;
+landet og det omtrentlige område, udledt af IP-adressen;
+enhedstype, styresystem, browser og sprog;
+downloads: program, version, system og filtype.
+Jeg modtager ikke dit navn eller dit kaldesignal, og jeg bruger ikke oplysningerne til reklame. Retsgrundlaget er dit samtykke.
+Cookies og browserens hukommelse
+cookies fra Google Analytics, kun hvis du accepterer. De skelner den ene besøgende fra den anden og varer op til 2 år.
+Dit cookievalg: det bliver i din browser og gælder i 180 dage.
+Det sprog, du har valgt: det bliver i din browser.
+Sådan ombestemmer du dig
+Du kan til enhver tid acceptere eller afvise, også via linket nederst på hver side. Hvis du trækker dit samtykke tilbage, stopper statistikken, og cookies fra Google Analytics slettes fra din browser.
+Hvem der modtager oplysningerne og hvor længe
+Statistikken håndteres af Google Ireland Limited på mine vegne. Oplysningerne kan også behandles i USA på grundlag af Data Privacy Framework mellem EU og USA. Oplysninger om den enkelte besøgende bliver i Google Analytics i højst 14 måneder.
+Googles privatlivspolitik
+Indhold fra andre websteder
+Siden hostes af GitHub, som modtager de besøgendes IP-adresse. Forhåndsbilleder af videoer kommer fra YouTube, og nogle billeder kommer fra GitHub og shields.io: for at vise dem opretter browseren forbindelse til disse tjenester. Downloads kommer også fra GitHub.
+Dine rettigheder
+Du kan bede mig om indsigt i dine oplysninger, rettelse, sletning, begrænset brug eller en kopi. Du kan også klage til tilsynsmyndigheden:

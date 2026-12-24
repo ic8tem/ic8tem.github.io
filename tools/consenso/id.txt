@@ -1,0 +1,30 @@
+Bolehkah saya menghitung kunjungan?
+Dengan cookie Google Analytics saya melihat dari negara mana kunjungan berasal dan program apa yang diunduh. Saya hanya mengaktifkannya jika Anda menerima. Jika Anda menolak, situs dan unduhan tetap berfungsi sama.
+Tolak
+Terima
+Privasi dan cookie
+Ubah pilihan cookie
+Situs ini memakai Google Analytics hanya jika Anda menerimanya. Tidak ada iklan, pendaftaran, atau formulir yang harus diisi.
+Terakhir diperbarui
+Siapa yang mengelola data
+Costantino Cerrotta IC8TEM, pembuat situs. Untuk permintaan apa pun:
+Apa yang saya catat jika Anda menerima
+Ini membantu saya mengetahui di mana program dipakai dan sistem mana yang layak dikerjakan. Google Analytics mencatat:
+halaman yang dikunjungi dan situs asal Anda;
+negara dan perkiraan wilayah, berdasarkan alamat IP;
+jenis perangkat, sistem operasi, peramban, dan bahasa;
+unduhan: program, versi, sistem, dan jenis berkas.
+Saya tidak menerima nama atau tanda panggilan Anda, dan tidak memakai data untuk iklan. Dasar hukumnya adalah persetujuan Anda.
+Cookie dan memori peramban
+cookie Google Analytics, hanya jika Anda menerima. Cookie ini membedakan satu pengunjung dari yang lain dan bertahan hingga 2 tahun.
+Pilihan cookie Anda: tetap di peramban Anda dan berlaku 180 hari.
+Bahasa yang Anda pilih: tetap di peramban Anda.
+Cara berubah pikiran
+Anda dapat menerima atau menolak kapan saja, juga lewat tautan di bagian bawah setiap halaman. Jika Anda menarik persetujuan, statistik berhenti dan cookie Google Analytics dihapus dari peramban Anda.
+Siapa yang menerima data dan berapa lama
+Statistik dikelola oleh Google Ireland Limited atas nama saya. Data juga dapat diproses di Amerika Serikat, berdasarkan Data Privacy Framework antara Uni Eropa dan Amerika Serikat. Data terkait satu pengunjung tersimpan di Google Analytics paling lama 14 bulan.
+Kebijakan privasi Google
+Konten dari situs lain
+Situs ini dihosting oleh GitHub, yang menerima alamat IP pengunjung. Pratinjau video berasal dari YouTube dan sebagian gambar dari GitHub dan shields.io: untuk menampilkannya, peramban terhubung ke layanan tersebut. Unduhan juga berasal dari GitHub.
+Hak Anda
+Anda dapat meminta saya untuk mengakses, memperbaiki, menghapus, membatasi penggunaan, atau mengirim salinan data Anda. Anda juga dapat mengajukan keluhan kepada otoritas pengawas:

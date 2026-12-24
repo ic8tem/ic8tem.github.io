@@ -1,0 +1,30 @@
+Får jag räkna besöken?
+Med cookies från Google Analytics ser jag vilka länder besöken kommer från och vilka program som laddas ner. Jag aktiverar dem bara om du godkänner. Om du avböjer fungerar webbplatsen och nedladdningarna precis likadant.
+Avböj
+Godkänn
+Integritet och cookies
+Ändra ditt cookieval
+Webbplatsen använder Google Analytics bara om du godkänner det. Här finns ingen reklam, ingen registrering och inga formulär.
+Senast uppdaterad
+Vem som behandlar uppgifterna
+Costantino Cerrotta IC8TEM, webbplatsens upphovsman. För alla frågor:
+Vad jag registrerar om du godkänner
+Det hjälper mig att veta var programmen används och vilka system det är värt att arbeta med. Google Analytics registrerar:
+besökta sidor och webbplatsen du kommer från;
+land och ungefärligt område, härlett från IP-adressen;
+enhetstyp, operativsystem, webbläsare och språk;
+nedladdningar: program, version, system och filtyp.
+Jag får inte ditt namn eller din anropssignal och använder inte uppgifterna för reklam. Den rättsliga grunden är ditt samtycke.
+Cookies och webbläsarens minne
+cookies från Google Analytics, bara om du godkänner. De skiljer en besökare från en annan och finns kvar i högst 2 år.
+Ditt cookieval: det stannar i din webbläsare och gäller i 180 dagar.
+Språket du valt: det stannar i din webbläsare.
+Så ändrar du dig
+Du kan godkänna eller avböja när som helst, även via länken längst ner på varje sida. Om du återkallar ditt samtycke stoppas statistiken och cookies från Google Analytics raderas från din webbläsare.
+Vem som får uppgifterna och hur länge
+Statistiken hanteras av Google Ireland Limited för min räkning. Uppgifterna kan också behandlas i USA, med stöd av Data Privacy Framework mellan EU och USA. Uppgifter om en enskild besökare finns kvar i Google Analytics i högst 14 månader.
+Googles integritetspolicy
+Innehåll från andra webbplatser
+Webbplatsen ligger hos GitHub, som får besökarnas IP-adress. Förhandsbilderna av videorna kommer från YouTube och vissa bilder från GitHub och shields.io: för att visa dem ansluter webbläsaren till de tjänsterna. Även nedladdningarna kommer från GitHub.
+Dina rättigheter
+Du kan be mig om tillgång till dina uppgifter, rättelse, radering, begränsad användning eller en kopia. Du kan också lämna klagomål till tillsynsmyndigheten:

@@ -1,0 +1,30 @@
+Kan jeg telle besøkene?
+Med informasjonskapsler fra Google Analytics ser jeg hvilke land besøkene kommer fra og hvilke programmer som lastes ned. Jeg slår dem bare på hvis du godtar. Hvis du avslår, fungerer nettstedet og nedlastingene på samme måte.
+Avslå
+Godta
+Personvern og informasjonskapsler
+Endre valget om informasjonskapsler
+Nettstedet bruker Google Analytics bare hvis du godtar det. Det er ingen reklame, registrering eller skjemaer.
+Sist oppdatert
+Hvem som behandler opplysningene
+Costantino Cerrotta IC8TEM, nettstedets forfatter. For alle henvendelser:
+Hva jeg registrerer hvis du godtar
+Det hjelper meg å vite hvor programmene brukes og hvilke systemer det er verdt å jobbe med. Google Analytics registrerer:
+sidene du besøker og nettstedet du kommer fra;
+landet og det omtrentlige området, utledet fra IP-adressen;
+enhetstype, operativsystem, nettleser og språk;
+nedlastinger: program, versjon, system og filtype.
+Jeg får ikke navnet eller kallesignalet ditt, og jeg bruker ikke opplysningene til reklame. Det rettslige grunnlaget er samtykket ditt.
+Informasjonskapsler og nettleserens minne
+informasjonskapsler fra Google Analytics, bare hvis du godtar. De skiller én besøkende fra en annen og varer i opptil 2 år.
+Valget ditt om informasjonskapsler: det blir i nettleseren din og gjelder i 180 dager.
+Språket du har valgt: det blir i nettleseren din.
+Slik ombestemmer du deg
+Du kan godta eller avslå når som helst, også via lenken nederst på hver side. Hvis du trekker tilbake samtykket, stopper statistikken og informasjonskapslene fra Google Analytics slettes fra nettleseren din.
+Hvem som mottar opplysningene og hvor lenge
+Statistikken håndteres av Google Ireland Limited på mine vegne. Opplysningene kan også behandles i USA, på grunnlag av Data Privacy Framework mellom EU og USA. Opplysninger om den enkelte besøkende blir i Google Analytics i høyst 14 måneder.
+Googles personvernerklæring
+Innhold fra andre nettsteder
+Nettstedet ligger hos GitHub, som mottar IP-adressen til de besøkende. Forhåndsbildene av videoene kommer fra YouTube og noen bilder fra GitHub og shields.io: for å vise dem kobler nettleseren seg til disse tjenestene. Nedlastingene kommer også fra GitHub.
+Rettighetene dine
+Du kan be meg om innsyn i opplysningene dine, retting, sletting, begrenset bruk eller en kopi. Du kan også klage til tilsynsmyndigheten:

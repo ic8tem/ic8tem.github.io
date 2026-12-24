@@ -19,6 +19,13 @@ Il workflow `.github/workflows/aggiorna-link.yml` gira ogni 3 ore (e a mano da A
 
 Le notizie nelle 10 lingue restano da scrivere a mano.
 
+## Cookie e Google Analytics
+
+- `assets/consenso.js` mostra il banner e carica Google Analytics (`G-3HBQE147PH`) solo dopo «Accetta». La scelta vale 180 giorni e si cambia dal piè di pagina; con «Rifiuta» i cookie `_ga` vengono cancellati.
+- Ogni clic su un file delle release manda l'evento `download_programma` con `programma`, `versione`, `sistema`, `tipo_file` e `nome_file`.
+- Testi del banner e di `privacy.html`: `tools/consenso/<lingua>.txt`, una voce per riga nell'ordine di `CONS_KEYS` in `tools/build.py`. Se cambia l'informativa, aggiornare `PRIVACY_DATE`.
+- I caratteri IBM Plex sono in `assets/fonts` (licenza OFL): le pagine non usano più Google Fonts.
+
 ## Ringraziamenti
 
 NBMODES-IC8TEM cresce beta dopo beta grazie ai radioamatori che lo mettono alla prova in aria, con segnalazioni, misure e consigli preziosi. Un grazie sincero a:

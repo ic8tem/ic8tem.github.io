@@ -1,0 +1,30 @@
+Môžem počítať návštevy?
+Vďaka cookies Google Analytics vidím, z ktorých krajín návštevy prichádzajú a ktoré programy sa sťahujú. Zapnem ich len s vaším súhlasom. Ak odmietnete, web aj sťahovanie fungujú rovnako.
+Odmietnuť
+Prijať
+Súkromie a cookies
+Zmeniť voľbu cookies
+Web používa Google Analytics len s vaším súhlasom. Nie sú tu reklamy, registrácie ani formuláre na vyplnenie.
+Posledná aktualizácia
+Kto údaje spracúva
+Costantino Cerrotta IC8TEM, autor webu. S akoukoľvek žiadosťou:
+Čo zaznamenávam, ak súhlasíte
+Pomáha mi to zistiť, kde sa programy používajú a na ktorých systémoch sa oplatí pracovať. Google Analytics zaznamenáva:
+navštívené stránky a web, z ktorého prichádzate;
+krajinu a približnú oblasť odvodenú z IP adresy;
+typ zariadenia, operačný systém, prehliadač a jazyk;
+sťahovania: program, verziu, systém a typ súboru.
+Nezískavam vaše meno ani volaciu značku a údaje nepoužívam na reklamu. Právnym základom je váš súhlas.
+Cookies a pamäť prehliadača
+cookies Google Analytics, len s vaším súhlasom. Odlišujú jedného návštevníka od druhého a trvajú najviac 2 roky.
+Vaša voľba cookies: zostáva vo vašom prehliadači a platí 180 dní.
+Zvolený jazyk: zostáva vo vašom prehliadači.
+Ako zmeniť názor
+Súhlasiť alebo odmietnuť môžete kedykoľvek, aj odkazom v dolnej časti každej stránky. Ak súhlas odvoláte, štatistiky sa zastavia a cookies Google Analytics sa z vášho prehliadača vymažú.
+Kto údaje dostáva a na ako dlho
+Štatistiky pre mňa spravuje Google Ireland Limited. Údaje sa môžu spracúvať aj v Spojených štátoch na základe Data Privacy Framework medzi EÚ a USA. Údaje o jednotlivom návštevníkovi zostávajú v Google Analytics najviac 14 mesiacov.
+Pravidlá ochrany súkromia Google
+Obsah z iných webov
+Web je umiestnený na GitHube, ktorý získava IP adresu návštevníkov. Náhľady videí pochádzajú z YouTube a niektoré obrázky z GitHubu a shields.io: aby ich prehliadač zobrazil, pripojí sa k týmto službám. Aj sťahované súbory sú na GitHube.
+Vaše práva
+Môžete ma požiadať o prístup k svojim údajom, ich opravu, vymazanie, obmedzenie použitia alebo kópiu. Môžete tiež podať sťažnosť dozornému orgánu:

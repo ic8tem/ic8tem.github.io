@@ -1,0 +1,30 @@
+Pot să număr vizitele?
+Cu cookie-urile Google Analytics văd din ce țări vin vizitele și ce programe sunt descărcate. Le activez doar dacă accepți. Dacă refuzi, site-ul și descărcările funcționează la fel.
+Refuz
+Accept
+Confidențialitate și cookie-uri
+Schimbă alegerea privind cookie-urile
+Site-ul folosește Google Analytics doar dacă accepți. Nu există reclame, înscrieri sau formulare de completat.
+Ultima actualizare
+Cine prelucrează datele
+Costantino Cerrotta IC8TEM, autorul site-ului. Pentru orice solicitare:
+Ce înregistrez dacă accepți
+Mă ajută să știu unde sunt folosite programele și pe ce sisteme merită să lucrez. Google Analytics înregistrează:
+paginile vizitate și site-ul de pe care vii;
+țara și zona aproximativă, deduse din adresa IP;
+tipul dispozitivului, sistemul de operare, browserul și limba;
+descărcările: program, versiune, sistem și tip de fișier.
+Nu primesc numele sau indicativul tău și nu folosesc datele pentru publicitate. Temeiul juridic este consimțământul tău.
+Cookie-uri și memoria browserului
+cookie-uri Google Analytics, doar dacă accepți. Deosebesc un vizitator de altul și durează cel mult 2 ani.
+Alegerea ta privind cookie-urile: rămâne în browserul tău și este valabilă 180 de zile.
+Limba aleasă: rămâne în browserul tău.
+Cum te poți răzgândi
+Poți accepta sau refuza oricând, inclusiv din linkul din josul fiecărei pagini. Dacă îți retragi consimțământul, statisticile se opresc și cookie-urile Google Analytics sunt șterse din browserul tău.
+Cine primește datele și pentru cât timp
+Statisticile sunt gestionate de Google Ireland Limited în numele meu. Datele pot fi prelucrate și în Statele Unite, pe baza Data Privacy Framework dintre Uniunea Europeană și Statele Unite. Datele legate de un vizitator rămân în Google Analytics cel mult 14 luni.
+Politica de confidențialitate Google
+Conținut care vine de pe alte site-uri
+Site-ul este găzduit de GitHub, care primește adresa IP a vizitatorilor. Previzualizările video vin de la YouTube, iar unele imagini de la GitHub și shields.io: pentru a le afișa, browserul se conectează la acele servicii. Și descărcările pornesc de la GitHub.
+Drepturile tale
+Îmi poți cere acces la datele tale, corectarea, ștergerea, restricționarea folosirii lor sau o copie. Poți depune și o plângere la autoritatea de supraveghere:

@@ -1,0 +1,30 @@
+Posso contar as visitas?
+Com os cookies do Google Analytics vejo de que países chegam as visitas e que programas são descarregados. Só os ativo se aceitar. Se recusar, o site e as transferências funcionam da mesma forma.
+Recusar
+Aceitar
+Privacidade e cookies
+Alterar a escolha sobre cookies
+O site só usa o Google Analytics se aceitar. Não há publicidade, inscrições nem formulários para preencher.
+Última atualização
+Quem trata os dados
+Costantino Cerrotta IC8TEM, autor do site. Para qualquer pedido:
+O que registo se aceitar
+Serve-me para saber onde os programas são usados e em que sistemas vale a pena trabalhar. O Google Analytics regista:
+as páginas visitadas e o site de onde vem;
+o país e a zona aproximada, obtidos a partir do endereço IP;
+o tipo de dispositivo, o sistema operativo, o navegador e o idioma;
+as transferências: programa, versão, sistema e tipo de ficheiro.
+Não recebo o seu nome nem o seu indicativo, e não uso os dados para publicidade. A base jurídica é o seu consentimento.
+Cookies e memória do navegador
+cookies do Google Analytics, só se aceitar. Distinguem um visitante de outro e duram até 2 anos.
+A sua escolha sobre cookies: fica no seu navegador e é válida por 180 dias.
+O idioma que escolheu: fica no seu navegador.
+Como mudar de ideias
+Pode aceitar ou recusar a qualquer momento, também na ligação no fundo de cada página. Se retirar o consentimento, as estatísticas param e os cookies do Google Analytics são apagados do seu navegador.
+Quem recebe os dados e durante quanto tempo
+As estatísticas são geridas pela Google Ireland Limited por minha conta. Os dados também podem ser tratados nos Estados Unidos, com base no Data Privacy Framework entre a União Europeia e os Estados Unidos. Os dados ligados a cada visitante ficam no Google Analytics no máximo 14 meses.
+Política de privacidade da Google
+Conteúdos que vêm de outros sites
+O site está alojado no GitHub, que recebe o endereço IP de quem o visita. As miniaturas dos vídeos vêm do YouTube e algumas imagens do GitHub e do shields.io: para as mostrar, o navegador liga-se a esses serviços. As transferências também partem do GitHub.
+Os seus direitos
+Pode pedir-me para aceder aos seus dados, corrigi-los, apagá-los, limitar o seu uso ou receber uma cópia. Pode também apresentar uma reclamação à autoridade de controlo:

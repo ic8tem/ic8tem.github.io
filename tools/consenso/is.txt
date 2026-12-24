@@ -1,0 +1,30 @@
+Má ég telja heimsóknirnar?
+Með vafrakökum Google Analytics sé ég frá hvaða löndum heimsóknirnar koma og hvaða forrit eru sótt. Ég virkja þær aðeins ef þú samþykkir. Ef þú hafnar virka vefurinn og niðurhalið alveg eins.
+Hafna
+Samþykkja
+Persónuvernd og vafrakökur
+Breyta vali um vafrakökur
+Vefurinn notar Google Analytics aðeins ef þú samþykkir það. Hér eru engar auglýsingar, skráningar eða eyðublöð.
+Síðast uppfært
+Hver vinnur með gögnin
+Costantino Cerrotta IC8TEM, höfundur vefsins. Fyrir allar beiðnir:
+Hvað ég skrái ef þú samþykkir
+Það hjálpar mér að vita hvar forritin eru notuð og hvaða kerfi borgar sig að vinna með. Google Analytics skráir:
+síðurnar sem þú skoðar og vefinn sem þú kemur frá;
+landið og áætlað svæði, fengið út frá IP-tölunni;
+gerð tækis, stýrikerfi, vafra og tungumál;
+niðurhal: forrit, útgáfu, kerfi og skráargerð.
+Ég fæ hvorki nafn þitt né kallmerki og nota gögnin ekki í auglýsingar. Lagagrundvöllurinn er samþykki þitt.
+Vafrakökur og minni vafrans
+vafrakökur Google Analytics, aðeins ef þú samþykkir. Þær greina einn gest frá öðrum og endast í allt að 2 ár.
+Val þitt um vafrakökur: það geymist í vafranum þínum og gildir í 180 daga.
+Tungumálið sem þú valdir: það geymist í vafranum þínum.
+Hvernig þú skiptir um skoðun
+Þú getur samþykkt eða hafnað hvenær sem er, einnig með hlekknum neðst á hverri síðu. Ef þú afturkallar samþykkið stöðvast tölfræðin og vafrakökum Google Analytics er eytt úr vafranum þínum.
+Hver fær gögnin og hversu lengi
+Google Ireland Limited sér um tölfræðina fyrir mína hönd. Gögnin kunna einnig að vera unnin í Bandaríkjunum, á grundvelli Data Privacy Framework milli ESB og Bandaríkjanna. Gögn um einstaka gesti eru geymd í Google Analytics í mesta lagi 14 mánuði.
+Persónuverndarstefna Google
+Efni frá öðrum vefjum
+Vefurinn er hýstur hjá GitHub, sem fær IP-tölu gesta. Forskoðunarmyndir myndbanda koma frá YouTube og sumar myndir frá GitHub og shields.io: til að sýna þær tengist vafrinn þessum þjónustum. Niðurhalið kemur einnig frá GitHub.
+Réttindi þín
+Þú getur beðið mig um aðgang að gögnunum þínum, leiðréttingu, eyðingu, takmarkaða notkun eða afrit. Þú getur einnig kvartað til eftirlitsyfirvalds:

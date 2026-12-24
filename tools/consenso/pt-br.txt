@@ -1,0 +1,30 @@
+Posso contar as visitas?
+Com os cookies do Google Analytics vejo de quais países vêm as visitas e quais programas são baixados. Só os ativo se você aceitar. Se recusar, o site e os downloads funcionam do mesmo jeito.
+Recusar
+Aceitar
+Privacidade e cookies
+Mudar a escolha sobre cookies
+O site só usa o Google Analytics se você aceitar. Não há publicidade, cadastros nem formulários para preencher.
+Última atualização
+Quem trata os dados
+Costantino Cerrotta IC8TEM, autor do site. Para qualquer solicitação:
+O que registro se você aceitar
+Isso me ajuda a saber onde os programas são usados e em quais sistemas vale a pena trabalhar. O Google Analytics registra:
+as páginas visitadas e o site de onde você vem;
+o país e a região aproximada, obtidos a partir do endereço IP;
+o tipo de dispositivo, o sistema operacional, o navegador e o idioma;
+os downloads: programa, versão, sistema e tipo de arquivo.
+Não recebo seu nome nem seu indicativo, e não uso os dados para publicidade. A base legal é o seu consentimento.
+Cookies e memória do navegador
+cookies do Google Analytics, só se você aceitar. Eles distinguem um visitante do outro e duram até 2 anos.
+Sua escolha sobre cookies: fica no seu navegador e vale por 180 dias.
+O idioma que você escolheu: fica no seu navegador.
+Como mudar de ideia
+Você pode aceitar ou recusar a qualquer momento, também pelo link no fim de cada página. Se retirar o consentimento, as estatísticas param e os cookies do Google Analytics são apagados do seu navegador.
+Quem recebe os dados e por quanto tempo
+As estatísticas são administradas pela Google Ireland Limited em meu nome. Os dados também podem ser tratados nos Estados Unidos, com base no Data Privacy Framework entre a União Europeia e os Estados Unidos. Os dados ligados a cada visitante ficam no Google Analytics por no máximo 14 meses.
+Política de privacidade do Google
+Conteúdos que vêm de outros sites
+O site é hospedado pelo GitHub, que recebe o endereço IP de quem o visita. As miniaturas dos vídeos vêm do YouTube e algumas imagens do GitHub e do shields.io: para mostrá-las, o navegador se conecta a esses serviços. Os downloads também saem do GitHub.
+Seus direitos
+Você pode me pedir para acessar seus dados, corrigi-los, apagá-los, limitar seu uso ou receber uma cópia. Também pode apresentar uma reclamação à autoridade de proteção de dados:

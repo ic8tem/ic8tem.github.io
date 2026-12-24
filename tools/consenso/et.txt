@@ -1,0 +1,30 @@
+Kas ma tohin külastusi loendada?
+Google Analyticsi küpsistega näen, millistest riikidest külastajad tulevad ja milliseid programme alla laaditakse. Lülitan need sisse ainult siis, kui nõustud. Kui keeldud, töötavad sait ja allalaadimised samamoodi.
+Keeldun
+Nõustun
+Privaatsus ja küpsised
+Muuda küpsiste valikut
+Sait kasutab Google Analyticsit ainult siis, kui nõustud. Siin pole reklaame, registreerimist ega täidetavaid vorme.
+Viimati uuendatud
+Kes andmeid töötleb
+Costantino Cerrotta IC8TEM, saidi autor. Kõigi päringute jaoks:
+Mida ma salvestan, kui nõustud
+See aitab mul teada, kus programme kasutatakse ja milliste süsteemidega tasub tegelda. Google Analytics salvestab:
+külastatud lehed ja saidi, millelt tuled;
+riigi ja ligikaudse piirkonna, mis tuletatakse IP-aadressist;
+seadme tüübi, operatsioonisüsteemi, brauseri ja keele;
+allalaadimised: programmi, versiooni, süsteemi ja failitüübi.
+Ma ei saa sinu nime ega kutsungit ega kasuta andmeid reklaamiks. Õiguslik alus on sinu nõusolek.
+Küpsised ja brauseri mälu
+Google Analyticsi küpsised, ainult kui nõustud. Need eristavad üht külastajat teisest ja kestavad kuni 2 aastat.
+Sinu küpsiste valik: jääb sinu brauserisse ja kehtib 180 päeva.
+Valitud keel: jääb sinu brauserisse.
+Kuidas meelt muuta
+Võid igal ajal nõustuda või keelduda, ka iga lehe allosas oleva lingi kaudu. Kui võtad nõusoleku tagasi, statistika peatub ja Google Analyticsi küpsised kustutatakse sinu brauserist.
+Kes andmed saab ja kui kauaks
+Statistikat haldab minu nimel Google Ireland Limited. Andmeid võidakse töödelda ka Ameerika Ühendriikides ELi ja USA vahelise Data Privacy Framework'i alusel. Üksiku külastajaga seotud andmed säilivad Google Analyticsis kuni 14 kuud.
+Google'i privaatsuseeskirjad
+Teistelt saitidelt pärit sisu
+Saiti majutab GitHub, mis saab külastajate IP-aadressi. Videote eelvaated tulevad YouTube'ist ja mõned pildid GitHubist ning shields.io-st: nende kuvamiseks ühendub brauser nende teenustega. Ka allalaaditavad failid tulevad GitHubist.
+Sinu õigused
+Võid minult küsida juurdepääsu oma andmetele, nende parandamist, kustutamist, kasutamise piiramist või koopiat. Võid esitada ka kaebuse järelevalveasutusele:

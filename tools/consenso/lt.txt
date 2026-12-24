@@ -1,0 +1,30 @@
+Ar galiu skaičiuoti apsilankymus?
+Naudodamas „Google Analytics“ slapukus matau, iš kurių šalių ateina lankytojai ir kokios programos atsisiunčiamos. Juos įjungiu tik jei sutinkate. Jei atsisakysite, svetainė ir atsisiuntimai veiks taip pat.
+Atmesti
+Sutikti
+Privatumas ir slapukai
+Keisti slapukų pasirinkimą
+Svetainė naudoja „Google Analytics“ tik jei sutinkate. Čia nėra reklamų, registracijos ar pildomų formų.
+Paskutinį kartą atnaujinta
+Kas tvarko duomenis
+Costantino Cerrotta IC8TEM, svetainės autorius. Visais klausimais:
+Ką įrašau, jei sutinkate
+Tai padeda man žinoti, kur naudojamos programos ir su kokiomis sistemomis verta dirbti. „Google Analytics“ įrašo:
+aplankytus puslapius ir svetainę, iš kurios atėjote;
+šalį ir apytikslę vietovę, nustatytą pagal IP adresą;
+įrenginio tipą, operacinę sistemą, naršyklę ir kalbą;
+atsisiuntimus: programą, versiją, sistemą ir failo tipą.
+Negaunu jūsų vardo ar šaukinio ir nenaudoju duomenų reklamai. Teisinis pagrindas yra jūsų sutikimas.
+Slapukai ir naršyklės atmintis
+„Google Analytics“ slapukai, tik jei sutinkate. Jie atskiria vieną lankytoją nuo kito ir galioja iki 2 metų.
+Jūsų slapukų pasirinkimas: lieka jūsų naršyklėje ir galioja 180 dienų.
+Pasirinkta kalba: lieka jūsų naršyklėje.
+Kaip persigalvoti
+Sutikti arba atsisakyti galite bet kada, taip pat per nuorodą kiekvieno puslapio apačioje. Jei atšauksite sutikimą, statistika bus sustabdyta, o „Google Analytics“ slapukai ištrinti iš jūsų naršyklės.
+Kas gauna duomenis ir kiek laiko
+Statistiką mano vardu tvarko „Google Ireland Limited“. Duomenys gali būti tvarkomi ir Jungtinėse Valstijose pagal ES ir JAV „Data Privacy Framework“. Su atskiru lankytoju susiję duomenys „Google Analytics“ saugomi ne ilgiau kaip 14 mėnesių.
+„Google“ privatumo politika
+Turinys iš kitų svetainių
+Svetainę talpina „GitHub“, kuri gauna lankytojų IP adresą. Vaizdo įrašų peržiūros ateina iš „YouTube“, o kai kurie paveikslėliai iš „GitHub“ ir shields.io: kad juos parodytų, naršyklė jungiasi prie šių paslaugų. Atsisiuntimai taip pat vyksta iš „GitHub“.
+Jūsų teisės
+Galite paprašyti manęs prieigos prie savo duomenų, juos ištaisyti, ištrinti, apriboti jų naudojimą arba gauti kopiją. Taip pat galite pateikti skundą priežiūros institucijai:

@@ -1,0 +1,30 @@
+Mag ek die besoeke tel?
+Met Google Analytics se koekies sien ek uit watter lande die besoeke kom en watter programme afgelaai word. Ek skakel dit net aan as jy aanvaar. As jy weier, werk die webwerf en die aflaaie presies dieselfde.
+Weier
+Aanvaar
+Privaatheid en koekies
+Verander jou koekiekeuse
+Die webwerf gebruik Google Analytics net as jy dit aanvaar. Daar is geen advertensies, registrasies of vorms nie.
+Laas opgedateer
+Wie die data verwerk
+Costantino Cerrotta IC8TEM, skrywer van die webwerf. Vir enige versoek:
+Wat ek aanteken as jy aanvaar
+Dit help my weet waar die programme gebruik word en aan watter stelsels dit die moeite werd is om te werk. Google Analytics teken aan:
+die bladsye wat jy besoek en die webwerf waarvandaan jy kom;
+die land en benaderde gebied, afgelei van die IP-adres;
+die tipe toestel, die bedryfstelsel, die blaaier en die taal;
+aflaaie: program, weergawe, stelsel en lêertipe.
+Ek ontvang nie jou naam of jou roepsein nie, en ek gebruik nie die data vir reklame nie. Die regsgrondslag is jou toestemming.
+Koekies en blaaierberging
+Google Analytics se koekies, net as jy aanvaar. Hulle onderskei een besoeker van 'n ander en duur tot 2 jaar.
+Jou koekiekeuse: dit bly in jou blaaier en geld vir 180 dae.
+Die taal wat jy gekies het: dit bly in jou blaaier.
+Hoe om van plan te verander
+Jy kan enige tyd aanvaar of weier, ook met die skakel onderaan elke bladsy. As jy jou toestemming terugtrek, stop die statistiek en word Google Analytics se koekies uit jou blaaier verwyder.
+Wie die data ontvang en vir hoe lank
+Die statistiek word namens my deur Google Ireland Limited bestuur. Die data kan ook in die Verenigde State verwerk word, op grond van die Data Privacy Framework tussen die EU en die VSA. Data oor 'n enkele besoeker bly hoogstens 14 maande in Google Analytics.
+Google se privaatheidsbeleid
+Inhoud wat van ander webwerwe kom
+Die webwerf word deur GitHub gehuisves, wat die IP-adres van besoekers ontvang. Die videovoorskoue kom van YouTube en sommige prente van GitHub en shields.io: om dit te wys, koppel die blaaier aan daardie dienste. Die aflaaie kom ook van GitHub.
+Jou regte
+Jy kan my vra vir toegang tot jou data, regstelling, verwydering, beperkte gebruik of 'n kopie. Jy kan ook 'n klagte by die toesighoudende owerheid indien:

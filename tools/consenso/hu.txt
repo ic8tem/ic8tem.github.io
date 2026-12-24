@@ -1,0 +1,30 @@
+Megszámolhatom a látogatásokat?
+A Google Analytics sütijeivel látom, mely országokból érkeznek a látogatások, és mely programokat töltik le. Csak akkor kapcsolom be őket, ha elfogadod. Ha elutasítod, az oldal és a letöltések ugyanúgy működnek.
+Elutasítom
+Elfogadom
+Adatvédelem és sütik
+Sütibeállítás módosítása
+Az oldal csak akkor használja a Google Analyticset, ha elfogadod. Nincs reklám, regisztráció vagy kitöltendő űrlap.
+Utolsó frissítés
+Ki kezeli az adatokat
+Costantino Cerrotta IC8TEM, az oldal szerzője. Bármilyen kérés esetén:
+Mit rögzítek, ha elfogadod
+Így tudom meg, hol használják a programokat, és mely rendszerekkel érdemes foglalkozni. A Google Analytics rögzíti:
+a meglátogatott oldalakat és azt a webhelyet, ahonnan érkezel;
+az országot és a hozzávetőleges területet az IP-cím alapján;
+az eszköz típusát, az operációs rendszert, a böngészőt és a nyelvet;
+a letöltéseket: program, verzió, rendszer és fájltípus.
+Nem kapom meg a nevedet és a hívójeledet, és az adatokat nem használom reklámra. A jogalap a hozzájárulásod.
+Sütik és a böngésző tárhelye
+a Google Analytics sütijei, csak ha elfogadod. Megkülönböztetik az egyik látogatót a másiktól, és legfeljebb 2 évig maradnak meg.
+A sütikről hozott döntésed: a böngésződben marad, és 180 napig érvényes.
+A választott nyelv: a böngésződben marad.
+Hogyan gondolhatod meg magad
+Bármikor elfogadhatod vagy elutasíthatod, az oldalak alján lévő linkkel is. Ha visszavonod a hozzájárulást, a statisztika leáll, és a Google Analytics sütijei törlődnek a böngésződből.
+Ki kapja meg az adatokat, és mennyi ideig
+A statisztikát a megbízásomból a Google Ireland Limited kezeli. Az adatok az Egyesült Államokban is feldolgozhatók, az EU és az USA közötti Data Privacy Framework alapján. Az egyes látogatókhoz kötött adatok legfeljebb 14 hónapig maradnak a Google Analyticsben.
+A Google adatvédelmi irányelvei
+Más webhelyekről érkező tartalmak
+Az oldalt a GitHub üzemelteti, amely megkapja a látogatók IP-címét. A videók előnézeti képei a YouTube-ról, egyes képek a GitHubról és a shields.io-ról érkeznek: megjelenítésükhöz a böngésző ezekhez a szolgáltatásokhoz kapcsolódik. A letöltések is a GitHubról indulnak.
+A jogaid
+Kérheted tőlem az adataidhoz való hozzáférést, azok helyesbítését, törlését, használatuk korlátozását vagy egy másolatot. Panaszt is tehetsz a felügyeleti hatóságnál:

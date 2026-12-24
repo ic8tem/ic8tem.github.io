@@ -1,0 +1,30 @@
+Puwede ko bang bilangin ang mga bisita?
+Sa cookies ng Google Analytics, nakikita ko kung saang mga bansa galing ang mga bisita at kung aling mga program ang dina-download. Binubuksan ko lang ang mga ito kung papayag ka. Kung tatanggi ka, pareho pa rin ang takbo ng site at ng mga download.
+Tanggihan
+Tanggapin
+Privacy at cookies
+Baguhin ang pasya sa cookies
+Gumagamit lang ang site ng Google Analytics kung papayag ka. Walang patalastas, pagrehistro, o form na pupunan.
+Huling na-update
+Sino ang humahawak ng datos
+Costantino Cerrotta IC8TEM, may-akda ng site. Para sa anumang kahilingan:
+Ano ang itinatala ko kung papayag ka
+Tinutulungan ako nitong malaman kung saan ginagamit ang mga program at kung aling mga system ang sulit pagtrabahuhan. Itinatala ng Google Analytics ang:
+mga pahinang binisita at ang site na pinanggalingan mo;
+bansa at tinatayang lugar, batay sa IP address;
+uri ng device, operating system, browser, at wika;
+mga download: program, bersyon, system, at uri ng file.
+Hindi ko natatanggap ang pangalan o callsign mo, at hindi ko ginagamit ang datos sa patalastas. Ang legal na batayan ay ang pahintulot mo.
+Cookies at memorya ng browser
+cookies ng Google Analytics, kung papayag ka lang. Pinag-iiba nila ang isang bisita sa iba at tumatagal nang hanggang 2 taon.
+Ang pasya mo sa cookies: nananatili sa browser mo at may bisa nang 180 araw.
+Ang wikang pinili mo: nananatili sa browser mo.
+Paano magbago ng isip
+Puwede kang pumayag o tumanggi anumang oras, pati sa link sa ibaba ng bawat pahina. Kung babawiin mo ang pahintulot, hihinto ang estadistika at buburahin sa browser mo ang cookies ng Google Analytics.
+Sino ang tumatanggap ng datos at gaano katagal
+Ang Google Ireland Limited ang namamahala ng estadistika para sa akin. Maaari ding iproseso ang datos sa Estados Unidos, batay sa Data Privacy Framework ng EU at US. Ang datos na nakaugnay sa isang bisita ay nananatili sa Google Analytics nang hindi hihigit sa 14 na buwan.
+Patakaran sa privacy ng Google
+Nilalamang galing sa ibang site
+Naka-host ang site sa GitHub, na tumatanggap ng IP address ng mga bisita. Galing sa YouTube ang mga preview ng video at sa GitHub at shields.io ang ilang larawan: para maipakita ang mga ito, kumokonekta ang browser sa mga serbisyong iyon. Sa GitHub din galing ang mga download.
+Ang mga karapatan mo
+Puwede mong hilingin sa akin na makita, itama, burahin, o limitahan ang paggamit ng datos mo, o makatanggap ng kopya. Puwede ka ring magreklamo sa awtoridad na nangangasiwa:

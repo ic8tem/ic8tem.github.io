@@ -1,0 +1,30 @@
+Ziyaretleri sayabilir miyim?
+Google Analytics çerezleriyle ziyaretlerin hangi ülkelerden geldiğini ve hangi programların indirildiğini görüyorum. Onları yalnızca kabul ederseniz etkinleştiriyorum. Reddederseniz site ve indirmeler aynı şekilde çalışır.
+Reddet
+Kabul et
+Gizlilik ve çerezler
+Çerez tercihini değiştir
+Site, Google Analytics'i yalnızca kabul ederseniz kullanır. Reklam, üyelik veya doldurulacak form yoktur.
+Son güncelleme
+Verileri kim işliyor
+Costantino Cerrotta IC8TEM, sitenin yazarı. Her türlü talep için:
+Kabul ederseniz ne kaydediyorum
+Programların nerede kullanıldığını ve hangi sistemler üzerinde çalışmaya değdiğini bilmeme yarıyor. Google Analytics şunları kaydeder:
+ziyaret edilen sayfalar ve geldiğiniz site;
+IP adresinden çıkarılan ülke ve yaklaşık bölge;
+cihaz türü, işletim sistemi, tarayıcı ve dil;
+indirmeler: program, sürüm, sistem ve dosya türü.
+Adınızı veya çağrı işaretinizi almıyorum ve verileri reklam için kullanmıyorum. Hukuki dayanak sizin onayınızdır.
+Çerezler ve tarayıcı belleği
+Google Analytics çerezleri, yalnızca kabul ederseniz. Bir ziyaretçiyi diğerinden ayırt ederler ve en fazla 2 yıl saklanırlar.
+Çerez tercihiniz: tarayıcınızda kalır ve 180 gün geçerlidir.
+Seçtiğiniz dil: tarayıcınızda kalır.
+Fikrinizi nasıl değiştirirsiniz
+Her sayfanın altındaki bağlantıdan da olmak üzere istediğiniz zaman kabul edebilir veya reddedebilirsiniz. Onayınızı geri çekerseniz istatistikler durur ve Google Analytics çerezleri tarayıcınızdan silinir.
+Verileri kim, ne kadar süreyle alıyor
+İstatistikleri benim adıma Google Ireland Limited yönetir. Veriler, AB ile ABD arasındaki Data Privacy Framework temelinde ABD'de de işlenebilir. Tek bir ziyaretçiye bağlı veriler Google Analytics'te en fazla 14 ay kalır.
+Google Gizlilik Politikası
+Başka sitelerden gelen içerikler
+Site, ziyaretçilerin IP adresini alan GitHub'da barındırılıyor. Video önizlemeleri YouTube'dan, bazı görseller GitHub ve shields.io'dan gelir: bunları göstermek için tarayıcı o hizmetlere bağlanır. İndirmeler de GitHub'dan yapılır.
+Haklarınız
+Benden verilerinize erişim, düzeltme, silme, kullanımının kısıtlanması veya bir kopya isteyebilirsiniz. Denetim makamına şikâyette de bulunabilirsiniz:

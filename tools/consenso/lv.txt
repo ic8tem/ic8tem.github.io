@@ -1,0 +1,30 @@
+Vai drīkstu skaitīt apmeklējumus?
+Ar Google Analytics sīkdatnēm es redzu, no kurām valstīm nāk apmeklējumi un kuras programmas tiek lejupielādētas. Es tās ieslēdzu tikai tad, ja piekrīti. Ja atsakies, vietne un lejupielādes darbojas tāpat.
+Noraidīt
+Pieņemt
+Privātums un sīkdatnes
+Mainīt sīkdatņu izvēli
+Vietne izmanto Google Analytics tikai tad, ja piekrīti. Šeit nav reklāmu, reģistrācijas vai aizpildāmu veidlapu.
+Pēdējoreiz atjaunināts
+Kas apstrādā datus
+Costantino Cerrotta IC8TEM, vietnes autors. Jebkuram pieprasījumam:
+Ko es reģistrēju, ja piekrīti
+Tas man palīdz zināt, kur programmas tiek lietotas un ar kurām sistēmām ir vērts strādāt. Google Analytics reģistrē:
+apmeklētās lapas un vietni, no kuras nāc;
+valsti un aptuveno apgabalu, kas noteikts pēc IP adreses;
+ierīces veidu, operētājsistēmu, pārlūku un valodu;
+lejupielādes: programmu, versiju, sistēmu un faila veidu.
+Es nesaņemu tavu vārdu vai izsaukuma signālu un neizmantoju datus reklāmai. Juridiskais pamats ir tava piekrišana.
+Sīkdatnes un pārlūka atmiņa
+Google Analytics sīkdatnes, tikai ja piekrīti. Tās atšķir vienu apmeklētāju no cita un glabājas līdz 2 gadiem.
+Tava sīkdatņu izvēle: paliek tavā pārlūkā un ir spēkā 180 dienas.
+Izvēlētā valoda: paliek tavā pārlūkā.
+Kā mainīt domas
+Vari piekrist vai atteikties jebkurā brīdī, arī ar saiti katras lapas apakšā. Ja atsauc piekrišanu, statistika apstājas un Google Analytics sīkdatnes tiek dzēstas no tava pārlūka.
+Kas saņem datus un cik ilgi
+Statistiku manā vārdā pārvalda Google Ireland Limited. Datus var apstrādāt arī ASV, pamatojoties uz ES un ASV Data Privacy Framework. Ar atsevišķu apmeklētāju saistītie dati paliek Google Analytics ne ilgāk kā 14 mēnešus.
+Google privātuma politika
+Saturs no citām vietnēm
+Vietni mitina GitHub, kas saņem apmeklētāju IP adresi. Video priekšskatījumi nāk no YouTube, bet daži attēli no GitHub un shields.io: lai tos parādītu, pārlūks savienojas ar šiem pakalpojumiem. Arī lejupielādes nāk no GitHub.
+Tavas tiesības
+Vari man lūgt piekļuvi saviem datiem, to labošanu, dzēšanu, izmantošanas ierobežošanu vai kopiju. Vari arī iesniegt sūdzību uzraudzības iestādei:

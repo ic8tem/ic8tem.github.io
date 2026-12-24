@@ -1,0 +1,30 @@
+Posso contare le visite?
+Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo.
+Rifiuta
+Accetta
+Privacy e cookie
+Cambia la scelta sui cookie
+Il sito usa Google Analytics solo se lo accetti. Non ci sono pubblicità, iscrizioni o moduli da compilare.
+Ultimo aggiornamento
+Chi tratta i dati
+Costantino Cerrotta IC8TEM, autore del sito. Per qualsiasi richiesta:
+Che cosa registro se accetti
+Mi serve per sapere dove vengono usati i programmi e su quali sistemi conviene lavorare. Google Analytics registra:
+le pagine visitate e il sito da cui arrivi;
+il paese e la zona approssimativa, ricavati dall'indirizzo IP;
+il tipo di dispositivo, il sistema operativo, il browser e la lingua;
+i download: programma, versione, sistema e tipo di file.
+Non ricevo il tuo nome né il tuo nominativo, e non uso i dati per la pubblicità. La base giuridica è il tuo consenso.
+Cookie e memoria del browser
+cookie di Google Analytics, solo se accetti. Distinguono un visitatore dall'altro e durano fino a 2 anni.
+La tua scelta sui cookie: resta nel tuo browser e vale 180 giorni.
+La lingua che hai scelto: resta nel tuo browser.
+Come cambiare idea
+Puoi accettare o rifiutare in qualsiasi momento, anche dal link in fondo a ogni pagina. Se ritiri il consenso, le statistiche si fermano e i cookie di Google Analytics vengono cancellati dal tuo browser.
+Chi riceve i dati e per quanto tempo
+Le statistiche sono gestite da Google Ireland Limited per mio conto. I dati possono essere trattati anche negli Stati Uniti, sulla base del Data Privacy Framework tra Unione europea e Stati Uniti. I dati legati al singolo visitatore restano in Google Analytics per non più di 14 mesi.
+Informativa di Google
+Contenuti che arrivano da altri siti
+Il sito è ospitato da GitHub, che riceve l'indirizzo IP di chi lo visita. Le anteprime dei video arrivano da YouTube e alcune immagini da GitHub e shields.io: per mostrarle, il browser si collega a quei servizi. Anche i download partono da GitHub.
+I tuoi diritti
+Puoi chiedermi di accedere ai tuoi dati, correggerli, cancellarli, limitarne l'uso o riceverne una copia. Puoi anche presentare un reclamo all'autorità di controllo:

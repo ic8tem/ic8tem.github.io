@@ -136,16 +136,40 @@ def load(l):  # una voce che manca in una lingua (per esempio una notizia non an
     return {k: ({**EN[k], **t[k]} if isinstance(EN[k], dict) and k in t else t.get(k, EN[k])) for k in EN} | {k: v for k, v in t.items() if k not in EN}
 I = {l: load(l) for l in LANGS}
 
+# ---------- scelta sui cookie e pagina privacy (aggiunta Claude 24/12/2026) ----------
+# testi in tools/consenso/<lingua>.txt, una voce per riga nell'ordine di CONS_KEYS; privacy.html esiste in ogni lingua
+PRIVACY_DATE = "24/12/2026"  # da aggiornare quando cambia il testo dell'informativa
+CONS_KEYS = ["title", "text", "no", "yes", "link", "change", "intro", "upd", "who_h", "who", "what_h", "what", "li1", "li2", "li3", "li4",
+             "what2", "ck_h", "ck_ga", "ck_choice", "ck_lang", "chg_h", "chg", "rec_h", "rec", "rec_l", "oth_h", "oth", "rig_h", "rig"]
+for l in LANGS:
+    lines = open(f"tools/consenso/{l}.txt", encoding="utf-8").read().strip().split("\n")
+    if len(lines) != len(CONS_KEYS) or not all(x.strip() for x in lines): raise ValueError(f"tools/consenso/{l}.txt: {len(lines)} righe, ne servono {len(CONS_KEYS)}")
+    I[l].update({"c_" + k: v.strip() for k, v in zip(CONS_KEYS, lines)})
+def consenso(l, root):  # (link nel piè di pagina, banner con lo script)
+    c = lambda k: html.escape(I[l]["c_" + k])
+    priv = f'{root}{"" if l == "it" else l + "/"}privacy.html'
+    return (f'<p class="pie"><a href="{priv}">{c("link")}</a><button type="button" class="cambia-consenso">{c("change")}</button></p>',
+            f'<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">{c("title")}</strong>'
+            f'<p>{c("text")} <a href="{priv}">{c("link")}</a></p></div><div class="scelte"><button type="button" id="consenso-no">{c("no")}</button>'
+            f'<button type="button" id="consenso-si">{c("yes")}</button></div></section>\n<script src="{root}assets/consenso.js?v=1"></script>')
+PRIV = open("tools/privacy.tpl.html", encoding="utf-8").read()
+for l in LANGS:
+    root = "" if l == "it" else "../"
+    opts = "".join(f'<option value="{root}{"" if x == "it" else x + "/"}privacy.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
+    alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}privacy.html">' for x in LANGS)
+    out = (PRIV.replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{ROOT}}", root).replace("{{DATE}}", PRIVACY_DATE)
+               .replace("{{LANGOPTS}}", opts).replace("{{ALTERNATES}}", alts).replace("{{CONSENSO}}", "\n".join(consenso(l, root))))
+    out = re.sub(r"\{\{(\w+)\}\}", lambda m: html.escape(I[l][m.group(1)]), out)
+    dest = "privacy.html" if l == "it" else f"{l}/privacy.html"
+    os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
+    open(dest, "w", encoding="utf-8").write(out)
+print("privacy.html x", len(LANGS))
+
 # ---------- program pages, one per language ----------
 # Body: src/readmes/<lang>/<file>.md (translation, first line "<!-- src: <sha1 of the English README> -->"),
 # otherwise the English README src/readmes/<file>.md with a note. Italian lives at programs/, the others at <lang>/programs/.
 import hashlib
 PAGE = open("tools/program.tpl.html", encoding="utf-8").read()
-FONTS = {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700",
-         "zh-tw": "&family=Noto+Sans+TC:wght@400;700", "ko": "&family=Noto+Sans+KR:wght@400;700", "ar": "&family=Noto+Sans+Arabic:wght@400;600",
-         "ur": "&family=Noto+Sans+Arabic:wght@400;600", "he": "&family=Noto+Sans+Hebrew:wght@400;600", "bn": "&family=Noto+Sans+Bengali:wght@400;600",
-         "th": "&family=Noto+Sans+Thai:wght@400;600", "el": "&family=Noto+Sans:wght@400;600", "ru": "&family=Noto+Sans:wght@400;600",
-         "uk": "&family=Noto+Sans:wght@400;600"}
 def prep(md, repo):
     md = re.sub(r"(?m)^\[Italiano\]\(README\.md\).*\n", "", md)       # language switcher of the README
     md = re.sub(r"(?m)^!\[[^\]]*\]\([^)]*splash[^)]*\)\s*\n", "", md)  # niente immagine di avvio (splash) nelle pagine: solo schermate vere
@@ -173,7 +197,7 @@ for fname, repo, slug, title, tag in PROGS:
         out = (PAGE.replace("{{TITLE}}", html.escape(title)).replace("{{TAG}}", html.escape(t.get(f"tag_{slug}", tag)))
                    .replace("{{REPO}}", repo).replace("{{SLUG}}", slug).replace("{{NOTE}}", f'<p class="note">{note}</p>')
                    .replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{PATH}}", path)
-                   .replace("{{ROOT}}", "../" if l == "it" else "../../").replace("{{FONTS}}", FONTS.get(l, ""))
+                   .replace("{{ROOT}}", "../" if l == "it" else "../../").replace("{{CONSENSO}}", "\n".join(consenso(l, "../" if l == "it" else "../../")))
                    .replace("{{LANGOPTS}}", opts).replace("{{ARTDIR}}", artdir).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", prep(md, repo)))
         out = re.sub(r"\{\{(\w+)\}\}", lambda m: e(m.group(1)), out)
         dest = f"{path}programs/{slug}.html"
@@ -190,7 +214,7 @@ for slug, tk, dk in ARTICLES:
         opts = "".join(f'<option value="{up}{"" if x == "it" else x + "/"}articoli/{slug}.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in ("it", "en"))
         alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}articoli/{slug}.html">' for x in ("it", "en"))
         out = (ART.replace("{{TITLE}}", html.escape(t[tk])).replace("{{DESC}}", html.escape(t[dk])).replace("{{SLUG}}", slug)
-                  .replace("{{LANG}}", l).replace("{{DIR}}", "ltr").replace("{{PATH}}", path).replace("{{ROOT}}", up).replace("{{FONTS}}", "")
+                  .replace("{{LANG}}", l).replace("{{DIR}}", "ltr").replace("{{PATH}}", path).replace("{{ROOT}}", up).replace("{{CONSENSO}}", "\n".join(consenso(l, up)))
                   .replace("{{LANGOPTS}}", opts).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", open(f"src/articles/{slug}.{l}.html", encoding="utf-8").read()))
         out = re.sub(r"\{\{(\w+)\}\}", lambda m: html.escape(t[m.group(1)], quote=False), out)
         os.makedirs(f"{path}articoli", exist_ok=True)
@@ -282,15 +306,9 @@ for l in LANGS:
     alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}">' for x in LANGS)
     jsT = json.dumps({"js": t["js"], "sys": t["sys"], "kind": t["kind"]}, ensure_ascii=False)
     out = TPL
-    fam = "family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600"
-    fam += {"hi": "&family=Noto+Sans+Devanagari:wght@400;600", "ja": "&family=Noto+Sans+JP:wght@400;700", "zh": "&family=Noto+Sans+SC:wght@400;700",
-            "zh-tw": "&family=Noto+Sans+TC:wght@400;700", "ko": "&family=Noto+Sans+KR:wght@400;700", "ar": "&family=Noto+Sans+Arabic:wght@400;600",
-            "ur": "&family=Noto+Sans+Arabic:wght@400;600", "he": "&family=Noto+Sans+Hebrew:wght@400;600", "bn": "&family=Noto+Sans+Bengali:wght@400;600",
-            "th": "&family=Noto+Sans+Thai:wght@400;600", "el": "&family=Noto+Sans:wght@400;600", "ru": "&family=Noto+Sans:wght@400;600",
-            "uk": "&family=Noto+Sans:wght@400;600"}.get(l, "")
-    fontlink = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-                f'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?{fam}&display=swap">')
-    rep = {"fontlink": fontlink, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT,
+    fontlink = f'<link rel="stylesheet" href="{root}assets/fonts/plex.css?v=1">'
+    clink, cbox = consenso(l, root)
+    rep = {"fontlink": fontlink, "CONSENSO_LINK": clink, "CONSENSO_BOX": cbox, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT,
            "art_ott": "articoli/nbmodes-ottimizzazioni.html" if l == "it" else root + "en/articoli/nbmodes-ottimizzazioni.html"}
     for k, v in rep.items(): out = out.replace("{{" + k + "}}", v)
     def sub(m):
