@@ -1,5 +1,5 @@
 // IC8TEM'S SOFTWARE FARM – language picker and download finder
-var LANGS = ['it','en','fr','de','es','pt','pt-br','hi','ja','zh','zh-tw','id','ru','uk','pl','cs','sk','hu','ro','el','nl','sv','da','nb','is','et','lv','lt','tr','ar','he','ur','bn','th','ko','tl','af'];
+var LANGS = ['it','en','fr','de','es','pt','pt-br','hi','ja','zh','zh-tw','id','ru','uk','pl','cs','sk','sl','hu','ro','el','nl','sv','da','nb','is','et','lv','lt','tr','ar','he','ur','bn','th','ko','tl','af'];
 // codice del browser -> lingua del sito (pt-BR, zh-TW/HK, norvegese, filippino)
 function siteLang(n){ n = (n || 'it').toLowerCase(); if (n === 'pt-br') return 'pt-br'; if (/^zh-(tw|hk|mo|hant)/.test(n)) return 'zh-tw';
   var b = n.slice(0,2); return {no:'nb', nn:'nb', fi:'en', iw:'he'}[b] || (n.indexOf('fil') === 0 ? 'tl' : b); }

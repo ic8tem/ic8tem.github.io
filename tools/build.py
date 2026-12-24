@@ -126,8 +126,8 @@ open("assets/downloads.js", "w", encoding="utf-8").write(js)
 print("assets/downloads.js", len(rows), "files")
 
 # ---------- home page in every language ----------
-LANGS = ["it", "en", "fr", "de", "es", "pt", "pt-br", "hi", "ja", "zh", "zh-tw", "id",  # le 37 lingue dei programmi
-         "ru", "uk", "pl", "cs", "sk", "hu", "ro", "el", "nl", "sv", "da", "nb", "is", "et", "lv", "lt",
+LANGS = ["it", "en", "fr", "de", "es", "pt", "pt-br", "hi", "ja", "zh", "zh-tw", "id",  # le 38 lingue dei programmi
+         "ru", "uk", "pl", "cs", "sk", "sl", "hu", "ro", "el", "nl", "sv", "da", "nb", "is", "et", "lv", "lt",
          "tr", "ar", "he", "ur", "bn", "th", "ko", "tl", "af"]
 RTL = {"ar", "he", "ur"}
 EN = json.load(open("tools/i18n/en.json", encoding="utf-8"))

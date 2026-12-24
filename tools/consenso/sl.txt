@@ -1,0 +1,30 @@
+Ali smem šteti obiske?
+S piškotki Google Analytics vidim, iz katerih držav prihajajo obiski in kateri programi se prenašajo. Vklopim jih samo, če jih sprejmete. Če jih zavrnete, spletno mesto in prenosi delujejo enako.
+Zavrni
+Sprejmi
+Zasebnost in piškotki
+Spremenite izbiro o piškotkih
+To spletno mesto uporablja Google Analytics samo, če ga sprejmete. Ni oglasov, prijav ali obrazcev za izpolnjevanje.
+Zadnja posodobitev
+Kdo obdeluje podatke
+Costantino Cerrotta IC8TEM, avtor spletnega mesta. Za vsako zahtevo:
+Kaj zabeležim, če sprejmete
+Pomaga mi vedeti, kje se programi uporabljajo in na katerih sistemih se splača delati. Google Analytics zabeleži:
+strani, ki jih obiščete, in spletno mesto, s katerega ste prišli;
+vašo državo in približno območje, določena iz naslova IP;
+vrsto naprave, operacijski sistem, brskalnik in jezik;
+prenose: program, različico, sistem in vrsto datoteke.
+Vašega imena ali klicnega znaka ne prejmem in podatkov ne uporabljam za oglaševanje. Pravna podlaga je vaša privolitev.
+Piškotki in shramba brskalnika
+Piškotki Google Analytics, samo če jih sprejmete. Obiskovalce ločijo med seboj in trajajo do 2 leti.
+Vaša izbira o piškotkih: ostane v vašem brskalniku in velja 180 dni.
+Jezik, ki ste ga izbrali: ostane v vašem brskalniku.
+Kako si premislite
+Sprejmete ali zavrnete lahko kadarkoli, tudi s povezavo na dnu vsake strani. Če privolitev prekličete, se statistika ustavi, piškotki Google Analytics pa se izbrišejo iz vašega brskalnika.
+Kdo prejme podatke in za koliko časa
+Statistiko v mojem imenu obdeluje Google Ireland Limited. Podatki se lahko obdelujejo tudi v Združenih državah v skladu z okvirom za varstvo podatkov med EU in ZDA. Podatki, vezani na posameznega obiskovalca, ostanejo v Google Analytics največ 14 mesecev.
+Googlov pravilnik o zasebnosti
+Vsebina z drugih spletnih mest
+Spletno mesto gosti GitHub, ki prejme naslov IP obiskovalcev. Predogledi videoposnetkov prihajajo z YouTuba, nekatere slike pa z GitHuba in shields.io: za njihov prikaz se vaš brskalnik poveže s temi storitvami. Tudi prenosi prihajajo z GitHuba.
+Vaše pravice
+Zahtevate lahko dostop do svojih podatkov, njihov popravek, izbris, omejitev uporabe ali kopijo. Pritožbo lahko vložite tudi pri nadzornem organu:
