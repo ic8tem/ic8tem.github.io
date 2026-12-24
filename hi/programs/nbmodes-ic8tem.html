@@ -75,7 +75,7 @@
 <h1>NBMODES-IC8TEM</h1>
 <p>NBMODES-IC8TEM is a program for narrow-band amateur radio digital modes (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR and more), by <strong>Costantino Cerrotta • IC8TEM</strong>.</p>
 <blockquote>
-<p><strong>Version 1.13.0.</strong> Download it from the <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> page: Windows 64-bit (Windows 7 SP1 too), Windows 32-bit, macOS (Apple Silicon and Intel) and Linux (deb, AppImage, Arch). The packages other than Windows 64-bit are added as soon as they are built and still need testing.</p>
+<p><strong>Version 1.14.0.</strong> Download it from the <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> page: Windows 64-bit (Windows 7 SP1 too), Windows 32-bit, macOS (Apple Silicon and Intel) and Linux (deb, AppImage, Arch). The packages other than Windows 64-bit are added as soon as they are built and still need testing.</p>
 <p><strong>Q65 and JT65</strong> are included but off by default, because they are not yet tested on the air: they unlock after a warning. To help, write to ic8tem@gmail.com or support the project on <a href="https://ko-fi.com/ic8tem">Ko-fi</a>.</p>
 </blockquote>
 <h3>A modified version of WSJT-X</h3>
@@ -89,9 +89,9 @@
 </ul>
 <h3>License</h3>
 <p>Free software under the <strong>GNU General Public License version 3</strong> (see <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/COPYING">COPYING</a>), like WSJT-X. Every published version is built by GitHub Actions from the source in this repository, which stays available for every version. No warranty.</p>
-<p>WSJT-X © 2001-2026 K1JT, G4WJS and the WSJT Development Group (GPLv3); changes and new code © 2026 Costantino Cerrotta IC8TEM (GPLv3). Third-party code and data: see the table above (JTDX, Decodium, MadModem, MSHV, UHSDR noise blanker by DL2FW (GPLv3), WSJT-Z ideas, VU2CPL ports, ic7610ftdi by DF7CB (MIT), FSK441-PLUS by GW4WND (MIT, ideas), JTSkimmer by VE3NEA (GPLv3, ideas), Club Log Universal Listener by IK2JUB (MIT, ideas), Hamlib, Qt, FFTW, Boost, QCustomPlot, QDarkStyleSheet (MIT), Inter fonts (SIL OFL 1.1); CALL3.TXT, cty.dat, state_data.bin (JTDX), LoTW, G7VRD, PSKReporter). Everything else is IC8TEM's own work (written with the help of Claude, Anthropic); the full file-by-file list, with licences and a check against the conditions on the use of the names FT8 and FT4, is in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a> (Italian).</p>
+<p>WSJT-X © 2001-2026 K1JT, G4WJS and the WSJT Development Group (GPLv3); changes and new code © 2026 Costantino Cerrotta IC8TEM (GPLv3). Third-party code and data: see the table above (JTDX, Decodium (ideas only), MadModem, MSHV, UHSDR noise blanker by DL2FW (GPLv3), WSJT-Z ideas, VU2CPL ports, ic7610ftdi by DF7CB (MIT), FSK441-PLUS by GW4WND (MIT, ideas), JTSkimmer by VE3NEA (GPLv3, ideas), Club Log Universal Listener by IK2JUB (MIT, ideas), Hamlib, Qt, FFTW, Boost, QCustomPlot, QDarkStyleSheet (MIT), Inter fonts (SIL OFL 1.1); CALL3.TXT, cty.dat, state_data.bin (JTDX), LoTW, G7VRD, PSKReporter). Everything else is IC8TEM's own work (written with the help of Claude, Anthropic); the full file-by-file list, with licences and a check against the conditions on the use of the names FT8 and FT4, is in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a> (Italian).</p>
 <h3>CPU, GPU and RAM optimizations</h3>
-<p>NBMODES-IC8TEM is designed for old PCs too: Windows 7, 4 GB of RAM, 2 cores. These are the optimizations measured from 1.9.0 to 1.13.0.</p>
+<p>NBMODES-IC8TEM is designed for old PCs too: Windows 7, 4 GB of RAM, 2 cores. These are the optimizations measured from 1.9.0 to 1.14.0.</p>
 <h4>CPU</h4>
 <table>
 <thead>
@@ -156,6 +156,11 @@
 <td>1.13.0</td>
 <td>Program start-up</td>
 <td>20.4 → 15.6 s of CPU</td>
+</tr>
+<tr>
+<td>1.14.0</td>
+<td>FT8 decoder with 2 threads, same lines found</td>
+<td>4.78 → 1.88 s (−61%)</td>
 </tr>
 </tbody>
 </table>
@@ -260,7 +265,6 @@
 <li><strong>Committed memory</strong> is what the system reserves for the program. Where the table says "committed", the RAM actually in use stayed almost the same.</li>
 <li><strong>Test PC.</strong> Measured on an Intel i7-7700, often limited to 2 cores and busy with other work: the ratio between before and after matters, not the number itself. They have not yet been repeated on a real Windows 7 PC with 4 GB.</li>
 <li><strong>One extra cost.</strong> Since 1.11.0 decoding goes up to 4000 Hz, with about 11% more CPU in FT8. If the PC cannot keep up, NBMODES goes back to 3000 Hz by itself.</li>
-<li><strong>Decodium</strong> is only in the Windows packages.</li>
 </ul>
 <p>The same text on its own page: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/OPTIMIZATIONS.md">docs/OPTIMIZATIONS.md</a>.</p>
 <h3>Thanks</h3>

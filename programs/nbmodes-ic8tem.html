@@ -76,7 +76,7 @@
 <p><strong>Italiano</strong> · <a href="#english">English</a></p>
 <p>NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di <strong>Costantino Cerrotta • IC8TEM</strong>.</p>
 <blockquote>
-<p><strong>Versione 1.13.0.</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.</p>
+<p><strong>Versione 1.14.0.</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.</p>
 <p><strong>Q65 e JT65</strong> ci sono ma sono spenti di serie, perché non ancora collaudati in aria: si sbloccano dopo un avviso. Chi vuole collaborare può scrivere a ic8tem@gmail.com o sostenere il progetto su <a href="https://ko-fi.com/ic8tem">Ko-fi</a>.</p>
 </blockquote>
 <h2>Versione modificata di WSJT-X</h2>
@@ -128,18 +128,6 @@
 <td>WSJT-X (K9AN, K1JT) e varianti JTDX (UA3DJY)</td>
 <td>GPLv3</td>
 <td>già nella beta8</td>
-</tr>
-<tr>
-<td>superldpc, passaggio LDPC in più per FT8 (<code>lib/superldpc</code>)</td>
-<td>Decodium 4.0 Core Shannon — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>. Decoder scritto da Martino Merola IU8LMC (da agosto 2026 come «fastldpc», rinominato il 17/09; revisioni del 17/11; versione SSE2 il 25/11). Di Salvatore Raccampo 9H1SR, manutentore di Decodium con IU8LMC: unità AVX2 separata con ricaduta sul decoder generico e versione NEON per ARM64 (Decodium 1.0.599), correzione del crash sulle CPU senza AVX2 (1.0.638 e 1.0.1009). Codice LDPC(174,91), CRC-14 e decoder BP+OSD di partenza: Steve Franke K9AN, Bill Somerville G4WJS e Joe Taylor K1JT (WSJT-X, QEX 2020); ricerca a coppie modellata su <code>osd174_91</code> di WSJT-X; tabelle verificate bit per bit su <code>constants.c</code> di ft8_lib (Karlis Goba YL3JG, MIT)</td>
-<td>GPLv3</td>
-<td>file copiati, vedi <code>lib/superldpc/ORIGINE.txt</code>; adattamento a NBMODES (scelta AVX2/SSE2, innesto nel decoder multithread, controllo di coerenza AP) di IC8TEM</td>
-</tr>
-<tr>
-<td>Fase tardiva FT8/FT4, terza fonte (<code>decodium/nbmodes-decodium.exe</code>)</td>
-<td>Decodium 4.0 Core Shannon — Martino Merola IU8LMC e Salvatore Raccampo 9H1SR — <a href="https://github.com/iu8lmc/Decodium-4.0-Core-Shannon">https://github.com/iu8lmc/Decodium-4.0-Core-Shannon</a>, commit 94c6f44</td>
-<td>GPLv3</td>
-<td>programma <code>jt9</code> compilato a parte con Qt6 dalla CI, con la piccola modifica di <code>tools/decodium-jt9-patch.py</code> (symspec_ su symspec_update, decodedtext.cpp nel bersaglio); eseguito come processo separato</td>
 </tr>
 <tr>
 <td>Recupero del drift FT8/FT4 (<code>lib/nbm_ftdrift.hpp</code>, <code>lib/nbm_ft8drift.cpp</code>)</td>
@@ -282,7 +270,7 @@
 <p><strong>Tutto il resto è lavoro di IC8TEM</strong> (scritto con l'aiuto di Claude, Anthropic): Multi Answer a slot simultanei, fase tardiva, Caccia W&amp;P+, viste e disposizioni, filtri, TCI, temi, ricezione da SDR, FT8 Activity, Hound automatico, aggancio e molto altro. Nel sorgente le parti di IC8TEM sono segnate <code>NBMODES-IC8TEM</code> o <code>IC8TEM</code>. L'elenco completo, file per file, con le licenze e il confronto con le condizioni sull'uso dei nomi FT8 e FT4: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>.</p>
 <p>Se trovi un tuo lavoro qui senza il giusto riconoscimento, scrivi a IC8TEM: verrà corretto.</p>
 <h2>Ottimizzazioni di CPU, GPU e RAM</h2>
-<p>NBMODES-IC8TEM è pensato anche per PC vecchi: Windows 7, 4 GB di RAM, 2 core. Queste sono le ottimizzazioni misurate dalla 1.9.0 alla 1.13.0.</p>
+<p>NBMODES-IC8TEM è pensato anche per PC vecchi: Windows 7, 4 GB di RAM, 2 core. Queste sono le ottimizzazioni misurate dalla 1.9.0 alla 1.14.0.</p>
 <h3>CPU</h3>
 <table>
 <thead>
@@ -347,6 +335,11 @@
 <td>1.13.0</td>
 <td>Avvio del programma</td>
 <td>20,4 → 15,6 s di CPU</td>
+</tr>
+<tr>
+<td>1.14.0</td>
+<td>Decoder FT8 con 2 thread, stesse righe trovate</td>
+<td>4,78 → 1,88 s (−61%)</td>
 </tr>
 </tbody>
 </table>
@@ -451,7 +444,6 @@
 <li><strong>Memoria impegnata</strong> è quella che il sistema riserva al programma. Dove è scritto «impegnata», la RAM davvero in uso è rimasta quasi uguale.</li>
 <li><strong>PC di prova.</strong> Le misure sono fatte su un Intel i7-7700, spesso limitato a 2 core e carico di altri lavori: conta il rapporto fra prima e dopo, non il numero in sé. Su un vero PC con Windows 7 e 4 GB non sono ancora state fatte.</li>
 <li><strong>Un costo in più.</strong> Dalla 1.11.0 si decodifica fino a 4000 Hz, con circa l'11% di CPU in più in FT8. Se il PC non ce la fa, NBMODES torna da solo a 3000 Hz.</li>
-<li><strong>Decodium</strong> è solo nei pacchetti per Windows.</li>
 </ul>
 <p>Lo stesso testo da solo: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/OTTIMIZZAZIONI.md">docs/OTTIMIZZAZIONI.md</a>.</p>
 <h2>Ringraziamenti</h2>
