@@ -8,6 +8,8 @@ NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamat
 > **Versione 1.16.0.** Si scarica dalla pagina [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases): Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.
 >
 > **Q65 e JT65** sono sempre abilitati dalla 1.15.0, come gli altri modi. I riscontri dall'aria sono benvenuti: scrivi a ic8tem@gmail.com o sostieni il progetto su [Ko-fi](https://ko-fi.com/ic8tem).
+>
+> **Novità (25/12/2026): che cos'è la metrica di Bessel nel Q65.** Un documento con figure spiega come NBMODES legge i segnali deboli e stretti, quanto si guadagna e quanto costa: PDF in [italiano](docs/Q65-BESSEL-it.pdf), [inglese](docs/Q65-BESSEL-en.pdf) e [tedesco](docs/Q65-BESSEL-de.pdf). I numeri vengono da segnali simulati: mancano ancora le prove in aria.
 
 ## Versione modificata di WSJT-X
 

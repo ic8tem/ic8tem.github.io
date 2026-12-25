@@ -5,6 +5,8 @@ NBMODES-IC8TEM is a program for narrow-band amateur radio digital modes (FT8, FT
 > **Version 1.16.0.** Download it from the [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases) page: Windows 64-bit (Windows 7 SP1 too), Windows 32-bit, macOS (Apple Silicon and Intel) and Linux (deb, AppImage, Arch). The packages other than Windows 64-bit are added as soon as they are built and still need testing.
 >
 > **Q65 and JT65** are always enabled since 1.15.0, like the other modes. On-air reports are welcome: write to ic8tem@gmail.com or support the project on [Ko-fi](https://ko-fi.com/ic8tem).
+>
+> **News (25 December 2026): what the Bessel metric is in Q65.** A document with pictures explains how NBMODES reads weak, narrow signals, what you gain and what it costs: PDF in [Italian](docs/Q65-BESSEL-it.pdf), [English](docs/Q65-BESSEL-en.pdf) and [German](docs/Q65-BESSEL-de.pdf). The numbers come from simulated signals: on-air tests are still to come.
 
 ### A modified version of WSJT-X
 
