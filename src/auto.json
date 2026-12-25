@@ -97,7 +97,7 @@
    "readme": "README.md#english",
    "main": [
     "-win(dows)?-x64-setup\\.exe$",
-    "-linux-x64\\.tar\\.gz$",
+    "-x86_64\\.AppImage$",
     "(apple-silicon|osx-arm64)\\.dmg$",
     "(mac-intel|osx-x64)\\.dmg$"
    ],
@@ -123,7 +123,7 @@
    "readme": "README.md#english",
    "main": [
     "-windows-x64-setup\\.exe$",
-    "-linux-x64\\.tar\\.gz$",
+    "-x86_64\\.AppImage$",
     "apple-silicon\\.dmg$",
     "mac-intel\\.dmg$"
    ],

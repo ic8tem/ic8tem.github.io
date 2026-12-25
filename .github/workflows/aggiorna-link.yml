@@ -7,6 +7,9 @@ on:
   schedule:
     - cron: "23 */3 * * *"
   workflow_dispatch:
+  push:  # testi o modelli cambiati: rigenera subito le pagine
+    branches: [ main ]
+    paths: [ "tools/**", "src/auto.json" ]
 
 permissions:
   contents: write
