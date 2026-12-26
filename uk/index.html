@@ -190,7 +190,7 @@
       <div class="txt">
         <h3 class="pname">YAEC</h3>
         <div class="tag">Yet Another EME Calc <span class="ver">1.9.23</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
-        <p>Плануйте EME-зв'язки: положення Місяця для вашого локатора і спільні вікна з DX-станцією, доплер і корекція частоти, деградація (DGRD), енергетика лінії для Яґі й параболічних антен, шум неба та Сонця. «Мій горизонт»: реальний профіль вашого рельєфу з даних висот, зі шляхом Місяця і точним часом його сходу й заходу за перешкоди. 37 мов.</p>
+        <p>Плануйте EME-зв'язки: положення Місяця для вашого локатора і спільні вікна з DX-станцією, доплер і корекція частоти, деградація (DGRD), енергетика лінії для Яґі й параболічних антен, шум неба та Сонця. «Мій горизонт»: реальний профіль вашого рельєфу з даних висот, зі шляхом Місяця і точним часом його сходу й заходу за перешкоди. 38 мов.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">Усі системи</a></div>
         <div class="links"><a href="programs/yaec.html">Повний опис</a><a href="?p=YAEC#download">Усі файли</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">Посібники та поради</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -200,7 +200,7 @@
       <div class="txt">
         <h3 class="pname">E-LAYER ANALYZER</h3>
         <div class="tag">Поширення УКХ через шар E <span class="ver">0.9.5</span> <span class="bbadge">28 → 144 MHz</span></div>
-        <p>Спорадичний шар E (також багатострибковий і міжконтинентальний), FAI, метеорне розсіювання (з вбудованим YA-MS) і радіоаврора; іонозонди GIRO наживо та хмари Es у часі. 35 мов, оновлюється сама.</p>
+        <p>Спорадичний шар E (також багатострибковий і міжконтинентальний), FAI, метеорне розсіювання (з вбудованим YA-MS) і радіоаврора; іонозонди GIRO наживо та хмари Es у часі. 38 мов, оновлюється сама.</p>
         <div class="dl"><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=E-LAYER-ANALYZER#download">Усі системи (також експериментальна FreeBSD)</a></div>
         <div class="links"><a href="programs/e-layer-analyzer.html">Повний опис</a><a href="?p=E-LAYER-ANALYZER#download">Усі файли</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -264,8 +264,32 @@
   <div class="news">
     <article class="item">
       <time>26/12/2026</time>
+      <h3>📄 Що таке метрика Бесселя в Q65</h3>
+      <p>Документ з малюнками пояснює, як NBMODES-IC8TEM читає слабкі та вузькі сигнали в Q65, який виграш і чого він коштує. PDF італійською, англійською та німецькою. Цифри отримано на змодельованих сигналах: випробування в ефірі ще попереду.</p>
+      <div class="links"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+    </article>
+    <article class="item">
+      <time>26/12/2026</time>
+      <h3>🪟 Вікна повертаються на своє місце</h3>
+      <p>YA-NEC 1.12.2, YA-MS 1.9.3, E-LAYER ANALYZER 0.9.5, YA-ROT 1.1.2: вікно запам'ятовує розмір, положення та монітор; якщо екран змінився, воно зменшується й повертається в його межі.</p>
+      <div class="links"><a href="https://github.com/ic8tem/YA-NEC/releases/latest">⬇️ YA-NEC</a><a href="https://github.com/ic8tem/YA-MS/releases/latest">⬇️ YA-MS</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/latest">⬇️ E-LAYER ANALYZER</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+    </article>
+    <article class="item">
+      <time>26/12/2026</time>
+      <h3>☄️ YA-PING 0.4.0</h3>
+      <p>YA-PING 0.4.0: MSK144 у реальному часі: кожен пінг декодується одразу; макроси повідомлень; Auto Seq також у FSK441, JTMS, ISCAT і JT6M; напрямки HOT A і HOT B одним клацанням передаються в YA-ROT або PstRotator. Перед виходом в ефір перевірте роботу на еквівалент антени.</p>
+      <div class="links"><a href="programs/ya-ping.html">YA-PING</a><a href="https://github.com/ic8tem/YA-PING">GitHub YA-PING</a><a href="https://github.com/ic8tem/YA-PING/releases/tag/v0.4.0">Що нового</a><a href="https://github.com/ic8tem/YA-PING/releases/latest">⬇️ YA-PING</a></div>
+    </article>
+    <article class="item">
+      <time>26/12/2026</time>
+      <h3>🖥️ IP-DESK-CTRL 0.7.4</h3>
+      <p>IP-DESK-CTRL 0.7.4: кнопка «Буфер обміну» визначає, чи передаються скопійовані текст, зображення та файли між двома ПК; тих, хто лише дивиться, більше не відключає через бездіяльність; вилучено два сервери MQTT, які не відповідали.</p>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Що нового</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+    </article>
+    <article class="item">
+      <time>26/12/2026</time>
       <h3>🌍 YAEC 1.9.23</h3>
-      <p>YAEC 1.9.23: it now speaks 38 languages, with Slovenian in both manuals too. The window remembers its size, position and monitor and, if it does not fit the screen, shrinks and moves back inside. On the main screen the Dgrd box is called DEGRADATION, with a more visible title and the minimum and maximum always in view. The top bar has GitHub and Ko-fi buttons. If you already have YAEC, it updates itself, also on the Mac.</p>
+      <p>YAEC 1.9.23: вікно запам'ятовує розмір, положення та монітор; якщо екран змінився, воно зменшується й повертається в його межі. YAEC тепер має посібники й словенською.</p>
       <div class="links"><a href="programs/yaec.html">YAEC</a><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.23">Що нового</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC 1.9.23</a></div>
     </article>
     <article class="item">
