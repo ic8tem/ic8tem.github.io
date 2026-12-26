@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 av Costantino IC8TEM
 
-Kalkylator för radioamatörer som kör EME (Jord–Måne–Jord) från 50 MHz till 23 cm (1296 MHz): månens position och riktfönster inom gränserna för den egna antennen, planering av dagarna med bäst Dgrd, länkbudget för EME med yagi eller parabol, himmels- och solbrus, databas över koaxialkablar och handböcker om EME. För Windows, Linux och macOS, på 37 språk. Banden över 432 MHz håller på att färdigställas, men DGRD beräknas redan korrekt på alla frekvenser.
+Kalkylator för radioamatörer som kör EME (Jord–Måne–Jord) från 50 MHz till 23 cm (1296 MHz): månens position och riktfönster inom gränserna för den egna antennen, planering av dagarna med bäst Dgrd, länkbudget för EME med yagi eller parabol, himmels- och solbrus, databas över koaxialkablar och handböcker om EME. För Windows, Linux och macOS, på 38 språk. Banden över 432 MHz håller på att färdigställas, men DGRD beräknas redan korrekt på alla frekvenser.
 Källkod och nedladdning: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALLATION – WINDOWS
@@ -59,6 +59,9 @@ Fel, bättre data, översättningar: ccerrotta@gmail.com · ic8tem@gmail.com · 
 
 Versioner före 1.0 kallas beta.
 
+- 1.9.23 - Handböcker även på slovenska (38 kompletta språk); fönstret minns storlek, position, maximerat läge och skärm och krymper och flyttas tillbaka om det inte får plats; rutan FÖRSÄMRING med min och max alltid synliga och namnet uppdaterat i hjälpen; teknisk handbok uppdaterad om handböckerna i programmet.
+- 1.9.22 - Knappar för GitHub och Ko-fi i det övre fältet.
+- 1.9.21 - Nytt språk: slovenska (38 totalt).
 - 1.9.20 - Huvudskärm: Dgrd-rutan heter nu FÖRSÄMRING, större och i fetstil, i stället för HIMMEL OCH GEOMETRI.
 - 1.9.19 - macOS: YAEC kan nu även installeras med Homebrew (brew install --cask ic8tem/tap/yaec, med Mono och XQuartz); med den inbyggda Mono för Apple Silicon, som Homebrews, stängdes YAEC så fort fönstret visades (Mono-fel i XGetIMValues): startprogrammet stänger nu av inmatningsmetoden XIM, som språk med latinska alfabetet inte behöver.
 - 1.9.18 - macOS: installation med ett enda Terminal-kommando (det installerar även Mono, XQuartz och vid behov Rosetta); startprogrammet i YAEC.app letar efter uppdateringar och installerar dem innan Mono startar, även när den installerade versionen inte startar; om YAEC stannar vid starten skickar ett klick en felrapport till författaren (på GitHub eller via e-post), som du läser innan den skickas och som inte innehåller ditt användarnamn.

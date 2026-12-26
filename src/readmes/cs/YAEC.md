@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 připravil Costantino IC8TEM
 
-Kalkulátor pro radioamatéry pracující přes EME (Země–Měsíc–Země) od 50 MHz po 23 cm (1296 MHz): poloha Měsíce a okna zamíření podle limitů vlastní antény, plánování dnů s nejlepší Dgrd, bilance spojení EME s anténami yagi nebo parabolami, šum oblohy a Slunce, databáze koaxiálních kabelů a příručky o EME. Pro Windows, Linux a macOS, ve 37 jazycích. Pásma nad 432 MHz se dokončují, ale DGRD se již počítá správně na každém kmitočtu.
+Kalkulátor pro radioamatéry pracující přes EME (Země–Měsíc–Země) od 50 MHz po 23 cm (1296 MHz): poloha Měsíce a okna zamíření podle limitů vlastní antény, plánování dnů s nejlepší Dgrd, bilance spojení EME s anténami yagi nebo parabolami, šum oblohy a Slunce, databáze koaxiálních kabelů a příručky o EME. Pro Windows, Linux a macOS, ve 38 jazycích. Pásma nad 432 MHz se dokončují, ale DGRD se již počítá správně na každém kmitočtu.
 Zdrojový kód a stažení: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALACE – WINDOWS
@@ -59,6 +59,9 @@ Chyby, lepší data, překlady: ccerrotta@gmail.com · ic8tem@gmail.com · www.q
 
 Verze před 1.0 se nazývají beta.
 
+- 1.9.23 - Příručky také ve slovinštině (38 úplných jazyků); okno si pamatuje velikost, polohu, maximalizaci a monitor, a když se nevejde na obrazovku, zmenší se a vrátí se na ni; rámeček DEGRADACE s vždy viditelným min a max a aktualizovaným názvem v nápovědě; technická příručka aktualizována o příručkách v programu.
+- 1.9.22 - Tlačítka GitHub a Ko-fi v horní liště.
+- 1.9.21 - Nový jazyk: slovinština (celkem 38).
 - 1.9.20 - Hlavní obrazovka: rámeček Dgrd má nyní nadpis DEGRADACE, větší a tučně, místo OBLOHA A GEOMETRIE.
 - 1.9.19 - macOS: YAEC lze nyní nainstalovat i přes Homebrew (brew install --cask ic8tem/tap/yaec, s Mono a XQuartz); s nativním Mono pro Apple Silicon, jako je to z Homebrew, se YAEC zavřel hned po zobrazení okna (chyba Mono v XGetIMValues): spouštěč nyní vypíná vstupní metodu XIM, kterou jazyky s latinkou nepotřebují.
 - 1.9.18 - macOS: instalace jedním příkazem v Terminálu (nainstaluje i Mono, XQuartz a v případě potřeby Rosettu); spouštěč YAEC.app hledá aktualizace a instaluje je před spuštěním Mono, i když se nainstalovaná verze nespustí; pokud se YAEC při spuštění zastaví, jedním kliknutím se autorovi odešle hlášení o chybě (na GitHubu nebo e-mailem), které si před odesláním přečtete a které neobsahuje uživatelské jméno.

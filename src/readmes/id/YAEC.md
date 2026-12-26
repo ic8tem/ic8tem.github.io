@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 oleh Costantino IC8TEM
 
-Kalkulator untuk radio amatir yang bekerja di EME (Bumi–Bulan–Bumi) dari 50 MHz hingga 23 cm (1296 MHz): posisi Bulan dan jendela pengarahan sesuai batas antena Anda sendiri, perencanaan hari dengan Dgrd terbaik, anggaran link EME dengan yagi atau antena parabola, derau langit dan Matahari, basis data kabel koaksial, serta manual tentang EME. Untuk Windows, Linux, dan macOS, dalam 37 bahasa. Pita di atas 432 MHz masih dalam tahap penyelesaian, tetapi DGRD sudah dihitung dengan benar di setiap frekuensi.
+Kalkulator untuk radio amatir yang bekerja di EME (Bumi–Bulan–Bumi) dari 50 MHz hingga 23 cm (1296 MHz): posisi Bulan dan jendela pengarahan sesuai batas antena Anda sendiri, perencanaan hari dengan Dgrd terbaik, anggaran link EME dengan yagi atau antena parabola, derau langit dan Matahari, basis data kabel koaksial, serta manual tentang EME. Untuk Windows, Linux, dan macOS, dalam 38 bahasa. Pita di atas 432 MHz masih dalam tahap penyelesaian, tetapi DGRD sudah dihitung dengan benar di setiap frekuensi.
 Kode sumber dan unduhan: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALASI – WINDOWS
@@ -59,6 +59,9 @@ Kesalahan, data yang lebih baik, terjemahan: ccerrotta@gmail.com · ic8tem@gmail
 
 Versi sebelum 1.0 disebut beta.
 
+- 1.9.23 - Manual kini juga dalam bahasa Slovenia (38 bahasa lengkap); jendela mengingat ukuran, posisi, status maksimal, dan monitor, dan jika tidak muat di layar akan mengecil dan kembali ke dalam; kotak DEGRADASI dengan min dan maks selalu terlihat serta nama yang diperbarui di Bantuan; manual teknis diperbarui tentang manual di dalam program.
+- 1.9.22 - Tombol GitHub dan Ko-fi di bilah atas.
+- 1.9.21 - Bahasa baru: Slovenia (total 38).
 - 1.9.20 - Layar utama: kotak Dgrd kini berjudul DEGRADASI, lebih besar dan tebal, menggantikan LANGIT DAN GEOMETRI.
 - 1.9.19 - macOS: YAEC kini juga bisa dipasang dengan Homebrew (brew install --cask ic8tem/tap/yaec, bersama Mono dan XQuartz); dengan Mono asli untuk Apple Silicon, seperti milik Homebrew, YAEC tertutup begitu jendelanya muncul (galat Mono di XGetIMValues): peluncur kini mematikan metode input XIM, yang tidak diperlukan untuk bahasa beraksara Latin.
 - 1.9.18 - macOS: instalasi dengan satu perintah di Terminal (sekaligus memasang Mono, XQuartz, dan bila perlu Rosetta); peluncur YAEC.app mencari pembaruan dan memasangnya sebelum menjalankan Mono, bahkan jika versi yang terpasang tidak mau berjalan; jika YAEC berhenti saat dimulai, satu klik mengirim laporan galat kepada penulis (di GitHub atau lewat e-mail), yang bisa dibaca sebelum dikirim dan tidak memuat nama pengguna.

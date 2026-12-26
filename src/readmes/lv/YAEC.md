@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 autors: Costantino IC8TEM
 
-Kalkulators radioamatieriem, kuri strādā EME (Zeme–Mēness–Zeme) režīmā no 50 MHz līdz 23 cm (1296 MHz): Mēness pozīcija un tēmēšanas logi atbilstoši jūsu antenas ierobežojumiem, dienu ar labāko Dgrd plānošana, EME sakaru līnijas enerģētiskā bilance ar Yagi vai paraboliskajām antenām, debess un Saules troksnis, koaksiālo kabeļu datubāze un rokasgrāmatas par EME. Operētājsistēmām Windows, Linux un macOS, 37 valodās. Diapazoni virs 432 MHz vēl tiek pabeigti, taču DGRD jau tiek aprēķināts pareizi jebkurā frekvencē.
+Kalkulators radioamatieriem, kuri strādā EME (Zeme–Mēness–Zeme) režīmā no 50 MHz līdz 23 cm (1296 MHz): Mēness pozīcija un tēmēšanas logi atbilstoši jūsu antenas ierobežojumiem, dienu ar labāko Dgrd plānošana, EME sakaru līnijas enerģētiskā bilance ar Yagi vai paraboliskajām antenām, debess un Saules troksnis, koaksiālo kabeļu datubāze un rokasgrāmatas par EME. Operētājsistēmām Windows, Linux un macOS, 38 valodās. Diapazoni virs 432 MHz vēl tiek pabeigti, taču DGRD jau tiek aprēķināts pareizi jebkurā frekvencē.
 Pirmkods un lejupielāde: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALĒŠANA – WINDOWS
@@ -59,6 +59,9 @@ Kļūdas, labāki dati, tulkojumi: ccerrotta@gmail.com · ic8tem@gmail.com · ww
 
 Versijas pirms 1.0 sauc par beta versijām.
 
+- 1.9.23 - Rokasgrāmatas arī slovēņu valodā (38 pilnas valodas); logs atceras izmēru, novietojumu, maksimizēto stāvokli un monitoru un, ja neietilpst ekrānā, samazinās un atgriežas tajā; lodziņš PASLIKTINĀJUMS ar vienmēr redzamu min un max un atjauninātu nosaukumu palīdzībā; tehniskā rokasgrāmata atjaunināta par programmā iebūvētajām rokasgrāmatām.
+- 1.9.22 - GitHub un Ko-fi pogas augšējā joslā.
+- 1.9.21 - Jauna valoda – slovēņu (kopā 38).
 - 1.9.20 - Galvenais ekrāns: Dgrd lodziņa virsraksts tagad ir PASLIKTINĀJUMS, lielāks un treknrakstā, nevis DEBESS UN ĢEOMETRIJA.
 - 1.9.19 - macOS: YAEC tagad var instalēt arī ar Homebrew (brew install --cask ic8tem/tap/yaec, kopā ar Mono un XQuartz); ar Apple Silicon vietējo Mono, piemēram, Homebrew, YAEC aizvērās, tiklīdz parādījās logs (Mono kļūda XGetIMValues): palaidējs tagad izslēdz XIM ievades metodi, kas latīņu alfabēta valodām nav vajadzīga.
 - 1.9.18 - macOS: instalēšana ar vienu Termināļa komandu (tā instalē arī Mono, XQuartz un, ja vajag, Rosetta); YAEC.app palaidējs meklē atjauninājumus un instalē tos pirms Mono palaišanas, pat ja instalētā versija nestartē; ja YAEC apstājas palaišanas laikā, ar vienu klikšķi autoram tiek nosūtīts kļūdas ziņojums (GitHub vai pa e-pastu), ko var izlasīt pirms sūtīšanas un kurā nav lietotājvārda.

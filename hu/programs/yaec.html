@@ -75,7 +75,7 @@
   <article class="md">
 <h1>YAEC – Yet Another EME Calc 1.9.6</h1>
 <p>készítette: Costantino IC8TEM</p>
-<p>Számítóprogram EME-ben (Föld–Hold–Föld) dolgozó rádióamatőröknek 50 MHz-től a 23 cm-ig (1296 MHz): a Hold helyzete és az irányítási ablakok a saját antenna korlátai szerint, a legjobb Dgrd-jű napok tervezése, EME-összeköttetési mérleg Yagikkal vagy parabolákkal, égi és napzaj, koaxiáliskábel-adatbázis és kézikönyvek az EME-ről. Windowsra, Linuxra és macOS-re, 37 nyelven. A 432 MHz feletti sávok még fejlesztés alatt állnak, de a DGRD már minden frekvencián helyesen van számítva.
+<p>Számítóprogram EME-ben (Föld–Hold–Föld) dolgozó rádióamatőröknek 50 MHz-től a 23 cm-ig (1296 MHz): a Hold helyzete és az irányítási ablakok a saját antenna korlátai szerint, a legjobb Dgrd-jű napok tervezése, EME-összeköttetési mérleg Yagikkal vagy parabolákkal, égi és napzaj, koaxiáliskábel-adatbázis és kézikönyvek az EME-ről. Windowsra, Linuxra és macOS-re, 38 nyelven. A 432 MHz feletti sávok még fejlesztés alatt állnak, de a DGRD már minden frekvencián helyesen van számítva.
 Forráskód és letöltés: <a href="https://github.com/ic8tem/YAEC/releases">https://github.com/ic8tem/YAEC/releases</a></p>
 <h2>TELEPÍTÉS – WINDOWS</h2>
 <ol>
@@ -121,6 +121,9 @@ Ha a két érték eltér, ne telepítsd a fájlt: töltsd le újra.</li>
 <h2>VERZIÓTÖRTÉNET</h2>
 <p>Az 1.0 előtti verziók neve beta.</p>
 <ul>
+<li>1.9.23 - Kézikönyvek szlovénül is (38 teljes nyelv); az ablak megjegyzi a méretét, helyzetét, teljes méretű állapotát és a monitort, és ha nem fér el a képernyőn, kisebb lesz és visszakerül rá; a ROMLÁS mezőben a min és max mindig látható, a neve a Súgóban frissítve; a műszaki kézikönyv frissítve a programba épített kézikönyvekről.</li>
+<li>1.9.22 - GitHub és Ko-fi gombok a felső sávban.</li>
+<li>1.9.21 - Új nyelv: szlovén (összesen 38).</li>
 <li>1.9.20 - Főképernyő: a Dgrd mező címe most ROMLÁS, nagyobb és félkövér betűvel, az ÉG ÉS GEOMETRIA helyett.</li>
 <li>1.9.19 - macOS: a YAEC mostantól Homebrew-val is telepíthető (brew install --cask ic8tem/tap/yaec, Monóval és XQuartzcal együtt); az Apple Siliconra készült natív Monóval, például a Homebrew-éval, a YAEC az ablak megjelenésekor azonnal bezárult (Mono-hiba az XGetIMValues függvényben): az indító most kikapcsolja az XIM beviteli módszert, amelyre a latin betűs nyelveknek nincs szükségük.</li>
 <li>1.9.18 - macOS: telepítés egyetlen Terminál-paranccsal (a Monót, az XQuartzot és szükség esetén a Rosettát is telepíti); a YAEC.app indítója a Mono indítása előtt frissítéseket keres és telepít, akkor is, ha a telepített változat nem indul el; ha a YAEC induláskor leáll, egy kattintással hibajelentés megy a szerzőnek (GitHubon vagy e-mailben), amelyet küldés előtt el lehet olvasni, és nem tartalmazza a felhasználónevet.</li>

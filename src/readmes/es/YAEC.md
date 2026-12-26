@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 por Costantino IC8TEM
 
-Calculadora para radioaficionados que trabajan en EME (Tierra–Luna–Tierra) de 50 MHz a los 23 cm (1296 MHz): posición de la Luna y ventanas de apuntamiento según los límites de su propia antena, planificación de los días con la mejor Dgrd, balance del enlace EME con yagis o parábolas, ruido del cielo y del Sol, base de datos de cables coaxiales y manuales sobre EME. Para Windows, Linux y macOS, en 37 idiomas. Las bandas por encima de 432 MHz se están completando, pero la DGRD ya se calcula correctamente en cada frecuencia.
+Calculadora para radioaficionados que trabajan en EME (Tierra–Luna–Tierra) de 50 MHz a los 23 cm (1296 MHz): posición de la Luna y ventanas de apuntamiento según los límites de su propia antena, planificación de los días con la mejor Dgrd, balance del enlace EME con yagis o parábolas, ruido del cielo y del Sol, base de datos de cables coaxiales y manuales sobre EME. Para Windows, Linux y macOS, en 38 idiomas. Las bandas por encima de 432 MHz se están completando, pero la DGRD ya se calcula correctamente en cada frecuencia.
 Código fuente y descarga: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALACIÓN – WINDOWS
@@ -59,6 +59,9 @@ Errores, datos mejores, traducciones: ccerrotta@gmail.com · ic8tem@gmail.com ·
 
 Las versiones anteriores a la 1.0 se llaman beta.
 
+- 1.9.23 - Manuales también en esloveno (38 idiomas completos); la ventana recuerda tamaño, posición, estado maximizado y monitor y, si no cabe en la pantalla, se reduce y vuelve dentro; recuadro DEGRADACIÓN con mín. y máx. siempre visibles y nombre actualizado en la Ayuda; manual técnico actualizado sobre los manuales integrados en el programa.
+- 1.9.22 - Botones de GitHub y Ko-fi en la barra superior.
+- 1.9.21 - Nuevo idioma: esloveno (38 en total).
 - 1.9.20 - Pantalla principal: el recuadro de la Dgrd se titula ahora DEGRADACIÓN, más grande y en negrita, en lugar de CIELO Y GEOMETRÍA.
 - 1.9.19 - macOS: YAEC también se instala con Homebrew (brew install --cask ic8tem/tap/yaec, con Mono y XQuartz); con el Mono nativo para Apple Silicon, como el de Homebrew, YAEC se cerraba en cuanto aparecía la ventana (error de Mono en XGetIMValues): el lanzador ahora desactiva el método de entrada XIM, que no hace falta para los idiomas de alfabeto latino.
 - 1.9.18 - macOS: instalación con un solo comando en el Terminal (instala también Mono, XQuartz y, si hace falta, Rosetta); el lanzador de YAEC.app busca las actualizaciones y las instala antes de iniciar Mono, incluso cuando la versión instalada no arranca; si YAEC se detiene al iniciar, un clic envía al autor un informe de error (en GitHub o por correo), que se lee antes de enviarlo y no contiene el nombre de usuario.

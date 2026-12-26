@@ -21,7 +21,7 @@ Posizione della Luna, finestre di puntamento, budget del collegamento EME, rumor
 
 [English](lingue/README_en.txt) · [Italiano](lingue/README_it.txt) · [Deutsch](lingue/README_de.txt) · [Français](lingue/README_fr.txt) · [Español](lingue/README_es.txt) · [Português](lingue/README_pt.txt) · [Português (Brasil)](lingue/README_pt-BR.txt) · [Nederlands](lingue/README_nl.txt) · [Svenska](lingue/README_sv.txt) · [Norsk](lingue/README_nb.txt) · [Dansk](lingue/README_da.txt) · [Íslenska](lingue/README_is.txt) · [Eesti](lingue/README_et.txt) · [Latviešu](lingue/README_lv.txt) · [Lietuvių](lingue/README_lt.txt) · [Polski](lingue/README_pl.txt) · [Čeština](lingue/README_cs.txt) · [Slovenčina](lingue/README_sk.txt) · [Slovenščina](lingue/README_sl.txt) · [Magyar](lingue/README_hu.txt) · [Română](lingue/README_ro.txt) · [Ελληνικά](lingue/README_el.txt) · [Русский](lingue/README_ru.txt) · [Українська](lingue/README_uk.txt) · [Türkçe](lingue/README_tr.txt) · [Afrikaans](lingue/README_af.txt) · [العربية](lingue/README_ar.txt) · [עברית](lingue/README_he.txt) · [اردو](lingue/README_ur.txt) · [हिन्दी](lingue/README_hi.txt) · [বাংলা](lingue/README_bn.txt) · [Bahasa Indonesia](lingue/README_id.txt) · [Tagalog](lingue/README_tl.txt) · [ไทย](lingue/README_th.txt) · [中文 (简体)](lingue/README_zh.txt) · [中文 (繁體)](lingue/README_zh-TW.txt) · [日本語](lingue/README_ja.txt) · [한국어](lingue/README_ko.txt)
 
-The program and the licence are in the same 38 languages, its two manuals in 37 (in Slovenian they are shown in English); the language is chosen at the top of the main screen.
+The program, its two manuals and the licence are in the same 38 languages; the language is chosen at the top of the main screen.
 
 ## Download
 
@@ -125,18 +125,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.23** – Manuals also in Slovenian (38 complete languages); the window remembers its size, position, maximised state and monitor and, if it does not fit the screen, shrinks and moves back inside; DEGRADATION box with min and max always visible and its name updated in the Help; technical manual updated on the manuals inside the program.
 - **1.9.22** – GitHub and Ko-fi buttons in the top bar.
 - **1.9.21** – New language: Slovenian (38 in total).
-- **1.9.20** – Main screen: the Dgrd box is now titled DEGRADATION, larger and in bold, instead of SKY AND GEOMETRY.
-- **1.9.19** – macOS: YAEC can also be installed with Homebrew (brew install --cask ic8tem/tap/yaec, with Mono and XQuartz); with the native Apple Silicon Mono, such as Homebrew's, YAEC closed as soon as its window appeared (Mono error in XGetIMValues): the launcher now turns off the XIM input method, which Latin-script languages do not need.
-- **1.9.18** – macOS: installation with a single Terminal command (it also installs Mono, XQuartz and, if needed, Rosetta); the YAEC.app launcher looks for updates and installs them before starting Mono, even when the installed version does not start; if YAEC stops at startup, one click sends the author an error report (on GitHub or by e-mail), which you read before sending and which does not contain your user name.
 
 **Italiano**
+- **1.9.23** – Manuali anche in sloveno (38 lingue complete); la finestra ricorda dimensione, posizione, stato massimizzato e monitor e, se non entra nello schermo, si riduce e torna dentro; riquadro DEGRADAZIONE con min e max sempre visibili e con il nome aggiornato nell'Aiuto; manuale tecnico aggiornato sui manuali dentro il programma.
 - **1.9.22** – Pulsanti GitHub e Ko-fi nella barra in alto.
 - **1.9.21** – Nuova lingua: sloveno (38 in tutto).
-- **1.9.20** – Schermata principale: il riquadro della Dgrd ha ora il titolo DEGRADAZIONE, più grande e in grassetto, al posto di CIELO E GEOMETRIA.
-- **1.9.19** – macOS: YAEC si installa anche con Homebrew (brew install --cask ic8tem/tap/yaec, con Mono e XQuartz); con il Mono nativo per Apple Silicon, come quello di Homebrew, YAEC si chiudeva appena compariva la finestra (errore di Mono in XGetIMValues): il lanciatore ora spegne il metodo di input XIM, che per le lingue latine non serve.
-- **1.9.18** – macOS: installazione con un solo comando nel Terminale (installa anche Mono, XQuartz e, se serve, Rosetta); il lanciatore di YAEC.app cerca gli aggiornamenti e li installa prima di avviare Mono, anche quando la versione installata non parte; se YAEC si ferma all'avvio, un clic manda all'autore un rapporto d'errore (su GitHub o per e-mail), che si legge prima dell'invio e non contiene il nome utente.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 

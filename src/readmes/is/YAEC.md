@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 höfundur: Costantino IC8TEM
 
-Reiknivél fyrir radíóamatöra sem stunda EME (Jörð–Tungl–Jörð) frá 50 MHz upp í 23 cm (1296 MHz): staða tunglsins og miðunargluggar innan marka eigin loftnets, skipulagning daganna með besta Dgrd, aflbókhald EME-sambands með Yagi-loftnetum eða diskum, himin- og sólarsuð, gagnagrunnur yfir kóaxkapla og handbækur um EME. Fyrir Windows, Linux og macOS, á 37 tungumálum. Verið er að ljúka böndunum yfir 432 MHz, en DGRD er þegar reiknað rétt á hvaða tíðni sem er.
+Reiknivél fyrir radíóamatöra sem stunda EME (Jörð–Tungl–Jörð) frá 50 MHz upp í 23 cm (1296 MHz): staða tunglsins og miðunargluggar innan marka eigin loftnets, skipulagning daganna með besta Dgrd, aflbókhald EME-sambands með Yagi-loftnetum eða diskum, himin- og sólarsuð, gagnagrunnur yfir kóaxkapla og handbækur um EME. Fyrir Windows, Linux og macOS, á 38 tungumálum. Verið er að ljúka böndunum yfir 432 MHz, en DGRD er þegar reiknað rétt á hvaða tíðni sem er.
 Frumkóði og niðurhal: <https://github.com/ic8tem/YAEC/releases>
 
 ## UPPSETNING – WINDOWS
@@ -59,6 +59,9 @@ Villur, betri gögn, þýðingar: ccerrotta@gmail.com · ic8tem@gmail.com · www
 
 Útgáfur á undan 1.0 kallast beta.
 
+- 1.9.23 - Handbækur einnig á slóvensku (38 fullbúin tungumál); glugginn man stærð, staðsetningu, hámörkun og skjá og minnkar og færist aftur inn ef hann kemst ekki fyrir á skjánum; reiturinn RÝRNUN með lágmark og hámark alltaf sýnileg og heitið uppfært í hjálpinni; tæknihandbók uppfærð um handbækurnar í forritinu.
+- 1.9.22 - Hnappar fyrir GitHub og Ko-fi í efstu stikunni.
+- 1.9.21 - Nýtt tungumál: slóvenska (38 alls).
 - 1.9.20 - Aðalskjár: Dgrd-reiturinn heitir nú RÝRNUN, stærra og feitletrað, í stað HIMINN OG RÚMFRÆÐI.
 - 1.9.19 - macOS: nú er líka hægt að setja YAEC upp með Homebrew (brew install --cask ic8tem/tap/yaec, ásamt Mono og XQuartz); með innbyggðu Mono fyrir Apple Silicon, eins og frá Homebrew, lokaðist YAEC um leið og glugginn birtist (Mono-villa í XGetIMValues): ræsirinn slekkur nú á XIM-innsláttaraðferðinni, sem tungumál með latnesku letri þurfa ekki.
 - 1.9.18 - macOS: uppsetning með einni skipun í Terminal (hún setur líka upp Mono, XQuartz og, ef þarf, Rosetta); ræsir YAEC.app leitar að uppfærslum og setur þær upp áður en Mono ræsist, líka þegar uppsetta útgáfan ræsist ekki; ef YAEC stöðvast við ræsingu sendir einn smellur höfundinum villuskýrslu (á GitHub eða í tölvupósti), sem þú lest áður en hún er send og sem inniheldur ekki notandanafnið.

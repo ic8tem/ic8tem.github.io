@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 deur Costantino IC8TEM
 
-Sakrekenaar vir radioamateurs wat EME (Aarde–Maan–Aarde) van 50 MHz tot 23 cm (1296 MHz) werk: posisie van die Maan en rigvensters binne die grense van jou eie antenna, beplanning van die dae met die beste Dgrd, EME-skakelbegroting met yagi's of skottels, hemel- en Songeraas, 'n databasis van koaksiale kabels en handleidings oor EME. Vir Windows, Linux en macOS, in 37 tale. Die bande bo 432 MHz word nog voltooi, maar die DGRD word reeds by elke frekwensie korrek bereken.
+Sakrekenaar vir radioamateurs wat EME (Aarde–Maan–Aarde) van 50 MHz tot 23 cm (1296 MHz) werk: posisie van die Maan en rigvensters binne die grense van jou eie antenna, beplanning van die dae met die beste Dgrd, EME-skakelbegroting met yagi's of skottels, hemel- en Songeraas, 'n databasis van koaksiale kabels en handleidings oor EME. Vir Windows, Linux en macOS, in 38 tale. Die bande bo 432 MHz word nog voltooi, maar die DGRD word reeds by elke frekwensie korrek bereken.
 Bronkode en aflaai: <https://github.com/ic8tem/YAEC/releases>
 
 ## INSTALLASIE – WINDOWS
@@ -59,6 +59,9 @@ Foute, beter data, vertalings: ccerrotta@gmail.com · ic8tem@gmail.com · www.qr
 
 Weergawes voor 1.0 word beta genoem.
 
+- 1.9.23 - Handleidings ook in Sloweens (38 volledige tale); die venster onthou sy grootte, posisie, gemaksimeerde toestand en monitor en, as dit nie op die skerm pas nie, krimp dit en skuif terug na binne; DEGRADASIE-blok met min en maks altyd sigbaar en die naam bygewerk in die Hulp; tegniese handleiding bygewerk oor die handleidings in die program.
+- 1.9.22 - GitHub- en Ko-fi-knoppies in die boonste balk.
+- 1.9.21 - Nuwe taal: Sloweens (altesaam 38).
 - 1.9.20 - Hoofskerm: die Dgrd-blok het nou die titel DEGRADASIE, groter en vetgedruk, in plaas van HEMEL EN GEOMETRIE.
 - 1.9.19 - macOS: YAEC kan nou ook met Homebrew geïnstalleer word (brew install --cask ic8tem/tap/yaec, met Mono en XQuartz); met die inheemse Mono vir Apple Silicon, soos dié van Homebrew, het YAEC gesluit sodra die venster verskyn het ('n Mono-fout in XGetIMValues): die lanseerder skakel nou die XIM-invoermetode af, wat tale met die Latynse alfabet nie nodig het nie.
 - 1.9.18 - macOS: installering met 'n enkele Terminal-opdrag (dit installeer ook Mono, XQuartz en, indien nodig, Rosetta); die lanseerder van YAEC.app soek bywerkings en installeer dit voordat Mono begin, selfs wanneer die geïnstalleerde weergawe nie begin nie; as YAEC by die begin stop, stuur een klik 'n foutverslag aan die outeur (op GitHub of per e-pos), wat jy voor die stuur lees en wat nie jou gebruikersnaam bevat nie.

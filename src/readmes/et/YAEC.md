@@ -2,7 +2,7 @@
 # YAEC – Yet Another EME Calc 1.9.6
 autor: Costantino IC8TEM
 
-Kalkulaator raadioamatööridele, kes töötavad EME-sides (Maa–Kuu–Maa) sagedustel 50 MHz kuni 23 cm (1296 MHz): Kuu asukoht ja suunamisaknad vastavalt oma antenni piirangutele, parima Dgrd-ga päevade planeerimine, EME-side energiabilanss yagide või paraboolantennidega, taeva- ja Päikesemüra, koaksiaalkaablite andmebaas ning EME käsiraamatud. Windowsile, Linuxile ja macOS-ile, 37 keeles. Sagedusalad üle 432 MHz on veel valmimisel, kuid DGRD arvutatakse juba igal sagedusel õigesti.
+Kalkulaator raadioamatööridele, kes töötavad EME-sides (Maa–Kuu–Maa) sagedustel 50 MHz kuni 23 cm (1296 MHz): Kuu asukoht ja suunamisaknad vastavalt oma antenni piirangutele, parima Dgrd-ga päevade planeerimine, EME-side energiabilanss yagide või paraboolantennidega, taeva- ja Päikesemüra, koaksiaalkaablite andmebaas ning EME käsiraamatud. Windowsile, Linuxile ja macOS-ile, 38 keeles. Sagedusalad üle 432 MHz on veel valmimisel, kuid DGRD arvutatakse juba igal sagedusel õigesti.
 Lähtekood ja allalaadimine: <https://github.com/ic8tem/YAEC/releases>
 
 ## PAIGALDAMINE – WINDOWS
@@ -59,6 +59,9 @@ Vead, paremad andmed, tõlked: ccerrotta@gmail.com · ic8tem@gmail.com · www.qr
 
 Versioone enne 1.0 nimetatakse beetaks.
 
+- 1.9.23 - Juhendid ka sloveeni keeles (38 täielikku keelt); aken jätab meelde suuruse, asukoha, maksimeeritud oleku ja monitori ning kui see ekraanile ei mahu, väheneb ja naaseb ekraanile; kast HALVENEMINE, kus min ja max on alati nähtaval ning nimi abis uuendatud; tehniline juhend uuendatud programmi sisseehitatud juhendite osas.
+- 1.9.22 - GitHubi ja Ko-fi nupud ülemisel ribal.
+- 1.9.21 - Uus keel: sloveeni (kokku 38).
 - 1.9.20 - Põhiekraan: Dgrd-kasti pealkiri on nüüd suurem ja paksus kirjas HALVENEMINE, mitte TAEVAS JA GEOMEETRIA.
 - 1.9.19 - macOS: YAEC-i saab nüüd paigaldada ka Homebrew'ga (brew install --cask ic8tem/tap/yaec, koos Mono ja XQuartziga); Apple Siliconi natiivse Monoga, näiteks Homebrew'i omaga, sulgus YAEC kohe akna ilmumisel (Mono viga XGetIMValues'is): käivitaja lülitab nüüd välja XIM-sisestusmeetodi, mida ladina tähestikuga keeled ei vaja.
 - 1.9.18 - macOS: paigaldus ühe Terminali käsuga (see paigaldab ka Mono, XQuartzi ja vajadusel Rosetta); YAEC.app käivitaja otsib uuendusi ja paigaldab need enne Mono käivitamist, isegi kui paigaldatud versioon ei käivitu; kui YAEC peatub käivitamisel, saadab üks klõps autorile veaaruande (GitHubis või e-postiga), mida saab enne saatmist lugeda ja milles pole kasutajanime.
