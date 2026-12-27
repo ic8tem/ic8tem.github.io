@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotori – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Rotori">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Rotori.html">
+<meta property="og:title" content="Rotori – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Rotori.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rotori.html" selected>Italiano</option><option value="Rotori-en.html">English</option><option value="Rotori-fr.html">Français</option><option value="Rotori-de.html">Deutsch</option><option value="Rotori-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="rotori">Rotori</h1>
+<p><img loading="lazy" src="immagini/14-impostazioni-rotore.png" alt="Impostazioni, rotore"></p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Protocollo</th>
+<th>Rotori e interfacce</th>
+<th>Escursione predefinita</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prosistel</td>
+<td>controllori D (solo azimut, ID A) e Combi-Track (az+el, ID A e B, decimi di grado)</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>GS-232A / GS-232B</td>
+<td>Yaesu GS-232, k3ng, ERC, molte interfacce Arduino</td>
+<td>0–450°</td>
+</tr>
+<tr>
+<td>SPID Rot2Prog / Rot1Prog</td>
+<td>Alfa SPID</td>
+<td>−180…540°</td>
+</tr>
+<tr>
+<td>EasyComm I / II</td>
+<td>interfacce SatNOGS e Arduino</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>DCU-1 / Rotor-EZ</td>
+<td>Hy-Gain DCU-1, Rotor-EZ, RotorCard</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>rotctld</td>
+<td>qualsiasi rotore supportato da Hamlib, anche su un altro PC</td>
+<td>letta dal rotore</td>
+</tr>
+</tbody>
+</table></div>
+<p>I protocolli sono riscritti in C# dai driver di <a href="https://github.com/Hamlib/Hamlib">Hamlib</a>.</p>
+<p><strong>Risoluzione dei comandi</strong>:</p>
+<ul>
+<li>al grado: GS-232, DCU-1, Prosistel D;</li>
+<li>al decimo di grado: Prosistel Combi-Track, EasyComm e rotctld;</li>
+<li>SPID Rot2Prog: quella del controllore (per esempio 0,5° o 0,1°).</li>
+</ul>
+<p>Per i dischi scegli un protocollo al decimo e abbassa lo «scarto per inseguire» (fino a 0,1°). L'escursione predefinita è quella dichiarata dal driver; con rotctld la legge dal rotore configurato.</p>
+<h2 id="prosistel">Prosistel</h2>
+<ul>
+<li><strong>Comandi</strong>: STX, ID, comando, CR. A 9600 baud, 8N1.</li>
+<li><strong>ID</strong>: A per l'azimut; per l'elevazione B (Combi-Track) oppure E (unità D separata).</li>
+<li><strong>Moltiplicatore</strong>: 1 per i modelli D, 10 per il Combi-Track.</li>
+<li><strong>STOP</strong>: si manda un angolo speciale. Hamlib usa 997; i commenti del driver citano anche 977 (arresto dolce) e 999 (rapido). Controlla sul manuale del tuo controllore.</li>
+</ul>
+<h2 id="se-la-porta-non-si-apre">Se la porta non si apre</h2>
+<p>Il programma ti dice il motivo:</p>
+<ul>
+<li><strong>«già usata da un altro programma»</strong>: chiudi PstRotator, il software di log o Omni-Rig;</li>
+<li><strong>«non esiste»</strong>: il numero della COM è sbagliato oppure il cavo è scollegato.</li>
+</ul>
+<h2 id="lettura-e-correzione">Lettura e correzione</h2>
+<ul>
+<li><strong>Lettura posizione</strong>: ogni quanti millisecondi si interroga il controllore (predefinito 1000).</li>
+<li><strong>Correzione azimut</strong>: si somma all'azimut letto. Serve se il nord del rotore non coincide con il nord vero.</li>
+<li><strong>Scarto per inseguire</strong>: in inseguimento il rotore si muove solo quando lo scarto supera questo valore. Così non si consuma il motore.</li>
+</ul>
+<h2 id="overlap-dove-sta-e-quanto-vale">Overlap: dove sta e quanto vale</h2>
+<p>L'overlap è la parte di giro oltre i 360°: il rotore può arrivare a una stessa direzione in due modi. <strong>Sta sempre dalla parte del fine corsa</strong>: con il fine corsa a Nord l'overlap è a Nord, con il fine corsa a Sud («nord passante») è a Sud. YA-ROT lo usa per scegliere il giro più corto e mostra il riquadro <strong>OVERLAP</strong> quando il rotore è nella zona doppia.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Rotore</th>
+<th>Escursione</th>
+<th>Overlap</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yaesu G-450A/C, G-650, G-800, G-1000DXC, G-2800DXC, azimut del G-5500</td>
+<td>450°</td>
+<td>90°, dalla parte del fine corsa (Nord o Sud, si sceglie in installazione), con LED OVERLAP</td>
+<td>manuali Yaesu G-450ADC/CDC e G-1000DXC/G-2800DXC; manuale ARCO</td>
+</tr>
+<tr>
+<td>Hy-Gain CD-44, HAM-IV, T2X, AR-40</td>
+<td>360° (alcuni controllori fino a 400°)</td>
+<td>nessuno o pochi gradi; di serie fine corsa a Sud, scala centrata a Nord</td>
+<td>manuale HAM-IV; manuale ARCO</td>
+</tr>
+<tr>
+<td>Create RC5, M2 OR2800</td>
+<td>370…400°</td>
+<td>10…40°</td>
+<td>manuale ARCO</td>
+</tr>
+<tr>
+<td>SPID RAK/RAU/BIG-RAS</td>
+<td>360° (BIG con sensore reed 720°)</td>
+<td>nessuno, salvo i limiti software del controllore</td>
+<td>manuale ARCO</td>
+</tr>
+<tr>
+<td>Prosistel</td>
+<td>fino a 500° (potenziometro multigiro), 360° con sensore Hall</td>
+<td>quello impostato nel controllore (LOWLIM…HILIM), dalla parte del fine corsa: nord-stop → a Nord, sud-stop → a Sud</td>
+<td>documento CBOX, manuale ARCO</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Yaesu (GS-232A/B).</strong> In Impostazioni › Rotore scegli «Yaesu: overlap»: 90° (450° in tutto) per i modelli dei manuali; «Nessuno · 360°» se il tuo rotore o il controllore è limitato a un giro.</p>
+<p><strong>Prosistel.</strong> I controllori leggono e accettano sempre 0…359° e scelgono da soli il giro nella zona di overlap. Al collegamento YA-ROT legge dal controllore l'escursione (LOWLIM…HILIM) e il modo nord-stop/sud-stop e si regola da solo: con il <strong>sud-stop</strong> il giro va da Sud a Sud passando per il Nord (180…540°) e l'overlap continua oltre il Sud (540…540 + overlap); con il <strong>nord-stop</strong> il giro va da 0 a 360° e l'overlap è oltre il Nord. Se nelle impostazioni c'è il lato sbagliato, YA-ROT lo corregge e lo scrive nel registro.</p>
+<h2 id="più-rotori-insieme">Più rotori insieme</h2>
+<p>Dalla 1.0, in <strong>Impostazioni › Rotore › Altri rotori, mossi insieme al principale</strong>, si aggiungono fino a <strong>3 rotori in più</strong>, ognuno sulla sua porta (seriale o rotctld) con protocollo, velocità, overlap Prosistel e correzione d'azimut propri.</p>
+<ul>
+<li>Ogni comando (clic sulla mappa, percorso lungo, zone, memorie, pulsanti rapidi, inseguimento, comandi UDP e rotctld, STOP, Collega/Scollega) va <strong>a tutti insieme</strong>, verso la stessa direzione; ognuno rispetta la sua escursione e i settori vietati.</li>
+<li>Sulla mappa ogni rotore in più ha la sua <strong>lancetta colorata</strong> con il nome (arancio, viola, azzurro); nella riga del rotore e nella striscia c'è l'azimut di ognuno («432 123°»).</li>
+<li>Se un rotore in più non può arrivare alla direzione voluta, il motivo va nel registro con il suo nome tra parentesi quadre.</li>
+</ul>
+<h2 id="collegamento-via-rete-tcp">Collegamento via rete TCP</h2>
+<p>Dalla 1.0 ogni protocollo (Prosistel, GS-232A/B, SPID, EasyComm, DCU-1) funziona anche <strong>via rete</strong>: in <strong>Collegamento</strong> scegli «Rete TCP» e scrivi indirizzo e porta. Serve per:</p>
+<ul>
+<li><strong>ARCO</strong> di microHAM in LAN (protocolli GS-232A, DCU-1/Rotor-EZ o SPID, porta scelta nel menu dell'ARCO);</li>
+<li>interfacce <strong>ESP32/NodeMCU</strong> che parlano GS-232 su TCP (per esempio quelle di DL2SBA o il G-1000DXC su ESP32);</li>
+<li><strong>ser2net</strong> su un Raspberry e i convertitori seriale-Ethernet;</li>
+<li>il <strong>kit Ethernet Prosistel</strong> (USR-TCP232-T2): di serie indirizzo 192.168.0.7, porta <strong>20108</strong>, modo «TCP server».</li>
+</ul>
+<h2 id="libreria-hamlib-tutti-i-modelli">Libreria Hamlib (tutti i modelli)</h2>
+<p>Con il protocollo «Hamlib (libreria, tutti i modelli)» YA-ROT usa direttamente la libreria di Hamlib, senza rotctld: scegli il <strong>modello</strong> dall'elenco letto dalla libreria (lo stesso numero di <code>rotctl -m</code>), la porta o l'indirizzo e, se servono, i parametri in più (<code>nome=valore</code>, come <code>rotctl --set-conf</code>).</p>
+<ul>
+<li><strong>Windows</strong>: <code>libhamlib-4.dll</code> nella cartella del programma o nella cartella di Hamlib (C:\Program Files\hamlib-…\bin). La DLL deve avere <strong>la stessa architettura</strong> di YA-ROT: a 32 bit con la versione x86, a 64 bit con la x64.</li>
+<li><strong>Linux</strong>: pacchetto <code>libhamlib4</code> (o <code>libhamlib-utils</code>). <strong>Mac</strong>: Homebrew (<code>brew install hamlib</code>).</li>
+<li>Di serie <strong>Hamlib 4</strong>, la versione stabile; <strong>Hamlib 5</strong> (in sviluppo, <code>libhamlib-5.dll</code>) si usa solo se la scegli.</li>
+</ul>
+<h2 id="prosistel-quello-che-dice-il-documento-ufficiale">Prosistel: quello che dice il documento ufficiale</h2>
+<p>Dal documento Prosistel «USB-RS232 philosophy» (controllore CBOX, firmware 3.22):</p>
+<ul>
+<li><strong>STOP</strong>: <code>G977</code> arresto dolce (con la rampa PWM), <code>G999</code> arresto immediato. Il <code>997</code> usato da Hamlib non è un comando del controllore: il controllore risponde «errore» e non si ferma. YA-ROT manda 977 e, se il rotore resta in rotazione, subito 999.</li>
+<li><code>S</code> spegne solo l'invio continuo della posizione (CPM): <strong>non ferma il motore</strong>.</li>
+<li>Al collegamento YA-ROT legge <strong>firmware</strong> (<code>V</code>) e <strong>parametri</strong> (<code>L</code>): dall'escursione assoluta (0…500) ricava l'<strong>overlap</strong> se non l'hai scritto, controlla nord-stop/sud-stop e adatta i tempi d'attesa al <strong>ritardo d'inversione</strong> (di serie 3 s, durante il quale il controllore non risponde).</li>
+<li>Per l'elevazione l'identificativo ufficiale è <strong>E</strong>; il Combi-Track (come in Hamlib) usa <strong>B</strong>.</li>
+</ul>
+<h3 id="parametri-del-controllore">Parametri del controllore</h3>
+<p><img loading="lazy" src="immagini/34-parametri-prosistel.png" alt="Parametri del controllore Prosistel"></p>
+<p><strong>Impostazioni › Rotore › Parametri del controllore…</strong> (o tasto destro sulla fascia › Parametri Prosistel) legge e scrive nella memoria del controllore, come il programma «RotorVxxx» di Prosistel: MODE (nord/sud-stop), limiti assoluti, ritardo d'inversione, rampa PWM, ottimizzazione del percorso, ritardo della manopola, offset di posizione, controllo del senso di rotazione e tempo massimo. Prima di scrivere YA-ROT chiede conferma. Con il dip-switch 1 acceso, MODE, limiti e PWM li decide il dip-switch.</p>
+<h2 id="rotori-in-più-comandi-separati-e-scostamento">Rotori in più: comandi separati e scostamento</h2>
+<p><img loading="lazy" src="immagini/30-piu-rotori.png" alt="Più rotori"></p>
+<p>Ogni rotore in più ha uno <strong>scostamento</strong>: con «Comanda: Tutti insieme» va alla direzione comune più lo scostamento (180 = antenna rivolta all'indietro). Con «Comanda» nella finestra della mappa, nella fascia e nella pagina web scegli invece <strong>un solo rotore</strong>: così i rotori puntano direzioni diverse. Lo <strong>STOP</strong> ferma sempre tutti. Il nome del rotore principale (di serie R1) si cambia in <strong>Impostazioni › Rotore</strong>.</p>
+<h2 id="sicurezza-della-rotazione">Sicurezza della rotazione</h2>
+<p>In <strong>Impostazioni › Memorie</strong>: STOP se la posizione <strong>non cambia per 10 s</strong> dopo un comando (rotore bloccato, fine corsa, encoder o cavo), STOP se la rotazione <strong>dura più di 120 s</strong> senza arrivare, <strong>conferma</strong> per le rotazioni oltre 180° comandate a mano. YA-ROT conta anche le <strong>ore di rotazione e i giri</strong> del rotore principale, per la manutenzione.</p>
+<h2 id="velocità">Velocità</h2>
+<p>Con il GS-232B YA-ROT sceglie da sé la velocità: lenta (X1) per gli spostamenti sotto i 20°, veloce (X4) per i grandi giri. Per tutti i rotori che leggono la posizione mostra la velocità misurata e il tempo d'arrivo.</p>
+<h2 id="rampa-a-tratti-dalla-11">Rampa a tratti (dalla 1.1)</h2>
+<p>In Impostazioni › Rotore, <strong>«Rampa: partenza e arrivo dolci»</strong>: fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto si scrivono i secondi e la velocità in percentuale (per esempio partenza 1: 1 s al 50%, partenza 2: 1 s al 75%, arrivo 2: 2 s al 75%, arrivo 1: 1 s al 50%). I secondi dell'arrivo si contano sulla velocità piena, che YA-ROT misura e ricorda.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Controllore</th>
+<th>Rampa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yaesu GS-232B</td>
+<td>sì, con le quattro velocità X1…X4 (25, 50, 75, 100%): la percentuale va al gradino più vicino</td>
+</tr>
+<tr>
+<td>rotctld (Hamlib)</td>
+<td>sì, con «V SPEED», se il modello di Hamlib accetta la velocità; se no YA-ROT lo scrive nel registro e non la usa</td>
+</tr>
+<tr>
+<td>Prosistel</td>
+<td>la rampa è nei parametri del controllore (RAMP, PWM, MIN_ON_VALUE), finestra «Parametri del controllore»</td>
+</tr>
+<tr>
+<td>GS-232A, SPID, EasyComm, DCU-1</td>
+<td>no: il protocollo non ha la velocità</td>
+</tr>
+</tbody>
+</table></div>
+<p>Con la rampa accesa, la «velocità automatica» del GS-232B non si usa.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rotori">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html" aria-current=page>Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

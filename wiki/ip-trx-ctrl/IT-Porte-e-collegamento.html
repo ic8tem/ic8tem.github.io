@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Porte e collegamento – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Porte e collegamento">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Porte-e-collegamento.html">
+<meta property="og:title" content="Porte e collegamento – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Porte-e-collegamento.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Ports-and-connection.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Ports-et-liaison.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Ports-und-Verbindung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Puertos-y-conexion.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Porte-e-collegamento.html" selected>Italiano</option><option value="EN-Ports-and-connection.html">English</option><option value="FR-Ports-et-liaison.html">Français</option><option value="DE-Ports-und-Verbindung.html">Deutsch</option><option value="ES-Puertos-y-conexion.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="porte-e-collegamento">Porte e collegamento</h1>
+<p>Il server e il client si collegano direttamente, senza un server intermedio per l'audio. Perché questo funzioni almeno uno dei due PC deve avere porte raggiungibili da internet. IP-TRX-CTRL le apre da solo con <strong>UPnP</strong> e controlla che funzionino davvero.</p>
+<h2 id="upnp-allavvio-e-led">UPnP all'avvio e LED</h2>
+<p>All'avvio, sia sul server sia sul client, il programma cerca il router con <strong>UPnP</strong> e con <strong>NAT-PMP</strong> (tre tentativi da 10 secondi) e mostra una finestra con il risultato:</p>
+<ul>
+<li><strong>UPnP attivo</strong>: il router può aprire le porte da solo; la finestra indica il protocollo e l'IP esterno dichiarato dal router;</li>
+<li><strong>UPnP non trovato</strong>: la finestra indica la causa più probabile e cosa fare:
+<ul>
+<li>rete di Windows impostata come «Pubblica» (Windows blocca le risposte del router: va messa «Privata»);</li>
+<li>VPN o altre schede di rete virtuali attive;</li>
+<li>UPnP spento sul router: va attivato dalla pagina del router (sul FRITZ!Box anche per il singolo PC).</li>
+</ul>
+</li>
+</ul>
+<p>In alto nella finestra principale il <strong>LED «UPnP»</strong> resta <strong>verde lampeggiante</strong> finché il router risponde (controllo ogni 60 secondi), è <strong>rosso fisso</strong> se UPnP manca e <strong>grigio</strong> durante la ricerca. Se UPnP era attivo e il router smette di rispondere compare di nuovo la finestra. Un clic sul LED la riapre in qualsiasi momento.</p>
+<h2 id="upnp-e-nat-pmp-dalla-028">UPnP e NAT-PMP (dalla 0.2.8)</h2>
+<p>Il programma cerca il router <strong>prima con UPnP</strong> (due tentativi da 8 secondi) e solo se UPnP non risponde con <strong>NAT-PMP</strong>. Prima della 0.2.8 valeva il primo protocollo che rispondeva: alcuni router rispondono a NAT-PMP ma poi rifiutano tutte le porte, e nel registro comparivano «Failed to create portmap» e «Arithmetic operation resulted in an overflow» (un limite della libreria Open.NAT con NAT-PMP sulle porte oltre 32767).</p>
+<p>Se il router rifiuta 5 porte di fila, il programma prova l'altro protocollo. Se rifiuta anche quello, usa una porta del PC: funziona in rete locale, con DMZ o inoltro manuale, e nell'abbinamento si va avanti con il ciclo delle porte e il collegamento inverso. Con NAT-PMP le porte scelte restano sotto 32768.</p>
+<h2 id="il-server">Il server</h2>
+<p>All'avvio il server:</p>
+<ol>
+<li>cerca il router con UPnP;</li>
+<li>apre una porta casuale per il <strong>controllo</strong> (TCP) e una per l'<strong>audio</strong> (TCP, e la stessa porta in UDP);</li>
+<li>si mette in ascolto e chiede a <strong>due servizi esterni indipendenti</strong> di collegarsi a quella porta: <strong><a href="http://ifconfig.co">ifconfig.co</a></strong> e <strong><a href="http://portchecker.io">portchecker.io</a></strong> (entrambi open source). Basta che uno dei due entri perché la porta sia buona; se nessuno dei due entra il server chiude la porta e ne prova un'altra (fino a 6 volte per porta). Se nessuno dei due servizi risponde la porta viene tenuta, e il registro lo dice;</li>
+<li>le <strong>prime due porte utili</strong> vengono pubblicate, cifrate, sul broker MQTT insieme all'indirizzo IP pubblico.</li>
+</ol>
+<p><strong>Router senza UPnP.</strong> Il server usa comunque due porte locali, le verifica dall'esterno e le pubblica: funzionano se sul router c'è una DMZ o un inoltro manuale verso il PC del server, e in ogni caso dai PC della <strong>stessa rete locale</strong>. Se nemmeno così il client entra, il server resta in attesa delle porte proposte dal client (collegamento inverso).</p>
+<p>Quando le porte del server non sono raggiungibili da internet compare anche una finestra di avviso <strong>«Da fuori casa questo server non è raggiungibile»</strong>, con i numeri delle porte, l'indirizzo del PC e i tre rimedi (UPnP, DMZ, inoltro manuale). Il programma continua a funzionare per la rete locale e per il collegamento inverso.</p>
+<p><strong>Stessa rete locale.</strong> Il server pubblica anche il suo indirizzo di rete locale (per esempio 192.168.1.20). Molti router non permettono a un PC di casa di rientrare dall'indirizzo pubblico della casa stessa: in quel caso il client prova da solo l'indirizzo locale, sia nell'abbinamento sia nei collegamenti successivi.</p>
+<h2 id="il-client-e-il-ciclo-delle-porte">Il client e il ciclo delle porte</h2>
+<p>Il client legge sul broker MQTT l'indirizzo e le porte del server e prova a collegarsi. Se non ci riesce comincia il <strong>ciclo delle porte</strong>:</p>
+<ol>
+<li>il client apre con UPnP due porte sul <strong>suo</strong> router, le verifica dall'esterno come il server e le pubblica sul broker MQTT, con il numero del giro e la porta del server che non ha raggiunto;</li>
+<li>il server legge la proposta e prova a collegarsi alle porte del client (<strong>collegamento inverso</strong>: il server apre la connessione, ma la cifratura e l'autenticazione restano le stesse);</li>
+<li>se nemmeno questo riesce, il server chiude le sue porte, ne apre e verifica due nuove e le ripubblica;</li>
+<li>il client riprova con le porte nuove del server, e così via.</li>
+</ol>
+<p>Il ciclo dura <strong>20 giri</strong>. Dopo il ventesimo il client mostra la finestra <strong>«Nessuna porta è apribile»</strong> con il pulsante <strong>Exit</strong>, che chiude il programma.</p>
+<p>Ogni passaggio è scritto nel registro <code>sessioni.log</code> con il prefisso <code>PORTE</code> (Impostazioni › Apri cartella dati), per esempio:</p>
+<pre><code>PORTE giro 3/20: il client non raggiunge il server (93.45.x.x:41234)
+PORTE IP-TRX-CTRL client controllo: porta TCP 52310 aperta sul router (tentativo 1)
+PORTE verifica esterna TCP 151.x.x.x:52310: raggiungibile
+PORTE giro 3/20: il client propone 151.x.x.x porte 52310/38877 sul broker MQTT (consegnato)
+PORTE collegamento inverso riuscito: il server si è collegato alle porte del client 151.x.x.x:52310
+</code></pre>
+<h2 id="reti-che-filtrano-le-porte-in-uscita-dalla-024">Reti che filtrano le porte in uscita (dalla 0.2.4)</h2>
+<p>Alcune reti (aziende, alberghi, Wi-Fi pubblici, certe reti mobili) lasciano <strong>uscire</strong> solo poche porte, di solito 443 e 80. Da lì il client non raggiunge le porte casuali del server, anche se sono aperte.</p>
+<p>All'avvio il client prova quali porte escono dalla sua rete collegandosi a <strong><a href="http://portquiz.net">portquiz.net</a></strong>, un servizio che risponde su tutte le porte TCP: 443, 80, 8443, 8080, 993, 587, 465, 1935 e due porte alte. La porta conta come buona solo se arriva davvero la pagina di <a href="http://portquiz.net">portquiz.net</a> (un portale o un proxy che intercetta non basta).</p>
+<ul>
+<li>Se escono anche le porte alte, la rete non filtra e non cambia nulla.</li>
+<li>Se la rete filtra, il client manda <strong>subito</strong> al server, cifrato sul broker MQTT, l'elenco delle porte che passano; lo ripete in ogni giro del ciclo delle porte.</li>
+<li>Il server chiede al router con UPnP <strong>proprio quelle porte come porte esterne</strong> (per esempio 443 per il controllo e 80 per l'audio), inoltrate verso porte interne libere del PC, le verifica dall'esterno e le pubblica. Se il router ne rifiuta una (già usata da un altro PC o dal router stesso) prova la successiva; se non riesce ad aprirne due torna alle porte casuali.</li>
+</ul>
+<p>Servono <strong>due</strong> porte in uscita: se la rete del client ne lascia passare una sola, il collegamento da quella rete non è possibile e il registro lo dice. Serve UPnP sul router del server (o un inoltro manuale di quelle porte). Tutto è scritto in <code>sessioni.log</code> con il prefisso <code>PORTE</code>.</p>
+<h2 id="porte-scelte-da-te-e-doppio-nat-dalla-034">Porte scelte da te e doppio NAT (dalla 0.3.4)</h2>
+<p><strong>Porte aperte a mano.</strong> In Impostazioni › <strong>PORTE APERTE SUL ROUTER</strong> si scrivono due porte: <strong>Controllo</strong> (TCP) e <strong>Audio</strong> (TCP e UDP). Vanno inoltrate sul router principale verso il PC, con lo stesso numero dentro e fuori; poi si preme <strong>Usa queste porte</strong>.</p>
+<ul>
+<li>Il <strong>server</strong> le usa al posto delle porte casuali, che cambiano a ogni avvio. Con UPnP chiede anche al router di aprirle. Le verifica da internet e le tiene comunque, perché valgono anche in rete locale.</li>
+<li>Il <strong>client</strong> le propone al server per il collegamento inverso, anche se il suo router non ha UPnP.</li>
+<li>Sotto i campi compare l'<strong>elenco delle due porte da aprire</strong>, con l'indirizzo del PC e il pulsante <strong>Copia l'elenco</strong>. Senza porte scelte mostra quelle automatiche in uso. <strong>Porte automatiche</strong> toglie la scelta.</li>
+</ul>
+<p><strong>UPnP dall'apparecchio sbagliato.</strong> In alcune case all'UPnP non risponde il router che porta a internet ma un altro apparecchio della rete: un ripetitore o nodo mesh in modo router, un decoder, un router in cascata. Si riconosce perché il suo «IP esterno» sta nella stessa rete del PC (per esempio PC 192.168.1.186, «router» 192.168.1.157). Le porte aperte lì non arrivano da internet. Il programma cerca allora un altro router UPnP; se non lo trova non usa quell'apparecchio e lo scrive nel registro. Il rimedio: UPnP sul router principale, DMZ, oppure le due porte scelte e inoltrate a mano.</p>
+<p><strong>Doppio NAT o CGNAT.</strong> Se l'IP esterno del router non è quello che vede internet, il programma prova <strong>una sola porta</strong> invece di 6: le altre sarebbero bloccate allo stesso modo dal router davanti, e troppe verifiche fanno rispondere <a href="http://ifconfig.co">ifconfig.co</a> con «429». Il registro distingue il <strong>doppio NAT</strong> di casa (router con IP privato, per esempio 192.168.x.x: si risolve sul router davanti) dal <strong>CGNAT</strong> dell'operatore (IP 100.64–100.127: serve l'altro PC o una VPN).</p>
+<p><strong>Porte che rispondono ma non sono del programma.</strong> Se i servizi di verifica trovano la porta aperta ma al programma non arriva nessun collegamento, a rispondere è un altro apparecchio (spesso la pagina del router sulla porta 80 o 443): la porta si considera chiusa.</p>
+<p><strong>STUN.</strong> Per l'audio su UDP il tipo di NAT si legge con due server STUN di gestori diversi (Google e Cloudflare). Due server con lo stesso indirizzo non valgono come due prove: prima un NAT simmetrico poteva sembrare «a cono».</p>
+<h2 id="audio-su-udp">Audio su UDP</h2>
+<p>A collegamento fatto i due PC provano a passare l'audio su <strong>UDP</strong>, che soffre meno dei ritardi di TCP:</p>
+<ul>
+<li>ognuno chiede il proprio indirizzo pubblico a due server <strong>STUN</strong> dallo stesso socket UDP (aperto sulla porta audio, che UPnP ha aperto anche in UDP);</li>
+<li>gli indirizzi candidati vengono scambiati sul canale di controllo cifrato;</li>
+<li>i due PC «bussano» l'uno verso l'altro (perforazione del NAT); con un NAT simmetrico si provano anche le porte successive;</li>
+<li>solo quando <strong>entrambi</strong> confermano di ricevere, l'audio passa su UDP (cifrato AES-256-GCM).</li>
+</ul>
+<p>Se UDP non passa, o se il client non riceve più pacchetti UDP per 4 secondi, l'audio resta (o torna) su TCP. Il percorso in uso compare nella riga della rete dell'altro PC: «audio UDP» o «audio TCP».</p>
+<h2 id="cosa-fare-se-non-si-collega">Cosa fare se non si collega</h2>
+<ul>
+<li>Attiva <strong>UPnP</strong> sul router di almeno uno dei due PC (meglio su tutti e due).</li>
+<li>Se l'operatore usa il <strong>CGNAT</strong> (IP condiviso, frequente su rete mobile e FWA) quel PC non può ricevere collegamenti: deve essere l'altro ad aprire le porte.</li>
+<li>Se entrambi i PC sono dietro CGNAT o senza UPnP, il collegamento diretto non è possibile.</li>
+<li><strong>Firewall di Windows</strong>: anche con le porte aperte sul router, il firewall del PC può scartare le connessioni («nessuna risposta» anche dalla rete locale). Dalla 0.2.7 l'installatore consente il programma su tutte le reti; con le versioni portatili c'è il pulsante Impostazioni › Rete e audio › «Consenti nel firewall di Windows».</li>
+<li>Nell'abbinamento, dalla 0.2.7, il ciclo delle porte parte da solo (vedi <em>Abbinamento e ritrovo tramite MQTT</em>).</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Porte-e-collegamento">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Italiano.html">IP-TRX-CTRL</a></li><li><a href="IT-Video-corso.html">Video corso</a></li><li><a href="IT-Programmi-digitali-e-pedale.html">Programmi digitali, pedale PTT e tasto CW</a></li><li><a href="IT-Porte-e-collegamento.html" aria-current=page>Porte e collegamento</a></li><li><a href="IT-Panadapter.html">Panadapter della radio</a></li><li><a href="IT-Radio-split-e-potenza.html">Radio, split e potenza</a></li><li><a href="IT-Finestra-principale.html">Finestra principale</a></li><li><a href="IT-Accesso-dal-browser.html">Accesso dal browser</a></li><li><a href="IT-Registri-e-risoluzione-dei-problemi.html">Registri e risoluzione dei problemi</a></li><li><a href="IT-Funzioni-nuove-della-0.3.7.html">Funzioni nuove della 0.3.7</a></li><li><a href="IT-Funzioni-nuove-della-0.3.6.html">Funzioni nuove della 0.3.6</a></li><li><a href="IT-Temi-di-colore.html">Temi di colore</a></li><li><a href="IT-Versioni-compatibili.html">Versioni compatibili</a></li><li><a href="IT-Funzioni-nuove-della-0.4.0.html">Funzioni nuove della 0.4.0</a></li><li><a href="IT-Funzioni-nuove-della-0.3.9.html">Funzioni nuove della 0.3.9</a></li><li><a href="IT-Abbinamento-e-MQTT.html">Abbinamento e ritrovo tramite MQTT</a></li><li><a href="IT-Audio-e-schede-audio-del-server.html">Audio e schede audio del server</a></li><li><a href="IT-Keyer-messaggi-WAV-e-macro-CW.html">Keyer: messaggi WAV e macro CW</a></li><li><a href="IT-Modo-CW.html">Modo CW</a></li><li><a href="IT-Collegamento-TCI.html">Collegamento TCI</a></li><li><a href="IT-Piattaforme-e-compilazione.html">Piattaforme e compilazione</a></li><li><a href="IT-Licenze.html">Licenze dei componenti di terze parti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

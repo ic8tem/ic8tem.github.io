@@ -49,7 +49,8 @@
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../../assets/site.css?v=16">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,6 +62,7 @@
     <a href="../#video">वीडियो</a>
     <a href="../#contatti">संपर्क</a>
   </nav>
+  <select class="langsel temasel" aria-label="रंग" title="रंग"><option value="notte">रात</option><option value="nero">काला</option><option value="blu">नीला</option><option value="verde">हरा</option><option value="viola">बैंगनी</option><option value="chiaro">हल्का</option></select>
   <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../../programs/livetropovhf.html">Italiano</option><option value="../../en/programs/livetropovhf.html">English</option><option value="../../fr/programs/livetropovhf.html">Français</option><option value="../../de/programs/livetropovhf.html">Deutsch</option><option value="../../es/programs/livetropovhf.html">Español</option><option value="../../pt/programs/livetropovhf.html">Português</option><option value="../../pt-br/programs/livetropovhf.html">Português (Brasil)</option><option value="../../hi/programs/livetropovhf.html" selected>हिन्दी</option><option value="../../ja/programs/livetropovhf.html">日本語</option><option value="../../zh/programs/livetropovhf.html">中文</option><option value="../../zh-tw/programs/livetropovhf.html">繁體中文</option><option value="../../id/programs/livetropovhf.html">Bahasa Indonesia</option><option value="../../ru/programs/livetropovhf.html">Русский</option><option value="../../uk/programs/livetropovhf.html">Українська</option><option value="../../pl/programs/livetropovhf.html">Polski</option><option value="../../cs/programs/livetropovhf.html">Čeština</option><option value="../../sk/programs/livetropovhf.html">Slovenčina</option><option value="../../sl/programs/livetropovhf.html">Slovenščina</option><option value="../../hu/programs/livetropovhf.html">Magyar</option><option value="../../ro/programs/livetropovhf.html">Română</option><option value="../../el/programs/livetropovhf.html">Ελληνικά</option><option value="../../nl/programs/livetropovhf.html">Nederlands</option><option value="../../sv/programs/livetropovhf.html">Svenska</option><option value="../../da/programs/livetropovhf.html">Dansk</option><option value="../../nb/programs/livetropovhf.html">Norsk bokmål</option><option value="../../is/programs/livetropovhf.html">Íslenska</option><option value="../../et/programs/livetropovhf.html">Eesti</option><option value="../../lv/programs/livetropovhf.html">Latviešu</option><option value="../../lt/programs/livetropovhf.html">Lietuvių</option><option value="../../tr/programs/livetropovhf.html">Türkçe</option><option value="../../ar/programs/livetropovhf.html">العربية</option><option value="../../he/programs/livetropovhf.html">עברית</option><option value="../../ur/programs/livetropovhf.html">اردو</option><option value="../../bn/programs/livetropovhf.html">বাংলা</option><option value="../../th/programs/livetropovhf.html">ไทย</option><option value="../../ko/programs/livetropovhf.html">한국어</option><option value="../../tl/programs/livetropovhf.html">Tagalog</option><option value="../../af/programs/livetropovhf.html">Afrikaans</option></select>
 </div></header>
 <main class="wrap">
@@ -69,6 +71,7 @@
     <a class="btn pri" href="../?p=LIVETROPOVHF#download">⬇️ अपने सिस्टम के लिए डाउनलोड करें</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">सभी फ़ाइलें (GitHub Releases)</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
+    <a class="btn" href="../../wiki/livetropovhf/index.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
   <p class="note">यह पृष्ठ GitHub पर प्रोग्राम के README का अनुवाद है। इस अनुवाद के बाद GitHub पर README बदल गया है: अंग्रेज़ी पृष्ठ अद्यतित है।</p>
@@ -101,12 +104,12 @@
 - <strong>1.0.2</strong> से <strong><code>-windows7-x64</code></strong> और <strong><code>-windows7-x86</code></strong> पैकेज (सेटअप या पोर्टेबल zip) <strong>.NET Framework 4.8</strong> के लिए WinForms विंडो के साथ लिखा गया एक अलग प्रोग्राम हैं (सोर्स में <code>Win7</code> फ़ोल्डर)। इंजन, मानचित्र और GRAVES दृश्य मानक बिल्ड वाला ही कोड है; विंडो और ड्रॉइंग (GDI+) फिर से लिखे गए हैं। वही टैब, वही 36 भाषाएँ।
 - इसके लिए <strong>Microsoft .NET Framework 4.8</strong> आवश्यक है (Windows 10/11 में शामिल, Windows 7 SP1 और 8.1 के लिए निःशुल्क डाउनलोड): सेटअप जाँच करता है और यदि यह नहीं है तो Microsoft डाउनलोड पेज खोलता है।
 - Windows 7 पर उपलब्ध नहीं: मानचित्र अक्षों का OCR पठन और मैनुअल कैलिब्रेशन बेंच (Hepburn और F5LEN क्षेत्रों का विस्तार फ़ैक्टरी से तय है, इसलिए व्यवहार में कुछ नहीं बदलता)।
-- यदि आपने Windows 7 पर 1.0.0 या 1.0.1 इंस्टॉल किया था, तो <code>windows7</code> सेटअप हाथ से डाउनलोड करें और पुराने के ऊपर इंस्टॉल करें। सेटिंग्स और डेटा सुरक्षित रहते हैं; उसके बाद अपडेट स्वचालित होते हैं। विवरण: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 और 8.1</a>।</p>
+- यदि आपने Windows 7 पर 1.0.0 या 1.0.1 इंस्टॉल किया था, तो <code>windows7</code> सेटअप हाथ से डाउनलोड करें और पुराने के ऊपर इंस्टॉल करें। सेटिंग्स और डेटा सुरक्षित रहते हैं; उसके बाद अपडेट स्वचालित होते हैं। विवरण: <a href="../../wiki/livetropovhf/Windows-7-e-8.1.html">Wiki – Windows 7 और 8.1</a>।</p>
 <h2>स्वचालित अपडेट</h2>
 <p>हर 30 मिनट में प्रोग्राम नवीनतम Release की जाँच करता है और, यदि वह नया है, तो अपने प्लेटफ़ॉर्म के लिए पोर्टेबल पैकेज डाउनलोड करता है और चुपचाप अपनी फ़ाइलें बदल देता है; नया संस्करण अगली बार चलाने पर शुरू होता है। सेटिंग्स, आर्काइव, <code>Dati\</code> और <code>CALL3.TXT</code> को कभी छुआ नहीं जाता।</p>
 <h2>दस्तावेज़ीकरण</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – त्वरित शुरुआत, अस्वीकार करने के मानदंड, मानचित्र के रंग।</li>
+<li><a href="../../wiki/livetropovhf/index.html">Wiki</a> – त्वरित शुरुआत, अस्वीकार करने के मानदंड, मानचित्र के रंग।</li>
 <li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – संस्करण इतिहास।</li>
 <li>प्रोग्राम में: टैब <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (इतालवी, Word में निर्यात योग्य)।</li>
 </ul>

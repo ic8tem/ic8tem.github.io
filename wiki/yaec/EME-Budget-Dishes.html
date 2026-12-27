@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EME budget dishes – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: EME budget dishes">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/EME-Budget-Dishes.html">
+<meta property="og:title" content="EME budget dishes – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/EME-Budget-Dishes.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="EME-Budget-Dishes.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="eme-budget-dishes">EME budget dishes</h1>
+<p><em>Group: Link. (since 1.6)</em></p>
+<p>The same calculation as the <a href="EME-Budget.html">EME budget Yagi</a>, for stations with a <strong>dish antenna</strong>, at <strong>432 MHz, 902 MHz and 23 cm</strong> (1296 MHz), with values <strong>stored separately</strong> from those of the Yagi tab. The layout is the same: top bar, the two station cards, the six indicators, the table of steps and, on the right, the <strong>TRANSMIT AND RECEIVE SYSTEM</strong> diagram, which here shows the dish with its feed at the focus.</p>
+<h2 id="station-cards">Station cards</h2>
+<p>In each station's card, instead of gain and number of antennas, you enter the dish:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Dish diameter</strong></td>
+<td>Diameter in metres.</td>
+</tr>
+<tr>
+<td><strong>Efficiency (feed + dish)</strong></td>
+<td>Aperture efficiency of the dish with its feed: 60 % is the average value, 60–80 % the typical range (PE1RKI).</td>
+</tr>
+<tr>
+<td><strong>f/D ratio</strong></td>
+<td>Ratio of focal length to diameter: used to choose the feed; the card shows where the focus is (<em>→ focus … m from vertex</em>).</td>
+</tr>
+<tr>
+<td><strong>Mount</strong></td>
+<td><em>Az-El</em> or <em>Polar (equatorial)</em>. For now it is only a note and does not enter the calculation.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The card shows the resulting gain:</p>
+<p>$$G = 10\log_{10}\left[\eta\left(\frac{\pi D}{\lambda}\right)^2\right]\ \text{dBi (PE1RKI)},\qquad \text{dBd} = \text{dBi} - 2.15,\qquad \theta_{-3,dB} \approx 70,\frac{\lambda}{D}$$</p>
+<p>In the beamwidth formula (degrees) the factor 70 is a choice within the 65 – 75 range given by IZ0JNY.</p>
+<p>The BETA ground gain (antenna without elevation) is a Yagi option and is not offered for dishes.</p>
+<h2 id="prime-focus-or-offset-since-17">Prime focus or offset (since 1.7)</h2>
+<p>The <strong>Dish type</strong> drop-down chooses a prime-focus dish (feed in front of the centre) or an <strong>offset</strong> dish (feed outside the aperture). For an offset dish enter the <strong>projected aperture</strong>, i.e. the minor axis, as the diameter: it has no feed and strut blockage, which costs at least 0.5 dB on a prime-focus dish, while illumination efficiency and spillover are the same (W2IMU, Crawford Hill VHF Club Technical Report #18, 1980). For this reason the default efficiency becomes 65 % (60 % for prime focus). The station diagram draws the offset reflector with the feed below it.</p>
+<p>At 1296 MHz with dishes (circular polarization) the polarization loss box uses <strong>0.4 dB</strong>, the typical loss of real feeds with about 10 dB of port isolation measured by Bob Atkins KA1GT, instead of the spatial polarization loss.</p>
+<h2 id="station-diagram">Station diagram</h2>
+<p>The rest of the station is described as in the Yagi tab (antenna temperature, antenna – relay cable, coaxial relay and connectors, transmitter, preamplifier, downlead cable, transverter, cables to the radio, radio MDS and mode), with the complete chain that both tabs have since 1.6:</p>
+<ul>
+<li><strong>PREAMPLIFIER</strong> – <strong>Stages</strong>: <em>single stage</em> or <em>two stages</em>; with two stages the total gain reaches about 30 dB and the noise of cable and transverter becomes negligible.</li>
+<li><strong>TRANSVERTER</strong> – <strong>TX output</strong> (W, it drives the amplifier) and the <strong>Cable to PA</strong> (type and length).</li>
+<li><strong>TRANSMITTER · PA</strong> – <strong>Required drive</strong> (W): the drive power the amplifier needs to deliver the set output power. With the transverter ticked, the TRANSVERTER box compares it with the power that reaches the PA after the cable and writes <em>drive sufficient</em> or <em>insufficient drive</em>.</li>
+</ul>
+<p>See <a href="EME-Budget.html#station-diagram">EME budget Yagi</a> for all the other fields and for how the budget is calculated.</p>
+<h2 id="bands">Bands</h2>
+<ul>
+<li>Only <strong>432 MHz, 902 MHz and 23 cm</strong> (the 1296 MHz band, shown as <em>23 cm</em> in the band list) can be chosen in this tab. If another band is selected when you open it, YAEC moves to the first of these three among the bands chosen with <strong>BAND SELECTION</strong>.</li>
+<li>Each band keeps its Yagi values and its dish values separately: switching tab does not overwrite the other set.</li>
+</ul>
+<h2 id="dishes-and-higher-bands">Dishes and higher bands</h2>
+<blockquote>
+<p><strong>Bands above 432 MHz.</strong> For the bands above 432 MHz the program is still being completed, but it already computes the <strong>DGRD correctly at every frequency</strong> (tab <a href="DGRD-by-Frequency.html">DGRD by frequency</a>). Further advice for those who are new to the frequencies above 900 MHz will follow.</p>
+</blockquote>
+<p>The manual (THEORY AND TIPS ON EME § 1.11, <em>Above 432 MHz: dishes</em>) explains why from 902 MHz upwards mostly dishes are used and why pointing precision matters more with their narrow beams. For a complete dish analysis (f/D, feed, surface roughness, libration, atmosphere) and for the bands above 1296 MHz, the manual recommends the <em>EME Link Budget &amp; Analysis Tool (1-300 GHz)</em> by OE2IGL and DF3GJ – see <a href="Manuals.html">Manuals</a>.</p>
+<p>See also: <a href="Coaxial-Cables.html">COAXIAL CABLES</a> (cable losses up to 1296 MHz), <a href="Solar-Noise.html">Solar noise</a>, <a href="Excel-Export-and-Calculation-Check.html">Calculation check</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/EME-Budget-Dishes">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html" aria-current=page>EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

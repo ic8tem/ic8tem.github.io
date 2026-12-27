@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limiti, overlap e orizzonte – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Limiti, overlap e orizzonte">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap.html">
+<meta property="og:title" content="Limiti, overlap e orizzonte – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Limiti-e-overlap.html" selected>Italiano</option><option value="Limiti-e-overlap-en.html">English</option><option value="Limiti-e-overlap-fr.html">Français</option><option value="Limiti-e-overlap-de.html">Deutsch</option><option value="Limiti-e-overlap-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="limiti-overlap-e-orizzonte">Limiti, overlap e orizzonte</h1>
+<p><img loading="lazy" src="immagini/16-impostazioni-limiti-orizzonte.png" alt="Impostazioni, limiti e orizzonte"></p>
+<h2 id="escursione-del-rotore">Escursione del rotore</h2>
+<p>Con la spunta <strong>«Escursione dal driver»</strong> valgono i limiti del protocollo, come in Hamlib. Se il tuo rotore gira di più o di meno (450, 500, 540°…), togli la spunta e scrivi i valori a mano.</p>
+<h2 id="overlap">Overlap</h2>
+<p>Se il rotore gira oltre i 360°, la stessa direzione si può raggiungere in due modi. Per esempio 30° e 390°.</p>
+<ul>
+<li>Con <strong>«Usa l'overlap»</strong> il programma sceglie il giro più corto dalla posizione attuale, purché resti dentro l'escursione e non attraversi un settore vietato.</li>
+<li>Quando il rotore è oltre i 360° (o sotto lo 0°) compare l'avviso <strong>OVERLAP</strong>, sia sulla mappa sia nel riquadro <em>Antenna</em>.</li>
+</ul>
+<p><img loading="lazy" src="immagini/04-overlap.png" alt="Overlap"></p>
+<h2 id="settori-vietati">Settori vietati</h2>
+<p>Si scrivono uno per riga, come <code>120-150 tetto del vicino</code>, in gradi geografici e in senso orario. L'antenna <strong>non punta e non passa</strong> dentro un settore vietato: il comando viene rifiutato e compare un avviso rosso. Vale anche per i comandi che arrivano da AirScout, dai log e dai programmi FT8.</p>
+<h2 id="orizzonte-dal-terreno-facoltativo-solo-informativo">Orizzonte dal terreno (facoltativo, solo informativo)</h2>
+<p>Il pulsante <strong>Calcola dal terreno</strong> scarica le quote del <strong>Copernicus DEM GLO-90</strong> (ESA) tramite Open-Meteo, entro 50 km dal tuo QTH, e calcola l'elevazione dell'orizzonte ogni 2° di azimut. Tiene conto dell'altezza dell'antenna sul suolo e della rifrazione standard.</p>
+<p>Dalla 1.0.1 il terreno aiuta a capire le chiusure del rotore, ma <strong>la scelta resta sempre tua</strong>: nessuna di queste funzioni blocca l'antenna.</p>
+<ul>
+<li><strong>Fascia d'orizzonte</strong> sul bordo della mappa, delle strisce e della rosa grande: <strong>verde</strong> dove l'orizzonte è aperto, <strong>arancio</strong> vicino alla soglia, <strong>rosso</strong> dove è chiuso. Dentro la fascia c'è il <strong>fine corsa</strong> (trattino rosso) e la <strong>zona di overlap</strong> (arco arancio), così vedi insieme fine corsa, overlap, settori vietati e chiusure del terreno. L'arco dell'overlap si può nascondere in Impostazioni (riquadro dei settori vietati, «Mostra l'arco arancio dell'overlap»); il trattino del fine corsa resta sempre.</li>
+<li><strong>Avviso al puntamento</strong>: quando l'antenna va dove l'orizzonte supera la soglia, il registro e la riga dei comandi dicono per esempio «orizzonte 4,5° a 120° (ostacolo a 12 km)».</li>
+<li><strong>Meteor scatter</strong>: l'elevazione del punto caldo si confronta con l'orizzonte in quella direzione. Se l'HOT scelto è coperto dal terreno e quello dall'altro lato no, YA-ROT lo scrive («HOT A coperto dal terreno…; HOT B libero…»), ma gira comunque sull'HOT che hai scelto tu.</li>
+<li><strong>Proponi settori dal terreno</strong>: mette nella casella dei settori vietati i tratti dove il terreno supera la soglia, con la nota «terreno, orizzonte fino a …°». Controlli, togli quelli che non vuoi e salvi: <strong>diventano vincolanti solo se li salvi</strong>.</li>
+</ul>
+<p>Il modello vede il terreno, non i palazzi e gli alberi vicini: per quelli scrivi i settori a mano.</p>
+<h2 id="collegamento-perso-e-chiusura-mentre-il-rotore-gira">Collegamento perso e chiusura mentre il rotore gira</h2>
+<ul>
+<li>Se il collegamento col rotore cade mentre gira (cavo, rete, controllore spento) e poi torna, YA-ROT <strong>non riprende il comando</strong>: manda lo STOP, così l'antenna resta dov'è, e avvisa con la direzione verso cui stava girando. Il comando lo ridai tu.</li>
+<li>Se chiudi YA-ROT mentre il rotore gira, YA-ROT chiede: <strong>Ferma e chiudi</strong>, <strong>Lascia finire e chiudi</strong> (il controllore completa il giro da solo) o <strong>Annulla</strong>. Con «Parcheggia alla chiusura» attivo vale il parcheggio e la domanda non compare.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Limiti-e-overlap">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html" aria-current=page>Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

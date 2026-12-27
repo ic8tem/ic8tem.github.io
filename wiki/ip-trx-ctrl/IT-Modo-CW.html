@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modo CW – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Modo CW">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Modo-CW.html">
+<meta property="og:title" content="Modo CW – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Modo-CW.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-CW-mode.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Mode-CW.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-CW-Betrieb.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Modo-CW.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Modo-CW.html" selected>Italiano</option><option value="EN-CW-mode.html">English</option><option value="FR-Mode-CW.html">Français</option><option value="DE-CW-Betrieb.html">Deutsch</option><option value="ES-Modo-CW.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="modo-cw">Modo CW</h1>
+<p>Quando la radio è in un modo CW, al posto del riquadro audio compare <strong>CW · cascata e decodificatore</strong>. Microfono e audio TX sono nascosti; l'audio di ricezione si sposta su una riga nel riquadro <em>Radio remota</em>.</p>
+<p><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/IP-TRX-CTRL/video-corso/wiki-images/cw.png" alt="Modo CW, schermata vera"></p>
+<h2 id="cascata">Cascata</h2>
+<ul>
+<li>Spettro dell'audio ricevuto da <strong>0 a 2000 Hz</strong> (frequenza in verticale, tempo in orizzontale).</li>
+<li>La fascia del pitch (200–1000 Hz) è evidenziata; il pitch in uso è segnato dalla freccia verde e dallo <strong>000</strong> sulla scala di destra (dalla 0.2.6 senza linea tratteggiata sulla cascata, per non coprire i segnali).</li>
+<li><strong>Scala a destra</strong>: scostamento dal pitch in Hz, con <strong>000</strong> all'altezza del pitch (e la freccia verde), +/− sopra e sotto.</li>
+<li><strong>Scala a sinistra</strong>: la <strong>QRG reale</strong> di ogni segnale (MHz.kHz.Hz), calcolata dalla frequenza della radio e dal pitch: in CW un segnale più acuto sta sopra la QRG della radio, in CW-R sotto. Senza la frequenza della radio la scala a sinistra mostra i Hz audio.</li>
+<li>Passando il mouse sulla cascata compare la QRG precisa e lo scostamento dal pitch del punto indicato.</li>
+<li>Dalla 0.2.5 scorre 3 volte più veloce: una nuova colonna ogni 21 ms circa (47 al secondo), circa 14 secondi di storia sulla larghezza della cascata. Ogni colonna analizza 64 ms di audio, così punti e linee del CW si vedono separati.</li>
+</ul>
+<h2 id="pitch">Pitch</h2>
+<ul>
+<li>Casella <strong>Pitch CW (Hz)</strong> da <strong>200 a 1000 Hz</strong>.</li>
+<li>Il server legge il pitch impostato sulla radio (livello Hamlib <code>CWPITCH</code>) e lo propone nella casella; <strong>Leggi dalla radio</strong> lo rilegge. Se si cambia la casella, il pitch viene reimpostato anche sulla radio. Se la radio non supporta il comando, vale il valore scritto a mano.</li>
+</ul>
+<h2 id="decodificatore">Decodificatore</h2>
+<ul>
+<li>Lavora sull'audio ricevuto a 8 kHz.</li>
+<li>Filtro stretto centrato sul pitch (larghezza scelta da 50 a 200 Hz), soglia adattiva sul rumore, misura di punti, linee e pause, riconoscimento automatico della velocità da 5 a 60 WPM.</li>
+<li>Il testo del segnale sul pitch scorre nella riga sotto la cascata, con i nominativi evidenziati.</li>
+<li>È scritto da zero, senza codice di altri decodificatori.</li>
+</ul>
+<h2 id="altri-segnali">Altri segnali</h2>
+<ul>
+<li>Clic su un segnale <strong>dentro</strong> la fascia del pitch: il pitch si sposta su quel segnale.</li>
+<li>Clic su un segnale <strong>fuori</strong> dal pitch: si apre una <strong>finestra di decodifica in più</strong>, una per ogni segnale. La finestra mostra frequenza, velocità e testo, con i pulsanti <strong>Porta al pitch (QSY)</strong> (sposta il VFO perché il segnale cada sul pitch), <strong>Copia nominativo</strong>, <strong>Pulisci</strong> e <strong>Chiudi</strong>.</li>
+</ul>
+<h2 id="filtro-della-radio-e-intensità-della-cascata">Filtro della radio e intensità della cascata</h2>
+<p>Con il filtro CW stretto della radio (di solito 500 Hz o meno) la cascata orizzontale resta quasi vuota: la radio taglia tutto quello che sta fuori dal filtro. Per questo, quando si entra in CW, IP-TRX-CTRL chiede alla radio un <strong>filtro largo</strong> (3000 Hz di serie; si può scegliere 1200, 2400, 2700, 3000 o 3600 Hz) con il comando Hamlib della larghezza di banda. Il filtro attuale letto dalla radio compare accanto alla scelta. Togliendo la spunta «Filtro largo» si torna al filtro normale della radio.</p>
+<p>Il cursore <strong>Intensità</strong> sposta la scala dei colori della cascata: verso sinistra il rumore diventa più scuro e i segnali risaltano, verso destra si vedono anche i segnali più deboli.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Modo-CW">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Italiano.html">IP-TRX-CTRL</a></li><li><a href="IT-Video-corso.html">Video corso</a></li><li><a href="IT-Programmi-digitali-e-pedale.html">Programmi digitali, pedale PTT e tasto CW</a></li><li><a href="IT-Porte-e-collegamento.html">Porte e collegamento</a></li><li><a href="IT-Panadapter.html">Panadapter della radio</a></li><li><a href="IT-Radio-split-e-potenza.html">Radio, split e potenza</a></li><li><a href="IT-Finestra-principale.html">Finestra principale</a></li><li><a href="IT-Accesso-dal-browser.html">Accesso dal browser</a></li><li><a href="IT-Registri-e-risoluzione-dei-problemi.html">Registri e risoluzione dei problemi</a></li><li><a href="IT-Funzioni-nuove-della-0.3.7.html">Funzioni nuove della 0.3.7</a></li><li><a href="IT-Funzioni-nuove-della-0.3.6.html">Funzioni nuove della 0.3.6</a></li><li><a href="IT-Temi-di-colore.html">Temi di colore</a></li><li><a href="IT-Versioni-compatibili.html">Versioni compatibili</a></li><li><a href="IT-Funzioni-nuove-della-0.4.0.html">Funzioni nuove della 0.4.0</a></li><li><a href="IT-Funzioni-nuove-della-0.3.9.html">Funzioni nuove della 0.3.9</a></li><li><a href="IT-Abbinamento-e-MQTT.html">Abbinamento e ritrovo tramite MQTT</a></li><li><a href="IT-Audio-e-schede-audio-del-server.html">Audio e schede audio del server</a></li><li><a href="IT-Keyer-messaggi-WAV-e-macro-CW.html">Keyer: messaggi WAV e macro CW</a></li><li><a href="IT-Modo-CW.html" aria-current=page>Modo CW</a></li><li><a href="IT-Collegamento-TCI.html">Collegamento TCI</a></li><li><a href="IT-Piattaforme-e-compilazione.html">Piattaforme e compilazione</a></li><li><a href="IT-Licenze.html">Licenze dei componenti di terze parti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panadapter de la radio – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Panadapter de la radio">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Panadapter.html">
+<meta property="og:title" content="Panadapter de la radio – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Panadapter.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Panadapter.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Panadapter.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Panadapter.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Panadaptador.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Panadapter.html">Italiano</option><option value="EN-Panadapter.html">English</option><option value="FR-Panadapter.html" selected>Français</option><option value="DE-Panadapter.html">Deutsch</option><option value="ES-Panadaptador.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="panadapter-de-la-radio">Panadapter de la radio</h1>
+<p>Depuis la 0.3.0 la fenêtre peut afficher le <strong>vrai spectre de la radio</strong> (panadapter), et non celui de l'audio comme la cascade CW : en haut le spectre, en dessous la cascade, en bas l'échelle en kHz. La <strong>ligne rouge</strong> est la fréquence de réception, la <strong>bande claire</strong> le filtre.</p>
+<ul>
+<li><strong>Clic</strong> sur un point : accord à cet endroit (arrondi au pas d'accord, au plus 1 kHz).</li>
+<li><strong>Molette</strong> : un pas d'accord.</li>
+<li><strong>Intensità</strong> (intensité) : contraste de la cascade.</li>
+</ul>
+<h2 id="activation">Activation</h2>
+<p>On l'active <strong>au choix</strong>, à deux endroits :</p>
+<ol>
+<li><strong>Sur le serveur</strong> : <em>Impostazioni › Panadapter della radio (server)</em> › case <strong>«Panadapter della radio per i client e per questa finestra»</strong> (panadapter pour les clients et pour cette fenêtre ; désactivée à l'installation).</li>
+<li><strong>Sur chaque PC</strong> : <em>Impostazioni › Finestra principale</em> › <strong>«Panadapter della radio»</strong> (activé par défaut : le cadre n'apparaît que si le serveur le fournit).</li>
+</ol>
+<p>Le serveur n'envoie le spectre au client que pendant que le client l'affiche : au plus 10 lignes par seconde, environ 5 ko/s.</p>
+<h2 id="doù-vient-le-spectre">D'où vient le spectre</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Radio</th>
+<th>Source</th>
+<th>Ce qu'il faut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SDR avec CAT via TCI</strong> (ExpertSDR, Thetis…)</td>
+<td>flux IQ du récepteur 0 (<code>iq_start</code>, 48 000 échantillons/s), transformé en spectre par une FFT de 2048 points autour du centre du panorama (<code>dds</code>)</td>
+<td>rien : le CAT via TCI suffit</td>
+</tr>
+<tr>
+<td><strong>Icom</strong> avec scope (IC-7300, IC-705, IC-9700, IC-7610…)</td>
+<td>données de la cascade de la radio, commande CI-V <code>27 00</code></td>
+<td>un port CI-V <strong>que Hamlib n'utilise pas</strong> : par exemple le second port USB des radios qui l'offrent comme CI-V (à régler dans le menu de la radio), ou une interface CI-V séparée. Dans les réglages : port, vitesse et <strong>adresse CI-V</strong> de la radio en hexadécimal (IC-7300 <code>94</code>, IC-705 <code>A4</code>, IC-9700 <code>A2</code>, IC-7610 <code>98</code> : vérifiez dans le menu de la radio)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Avec le port Icom, le programme allume le scope (<code>27 10 01</code>) et la sortie des données de la cascade (<code>27 11 01</code>), et les éteint en quittant. Le scope en mode <strong>centre</strong> affiche centre ± largeur ; en mode <strong>fixe</strong> les deux bords. Si la fréquence est hors du champ du scope fixe, le cadre le signale.</p>
+<p>Avec d'autres marques (Yaesu, Kenwood, Elecraft…), pour l'instant le panadapter n'existe qu'avec le TCI.</p>
+<p><strong>Fonction nouvelle, pas encore essayée avec toutes les radios</strong> : si le cadre reste sur «In attesa dei dati» (en attente des données), la ligne d'état à côté du titre et <code>sessioni.log</code> (lignes <code>PANADAPTER</code>) disent ce qui manque (port, vitesse, adresse).</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li>Icom, <em>CI-V Reference Guide</em> IC-9700 et IC-7300MK2 : commande <code>27 00</code> (données de la cascade : scope principal ou secondaire, division et nombre de divisions, mode centre ou fixe, fréquences, hors champ, niveaux de 0 à 160), <code>27 10</code> (scope allumé/éteint), <code>27 11</code> (sortie des données). Comparées entre elles : elles concordent sur le format ; le guide indique que via USB les données arrivent en 11 parties et via LAN d'un seul bloc.
+<a href="https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf">https://www.icomfrance.com/uploads/files/produit/not-IC-9700_ENG_CI-V_1-en.pdf</a>
+<a href="https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf">https://icomuk.co.uk/files/icom/PDF/productAdditionalFile/IC-7300MK2_ENG_CI-V_0.pdf</a></li>
+<li>Bibliothèque TCI <code>github.com/ftl/tci</code> (Go) : commandes <code>iq_start</code>, <code>iq_stop</code>, <code>iq_samplerate</code> (48, 96, 192 kHz), <code>dds</code>, flux binaire de type 0 = IQ.
+<a href="https://pkg.go.dev/github.com/ftl/tci/client">https://pkg.go.dev/github.com/ftl/tci/client</a></li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Panadapter">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html" aria-current=page>Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotators – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Rotators">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Rotori-en.html">
+<meta property="og:title" content="Rotators – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Rotori.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Rotori-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rotori.html">Italiano</option><option value="Rotori-en.html" selected>English</option><option value="Rotori-fr.html">Français</option><option value="Rotori-de.html">Deutsch</option><option value="Rotori-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ya-rot.html">YA-ROT</a> › <a href="Home-en.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="rotators">Rotators</h1>
+<p><img loading="lazy" src="immagini/14-impostazioni-rotore.png" alt="Impostazioni, rotore"></p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Protocol</th>
+<th>Rotators and interfaces</th>
+<th>Default range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prosistel</td>
+<td>D controllers (azimuth only, ID A) and Combi-Track (az+el, ID A and B, tenths of a degree)</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>GS-232A / GS-232B</td>
+<td>Yaesu GS-232, k3ng, ERC, many Arduino interfaces</td>
+<td>0–450°</td>
+</tr>
+<tr>
+<td>SPID Rot2Prog / Rot1Prog</td>
+<td>Alfa SPID</td>
+<td>−180…540°</td>
+</tr>
+<tr>
+<td>EasyComm I / II</td>
+<td>SatNOGS and Arduino interfaces</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>DCU-1 / Rotor-EZ</td>
+<td>Hy-Gain DCU-1, Rotor-EZ, RotorCard</td>
+<td>0–360°</td>
+</tr>
+<tr>
+<td>rotctld</td>
+<td>any rotator supported by Hamlib, also on another PC</td>
+<td>read from the rotator</td>
+</tr>
+</tbody>
+</table></div>
+<p>The protocols are rewritten in C# from the <a href="https://github.com/Hamlib/Hamlib">Hamlib</a> drivers.</p>
+<p><strong>Command resolution</strong>:</p>
+<ul>
+<li>one degree: GS-232, DCU-1, Prosistel D;</li>
+<li>a tenth of a degree: Prosistel Combi-Track, EasyComm and rotctld;</li>
+<li>SPID Rot2Prog: that of the controller (for example 0.5° or 0.1°).</li>
+</ul>
+<p>For dishes choose a protocol with tenths and lower the "tracking threshold" (down to 0.1°). The default range is the one declared by the driver; with rotctld it is read from the configured rotator.</p>
+<h2 id="prosistel">Prosistel</h2>
+<ul>
+<li><strong>Commands</strong>: STX, ID, command, CR. 9600 baud, 8N1.</li>
+<li><strong>ID</strong>: A for azimuth; for elevation B (Combi-Track) or E (separate D unit).</li>
+<li><strong>Multiplier</strong>: 1 for D models, 10 for the Combi-Track.</li>
+<li><strong>STOP</strong>: a special angle is sent. Hamlib uses 997; the driver comments also mention 977 (soft stop) and 999 (fast). Check your controller manual.</li>
+</ul>
+<h2 id="if-the-port-does-not-open">If the port does not open</h2>
+<p>The program tells you why:</p>
+<ul>
+<li><strong>"already used by another program"</strong>: close PstRotator, the logging software or Omni-Rig;</li>
+<li><strong>"does not exist"</strong>: the COM number is wrong or the cable is disconnected.</li>
+</ul>
+<h2 id="reading-and-correction">Reading and correction</h2>
+<ul>
+<li><strong>Position polling</strong>: how many milliseconds between controller queries (default 1000).</li>
+<li><strong>Azimuth correction</strong>: added to the azimuth read. Useful if the rotator north is not true north.</li>
+<li><strong>Tracking threshold</strong>: while tracking, the rotator moves only when the error exceeds this value, to save the motor.</li>
+</ul>
+<h2 id="prosistel-with-overlap">Prosistel with overlap</h2>
+<p>Prosistel controllers always read and accept 0…359° and choose the turn in the overlap zone themselves. In Settings › Rotator enter the overlap set in the controller menu: YA-ROT follows the passage through 0, shows the real range (for example 0…450°) and the OVERLAP box. With 0 the strip reminds you to set it.</p>
+<p><img loading="lazy" src="immagini/34-parametri-prosistel.png" alt="Parametri del controllore Prosistel">
+<img loading="lazy" src="immagini/30-piu-rotori.png" alt="Più rotori"></p>
+<p><a href="Home-en.html">Home</a> · 🇮🇹 <a href="Rotori.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rotori-en">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-en.html">YA-ROT (English)</a></li><li><a href="Installazione-en.html">Installation</a></li><li><a href="Primo-avvio-en.html">First start</a></li><li><a href="Strisce-en.html">Strips and modules</a></li><li><a href="Mappa-en.html">The map</a></li><li><a href="Zone-en.html">Pointing zones</a></li><li><a href="Antenne-en.html">Antennas on the rotator</a></li><li><a href="Rotori-en.html" aria-current=page>Rotators</a></li><li><a href="Limiti-e-overlap-en.html">Limits, overlap and horizon</a></li><li><a href="Inseguimento-en.html">Tracking: Moon, Sun, satellites, radio sources</a></li><li><a href="Propagazione-en.html">Propagation</a></li><li><a href="Altri-programmi-en.html">Other programs: AirScout, FT8, loggers</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-en.html">Relay board</a></li><li><a href="Beacon-en.html">Beacons</a></li><li><a href="Memorie-en.html">Memories, parking, calibration, keys</a></li><li><a href="Aiuto-en.html">Help and PDF manual</a></li><li><a href="CALL3.TXT-en.html">CALL3.TXT</a></li><li><a href="Dati-e-file-en.html">Data and files</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Server, Raspberry e controllo da altri PC – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Server, Raspberry e controllo da altri PC">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Server-e-Raspberry.html">
+<meta property="og:title" content="Server, Raspberry e controllo da altri PC – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Server-e-Raspberry.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Server-e-Raspberry.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="server-raspberry-e-controllo-da-altri-pc">Server, Raspberry e controllo da altri PC</h1>
+<p>📄 Guide in PDF: <a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">Raspberry Pi come server dei rotori</a> · <a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">Interfacce Arduino ed ESP32 per i rotori</a> (con i progetti che le hanno ispirate).</p>
+<p>Dalla 1.0 YA-ROT può comandare i rotori da un PC (o da un <strong>Raspberry Pi</strong>) acceso vicino alla torre e offrirli agli altri PC della stazione, al telefono e, con una password, anche da internet.</p>
+<h2 id="lo-schema">Lo schema</h2>
+<pre><code> rotori ── seriale/USB/TCP ── Raspberry o PC «server» (YA-ROT --server)
+                                   │  rotctld 4533 (R1), 4534, 4535, 4536 (rotori in più)
+                                   │  UDP 12000 compatibile PstRotator, N1MM 12040, Win-Test/AirScout
+                                   │  pagina web 8073 (con password)
+           ┌───────────────────────┼───────────────────────┐
+     PC della stazione       PC del contest           telefono / tablet
+   YA-ROT «rotctld (Hamlib    N1MM, Log4OM,           browser: http://ip:8073/
+   in rete)» → ip:4533         Gpredict, rotctl
+</code></pre>
+<h2 id="due-modi">Due modi</h2>
+<ol>
+<li><strong>YA-ROT senza finestre</strong> (consigliato): sul Raspberry si installa YA-ROT (pacchetto .deb arm64/armhf o archivio Raspberry Pi), lo si configura una volta con le finestre (anche via VNC) oppure si copia il file delle impostazioni esportato da un PC (<strong>Impostazioni › Stazione › Esporta impostazioni…</strong>), poi si avvia <code>YA-ROT --server</code>. Rotori in più, scostamenti, sicurezza, Prosistel letto dal documento ufficiale: tutto come nella versione con le finestre.</li>
+<li><strong>Solo rotctld di Hamlib</strong>: sul Raspberry gira <code>rotctld -m &lt;modello&gt; -r /dev/ttyUSB0 -t 4533</code>; nei PC YA-ROT usa il protocollo «rotctld (Hamlib in rete)» verso l'indirizzo del Raspberry. Più semplice, ma senza le funzioni di YA-ROT sul lato server (rotori in più, sicurezza, pagina web).</li>
+</ol>
+<h2 id="avvio-automatico-sul-raspberry-systemd">Avvio automatico sul Raspberry (systemd)</h2>
+<p>Il file <code>installer/raspberry/ya-rot.service</code> è pronto:</p>
+<pre><code>sudo cp ya-rot.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now ya-rot
+journalctl -u ya-rot -f        # registro
+</code></pre>
+<p>Cambia <code>User=pi</code> con il tuo utente (deve essere nel gruppo <code>dialout</code> per le porte seriali). <code>systemctl stop ya-rot</code> ferma il server in ordine.</p>
+<p>Parametri utili: <code>--web</code> accende la pagina web anche se è spenta nelle impostazioni, <code>--solo-locale</code> ascolta solo su questo PC, <code>--debug</code> mostra ogni byte scambiato con i controllori.</p>
+<h2 id="dai-pc-della-stazione">Dai PC della stazione</h2>
+<ul>
+<li><strong>YA-ROT</strong>: protocollo «rotctld (Hamlib in rete)», indirizzo del Raspberry, porta 4533 per il rotore principale (o i rotori scelti in «Comanda»), 4534… per i rotori in più. Più PC possono collegarsi insieme.</li>
+<li><strong>N1MM, Log4OM, Gpredict, SatDump, CQRLOG</strong>: rotore Hamlib «NET rotctl» (modello 2) verso le stesse porte, oppure UDP come con PstRotator.</li>
+</ul>
+<h2 id="pagina-web">Pagina web</h2>
+<img loading="lazy" src="immagini/35-pagina-web.png" width="300" alt="Pagina web dal telefono">
+<p><strong>Impostazioni › UDP e FT8 › Pagina web</strong>: dal telefono <code>http://indirizzo:8073/</code>. Con le finestre la pagina mostra la mappa azimutale (tocca per puntare: l'angolo dal centro è l'azimut); in modalità server una rosa dei venti. Vai, STOP, Park, scelta del rotore, posizione di tutti i rotori ogni secondo.</p>
+<h2 id="da-internet">Da internet</h2>
+<ul>
+<li>Meglio una <strong>VPN</strong> (WireGuard, Tailscale): niente porte aperte sul router.</li>
+<li>Se apri la porta della pagina web sul router, metti <strong>sempre una password</strong> (il browser la chiede una volta). La pagina viaggia in chiaro (HTTP): non usare una password che usi altrove.</li>
+<li>rotctld e UDP non hanno password: lasciali alla rete di casa o alla VPN.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Server-e-Raspberry">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html" aria-current=page>Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyer: mensajes WAV y macros CW – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Keyer: mensajes WAV y macros CW">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Keyer-mensajes-WAV-y-macros-CW.html">
+<meta property="og:title" content="Keyer: mensajes WAV y macros CW – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Keyer-messaggi-WAV-e-macro-CW.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Keyer-WAV-messages-and-CW-macros.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Keyer-messages-WAV-et-macros-CW.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Keyer-WAV-Meldungen-und-CW-Makros.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Keyer-mensajes-WAV-y-macros-CW.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../es/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../es/#news">Novedades</a>
+    <a href="../../es/#programmi">Programas</a>
+    <a href="../../es/#download">Download</a>
+    <a href="../../es/#video">Vídeos</a>
+    <a href="../../es/#contatti">Contacto</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colores" title="Colores"><option value="notte">Noche</option><option value="nero">Negro</option><option value="blu">Azul</option><option value="verde">Verde</option><option value="viola">Violeta</option><option value="chiaro">Claro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Keyer-messaggi-WAV-e-macro-CW.html">Italiano</option><option value="EN-Keyer-WAV-messages-and-CW-macros.html">English</option><option value="FR-Keyer-messages-WAV-et-macros-CW.html">Français</option><option value="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Deutsch</option><option value="ES-Keyer-mensajes-WAV-y-macros-CW.html" selected>Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../es/">Inicio</a> › <a href="../../es/#programmi">Programas</a> › <a href="../../es/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="keyer-mensajes-wav-y-macros-cw">Keyer: mensajes WAV y macros CW</h1>
+<p>El keyer funciona <strong>solo en el cliente</strong>. Retoma el programa WavPTT, reescrito en C# dentro de IP-TRX-CTRL. Las mismas teclas F1…F8 cambian de función según el modo de la radio.</p>
+<p>Mandos comunes: <strong>F1…F8</strong> en la ventana, <strong>Ctrl+Alt+F1…F8</strong> también desde otros programas, <strong>Esc</strong> interrumpe.</p>
+<h2 id="modos-de-fonía-ssb-mensajes-wav">Modos de fonía (SSB): mensajes WAV</h2>
+<ul>
+<li>Cada tecla reproduce un archivo WAV; el audio va a la radio remota a través del servidor, como si se hablara al micrófono, y el PTT se gestiona automáticamente.</li>
+<li>Los archivos se convierten a 8 kHz al cargarlos.</li>
+<li>Cadena de audio: conversión a 8 kHz → <strong>normalización</strong> (pico a −1 dB del fondo de escala, así todos los archivos parten del mismo nivel) → compresor (apagado o de 3 a 13 dB) → filtro (ninguno, 300–2700, 500–2400, 500–2100 Hz) → refuerzo del cursor VOLUME → limitador.</li>
+<li>Refuerzo del cursor VOLUME (como WavPTT): ganancia = 1000^(volumen/100).</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Cursor</th>
+<th>Ganancia</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>silencio</td>
+</tr>
+<tr>
+<td>33</td>
+<td>×10 (+20 dB)</td>
+</tr>
+<tr>
+<td>50</td>
+<td>×31,6 (+30 dB)</td>
+</tr>
+<tr>
+<td>66</td>
+<td>×100 (+40 dB)</td>
+</tr>
+<tr>
+<td>100</td>
+<td>×1000 (+60 dB)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>El micrófono no pasa por esta cadena: TX gain y «Boost oltre soglia» (refuerzo por encima del umbral) valen solo para la voz.</li>
+<li>Varias teclas pulsadas seguidas se ponen en cola; el PTT se suelta al final del último mensaje.</li>
+<li>El botón <strong>File WAV…</strong> abre la ventana <strong>Memorie WAV (F1 – F8)</strong> (memorias WAV), retomada de WavPTT:
+<ul>
+<li><strong>…</strong> elige el archivo para esa tecla;</li>
+<li><strong>Play</strong> / <strong>Stop</strong> escucha de prueba en la salida de audio local, sin PTT;</li>
+<li><strong>Salva</strong> (guardar) copia los archivos en la carpeta WAV junto al programa; <strong>Annulla</strong> (cancelar) cierra sin guardar.</li>
+</ul>
+</li>
+</ul>
+<h2 id="modo-cw-macros-de-texto">Modo CW: macros de texto</h2>
+<ul>
+<li>Al pulsar F1…F8 el cliente sustituye las variables y <strong>envía al servidor el texto de la macro como cadena</strong>, junto con la velocidad elegida.</li>
+<li>El servidor lo transmite de una de dos formas, elegida en el recuadro PTT del servidor en <strong>Invio CW</strong> (envío CW):
+<ul>
+<li><strong>CAT</strong>: el texto va al keyer interno de la radio (comando Hamlib <code>send_morse</code>, velocidad con <code>KEYSPD</code>);</li>
+<li><strong>manipulador en la línea DTR o RTS</strong> de un puerto serie: el servidor activa el PTT en el puerto indicado, espera el retardo PTT,
+manipula el CW en la línea elegida con los tiempos Morse a la velocidad recibida, espera 3 puntos y suelta el PTT.
+Varias macros seguidas quedan bajo el mismo PTT. Esc interrumpe enseguida: manipulador arriba y PTT suelto.</li>
+</ul>
+</li>
+<li>El botón <strong>Macro…</strong> abre la ventana <strong>Macro CW (F1 – F8)</strong>: para cada tecla, el nombre que aparece en la tecla y el texto que se transmite. <strong>Prova</strong> (probar) reproduce el texto en local, sin transmitir.</li>
+<li>Variables utilizables en los textos:</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{MYCALL}</code></td>
+<td>mi indicativo</td>
+</tr>
+<tr>
+<td><code>{CALL}</code></td>
+<td>el indicativo del corresponsal</td>
+</tr>
+<tr>
+<td><code>{NR}</code></td>
+<td>número progresivo</td>
+</tr>
+<tr>
+<td><code>{RST}</code></td>
+<td>informe</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Bajo las teclas se ajustan la velocidad de transmisión, mi indicativo, el indicativo del corresponsal y el número.</li>
+</ul>
+<h3 id="puertos-serie-para-ptt-y-cw-servidor">Puertos serie para PTT y CW (servidor)</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PTT en RTS o DTR, puerto X</td>
+<td>el servidor maneja la línea del puerto X</td>
+</tr>
+<tr>
+<td>CW en DTR o RTS, puerto Y (o «mismo puerto que el PTT»)</td>
+<td>el servidor manipula el CW en la línea del puerto Y</td>
+</tr>
+<tr>
+<td>PTT y CW en el <strong>mismo puerto</strong></td>
+<td>usan líneas opuestas: si el CW está en DTR el PTT va en RTS, y viceversa</td>
+</tr>
+<tr>
+<td>puerto PTT igual al puerto del CAT</td>
+<td>el PTT lo maneja rigctld (el puerto es suyo)</td>
+</tr>
+<tr>
+<td>puerto CW igual al puerto del CAT</td>
+<td>no se puede manipular el CW ahí: el CW pasa por CAT. Usa el segundo puerto serie de la radio (por ejemplo el puerto «Standard» de las Yaesu) o un adaptador USB-serie</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las elecciones efectivas y los posibles cambios de línea se muestran bajo los ajustes y se escriben en <code>sessioni.log</code> (líneas <code>PTT/CW</code>).</p>
+<h2 id="en-el-servidor">En el servidor</h2>
+<p>El servidor no tiene teclas F ni archivos WAV: guarda el método PTT hacia la radio (RTS, DTR, CAT, VOX o TCI), el retardo PTT y el modo de envío del CW (CAT o manipulador en DTR/RTS).</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/ES-Keyer-mensajes-WAV-y-macros-CW">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Espanol.html">IP-TRX-CTRL</a></li><li><a href="ES-Videocurso.html">Videocurso</a></li><li><a href="ES-Modos-digitales-y-pedal.html">Modos digitales, pedal PTT y manipulador CW</a></li><li><a href="ES-Puertos-y-conexion.html">Puertos y conexión</a></li><li><a href="ES-Panadaptador.html">Panadaptador de la radio</a></li><li><a href="ES-Radio-split-y-potencia.html">Radio, split y potencia</a></li><li><a href="ES-Ventana-principal.html">Ventana principal</a></li><li><a href="ES-Acceso-desde-el-navegador.html">Acceso desde el navegador</a></li><li><a href="ES-Registros-y-solucion-de-problemas.html">Registros y solución de problemas</a></li><li><a href="ES-Novedades-de-la-0.3.7.html">Novedades de la 0.3.7</a></li><li><a href="ES-Novedades-de-la-0.3.6.html">Novedades de la 0.3.6</a></li><li><a href="ES-Temas-de-color.html">Temas de color</a></li><li><a href="ES-Versiones-compatibles.html">Versiones compatibles</a></li><li><a href="ES-Novedades-de-la-0.4.0.html">Novedades de la 0.4.0</a></li><li><a href="ES-Novedades-de-la-0.3.9.html">Novedades de la 0.3.9</a></li><li><a href="ES-Emparejamiento-y-MQTT.html">Emparejamiento y encuentro mediante MQTT</a></li><li><a href="ES-Audio-y-tarjetas-de-sonido-del-servidor.html">Audio y tarjetas de sonido del servidor</a></li><li><a href="ES-Keyer-mensajes-WAV-y-macros-CW.html" aria-current=page>Keyer: mensajes WAV y macros CW</a></li><li><a href="ES-Modo-CW.html">Modo CW</a></li><li><a href="ES-Conexion-TCI.html">Conexión TCI</a></li><li><a href="ES-Plataformas-y-compilacion.html">Plataformas y compilación</a></li><li><a href="ES-Licencias.html">Licencias de los componentes de terceros</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../es/privacy.html">Privacidad y cookies</a><button type="button" class="cambia-consenso">Cambiar la elección sobre cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">¿Puedo contar las visitas?</strong><p>Con las cookies de Google Analytics veo de qué países llegan las visitas y qué programas se descargan. Solo las activo si aceptas. Si las rechazas, el sitio y las descargas funcionan igual. <a href="../../es/privacy.html">Privacidad y cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rechazar</button><button type="button" id="consenso-si">Aceptar</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

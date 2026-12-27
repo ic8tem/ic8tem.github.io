@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video compresso (H.264, H.265, AV1) – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Video compresso (H.264, H.265, AV1)">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Video.html">
+<meta property="og:title" content="Video compresso (H.264, H.265, AV1) – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Video.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Video.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="video-compresso-h264-h265-av1">Video compresso (H.264, H.265, AV1)</h1>
+<p>Dalla 0.5 lo schermo del PC remoto può viaggiare come <strong>video compresso</strong> invece che a riquadri JPEG: a parità di qualità consuma molta meno banda ed è molto più fluido con video, scorrimenti e finestre che si muovono.</p>
+<h2 id="cosa-serve">Cosa serve</h2>
+<p><strong>ffmpeg</strong> su tutti e due i PC (il visore e quello comandato):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Come averlo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64 bit</td>
+<td>Impostazioni › <strong>Scarica ffmpeg</strong> (circa 150 MB, una volta sola)</td>
+</tr>
+<tr>
+<td>Linux, Raspberry Pi</td>
+<td><code>sudo apt install ffmpeg</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>brew install ffmpeg</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Senza ffmpeg da una delle due parti si usano i riquadri JPEG come prima. Su Android, per ora, sempre riquadri.</p>
+<h2 id="codec-e-scheda-video">Codec e scheda video</h2>
+<p>Il PC comandato prova all'inizio i codificatori disponibili e usa, in quest'ordine:</p>
+<ol>
+<li><strong>AV1</strong> o <strong>H.265</strong> con la scheda video (NVIDIA NVENC, Intel Quick Sync, AMD AMF, Media Foundation di Windows, VideoToolbox del Mac);</li>
+<li><strong>H.264</strong> con la scheda video;</li>
+<li><strong>H.264</strong> software (x264, preimpostazione ultraveloce a bassa latenza).</li>
+</ol>
+<p>Nella plancia, il menu <strong>Video automatico</strong> permette di forzare <strong>H.264</strong>, <strong>H.265</strong>, <strong>AV1</strong> o i <strong>Riquadri JPEG</strong>. Le statistiche in alto mostrano il codec e il codificatore in uso.</p>
+<h2 id="qualità">Qualità</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Qualità</th>
+<th>Velocità del video</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rete locale (bassa latenza)</td>
+<td>20 Mbit/s, 60 fotogrammi al secondo</td>
+</tr>
+<tr>
+<td>Alta</td>
+<td>12 Mbit/s</td>
+</tr>
+<tr>
+<td>Automatica</td>
+<td>6 Mbit/s (10 Mbit/s e 50 fotogrammi al secondo se il collegamento è diretto e il ping sta sotto i 12 ms)</td>
+</tr>
+<tr>
+<td>Media</td>
+<td>4 Mbit/s</td>
+</tr>
+<tr>
+<td>Bassa</td>
+<td>1,5 Mbit/s a metà risoluzione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le altre qualità vanno a 25 fotogrammi al secondo. Quando codifica la scheda video (Quick Sync, NVENC, AMF…) si resta comunque al massimo a 30 fotogrammi al secondo e 12 Mbit/s, per prudenza dopo i blocchi visti con <code>hevc_qsv</code>.</p>
+<h2 id="schermo-fermo">Schermo fermo</h2>
+<p>Se lo schermo del PC comandato non cambia e chi guarda non muove il mouse e non preme tasti, la cattura rallenta: dopo 3 secondi 5 volte al secondo, dopo 30 secondi 2 volte al secondo. Basta un movimento del mouse (anche sul PC comandato), un tasto o un cambio dello schermo per tornare subito alla velocità piena. Nelle sessioni lunghe la scheda grafica lavora molto meno; nel registro della sessione compare «SCHERMO fermo da 30 s».</p>
+<h2 id="immagine-adattata-alla-finestra">Immagine adattata alla finestra</h2>
+<p>Con lo zoom su <strong>Adatta</strong>, il PC remoto non manda più pixel di quelli che la finestra di chi guarda può mostrare: uno schermo 4K visto in una finestra da 1280×720 viaggia a 1280×720. Si risparmia banda e lavoro su entrambi i PC, senza perdere niente a video. Con uno zoom fisso (100 %, 150 %…) o ingrandendo con le dita sul telefono torna l'immagine a risoluzione piena. Funziona anche con chi ha solo la visione, perché non cambia la risoluzione del PC remoto (quella la cambia il pulsante <strong>Risoluzione adatta</strong>). Serve la versione 0.5.32 su entrambi i PC.</p>
+<p>Se ffmpeg si ferma, il programma torna da solo ai riquadri e lo dice.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Video">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html" aria-current=page>Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

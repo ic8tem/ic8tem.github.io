@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>File e appunti – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: File e appunti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/File-e-appunti.html">
+<meta property="og:title" content="File e appunti – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/File-e-appunti.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="File-e-appunti.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="file-e-appunti">File e appunti</h1>
+<h2 id="gestione-file-a-due-pannelli">Gestione file a due pannelli</h2>
+<p>Da <strong>File ▾ › Gestione file a due pannelli…</strong> si apre una finestra con <strong>a sinistra questo PC</strong> e <strong>a destra il PC remoto</strong>. In ogni pannello c'è l'elenco dei dischi e delle cartelle utente (Desktop, Documenti, Scaricati, Immagini), il percorso (si può scrivere), ↑ per la cartella superiore e ⟳ per aggiornare.</p>
+<ul>
+<li><strong>Trasferire</strong>: seleziona file o cartelle e premi <strong>→</strong> (da qui al PC remoto) o <strong>←</strong> (dal PC remoto a qui); oppure doppio clic su un file, oppure trascinalo nell'altro pannello. Si possono anche trascinare file da Esplora risorse sul pannello del PC remoto.</li>
+<li><strong>Nuova cartella</strong>, <strong>Rinomina</strong> (F2) ed <strong>Elimina</strong> (Canc, con conferma) valgono sul pannello evidenziato.</li>
+<li>I trasferimenti vanno <strong>in coda</strong>, uno alla volta, con avanzamento e velocità; «Ferma i trasferimenti» li interrompe.</li>
+</ul>
+<p>Sul PC remoto si lavora con i permessi dell'utente collegato, anche quando il collegamento lo riceve il servizio di Windows. Serve la 0.5.22 su tutti e due i PC; funziona anche dove il trascinamento è bloccato da Windows.</p>
+<h2 id="copia-e-incolla">Copia e incolla</h2>
+<p>Testi <strong>e file</strong> copiati su un PC si incollano sull'altro, <strong>nei due versi</strong>, con i soliti Ctrl+C e Ctrl+V (Cmd sul Mac).</p>
+<h2 id="file-dal-tuo-pc-al-pc-remoto">File dal tuo PC al PC remoto</h2>
+<ul>
+<li>Copia file o cartelle <strong>da qualsiasi posizione</strong> di questo PC (Esplora file, desktop, Finder…) con Ctrl+C, poi clicca nella finestra del PC remoto dove vuoi incollarli e premi <strong>Ctrl+V</strong>: i file partono, e di là si incollano da soli appena arrivano.</li>
+<li>Oppure <strong>trascinali</strong> sulla finestra del PC remoto: vengono incollati lì dove li lasci.</li>
+<li>Oppure <strong>File ▾ › Manda i file copiati su questo PC</strong> o <strong>File ▾ › Scegli file da mandare…</strong>.</li>
+</ul>
+<p>Un secondo Ctrl+V degli stessi file non li rimanda: incolla di là la copia già arrivata.</p>
+<h2 id="file-dal-pc-remoto-al-tuo-pc">File dal PC remoto al tuo PC</h2>
+<p>Sul PC remoto seleziona file o cartelle <strong>in qualsiasi posizione</strong> e premi <strong>Ctrl+C</strong>: arrivano da soli (fino a 2 GB) in <code>Scaricati/IP-DESK-CTRL</code> e finiscono negli appunti di questo PC. Poi incollali dove vuoi con <strong>Ctrl+V</strong>. La barra in basso nella finestra mostra l'avanzamento.</p>
+<p>Sopra i 2 GB, o per file che erano già copiati prima di collegarti, usa <strong>File ▾ › Prendi qui i file copiati sul PC remoto</strong>.</p>
+<h2 id="cartella-condivisa-come-disco">Cartella condivisa come disco</h2>
+<p>Da <strong>File ▾ › Condividi una cartella come disco del PC remoto…</strong> scegli una cartella di qui: sul PC remoto compare come un <strong>disco</strong> e i programmi di là possono aprire, modificare e salvare i file direttamente lì. Con <strong>…in sola lettura</strong> di là si possono solo leggere. Si toglie da <strong>File ▾ › Togli la cartella condivisa</strong>, e comunque alla fine del collegamento.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>PC remoto</th>
+<th>Dove compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>Una lettera di unità (Z:, Y:…) in Esplora file. Serve il servizio <strong>WebClient</strong> (Client WebDAV), di solito già presente; i file oltre 50 MB vanno copiati con «File ▾».</td>
+</tr>
+<tr>
+<td>Linux</td>
+<td>Nel file manager (GVFS, con <code>gio</code>).</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>Nel Finder, in /Volumes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>I file passano nel canale cifrato del collegamento: sul PC remoto c'è solo un piccolo server raggiungibile da quel PC stesso, con un indirizzo segreto. Dal telefono si condivide la cartella dei file ricevuti. Chi è al PC remoto può rifiutare le cartelle condivise (Impostazioni).</p>
+<h2 id="dove-finiscono">Dove finiscono</h2>
+<p>I file ricevuti vanno nella cartella <strong><code>Scaricati/IP-DESK-CTRL</code></strong> e finiscono anche negli appunti, pronti per Ctrl+V. La cartella si apre da Impostazioni › <strong>File ricevuti</strong> o dalla plancia con <strong>File ▾ › Apri la cartella dei file ricevuti</strong>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/File-e-appunti">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html" aria-current=page>File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

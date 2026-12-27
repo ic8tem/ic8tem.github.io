@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>חישוב היעילות – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: חישוב היעילות">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<meta property="og:title" content="חישוב היעילות – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../he/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../he/#news">חדשות</a>
+    <a href="../../he/#programmi">תוכנות</a>
+    <a href="../../he/#download">Download</a>
+    <a href="../../he/#video">סרטונים</a>
+    <a href="../../he/#contatti">יצירת קשר</a>
+  </nav>
+  <select class="langsel temasel" aria-label="צבעים" title="צבעים"><option value="notte">לילה</option><option value="nero">שחור</option><option value="blu">כחול</option><option value="verde">ירוק</option><option value="viola">סגול</option><option value="chiaro">בהיר</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html" selected>עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../he/">דף הבית</a> › <a href="../../he/#programmi">תוכנות</a> › <a href="../../he/programs/ya-ms.html">YA-MS</a> › <a href="Home-he.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="חישוב-היעילות">חישוב היעילות</h1>
+<p><em>לשונית: חישוב תחזית › חישוב היעילות.</em></p>
+<p><strong>הגדרות › אפשרויות יעילות</strong>: בחירות אלה חלות על כל חישובי היעילות בתוכנה: טבלה וגרף של 24 שעות, תיבות סיכום, תחזיות ואימות מול ספוטים.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="חישוב היעילות"></a></p>
+<p><strong>היעילות</strong> של מטר אומרת, באחוזים, עד כמה מיקום הרדיאנט שלו מאפשר החזרות על הנתיב <strong>שלך</strong>. המושג הוא של Ilkka <strong>OH5IY</strong> ‏(MS-Soft) והוא אומץ במאמר Cerrotta–Sartori: שיא היעילות אינו חופף לשיא החזותי (ZHR), משום שהוא תלוי במיקום הרדיאנט ביחס לשתי התחנות. MCG_MS של DL5MCG מיישמת את אותו רעיון על ארבעה כיוונים קבועים; YA-MS מחשבת אותו עבור <strong>הנתיב האמיתי</strong> בין שני הלוקייטורים.</p>
+<p>לשונית זו מציגה אותה שעה אחר שעה עבור היום שנבחר ב-<em>תאריך החישוב (UTC)</em> (ערכים בחצי כל שעה).</p>
+<h2 id="כרטיסי-סקירה-מהירה">כרטיסי סקירה מהירה</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>כרטיס</th>
+<th>תוכן</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>השעה הטובה ביותר ביום</strong></td>
+<td>השעה עם מדד הנתיב הגבוה ביותר, המדד והצד השולט (A/B עם האחוז שלו)</td>
+</tr>
+<tr>
+<td><strong>המטר הנוח ביותר</strong></td>
+<td>המטר עם ה-ZHR × יעילות הגדול ביותר ביום, היעילות שלו, השעה והצד, ו<strong>הכיוון המיטבי</strong> (אזימוט הרדיאנט ‎+90° / ‎−90°)</td>
+</tr>
+<tr>
+<td><strong>עכשיו · בעוד 1, 3, 6, 12 ו-24 שעות</strong></td>
+<td>לכל אופק ממוצע השעה שמתחילה בו (ארבע דגימות): מדד הנתיב, הצד השולט, המטר שתורם הכי הרבה, וכשיש נתוני מכ"ם — ההחזרות לשעה מהתחזית הניסיונית. ב-עכשיו, ללא נתוני מכ"ם, מוצג ה-Hot המומלץ. מתעדכן כל דקה.</td>
+</tr>
+</tbody>
+</table></div>
+<p>הכרטיסים האלה נמצאים ברצועה מתחת לשורת השעה, מעל הלשוניות, ונראים תמיד גם כששורות הפקודות מקופלות: משמאל שני הכרטיסים של היום שנבחר, ואחריהם ששת אופקי התחזית, שמתחילים מעכשיו.</p>
+<p>מתחת לכרטיסים רצועה מסבירה את האותיות A ו-B (ראו להלן).</p>
+<h2 id="גרף">גרף</h2>
+<p><em>יעילות שעתית עבור … ב-… (UTC, ערכים בחצי השעה).</em> לעד חמישה מטרים: יעילות % בקו רציף ונוסחת DH9GCD בקו מנוקד באותו צבע; <strong>מדד הנתיב</strong> בעמודות כחולות בסולם הימני.</p>
+<h2 id="טבלה-שעתית">טבלה שעתית</h2>
+<p>שורה לכל מטר הפעיל באותו יום (ממוינת לפי ZHR), 24 עמודות לשעות (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>תא</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>יעילות 63 %, רוב ההחזרות מצד <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>יעילות 41 %, צד <strong>B</strong></td>
+</tr>
+<tr>
+<td>ריק</td>
+<td>יעילות מתחת ל-1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>הרדיאנט נמצא <strong>מעל 70°</strong> מהתחנה שלך באותה שעה (גבוה מדי)</td>
+</tr>
+<tr>
+<td>טקסט צהוב</td>
+<td>יעילות ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>משמאל</strong> במבט מהתחנה שלך לעבר תחנת ה-DX (אזור Hot A); <strong>B</strong> = <strong>מימין</strong> (אזור Hot B). כדאי להסיט את האנטנה <strong>10–30° לעבר אותו צד</strong> (side-scatter, מאמר Cerrotta–Sartori).</li>
+<li><strong>שורות תכלת</strong> (<em>DH9GCD %</em>, מתחת לכל מטר): נוסחת DH9GCD, להשוואה.</li>
+<li><strong>שורת Σ</strong>: <em>מדד נתיב (ZHR×יעיל.)</em>.</li>
+<li><strong>שורה כתומה</strong> (<em>תחזית … MHz (החזרות/שעה)</em>): התחזית הניסיונית, לשעות שבהן היא קיימת (היום וחלק ממחר).</li>
+</ul>
+<h2 id="המודל">המודל</h2>
+<p>כל השלבים נמצאים ב<a href="Efficiency-Explanation-he.html">מדריך החישובים</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, פרק 5). בקצרה:</p>
+<p><strong>1. החזרה ספקולרית.</strong> שובל שולח את האות מ-A ל-B רק אם הוא משיק לאליפסואיד שמוקדיו A ו-B ‏(McKinley 1961). השובלים של מטר מקבילים לכיוון הרדיאנט ŝ (המאמר; McKinley). עבור כל נקודה P בשכבת E, עם וקטורי יחידה לעבר התחנות:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>אותו חוק עומד בבסיס QTFGUI של DJ5HG ובבסיס הטקסט שלו <em>"Die Geometrie von Meteorscatterverbindungen"</em> (2004): השובל מפזר על חרוט שצירו הוא השובל, ורק מקלט הנמצא על החרוט שומע אותו. בשובל אידאלי דופן החרוט דקה מאוד (מקרן באורך אלפי אורכי גל); התוכנה מקבלת את התנאי עם סובלנות גאוסית σ = 0.05 rad (כ-3°), המייצגת את מה שהחרוט האידאלי אינו רואה: פיזור הרדיאנטים של המטרים (0.3–1.4° לפי מדידות GMN), שובלים שהרוח מכופפת ואורכם הסופי – <em>בחירה של התוכנה</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. משקל כל נקודה.</strong> הספק של שובל תת-צפוף (McKinley; ‏ITU-R P.843, משוואה 3), ‏φ = מחצית זווית הפיזור (מוגבלת ל-85°, <em>בחירה</em>), ‏β = הזווית בין השובל למישור ההתפשטות A-P-B, ‏p̂ = וקטור היחידה הניצב למישור זה:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>האפשרות "זווית β בין השובל לנתיב (McKinley מלא)"</strong> (פעילה כברירת מחדל, ההגדרה הזהירה). פעילה: שובלים שחוצים את מישור ההתפשטות שווים 10–15 dB פחות מאלה שנמצאים בו, כך ששום שובל אינו מוערך יתר על המידה. כבויה: כל שובל נשקל כאילו הוא נמצא במישור (β = 0, משקל עם cos²φ), כמו עד גרסה 1.6. <em>בדיקה:</em> בנתיב של 1000 km, ללא β האזימוט הטוב ביותר של הרדיאנט נמצא 15°–90° מהנתיב, בהתאם להגבהת הרדיאנט (30° כשהרדיאנט ב-30°, ניצב לנתיב כשהרדיאנט ב-60°), והרדיאנט הניצב שווה 67 % בהגבהה של 30°; עם β הרדיאנט הטוב ביותר תמיד לאורך הנתיב והניצב יורד ל-15 %. עם β הולך לאיבוד כלל הכיוון הטוב ביותר של SM6FHZ / DH9GCD; β נשארת אפשרות, פעילה כברירת מחדל כי היא נותנת את הערכים הזהירים ביותר, וכיבויה מחזיר את הכלל.</p>
+<p>מספר המטאורים המגיעים לנקודה פרופורציונלי לסינוס הגבהת הרדיאנט שם (ŝ·û_P), אותו תיקון שבו משתמש IMO עבור ZHR.</p>
+<p><strong>האפשרות "שובלים ארוכים יותר עם רדיאנט נמוך (DJ5HG)"</strong> (תיבת סימון מעל התרשים, כבויה כברירת מחדל, עם חלונית עזרה): DJ5HG מציין שעם רדיאנט נמוך נופלים פחות מטאורים לכל km², אבל השובלים ארוכים יותר (עד 100 km שימושיים) ומקיימים את חוק ההחזרה לעתים קרובות יותר. כשהאפשרות פעילה המשקל הופך ל-min(sin El, 15/100): עובי השכבה השימושי, 15 km, חלקי הסינוס של ההגבהה נותן את אורך השובל, מוגבל ל-100 km. מעל כ-9° שתי ההשפעות מבטלות זו את זו. כשהיא כבויה, החישוב נשאר זהיר.</p>
+<p>סגנון התחזית, באותה שורה: "זהירה" (ברירת מחדל: כל בחירה שומרת על ציפייה נמוכה), "נועזת" (כל בחירה הולכת לכיוון המקרה הנוח, תמיד עם מקורות שפורסמו) ו־"מעורב…", שפותח חלון לבחירה לפי קבוצות של תופעות ומסמן תערובות לא ממש עקביות. האחוזים יחסיים לכיוון הטוב ביותר של המסלול בסגנון שנבחר: בין סגנונות שונים משווים dB.</p>
+<p><strong>3. סכום ואחוז.</strong> נקודות כל 15 ק"מ בגובה השובלים, ששתי התחנות רואות מעל האופק, משוקללות לפי הדיאגרמה האנכית של שתי האנטנות (תיבה <em>דיאגרמת אנטנה</em>, מופעלת כברירת מחדל; כבויה – רק נקודות מעל גובה האונה) (<em>בחירה</em>). ‏100 % הוא המיקום הנוח ביותר של הרדיאנט למסלול זה:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F מחושבת פעם אחת לכל נתיב על רשת של כיוונים (אזימוט כל 5°, הגבהה כל 2.5°) ומאונטרפלת.</p>
+<p><strong>יעילות ב-dB (ייחוס DJ5HG).</strong> האחוז יחסי רק למיקום הטוב ביותר של הרדיאנט עבור אותו נתיב. כדי להשוות נתיבים שונים, התוכנה נותנת גם את היעילות ב-dB ביחס לייחוס הקבוע של DJ5HG: ‏0 dB הוא המקסימום של נתיב צפון–דרום באורך 1000 km החוצה את קו המשווה, עם הרדיאנט על קו המשווה השמימי ביום השוויון, מחושב באותו גובה ובאותם משקלים. DJ5HG מציין שערכיו מדויקים יותר מ-6 dB.</p>
+<p><strong>4. צד ומדד.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>האות בטבלה היא הצד בעל החלק הגדול יותר. <em>בחירות של התוכנה (משוואות 32–33 במדריך).</em></p>
+<h2 id="השוואה-ל-dh9gcd">השוואה ל-DH9GCD</h2>
+<p>המקורות הראשוניים לכיוון הטוב ביותר הם Eshleman &amp; Mlodnosky ו-Meeks &amp; James ‏(Proc. IRE, 1957), ‏Hines ‏(1955) והבדיקה הניסויית שלו בידי Forsyth, Hines &amp; Vogan ‏(1955): שימושיים רק רדיאנטים על חצי המעגל של השמיים הניצב לחוצה זווית הפיזור, מספר השובלים גדל עם sin El, וליד נקודת האמצע השובלים השימושיים נופלים כ-H·tan El הצידה, בצד הנגדי לרדיאנט. DJ5HG מוסיף הסתייגות: עם רדיאנט <strong>נמוך</strong> בדיוק לאורך הנתיב, הנוסחה של McKinley נותנת אותות חזקים (המבורג–נרוויק, הקוודרנטידים, בסביבות 19 UTC), ולכן "רדיאנט בקו הנתיב = כמעט אפס" נכון רק לרדיאנט גבוה; התוכנה נשארת זהירה ומציגה את האזהרה <em>רדיאנט נמוך לאורך הנתיב</em>.</p>
+<p>בדיקה בלתי תלויה: נוסחת הכיוון הטוב ביותר של <strong>DH9GCD</strong>, כפי שדווחה על ידי <strong>DF5HC</strong> (כנס DARC, ינואר 2018) – אין לה מקור ראשוני שפורסם – כאשר El ו-Az הם ההגבהה והאזימוט של הרדיאנט כפי שנראים מהתחנה שלך ו-P האזימוט של תחנת ה-DX:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>היא מרבית כשהרדיאנט ב-45° וניצב לנתיב. DF5HC רואה ברדיאנט נמוך מדי מתחת ל-20° ו<strong>גבוה מדי מעל 70°</strong>: שעות אלה מקבלות ↑ בטבלה ואזהרה ב<a href="Sky-View-he.html#%d7%90%d7%96%d7%94%d7%a8%d7%95%d7%aa">כיפת השמיים</a>. הנוסחה מתעלמת ממרחק ומגבהים, אבל היא נקודת ייחוס טובה.</p>
+<h2 id="בדיקות">בדיקות</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>בדיקה</th>
+<th>תוצאה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>כלל SM6FHZ ‏(VUSHF 2025): הנתיב הטוב ביותר ניצב לאזימוט הרדיאנט, כיוון = אזימוט הרדיאנט ±90°, סובלנות ±40–50°</td>
+<td>משוחזר על ידי המודל; כשהרדיאנט מיושר עם הנתיב וגבוה בשמיים היעילות כמעט אפס</td>
+</tr>
+<tr>
+<td>QTFGUI של DJ5HG, המבורג JO53IM – ברצלונה, קוודרנטידים, 4 בינואר (דוגמה מהמדריך שלה)</td>
+<td>QTFGUI: ‏07:00 כיוון 252°, ‎−8 dB; ‏08:00 אין אזור החזרה; 09:00 כיוון 168°, ‎−4 dB. ‏YA-MS (גובה 102 km כמו ב-QTFGUI): ‏07:00 ‏241°, ‎−5.4 dB; ‏08:00 ‏0.6 % (‎−22 dB); ‏09:00 ‏161°, ‎−4.0 dB. ‏DH9GCD: ‏26 %, 2 %, 32 %. כל שלוש השיטות רואות את החור של 08:00, כשהרדיאנט כמעט בזנית</td>
+</tr>
+<tr>
+<td>העקומות של DJ5HG ‏(<em>Die Geometrie…</em>, Bild 8–9: מהמבורג וממינכן, הקוודרנטידים, 4 בינואר; נקראו מהתרשים, כ-±0.5 dB ו-±15 דקות) מול הבדיקה האוטומטית <code>--prova-dj5hg</code> (ערך אחד לשעה)</td>
+<td>עיתוי: החור כשהרדיאנט קרוב לזנית נופל באותן שעות (ברצלונה 07:30–08:30 מול 07–09; סופיה 06:36–07:48 מול 07–08; נרוויק 07–08:30 מול 07–09); מוסקבה סגורה 03–10 בשניהם, פתוחה מהמבורג עד כ-02:30 וממינכן עד כ-00:30, כפי ש-DJ5HG כותב. כיוונים: הפרש של 2–10°. רמות וצורה ב-102 km (הפרש ממוצע ו-RMS מהעקומות): ללא β וללא שובלים ארוכים יותר ‎−1.6 / 4.0 dB; שובלים ארוכים יותר +1.1 / 4.6 dB; β ‎−5.4 / 6.2 dB אך עם הצורה הטובה ביותר (3.0 dB אחרי הסרת הממוצע, מול 3.6): המינימומים העמוקים עם רדיאנט נמוך מופיעים (ברצלונה ‎−15.6 dB ב-17 מול ‎−16 dB ב-19:36; סופיה ‎−18.5 dB ב-20 מול ‎−14 dB). β ושובלים ארוכים יותר (<em>כמו DJ5HG</em>) ‎−2.2 / 4.7 dB; ההגדרה הזהירה (גובה מכ״ם 89.5 km, β פעילה, ללא שובלים ארוכים יותר) ‎−6.9 / 7.6 dB, צורה 3.3 dB. ללא β, ‏YA-MS כמעט אינו מראה את המינימום כשהרדיאנט נמוך וכמעט בקו הנתיב (‎−8.6 ו-‎−10.4 dB): זו ההסתייגות של DJ5HG עצמו, ומכאן האזהרה</td>
+</tr>
+<tr>
+<td>דגימה כל 5 km במקום 15 km</td>
+<td>האחוזים משתנים בפחות מ-0.3 נקודות</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>התיעוד של MS-Soft 5.2 מגדיר את היעילות של OH5IY כמדד יחסי לשובלים תת-צפופים בלבד, עם שני גורמים (הגבהת הרדיאנט, הטובה ביותר בסביבות 45°, והזווית לנתיב, הטובה ביותר 90°) ומינימום שהועלה ידנית ל-20 % עבור שובלים overdense; הנוסחה לא פורסמה. MCG_MS מחשבת אותה לארבעה כיוונים קבועים, ועם הלוקייטור של ה-DX גם לנתיב האמיתי. המודל מתחשב רק בשובלים תת-צפופים, עם אנטנות איזוטרופיות; התפרצויות overdense ורקע הספורדיים אינם ביעילות (רקע הספורדיים מיוצג על ידי שטף המכ״ם). מגרסה 1.8.1, כשהתיבה «דיאגרמת אנטנה» מופעלת, מוחלת הדיאגרמה האנכית של האנטנות; באזימוט האנטנות נשארות איזוטרופיות.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-he">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-he.html">YA-MS – תחזיות פיזור מטאורי ויעילות מטרים בזמן אמת</a></li><li><a href="Installation-he.html">התקנה</a></li><li><a href="Getting-Started-he.html">צעדים ראשונים</a></li><li><a href="Video-he.html">סרטון היכרות</a></li><li><a href="Live-Traffic-he.html">תעבורה בזמן אמת</a></li><li><a href="Radar-Flux-he.html">שטף מכ״ם</a></li><li><a href="GRAVES-Radar-he.html">מכ״ם GRAVES</a></li><li><a href="Data-Collection-he.html">איסוף נתונים</a></li><li><a href="Sky-View-he.html">כיפת השמיים</a></li><li><a href="Geometry-and-Path-Loss-he.html">גאומטריה והנחתה</a></li><li><a href="Efficiency-Calculation-he.html" aria-current=page>חישוב היעילות</a></li><li><a href="Experimental-Forecasts-he.html">תחזיות ניסיוניות</a></li><li><a href="Live-Showers-he.html">מטרים בזמן אמת</a></li><li><a href="Showers-he.html">מטרים</a></li><li><a href="Grid-Square-Map-he.html">מפת ריבועים</a></li><li><a href="Sources-he.html">מקורות</a></li><li><a href="European-Radar-Map-he.html">מפת המכ״מים האירופיים</a></li><li><a href="Efficiency-Explanation-he.html">הסבר חישוב היעילות</a></li><li><a href="Settings-and-Data-Folder-he.html">הגדרות ותיקיית נתונים</a></li><li><a href="Troubleshooting-FAQ-he.html">פתרון תקלות ושאלות נפוצות</a></li><li><a href="Operating-Links-he.html">קישורים שימושיים</a></li><li><a href="Credits-and-Thanks-he.html">קרדיטים ותודות</a></li><li><a href="Contributing-and-Contacts-he.html">תרומה ויצירת קשר</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">קבוצת פייסבוק</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../he/privacy.html">פרטיות ועוגיות</a><button type="button" class="cambia-consenso">שינוי הבחירה לגבי עוגיות</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">אפשר לספור את הביקורים?</strong><p>בעזרת העוגיות של Google Analytics אני רואה מאילו מדינות מגיעים הביקורים ואילו תוכנות מורדות. אני מפעיל אותן רק בהסכמתך. גם אם תסרבו, האתר וההורדות פועלים בדיוק אותו הדבר. <a href="../../he/privacy.html">פרטיות ועוגיות</a></p></div><div class="scelte"><button type="button" id="consenso-no">דחייה</button><button type="button" id="consenso-si">אישור</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

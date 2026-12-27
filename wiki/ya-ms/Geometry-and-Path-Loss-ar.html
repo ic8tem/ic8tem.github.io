@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الهندسة والتوهين – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: الهندسة والتوهين">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<meta property="og:title" content="الهندسة والتوهين – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../ar/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../ar/#news">الأخبار</a>
+    <a href="../../ar/#programmi">البرامج</a>
+    <a href="../../ar/#download">Download</a>
+    <a href="../../ar/#video">الفيديو</a>
+    <a href="../../ar/#contatti">التواصل</a>
+  </nav>
+  <select class="langsel temasel" aria-label="الألوان" title="الألوان"><option value="notte">ليلي</option><option value="nero">أسود</option><option value="blu">أزرق</option><option value="verde">أخضر</option><option value="viola">بنفسجي</option><option value="chiaro">فاتح</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html">Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html">Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html">Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html" selected>العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html">বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html">한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../ar/">الرئيسية</a> › <a href="../../ar/#programmi">البرامج</a> › <a href="../../ar/programs/ya-ms.html">YA-MS</a> › <a href="Home-ar.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="الهندسة-والتوهين">الهندسة والتوهين</h1>
+<p><em>علامة التبويب: الحساب التنبؤي › الهندسة والتوهين.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="الهندسة والتوهين"></a></p>
+<p>تقرير نصي عن المسار (قابل للتحديد، فيمكنك نسخه)، وعلى اليمين المخطط <strong>زاوية ارتفاع الهوائي بدلالة المسافة من نقطة التشتت</strong>. الأرقام بين معقوفين تشير إلى معادلات دليل الحسابات (<code>doc/YA-MS_manuale_calcoli.docx</code>).</p>
+<h2 id="مدخلات-علامة-التبويب-هذه">مُدخلات علامة التبويب هذه</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>الحقل</th>
+<th>الافتراضي</th>
+<th>الاستخدام</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>القدرة W</strong></td>
+<td>400</td>
+<td>قدرة المرسِل لميزانية الوصلة</td>
+</tr>
+<tr>
+<td><strong>كسب الهوائي dBi (الإرسال = الاستقبال)</strong></td>
+<td>14</td>
+<td>الهوائي نفسه عند الطرفين</td>
+</tr>
+<tr>
+<td><strong>الحد الأدنى للإشارة dBm</strong></td>
+<td>−130</td>
+<td>أدنى إشارة قابلة للكشف (المقال: Yagi بـ 8 عناصر + مضخِّم أولي)</td>
+</tr>
+<tr>
+<td><strong>كثافة الأثر q = 10^ … إلكترون/m</strong></td>
+<td>14</td>
+<td>الكثافة الخطية للإلكترونات في الأثر منخفض الكثافة</td>
+</tr>
+</tbody>
+</table></div>
+<p>المحطات، والنطاق، وارتفاع الآثار، وزاوية ارتفاع الفص، والذراع، وبُعد البقعة الساخنة تأتي من <a href="Getting-Started-ar.html#1-%d8%b5%d9%81%d9%88%d9%81-%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%83%d9%85-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d8%a9">صفوف عناصر التحكم</a>.</p>
+<h2 id="أقسام-التقرير">أقسام التقرير</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>القسم</th>
+<th>المحتوى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>هندسة المسار (المجسم الإهليلجي WGS84)</strong></td>
+<td>المحطة والمحطة المقابلة مع ارتفاعيهما؛ المسافة، والسمت والسمت العكسي؛ نقطة المنتصف (محدد الموقع والإحداثيات)؛ ارتفاع الآثار (<em>← المنوال المقيس برادار Collm</em> عند أخذه من الرادار)؛ زاوية ارتفاع الهوائي نحو نقطة المنتصف</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (البقع الساخنة التقليدية، لتوجيه الهوائي)</strong></td>
+<td>لكل منهما: محدد الموقع، السمت منك والإزاحة عن المسار المباشر، السمت من المحطة المقابلة، المسافة، زاوية الارتفاع</td>
+</tr>
+<tr>
+<td><strong>حدود المنطقة المشتركة</strong></td>
+<td>المدى عند ارتفاع الآثار مع زاوية ارتفاع الفص؛ الحد A / الحد B مع سمتيهما</td>
+</tr>
+<tr>
+<td>الهوائي</td>
+<td>الذراع بوحدة λ، الكسب، الفص الأفقي / الرأسي؛ وهل يقع Hot A وHot B داخل الفص أم خارجه</td>
+</tr>
+<tr>
+<td><strong>توهين المسار (أثر منخفض الكثافة، McKinley 1961؛ دون احتساب كسب الهوائيات)</strong></td>
+<td>جدول لنقطة المنتصف (أمامي)، وHot A وHot B عند 28 و50 و70 و144 و222 و432 MHz</td>
+</tr>
+<tr>
+<td><strong>ميزانية الوصلة عند … MHz (نقطة المنتصف)</strong></td>
+<td>القدرة وEIRP، توهين المسار، الإشارة عند الهوائي، الحد الأدنى القابل للكشف، <strong>الهامش</strong>؛ والهامش نفسه مع متوسط التوهين لـ OH5IY</td>
+</tr>
+<tr>
+<td><strong>قواعد تجريبية بين النطاقات (SM6FHZ، VUSHF 2025)</strong></td>
+<td>العدد/الشدة والمدة مقارنةً بـ 144 MHz؛ أقصى نبضة وفق IARU</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="محدد-الموقع-والمسار">محدد الموقع والمسار</h2>
+<p>محدد الموقع (4 أو 6 أو 8 أحرف؛ مركز المربع، نظام IARU Maidenhead) ‏[14]. المسافة والسمت ونقطة المنتصف على الخط الجيوديسي للمجسم الإهليلجي <strong>WGS84</strong> بطريقة Karney (منذ الإصدار 1.8.24؛ وقبله كرة نصف قطرها r = 6372.7955 km من مقال Cerrotta–Sartori ‏[15–16]). تشير الحسابات المعتمدة على الوقت إلى <strong>نقطة المنتصف</strong>، لأن أفضل وقت قد يختلف حتى 1.5 ساعة بين الطرفين (SM6FHZ).</p>
+<h2 id="زاوية-ارتفاع-الهوائي">زاوية ارتفاع الهوائي</h2>
+<p><strong>المصدر:</strong> صيغة مقال Cerrotta–Sartori (الشكل 7)، حيث x = d/r، وd المسافة الأرضية حتى نقطة الانعكاس، وH ارتفاع الآثار، وh ارتفاع المحطة [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>التحقق:</strong> تتطابق مع الهندسة الكروية الدقيقة في حدود 0.03°. يستخدم البرنامج دالة الظل العكسي ذات الوسيطين، التي تعطي قيماً سالبة وراء الأفق وتتجنب مشكلة الدورية المذكورة في المقال. زاوية الارتفاع السالبة نحو نقطة المنتصف تعني <em>المسار يتجاوز المدى الهندسي للقفزة الواحدة</em>.</p>
+<h2 id="مدى-الأفق">مدى الأفق</h2>
+<p>المسافة الأرضية التي يبلغ عندها شعاعٌ زاويةُ ارتفاعه e الارتفاعَ H (المعكوس الهندسي للصيغة السابقة) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>التحقق:</strong> H = 89.5 km، e = 0° ← <strong>1062 km</strong>. في مثال المقال (JN44BB–IO53RT) يضع الرسم تقاطعات الأفق على بعد نحو 870 km من المحطتين، وهو ما يقابل فصاً مرفوعاً بنحو 2° (865 km).</p>
+<h2 id="الانكسار-التروبوسفيري-gfs">الانكسار التروبوسفيري (GFS)</h2>
+<p>الانكسار التروبوسفيري (مربع «الانكسار التروبوسفيري (GFS)»، معطّل عند البدء). عند تفعيل المربع ينزّل البرنامج من Open-Meteo مقطع نموذج GFS فوق المحطتين (الضغط والحرارة والرطوبة عند السطح وعلى المستويات من 1000 إلى 500 hPa، لأقرب ساعة ضمن 6 ساعات)، ويحسب ارتفاعات المستويات بالمعادلة الهبسومترية (الحرارة الافتراضية) والانكسارية بصيغة التوصية ITU-R P.453:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>حيث P وe (ضغط البخار، من صيغة ماغنوس) بوحدة hPa وT بالكلفن. فوق المستوى الأعلى تتناقص N أسياً بارتفاع مقياس قدره 7,35 km. إذا لم يستجب GFS يُستخدم الغلاف الجوي المرجعي لـ P.453، N = 315·exp(−h/7,35)، ويذكر التقرير ذلك.</p>
+<p>يُتتبّع الشعاع عبر قشور كروية رقيقة بقانون سنل في صورته الكروية (n·r·cos e ثابت) حتى ارتفاع الآثار؛ ومن ذلك يُستخرج المدى عند الارتفاع H وتصحيح زاوية الارتفاع:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>مثال بالغلاف الجوي المرجعي وآثار على ارتفاع 89,5 km: عند 0° يزداد المدى من 1061,5 إلى نحو 1133 km (+72 km) وتبدو النقطة أعلى بـ 0,62°؛ عند 4° يزداد المدى 14 km والتصحيح 0,20°؛ وفوق 10° يكون الأثر مهملاً. يُطبَّق التصحيح على زاوية الارتفاع نحو نقطة المنتصف، ونصف قطر المنطقة المشتركة، والنقاط الساخنة، ونقاط خريطة الكفاءة؛ وتُستبعد النقاط الواقعة تحت الأفق المنكسر. يذكره التقرير في سطر «الانكسار».</p>
+<p>نصف قطر الأرض المكافئ k = 4/3 يصلح للأشعة التي تبقى في الكيلومترات الأولى من التروبوسفير، حيث تتناقص N بنحو 40 وحدة لكل km. أما الشعاع المتجه إلى أثر على ارتفاع 90 km فيعبر التروبوسفير كله، وفوق 10-15 km حيث N شبه معدومة يمضي شبه مستقيم: لو استُخدم k = 4/3 على طول الصعود لكان المدى عند 0° نحو 1230 km، أي أكثر بنحو 100 km من الشعاع المتتبَّع. لذلك يتتبع البرنامج الشعاع في مقطع GFS، كما يفعل برنامج LIVETROPOVHF للمؤلف في الانتشار التروبوسفيري، بدلاً من استخدام k = 4/3.</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="حدود-المنطقة-المشتركة">حدود المنطقة المشتركة</h2>
+<p><strong>المصدر:</strong> يحدد المقال تقاطعات المنحنيات التي يلتقي فيها أفق كل محطة بالطبقة E: أي تقاطعَي دائرتين نصف قطرهما الزاوي ρ = d_H/r ومركزاهما A وB [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>إذا كان 1 − |p0|² &lt; 0 فالمسار أطول من 2·d_H ولا ترى المحطتان <strong>أي منطقة مشتركة في الطبقة E</strong>.</p>
+<p><strong>التحقق:</strong> هذه هي <strong>الحواف الأبعد</strong> للسماء التي تراها المحطتان كلتاهما، <strong>وليست نقاطاً للتوجيه نحوها</strong>. على المسار JN70CN–IN78UO (1710 km، السمت 308°) تقع على بعد 1062 km من المحطة، 37° يسار المسار المباشر ويمينه، في حين يقترح MSHV ‏10°. لهذا تُسمّى <em>الحد A</em> / <em>الحد B</em> وتُرسم باهتة على الخريطة.</p>
+<h2 id="hot-a-وhot-b">Hot A وHot B</h2>
+<p><strong>المصدر:</strong> تتركز انعكاسات الشهب المتفرقة في منطقتين ("البقع الساخنة") على جانبي نقطة المنتصف. يعطي J. Richardson ‏(AMS)، في الجدول الذي يقتبسه DJ5HG ‏(<em>Die Geometrie von Meteorscatterverbindungen</em>، 2004)، إزاحة الهوائي عن الاتجاه المباشر: <strong>13° عند 1000 km، و11° عند 1250 km، و10° عند 1500 و2000 km</strong>. ويعطي AMS Bulletin No. 203، الذي تبنّاه W8WN، ‏10° عند 1500 و1800 km.</p>
+<p><strong>الاختيار:</strong> Hot A وHot B هما النقطتان الواقعتان على مسافة s من نقطة المنتصف M، متعامدتين مع المسار. عند تحديد <em>auto (AMS)</em> (الافتراضي) تُستمد s من إزاحة جدول Richardson، باستيفاء خطي (13° دون 1000 km، و10° فوق 2000 km): s = (D/2)·tan(الإزاحة). وعند إلغاء التحديد تُدخل s يدوياً، 30–400 km ‏(يستخدم MSHV ‏150 km)؛ A إلى اليسار عند النظر من محطتك نحو المحطة المقابلة، وB إلى اليمين [21]. الإزاحة كما تُرى من المحطة تساوي تقريباً [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>التحقق:</strong> مع جدول AMS: ‏1000 km ← 13°، s ≈ 115 km؛ 1250 km ← 11°، s ≈ 121 km؛ 1500 km ← 10°، s ≈ 132 km؛ 2000 km ← 10°، s ≈ 176 km. ‏JN70CN–IN78UO ‏(1710 km) ← 10°، s ≈ 151 km، وهي نفس الـ 150 km المستخدمة سابقاً وفي MSHV؛ وفي المسارات القصيرة يقرّب الجدول البقع الساخنة من نقطة المنتصف.</p>
+<h2 id="توهين-المسار-للأثر-منخفض-الكثافة">توهين المسار للأثر منخفض الكثافة</h2>
+<p><strong>المصدر:</strong> معادلة McKinley وتوصية ITU-R P.843 للآثار منخفضة الكثافة (sin α = 1)، دون احتساب كسب الهوائيات؛ q = الكثافة الخطية للإلكترونات، r_e = نصف القطر الكلاسيكي للإلكترون = 2.818·10⁻¹⁵ m، R1 وR2 المسافتان عن الأثر، φ نصف زاوية التشتت، β الزاوية بين الأثر ومستوى المسار، a₁ عامل نصف القطر الابتدائي مع r₀ بـ m وh بـ km (P.843، المعادلتان 4 و7) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>الاختيار:</strong> تستخدم ميزانية الوصلة وجدول التوهين β = 90° (أثر يعبر مستوى المسار، الحالة الأقل ملاءمة: قيمة حذرة)، وتعرض الميزانية أيضاً أفضل حالة، β = 0. يؤخذ r₀ عند متوسط ارتفاع الصدى للتردد، h = 124 − 17 log f (P.843، المعادلة 15): 0.76 m عند 95 km لـ 50 MHz، و0.40 m عند 87 km لـ 144 MHz، و0.21 m عند 79 km لـ 432 MHz. على 1000 km يبلغ a₁ مقدار 0.2 dB عند 50 MHz و0.6 dB عند 144 MHz و1.4 dB عند 432 MHz (2.9 dB عند 600 km)؛ وعند الارتفاع الثابت 102 km الذي يستخدمه DJ5HG سيكون نحو 70 dB عند 432 MHz، أي لا صدى إطلاقاً.</p>
+<p><strong>التحقق:</strong> مع q = 10¹⁴ إلكترون/m وآثار على 89.5 km وβ = 0، عند 144 MHz: <strong>182–192 dB</strong> بين 600 و2100 km (185 dB عند 1000 km)، ضمن المجال <strong>172–190 dB</strong> الذي حسبه John Worsnop <strong>G4BAO</strong> في أطروحة الدكتوراه، كما ينقله GM8JBJ. مع β = 90° يزداد التوهين بـ 10 dB عند 600 km و13 dB عند 1000 km و16 dB عند 2100 km؛ ويقع <strong>المتوسط 200 dB</strong> لـ OH5IY بين الحالتين. قيمة 182 dB في جدول GM8JBJ ليست تأكيداً: فالجدول لا يذكر أي تردد، وقيمته 86.4 dB لكل ساق هي توهين الفضاء الحر على 500 km عند 1 MHz (الحد 20 log f مفقود: 129.6 dB عند 144 MHz)، ومجموع بنوده 163.8 dB لا 182؛ والصفحة لا تقول "حد أدنى" ولا "144 MHz".</p>
+<h2 id="ميزانية-الوصلة">ميزانية الوصلة</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]. يُدخَل الكسب ويُستخدم بوحدة dBi: توهين McKinley يخص هوائيات متناحية (isotropic)، لذا لا يُطرح تصحيح ثنائي القطب البالغ 2.15 dB (EIRP = القدرة + الكسب). يعطي التقرير أيضاً الهامش مع <strong>متوسط توهين المسار لـ OH5IY</strong> (200 dB عند 144 MHz، محوَّلاً بقاعدة λ³ إلى النطاق المختار). مرجع المقال: يلزم نحو <strong>70 dBm EIRP</strong> (−130 dBm + 200 dB، أي مثلاً نحو 400 W في هوائي 14 dBi).</p>
+<h2 id="كسب-الهوائي-وفصه">كسب الهوائي وفصه</h2>
+<p><strong>VE7BQH</strong> – كسب هوائي Yagi بدلالة طول الذراع L: الخط المستقيم المتوسط لجداول VE7BQH لكل نطاق (نحو 60 هوائياً لكل نطاق، كسب محسوب بـ NEC). بين القوسين مدى العينة والانحراف المعياري:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0,3–5 λ, 0,25 dB · 144 MHz: 0,75–8,9 λ, 0,15 dB · 432 MHz: 1,8–16 λ, 0,17 dB)</p>
+<p>يُستخدم خط أقرب نطاق: تحت 100 MHz خط 50 MHz، بين 100 و300 MHz خط 144 MHz، فوق 300 MHz خط 432 MHz (وهو استقراء خارجي عند 1296 MHz). خارج مدى العينة تنبّه النافذة الرئيسية إلى أن التقدير تقريبي.</p>
+<p>المنحنى التاريخي لـ DL6WU (VHF Communications 3/1982، الشكل 1): قياسات عند 432 و1296 MHz عام 1981، 2,35 dB لكل أوكتاف من طول الذراع، دقة معلنة 0,5 dB؛ G ≈ 9,2 + 7,81 log10(L/λ) dBd. يذكره W8IO بالصيغة 7,773 log10(L/λ) + 11,43 dBi (فرق أقل من 0,1 dB). يكتبه البرنامج في التقرير للمقارنة:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>التحقق مقابل نماذج NEC لـ L.B. Cebik W4RNL عند 432 MHz</strong> (<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>؛ <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>الهوائي</th>
+<th>العناصر</th>
+<th>الذراع (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>الصيغة (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3.23 / 6.82 / 10.42</td>
+<td>15.28 / 17.82 / 19.35</td>
+<td>15.38 / 17.91 / 19.34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3.12 / 6.88 / 10.79</td>
+<td>15.17 / 17.91 / 19.46</td>
+<td>15.27 / 17.94 / 19.45</td>
+</tr>
+</tbody>
+</table></div>
+<p>لا يتجاوز الفرق أبداً <strong>0.1 dB</strong>: يعتمد الكسب على طول الذراع أكثر مما يعتمد على التصميم (لهوائيات VK3AUU ذراع أقصر للعدد نفسه من العناصر). يعطي Yagi Calculator لـ VK5DJ أيضاً تقديرات لنسخ VK3AUU وWA2PHW وDJ9BV، التي لم تُنشر صيغها.</p>
+<p>متوسط VE7BQH ناقص منحنى DL6WU: عند 50 MHz ضمن 0,25 dB من 2 إلى 16 λ؛ عند 144 MHz من −0,04 dB عند 1 λ إلى +0,42 dB عند 10 λ؛ عند 432 MHz من −0,06 dB عند 2 λ إلى +0,55 dB عند 10 λ. في هوائيات DL6WU وVK3AUU التي حاكاها W4RNL عند 432 MHz يزيد متوسط VE7BQH بمقدار 0,15–0,55 dB على NEC: على الأذرع الطويلة تعطي هوائيات الجداول المحسّنة بالحاسوب أكثر من التصاميم الأصلية.</p>
+<p><strong>الفص – المصدر:</strong> قاعدة Kraus، مع فص دائري θE = θH = θK [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>التحقق:</strong> تعطي نماذج NEC لـ W4RNL لهوائيات DL6WU <strong>فصاً أفقياً أضيق بنسبة 5–10 %</strong> من Kraus: ‏33.8° / 26.4° / 22.6° لـ 12 و19 و26 عنصراً، مقابل 37.3° / 28.0° / 23.9°. تتجاهل الصيغ البسيطة الفصوص الجانبية الأمامية (W4RNL، <em>Long-Boom Yagi Rules of Thumb</em>). في الأذرع الطويلة يكون الفص الرأسي أعرض قليلاً من الأفقي (14 λ: ‏18.4° / 18.8°).</p>
+<p><strong>الاختيار</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>مثال: Yagi بطول 14 λ عند 432 MHz ← 20.3 dBi، فص 18.1° أفقياً و19.5° رأسياً؛ وتعطي نماذج W4RNL ‏20.4 dBi و18.4° / 18.8°. هذه قواعد تقريبية مستمدة من بضعة هوائيات DL6WU.</p>
+<p>بمتوسط VE7BQH يعطي هوائي Yagi نفسه بطول 14 λ كسباً قدره 21,0 dBi وفصاً 16,9° أفقياً و18,1° عمودياً؛ أما 20,3 dBi أعلاه فمن منحنى DL6WU. تبقى تصحيحات الفص (0,93 · θK وθK) المستخلصة من هوائيات DL6WU.</p>
+<p>يُعتبر الهوائي دائمًا موجّهًا نحو الـ DX. تكون نقطة hot spot <strong>داخل الفص</strong> إذا كان |Az(Hot) − Az(antenna)| ≤ θ_horizontal/2: عندها تُرسم بالرمادي في <a href="Sky-View-ar.html">القبة السماوية</a> ويظهر تحذير. يدخل الفص الرأسي أيضًا في حساب الكفاءة: عند تفعيل مربع <em>مخطط الهوائي</em> توزن نقاط الانعكاس بالكسب الرأسي للهوائيين (العرض θ_vertical، الذروة عند ارتفاع الفص، ومعامل الأرض حتى الصفر عند الأفق).</p>
+<h2 id="قواعد-تجريبية-بين-النطاقات">قواعد تجريبية بين النطاقات</h2>
+<p>مقارنةً بـ 144 MHz: العدد/الشدة × (144/f)³ (بالـ dB)، والمدة × (144/f)² (SM6FHZ، VUSHF 2025). أقصى مدة للنبضة وفق IARU Region 1: ‏1000 ms عند 50 MHz، و500 ms عند 70 MHz، و100 ms عند 144 MHz، و13 ms عند 432 MHz (VHF Handbook، كما ورد في المقال). انظر أيضاً <a href="Experimental-Forecasts-ar.html">التنبؤات التجريبية</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-ar">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-ar.html">YA-MS – تنبؤات التشتت النيزكي وكفاءة الزخات مباشرةً</a></li><li><a href="Installation-ar.html">التثبيت</a></li><li><a href="Getting-Started-ar.html">البدء</a></li><li><a href="Video-ar.html">فيديو تعريفي</a></li><li><a href="Live-Traffic-ar.html">الحركة مباشرةً</a></li><li><a href="Radar-Flux-ar.html">تدفق الرادار</a></li><li><a href="GRAVES-Radar-ar.html">رادار GRAVES</a></li><li><a href="Data-Collection-ar.html">جمع البيانات</a></li><li><a href="Sky-View-ar.html">القبة السماوية</a></li><li><a href="Geometry-and-Path-Loss-ar.html" aria-current=page>الهندسة والتوهين</a></li><li><a href="Efficiency-Calculation-ar.html">حساب الكفاءة</a></li><li><a href="Experimental-Forecasts-ar.html">تنبؤات تجريبية</a></li><li><a href="Live-Showers-ar.html">الزخات مباشرةً</a></li><li><a href="Showers-ar.html">الزخات</a></li><li><a href="Grid-Square-Map-ar.html">خريطة المربعات</a></li><li><a href="Sources-ar.html">المصادر</a></li><li><a href="European-Radar-Map-ar.html">خريطة الرادارات الأوروبية</a></li><li><a href="Efficiency-Explanation-ar.html">شرح حساب الكفاءة</a></li><li><a href="Settings-and-Data-Folder-ar.html">الإعدادات ومجلد البيانات</a></li><li><a href="Troubleshooting-FAQ-ar.html">حل المشكلات والأسئلة الشائعة</a></li><li><a href="Operating-Links-ar.html">روابط عملية</a></li><li><a href="Credits-and-Thanks-ar.html">الإسهامات والشكر</a></li><li><a href="Contributing-and-Contacts-ar.html">المساهمة وجهات الاتصال</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">مجموعة فيسبوك</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../ar/privacy.html">الخصوصية وملفات تعريف الارتباط</a><button type="button" class="cambia-consenso">تغيير اختيار ملفات تعريف الارتباط</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">هل يمكنني عدّ الزيارات؟</strong><p>بفضل ملفات تعريف الارتباط من Google Analytics أرى من أي البلدان تأتي الزيارات وأي البرامج يجري تنزيلها. لا أفعّلها إلا إذا وافقت. وإذا رفضت، يعمل الموقع والتنزيلات بالطريقة نفسها. <a href="../../ar/privacy.html">الخصوصية وملفات تعريف الارتباط</a></p></div><div class="scelte"><button type="button" id="consenso-no">رفض</button><button type="button" id="consenso-si">موافقة</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

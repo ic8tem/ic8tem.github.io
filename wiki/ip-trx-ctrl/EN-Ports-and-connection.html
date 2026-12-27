@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ports and connection – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Ports and connection">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Ports-and-connection.html">
+<meta property="og:title" content="Ports and connection – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Porte-e-collegamento.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Ports-and-connection.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Ports-et-liaison.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Ports-und-Verbindung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Puertos-y-conexion.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Porte-e-collegamento.html">Italiano</option><option value="EN-Ports-and-connection.html" selected>English</option><option value="FR-Ports-et-liaison.html">Français</option><option value="DE-Ports-und-Verbindung.html">Deutsch</option><option value="ES-Puertos-y-conexion.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="ports-and-connection">Ports and connection</h1>
+<p>Server and client connect directly, with no intermediate server for the audio. For this to work, at least one of the two PCs must have ports reachable from the internet. IP-TRX-CTRL opens them by itself with <strong>UPnP</strong> and checks that they really work.</p>
+<h2 id="upnp-at-start-up-and-the-led">UPnP at start-up and the LED</h2>
+<p>At start-up, on both server and client, the program looks for the router with <strong>UPnP</strong> and <strong>NAT-PMP</strong> (three 10-second attempts) and shows a window with the result:</p>
+<ul>
+<li><strong>UPnP active</strong>: the router can open ports by itself; the window shows the protocol and the external IP declared by the router;</li>
+<li><strong>UPnP not found</strong>: the window gives the most likely cause and what to do:
+<ul>
+<li>Windows network set as «Public» (Windows blocks the router's replies: set it to «Private»);</li>
+<li>VPN or other virtual network adapters active;</li>
+<li>UPnP off on the router: turn it on from the router's page (on a FRITZ!Box also for the individual PC).</li>
+</ul>
+</li>
+</ul>
+<p>At the top of the main window the <strong>«UPnP» LED</strong> stays <strong>flashing green</strong> while the router answers (checked every 60 seconds), is <strong>steady red</strong> if UPnP is missing, and <strong>grey</strong> while searching. If UPnP was active and the router stops answering, the window appears again. A click on the LED reopens it at any time.</p>
+<h2 id="upnp-and-nat-pmp-since-028">UPnP and NAT-PMP (since 0.2.8)</h2>
+<p>The program looks for the router <strong>with UPnP first</strong> (two 8-second attempts) and only if UPnP does not answer, with <strong>NAT-PMP</strong>. Before 0.2.8 the first protocol to answer was used: some routers answer NAT-PMP but then refuse every port, and the log showed «Failed to create portmap» and «Arithmetic operation resulted in an overflow» (a limit of the Open.NAT library with NAT-PMP on ports above 32767).</p>
+<p>If the router refuses 5 ports in a row, the program tries the other protocol. If that one also refuses, it uses a port of the PC: it works on the local network, with DMZ or manual forwarding, and during pairing the port cycle and the reverse connection go on. With NAT-PMP the chosen ports stay below 32768.</p>
+<h2 id="the-server">The server</h2>
+<p>At start-up the server:</p>
+<ol>
+<li>looks for the router with UPnP;</li>
+<li>opens a random port for <strong>control</strong> (TCP) and one for <strong>audio</strong> (TCP, and the same port in UDP);</li>
+<li>starts listening and asks <strong>two independent external services</strong> to connect to that port: <strong><a href="http://ifconfig.co">ifconfig.co</a></strong> and <strong><a href="http://portchecker.io">portchecker.io</a></strong> (both open source). One of the two getting in is enough for the port to be good; if neither gets in, the server closes the port and tries another (up to 6 times per port). If neither service answers, the port is kept, and the log says so;</li>
+<li>the <strong>first two working ports</strong> are published, encrypted, on the MQTT broker together with the public IP address.</li>
+</ol>
+<p><strong>Router without UPnP.</strong> The server still uses two local ports, checks them from outside and publishes them: they work if the router has a DMZ or a manual forward to the server PC, and in any case from PCs on the <strong>same local network</strong>. If the client still cannot get in, the server waits for the ports proposed by the client (reverse connection).</p>
+<p>When the server's ports are not reachable from the internet, a warning window also appears: <strong>«Da fuori casa questo server non è raggiungibile»</strong> (this server cannot be reached from outside the home), with the port numbers, the PC's address and the three remedies (UPnP, DMZ, manual forwarding). The program keeps working for the local network and for the reverse connection.</p>
+<p><strong>Same local network.</strong> The server also publishes its local network address (for example 192.168.1.20). Many routers do not let a home PC come back in through the home's own public address: in that case the client tries the local address by itself, both during pairing and in later connections.</p>
+<h2 id="the-client-and-the-port-cycle">The client and the port cycle</h2>
+<p>The client reads the server's address and ports on the MQTT broker and tries to connect. If it fails, the <strong>port cycle</strong> begins:</p>
+<ol>
+<li>the client opens two ports with UPnP on <strong>its own</strong> router, checks them from outside like the server, and publishes them on the MQTT broker, with the round number and the server port it could not reach;</li>
+<li>the server reads the proposal and tries to connect to the client's ports (<strong>reverse connection</strong>: the server opens the connection, but encryption and authentication stay the same);</li>
+<li>if this also fails, the server closes its ports, opens and checks two new ones and publishes them again;</li>
+<li>the client tries again with the server's new ports, and so on.</li>
+</ol>
+<p>The cycle lasts <strong>20 rounds</strong>. After the twentieth the client shows the window <strong>«Nessuna porta è apribile»</strong> (no port can be opened) with the <strong>Exit</strong> button, which closes the program.</p>
+<p>Every step is written in the <code>sessioni.log</code> file with the prefix <code>PORTE</code> (Impostazioni › Apri cartella dati, open data folder), for example:</p>
+<pre><code>PORTE giro 3/20: il client non raggiunge il server (93.45.x.x:41234)
+PORTE IP-TRX-CTRL client controllo: porta TCP 52310 aperta sul router (tentativo 1)
+PORTE verifica esterna TCP 151.x.x.x:52310: raggiungibile
+PORTE giro 3/20: il client propone 151.x.x.x porte 52310/38877 sul broker MQTT (consegnato)
+PORTE collegamento inverso riuscito: il server si è collegato alle porte del client 151.x.x.x:52310
+</code></pre>
+<h2 id="networks-that-filter-outgoing-ports-since-024">Networks that filter outgoing ports (since 0.2.4)</h2>
+<p>Some networks (companies, hotels, public Wi-Fi, some mobile networks) let only a few ports <strong>out</strong>, usually 443 and 80. From there the client cannot reach the server's random ports, even if they are open.</p>
+<p>At start-up the client tests which ports get out of its network by connecting to <strong><a href="http://portquiz.net">portquiz.net</a></strong>, a service that answers on every TCP port: 443, 80, 8443, 8080, 993, 587, 465, 1935 and two high ports. A port counts as good only if the <a href="http://portquiz.net">portquiz.net</a> page really arrives (a captive portal or an intercepting proxy is not enough).</p>
+<ul>
+<li>If high ports also get out, the network does not filter and nothing changes.</li>
+<li>If the network filters, the client <strong>immediately</strong> sends the server, encrypted on the MQTT broker, the list of ports that get through; it repeats it in every round of the port cycle.</li>
+<li>The server asks the router via UPnP for <strong>exactly those ports as external ports</strong> (for example 443 for control and 80 for audio), forwarded to free internal ports of the PC, checks them from outside and publishes them. If the router refuses one (already used by another PC or by the router itself) it tries the next; if it cannot open two, it goes back to random ports.</li>
+</ul>
+<p><strong>Two</strong> outgoing ports are needed: if the client's network lets only one through, connecting from that network is not possible and the log says so. UPnP is needed on the server's router (or a manual forward of those ports). Everything is written in <code>sessioni.log</code> with the prefix <code>PORTE</code>.</p>
+<h2 id="ports-you-choose-and-double-nat-since-034">Ports you choose and double NAT (since 0.3.4)</h2>
+<p><strong>Ports opened by hand.</strong> In Settings › <strong>PORTE APERTE SUL ROUTER</strong> (ports open on the router) you type two ports: <strong>Controllo</strong> (control, TCP) and <strong>Audio</strong> (TCP and UDP). Forward them on the main router to the PC, with the same number inside and outside, then press <strong>Usa queste porte</strong> (use these ports).</p>
+<ul>
+<li>The <strong>server</strong> uses them instead of the random ports, which change at every start. With UPnP it also asks the router to open them. It checks them from the internet and keeps them anyway, because they also work on the local network.</li>
+<li>The <strong>client</strong> offers them to the server for the reverse connection, even if its router has no UPnP.</li>
+<li>Below the fields you see the <strong>list of the two ports to open</strong>, with the PC's address and the <strong>Copia l'elenco</strong> (copy the list) button. With no ports chosen it shows the automatic ones in use. <strong>Porte automatiche</strong> (automatic ports) removes the choice.</li>
+</ul>
+<p><strong>UPnP from the wrong device.</strong> In some homes UPnP is answered not by the router that leads to the internet but by another device on the network: a repeater or mesh node in router mode, a set-top box, a cascaded router. You can tell because its "external IP" is on the same network as the PC (for example PC 192.168.1.186, "router" 192.168.1.157). Ports opened there do not arrive from the internet. The program then looks for another UPnP router; if it finds none, it does not use that device and says so in the log. The fix: UPnP on the main router, DMZ, or the two chosen ports forwarded by hand.</p>
+<p><strong>Double NAT or CGNAT.</strong> If the router's external IP is not the one the internet sees, the program tries <strong>a single port</strong> instead of 6: the others would be blocked the same way by the router in front, and too many checks make <a href="http://ifconfig.co">ifconfig.co</a> answer «429». The log tells the home <strong>double NAT</strong> (router with a private IP, for example 192.168.x.x: fix it on the router in front) from the operator's <strong>CGNAT</strong> (IP 100.64–100.127: the other PC or a VPN is needed).</p>
+<p><strong>Ports that answer but are not the program.</strong> If the checking services find the port open but no connection reaches the program, another device answered (often the router's own page on port 80 or 443): the port is treated as closed.</p>
+<p><strong>STUN.</strong> For UDP audio the NAT type is read with two STUN servers from different providers (Google and Cloudflare). Two servers with the same address do not count as two tests: before, a symmetric NAT could look like a "cone" NAT.</p>
+<h2 id="audio-over-udp">Audio over UDP</h2>
+<p>Once connected, the two PCs try to carry the audio over <strong>UDP</strong>, which suffers less from TCP's delays:</p>
+<ul>
+<li>each asks two <strong>STUN</strong> servers for its public address from the same UDP socket (opened on the audio port, which UPnP also opened in UDP);</li>
+<li>the candidate addresses are exchanged on the encrypted control channel;</li>
+<li>the two PCs «knock» towards each other (NAT hole punching); with a symmetric NAT the following ports are also tried;</li>
+<li>only when <strong>both</strong> confirm they are receiving does the audio go over UDP (encrypted AES-256-GCM).</li>
+</ul>
+<p>If UDP does not get through, or if the client receives no UDP packets for 4 seconds, the audio stays on (or goes back to) TCP. The path in use is shown in the other PC's network line: «audio UDP» or «audio TCP».</p>
+<h2 id="what-to-do-if-it-does-not-connect">What to do if it does not connect</h2>
+<ul>
+<li>Turn on <strong>UPnP</strong> on the router of at least one of the two PCs (better on both).</li>
+<li>If the provider uses <strong>CGNAT</strong> (shared IP, common on mobile and FWA networks), that PC cannot receive connections: the other one must open the ports.</li>
+<li>If both PCs are behind CGNAT or without UPnP, a direct connection is not possible.</li>
+<li><strong>Windows firewall</strong>: even with ports open on the router, the PC's firewall can drop connections («nessuna risposta» even from the local network). Since 0.2.7 the installer allows the program on all networks; with the portable versions there is the button Impostazioni › Rete e audio › «Consenti nel firewall di Windows» (allow in Windows firewall).</li>
+<li>During pairing, since 0.2.7, the port cycle starts by itself (see <em>Pairing and meeting through MQTT</em>).</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-Ports-and-connection">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html">IP-TRX-CTRL</a></li><li><a href="English.html">IP-TRX-CTRL</a></li><li><a href="EN-Video-course.html">Video course</a></li><li><a href="EN-Digital-modes-and-pedal.html">Digital modes, PTT pedal and CW key</a></li><li><a href="EN-Ports-and-connection.html" aria-current=page>Ports and connection</a></li><li><a href="EN-Panadapter.html">Radio panadapter</a></li><li><a href="EN-Radio-split-and-power.html">Radio, split and power</a></li><li><a href="EN-Main-window.html">Main window</a></li><li><a href="EN-Browser-access.html">Browser access</a></li><li><a href="EN-Logs-and-troubleshooting.html">Logs and troubleshooting</a></li><li><a href="EN-New-in-0.3.7.html">New in 0.3.7</a></li><li><a href="EN-New-in-0.3.6.html">New in 0.3.6</a></li><li><a href="EN-Colour-themes.html">Colour themes</a></li><li><a href="EN-Compatible-versions.html">Compatible versions</a></li><li><a href="EN-New-in-0.4.0.html">New in 0.4.0</a></li><li><a href="EN-New-in-0.3.9.html">New in 0.3.9</a></li><li><a href="EN-Pairing-and-MQTT.html">Pairing and meeting through MQTT</a></li><li><a href="EN-Audio-and-server-sound-cards.html">Audio and the server&#x27;s sound cards</a></li><li><a href="EN-Keyer-WAV-messages-and-CW-macros.html">Keyer: WAV messages and CW macros</a></li><li><a href="EN-CW-mode.html">CW mode</a></li><li><a href="EN-TCI-connection.html">TCI connection</a></li><li><a href="EN-Platforms-and-building.html">Platforms and building</a></li><li><a href="EN-Licenses.html">Third-party component licenses</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

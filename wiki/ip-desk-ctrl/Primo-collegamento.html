@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primo collegamento – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Primo collegamento">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Primo-collegamento.html">
+<meta property="og:title" content="Primo collegamento – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Primo-collegamento.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Primo-collegamento.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="primo-collegamento">Primo collegamento</h1>
+<h2 id="il-numero">Il numero</h2>
+<p>Al primo avvio il programma crea la chiave crittografica del dispositivo e ne ricava un <strong>numero di 10 cifre</strong> (per esempio <code>482 913 0675</code>). Il numero <strong>non cambia mai</strong>, nemmeno aggiornando il programma: comunicalo una volta a chi deve collegarsi.</p>
+<p>Accanto al numero c'è il pulsante <strong>QR</strong>: mostra il numero come codice QR, che il telefono legge con <strong>Inquadra QR</strong>.</p>
+<h2 id="collegarsi-a-un-pc">Collegarsi a un PC</h2>
+<ol>
+<li>Scrivi il numero del PC remoto (gli spazi non contano).</li>
+<li>Premi <strong>Collegati</strong>.</li>
+<li>Sul PC remoto compare la richiesta: chi è lì sceglie se concedere <strong>mouse e tastiera</strong> o <strong>solo la visione</strong>. Se nessuno risponde entro 60 secondi la richiesta è rifiutata.</li>
+<li>Si apre la finestra con lo schermo del PC remoto e la <a href="Plancia-di-comando.html">plancia di comando</a>.</li>
+</ol>
+<p>Mentre un PC è comandato, su di esso compare una piccola finestra sempre in primo piano con <strong>Disconnetti</strong> e l'interruttore di mouse e tastiera: chi è al PC può riprendere il controllo in ogni momento.</p>
+<h2 id="più-persone-collegate-insieme">Più persone collegate insieme</h2>
+<p>Mentre qualcuno comanda un PC, fino a <strong>4 altri</strong> possono collegarsi <strong>insieme</strong> e comandarlo anche loro: mouse, tastiera, appunti, file e tutto il resto, come il primo. Sul PC compare la richiesta «vuole collegarsi a questo PC insieme a …», da accettare come le altre; i numeri con accesso senza conferma entrano da soli (con la password, se c'è). Mouse e tastiera sono condivisi: se due li muovono nello stesso momento, vince l'ultimo movimento.</p>
+<p>La finestrella «Questo PC è comandato da…» dice quanti altri sono collegati; l'interruttore di mouse e tastiera vale per tutti e <strong>Disconnetti</strong> chiude tutti. Se il primo esce, la finestrella passa al successivo. In Impostazioni si può togliere <em>Mentre uno comanda, altri possono collegarsi e comandare insieme</em>.</p>
+<p>Chi guarda vede lo schermo scelto da lui (può cambiare monitor e qualità per sé) e sente l'audio, se acceso.</p>
+<h2 id="storico-e-alias">Storico e alias</h2>
+<p>La schermata principale mostra lo <strong>storico dei collegamenti</strong>, sia quelli fatti da te sia quelli ricevuti, con data, durata e sistema operativo. Il <strong>pallino verde</strong> indica che il PC è in linea in questo momento.</p>
+<ul>
+<li><strong>Doppio clic</strong> su una riga per ricollegarti.</li>
+<li>Dal menu <strong><code>···</code></strong> della riga puoi:
+<ul>
+<li>dare un <strong>Alias</strong> al numero (es. «PC stazione», «Portatile Mario»);</li>
+<li><strong>Consenti di entrare in questo PC senza conferma</strong> (vedi <a href="Accesso-senza-conferma.html">Accesso senza conferma</a>);</li>
+<li><strong>Accendi (Wake-on-LAN)</strong> un PC spento;</li>
+<li><strong>Togli dallo storico</strong>.</li>
+</ul>
+</li>
+</ul>
+<h2 id="chiudere-e-riaprire-la-finestra">Chiudere e riaprire la finestra</h2>
+<p>La <strong>X</strong> in alto a destra <strong>non chiude</strong> IP-DESK-CTRL: nasconde la finestra e il programma resta attivo, con la sua icona vicino all'orologio (su macOS nella barra dei menu in alto). Il PC resta raggiungibile col suo numero e i collegamenti aperti continuano.</p>
+<ul>
+<li><strong>Riaprire</strong>: clic sull'icona, oppure avvia di nuovo IP-DESK-CTRL dal menu o dal desktop (si riapre la finestra di quello già attivo, non ne parte un secondo).</li>
+<li><strong>Uscire davvero</strong>: clic destro sull'icona › <strong>Esci da IP-DESK-CTRL</strong>, oppure Impostazioni › <strong>Esci dal programma</strong>. Da quel momento il PC non è più raggiungibile (salvo il <a href="Servizio-di-Windows.html">servizio di Windows</a>).</li>
+</ul>
+<p>La prima volta che chiudi la finestra un avviso lo ricorda.</p>
+<h2 id="impostazioni-principali">Impostazioni principali</h2>
+<ul>
+<li><strong>Accetta richieste di collegamento a questo PC</strong> — se la togli, nessuno può collegarsi.</li>
+<li><strong>Proponi di consentire mouse e tastiera</strong> — scelta proposta nella richiesta di consenso.</li>
+<li><strong>Manda l'audio di questo PC a chi si collega</strong> / <strong>Ascolta l'audio dei PC a cui ti colleghi</strong>.</li>
+<li><strong>Tema</strong> dei colori.</li>
+<li><strong>Password per l'accesso senza conferma</strong>.</li>
+<li><strong>Apri cartella dati</strong>, <strong>File ricevuti</strong>, <strong>Informazioni e licenze</strong>, <strong>♥ Sostieni il progetto</strong>, <strong>Esci dal programma</strong>.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Primo-collegamento">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html" aria-current=page>Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

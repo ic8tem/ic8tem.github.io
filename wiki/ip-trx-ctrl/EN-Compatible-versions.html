@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compatible versions – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Compatible versions">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Compatible-versions.html">
+<meta property="og:title" content="Compatible versions – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Versioni-compatibili.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Compatible-versions.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Versions-compatibles.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Kompatible-Versionen.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Versiones-compatibles.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Versioni-compatibili.html">Italiano</option><option value="EN-Compatible-versions.html" selected>English</option><option value="FR-Versions-compatibles.html">Français</option><option value="DE-Kompatible-Versionen.html">Deutsch</option><option value="ES-Versiones-compatibles.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="compatible-versions">Compatible versions</h1>
+<p>Server and client must have versions of the same <strong>protocol</strong>. The protocol changes only when the two PCs must be updated together; within the same protocol, versions talk to each other.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Versions</th>
+<th>Protocol</th>
+<th>Compatible with</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1.0 – 0.1.3</td>
+<td>1</td>
+<td>only 0.1.x</td>
+</tr>
+<tr>
+<td>0.2.0 – 0.2.8</td>
+<td>2</td>
+<td>all 0.2.x</td>
+</tr>
+<tr>
+<td>0.3.0 – 0.4.0</td>
+<td>3</td>
+<td>only 0.3.x (10-digit number, the server's fixed code, several clients on the server, transmit safety, panadapter; since 0.3.1 browser access; since 0.3.2 automatic updates)</td>
+</tr>
+</tbody>
+</table></div>
+<p>A 0.1.x and a 0.2.x must <strong>not</strong> be used together, nor a 0.2.x and a 0.3.x: update both PCs. 0.3.0 also changes the telemetry format and adds new messages, which is why it does not talk to earlier versions. 0.3.0 changes pairing (10-digit number instead of the long code); keys already exchanged stay valid and move by themselves into the client's list of servers and the server's list of clients.</p>
+<h2 id="features-that-need-a-minimum-version-on-both-pcs">Features that need a minimum version on both PCs</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Server and client at least</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digital programs, CW pedal/key, port cycle, UDP audio</td>
+<td>0.2.0</td>
+</tr>
+<tr>
+<td>Choosing the server's sound cards from the client</td>
+<td>0.2.1</td>
+</tr>
+<tr>
+<td>Server without UPnP, connection on the local network</td>
+<td>0.2.2</td>
+</tr>
+<tr>
+<td>Version exchange and automatic compatibility check</td>
+<td>0.2.3</td>
+</tr>
+<tr>
+<td>The client tells the server which ports get out of its network (filtered networks)</td>
+<td>0.2.4</td>
+</tr>
+<tr>
+<td>SWR protection: flashing bar, transmission block and window on the client</td>
+<td>0.2.4</td>
+</tr>
+<tr>
+<td>Server CAT and audio over TCI (ExpertSDR, Thetis and other SDRs)</td>
+<td>0.2.5 (on the server is enough)</td>
+</tr>
+<tr>
+<td>Port cycle during pairing too (20 rounds, always new ports, reverse connection)</td>
+<td>0.2.7 on both PCs</td>
+</tr>
+<tr>
+<td>10-digit pairing number, list of servers on the client</td>
+<td>0.3.0 on both PCs</td>
+</tr>
+<tr>
+<td>Several clients on the server (one connected at a time, «server busy»), the server's fixed code</td>
+<td>0.3.0 on both PCs</td>
+</tr>
+<tr>
+<td>Transmit safety (maximum time, no QSY while transmitting, priority to whoever is at the radio, receive only), radio controls, server memories, panadapter</td>
+<td>0.3.0 on both PCs</td>
+</tr>
+<tr>
+<td>Browser access (HTTPS web page, «Trova il server» page)</td>
+<td>0.3.1 on the server; a 0.3.0 client keeps working</td>
+</tr>
+<tr>
+<td>Automatic updates</td>
+<td>0.3.2 on each PC: each one updates itself (not with the .deb, .rpm, Arch and Slackware packages)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="automatic-updates-since-032">Automatic updates (since 0.3.2)</h2>
+<p>Since 0.3.2 each PC updates itself to the latest release, at start-up or within 6 hours, and only when no session is in progress: if one day a version with a new protocol comes out, server and client line up by themselves without staying long on different protocols. The exception is the system packages (.deb, .rpm, Arch, Slackware), which must be updated by hand on both PCs. Details in the <a href="https://github.com/ic8tem/IP-TRX-CTRL#aggiornamenti-automatici">README</a>.</p>
+<h2 id="automatic-check-since-023">Automatic check (since 0.2.3)</h2>
+<p>The two PCs exchange their versions at three moments:</p>
+<ul>
+<li><strong>pairing</strong>: the server sends it, encrypted, on the MQTT broker together with address and ports; the client compares it before connecting. If the protocol is different, pairing stops and says so in the window's log;</li>
+<li><strong>address on the MQTT broker</strong>: the server publishes it together with its address, at every update;</li>
+<li><strong>start of every connection</strong>: in the greeting on the encrypted channel.</li>
+</ul>
+<p>If the other PC has a different protocol, the window <strong>«Versioni non compatibili»</strong> (incompatible versions) appears; if it has an older version of the same protocol, a notice says which features are missing. Versions up to 0.2.2 do not send their version: they appear as «0.2.2 o precedente» (0.2.2 or earlier).</p>
+<p>The other PC's version is shown in its network line in the main window; every comparison is written in <code>sessioni.log</code> with the prefix <code>VERSIONE</code>. This PC's version is in the «Informazioni e licenze» (about and licenses) window.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-Compatible-versions">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html">IP-TRX-CTRL</a></li><li><a href="English.html">IP-TRX-CTRL</a></li><li><a href="EN-Video-course.html">Video course</a></li><li><a href="EN-Digital-modes-and-pedal.html">Digital modes, PTT pedal and CW key</a></li><li><a href="EN-Ports-and-connection.html">Ports and connection</a></li><li><a href="EN-Panadapter.html">Radio panadapter</a></li><li><a href="EN-Radio-split-and-power.html">Radio, split and power</a></li><li><a href="EN-Main-window.html">Main window</a></li><li><a href="EN-Browser-access.html">Browser access</a></li><li><a href="EN-Logs-and-troubleshooting.html">Logs and troubleshooting</a></li><li><a href="EN-New-in-0.3.7.html">New in 0.3.7</a></li><li><a href="EN-New-in-0.3.6.html">New in 0.3.6</a></li><li><a href="EN-Colour-themes.html">Colour themes</a></li><li><a href="EN-Compatible-versions.html" aria-current=page>Compatible versions</a></li><li><a href="EN-New-in-0.4.0.html">New in 0.4.0</a></li><li><a href="EN-New-in-0.3.9.html">New in 0.3.9</a></li><li><a href="EN-Pairing-and-MQTT.html">Pairing and meeting through MQTT</a></li><li><a href="EN-Audio-and-server-sound-cards.html">Audio and the server&#x27;s sound cards</a></li><li><a href="EN-Keyer-WAV-messages-and-CW-macros.html">Keyer: WAV messages and CW macros</a></li><li><a href="EN-CW-mode.html">CW mode</a></li><li><a href="EN-TCI-connection.html">TCI connection</a></li><li><a href="EN-Platforms-and-building.html">Platforms and building</a></li><li><a href="EN-Licenses.html">Third-party component licenses</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

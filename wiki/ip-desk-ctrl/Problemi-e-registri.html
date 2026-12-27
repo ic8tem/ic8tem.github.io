@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problemi e registri – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Problemi e registri">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Problemi-e-registri.html">
+<meta property="og:title" content="Problemi e registri – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Problemi-e-registri.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Problemi-e-registri.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="problemi-e-registri">Problemi e registri</h1>
+<h2 id="messaggi-frequenti">Messaggi frequenti</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Cosa vedi</th>
+<th>Causa e rimedio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schermo <strong>nero</strong> e «Windows ha bloccato mouse e tastiera»</td>
+<td>Il PC remoto è bloccato, su una finestra UAC o su un programma da amministratore. Installa sul PC remoto il <a href="Servizio-di-Windows.html">servizio di Windows</a> (opzione <strong>Accesso completo</strong>).</td>
+</tr>
+<tr>
+<td>«Nessuno al PC per accettare»</td>
+<td>Il PC è acceso ma nessuno ha fatto l'accesso. Entrano solo i numeri con <a href="Accesso-senza-conferma.html">accesso senza conferma</a>.</td>
+</tr>
+<tr>
+<td>«Uscita audio non disponibile» / BadDeviceId</td>
+<td>Sul tuo PC non c'è un'uscita audio attiva (casse o cuffie scollegate o disattivate). L'audio riparte da solo appena ne colleghi una.</td>
+</tr>
+<tr>
+<td>⚠ nello storico: «L'altro dispositivo ha la …»</td>
+<td>Versioni diverse ma compatibili: si collegano, ma le funzioni nuove ci sono solo aggiornando il più vecchio.</td>
+</tr>
+<tr>
+<td>Riducendo a icona la finestra del visore la qualità scendeva</td>
+<td>Dalla 0.5.1 il PC remoto va in pausa (un fotogramma al secondo) e la qualità resta quella di prima.</td>
+</tr>
+<tr>
+<td>Il video resta a riquadri</td>
+<td>Serve ffmpeg su tutti e due i PC (vedi <a href="Video.html">Video compresso</a>); nel <code>sessioni.log</code> la riga VIDEO dice quali codificatori ha trovato.</td>
+</tr>
+<tr>
+<td>Tunnel: «la porta … è occupata»</td>
+<td>Un altro programma usa già quella porta qui: scegli un'altra porta di qui.</td>
+</tr>
+<tr>
+<td>«L'altro PC usa la versione … (protocollo …): aggiorna tutti e due»</td>
+<td>I due dispositivi hanno protocolli diversi: aggiorna entrambi all'ultima versione.</td>
+</tr>
+<tr>
+<td>Il collegamento non parte mai</td>
+<td>Controlla che il PC remoto sia acceso con il programma aperto (o col servizio). Con NAT simmetrico/CGNAT su entrambi i lati può non esserci strada: attiva l'UPnP su almeno un router.</td>
+</tr>
+<tr>
+<td>Mac: schermo nero o mouse fermo</td>
+<td>Concedi <strong>Registrazione schermo</strong> e <strong>Accessibilità</strong> e riavvia il programma.</td>
+</tr>
+<tr>
+<td>Linux Wayland: niente immagine</td>
+<td>Usa la sessione <strong>Xorg</strong> (GNOME e KDE su Wayland non permettono la cattura).</td>
+</tr>
+<tr>
+<td>Ho chiuso la finestra ma il PC è ancora raggiungibile</td>
+<td>È voluto: la X nasconde soltanto. Per uscire: clic destro sull'icona vicino all'orologio › <strong>Esci da IP-DESK-CTRL</strong>.</td>
+</tr>
+<tr>
+<td>La mia voce si sente dalle casse del PC remoto ma i programmi non la sentono</td>
+<td>Serve un cavo audio virtuale sul PC remoto (VB-CABLE su Windows, BlackHole su Mac): vedi <a href="Plancia-di-comando.html#microfono">Plancia di comando</a>.</td>
+</tr>
+<tr>
+<td>«Windows non ha montato la cartella»</td>
+<td>Avvia il servizio <strong>WebClient</strong> (services.msc › Client WebDAV › Avvia, tipo di avvio Manuale o Automatico) sul PC remoto.</td>
+</tr>
+<tr>
+<td>Risoluzione adatta: «Sul Mac la risoluzione non si adatta ancora»</td>
+<td>Per ora funziona su Windows e Linux X11.</td>
+</tr>
+<tr>
+<td>Mouse collegato al telefono: il tasto destro chiudeva il collegamento</td>
+<td>Dalla 0.5 il tasto destro fa clic destro.</td>
+</tr>
+<tr>
+<td>Linux: dopo la X non vedo l'icona</td>
+<td>Il desktop non ha l'area di notifica (per esempio GNOME senza l'estensione «AppIndicator»). Riavvia IP-DESK-CTRL dal menu: si riapre la finestra; per uscire usa Impostazioni › <strong>Esci dal programma</strong>.</td>
+</tr>
+<tr>
+<td>Android: tocchi che non arrivano</td>
+<td>Attiva <strong>Impostazioni › Accessibilità › IP-DESK-CTRL</strong>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="registri">Registri</h2>
+<p>Nella cartella dei dati (Impostazioni › <strong>Apri cartella dati</strong>):</p>
+<ul>
+<li><code>sessioni.log</code> — un solo registro: collegamenti, porte, broker, UDP, monitor, audio ed errori (righe «ERRORE»). Fino alla 0.5.14 gli errori stavano a parte in <code>errori.log</code>: dalla 0.5.15 sono fusi qui, in ordine di tempo.</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Cartella</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows (installato)</td>
+<td><code>C:\Program Files\IP-DESK-CTRL\dati</code> (anche il servizio scrive lì)</td>
+</tr>
+<tr>
+<td>Windows portatile</td>
+<td><code>dati</code> accanto al programma</td>
+</tr>
+<tr>
+<td>Linux, Raspberry Pi (.deb, .rpm, Arch, Slackware)</td>
+<td><code>/opt/ip-desk-ctrl/dati</code></td>
+</tr>
+<tr>
+<td>AppImage, Linux portatile</td>
+<td><code>dati</code> accanto al programma</td>
+</tr>
+<tr>
+<td>Snap, Flatpak, macOS</td>
+<td><code>~/.config/IP-DESK-CTRL</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Dentro <code>dati</code>: <code>sessioni.log</code> e <code>storico.json</code> comuni; <code>utenti/&lt;nome&gt;</code> con impostazioni e chiave di ogni utente (leggibile solo da lui); <code>servizio</code> con la chiave del servizio di Windows (solo sistema e amministratori). Fino alla 0.5.14 i dati stavano in AppData / ProgramData / <code>~/.config</code>: al primo avvio della 0.5.15 si spostano da soli.</p>
+<p>Sul telefono: Impostazioni › <strong>Informazioni e licenze</strong> › <strong>Condividi il registro</strong> (dalla 0.5.2).</p>
+<p>Per segnalare un problema apri una <a href="https://github.com/ic8tem/IP-DESK-CTRL/issues">issue</a> allegando il <code>sessioni.log</code> di <strong>entrambi</strong> i PC.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Problemi-e-registri">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html" aria-current=page>Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

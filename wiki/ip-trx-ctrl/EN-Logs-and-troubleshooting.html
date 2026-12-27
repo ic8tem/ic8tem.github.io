@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logs and troubleshooting – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Logs and troubleshooting">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Logs-and-troubleshooting.html">
+<meta property="og:title" content="Logs and troubleshooting – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Registri-e-risoluzione-dei-problemi.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Logs-and-troubleshooting.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Journaux-et-resolution-des-problemes.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Protokolle-und-Fehlersuche.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Registros-y-solucion-de-problemas.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Registri-e-risoluzione-dei-problemi.html">Italiano</option><option value="EN-Logs-and-troubleshooting.html" selected>English</option><option value="FR-Journaux-et-resolution-des-problemes.html">Français</option><option value="DE-Protokolle-und-Fehlersuche.html">Deutsch</option><option value="ES-Registros-y-solucion-de-problemas.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="logs-and-troubleshooting">Logs and troubleshooting</h1>
+<h2 id="where-the-programs-files-are">Where the program's files are</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Data folder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\IP-TRX-CTRL</code> (that is <code>C:\Users\&lt;user&gt;\AppData\Roaming\IP-TRX-CTRL</code>)</td>
+</tr>
+<tr>
+<td>Linux and Raspberry Pi</td>
+<td><code>~/.config/IP-TRX-CTRL</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>~/.config/IP-TRX-CTRL</code> (hidden folder: in the Finder press Cmd+Shift+G and type the path)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The folder can also be opened from the program: <strong>Impostazioni › Apri cartella dati</strong> (settings › open data folder).</p>
+<p>On Windows: Win+R, type <code>%APPDATA%\IP-TRX-CTRL</code> and press Enter.</p>
+<h2 id="what-it-contains">What it contains</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>errori.log</code></td>
+<td>unexpected errors, with date, time and the point of the program where they happened. The file appears only after the first error</td>
+</tr>
+<tr>
+<td><code>sessioni.log</code></td>
+<td>connection log: every step on the ports (<code>PORTE</code> lines: UPnP router search, ports opened or refused, public IP, closing), network type (<code>RETE</code> lines: IPv4 / IPv6), pairing with the MQTT dialogue, connections, role changes, safety PTT releases. Time in UTC</td>
+</tr>
+<tr>
+<td><code>settings.json</code></td>
+<td>settings</td>
+</tr>
+<tr>
+<td><code>pairing.key</code></td>
+<td>pairing key, encrypted (Windows: with the Windows user; Linux/Raspberry: tied to machine and user). On macOS the key is in the Keychain, entry «IP-TRX-CTRL»</td>
+</tr>
+<tr>
+<td><code>WAV/</code></td>
+<td>the keyer's message files</td>
+</tr>
+</tbody>
+</table></div>
+<p>On Windows, Hamlib is extracted into <code>%LOCALAPPDATA%\IP-TRX-CTRL\hamlib\&lt;version&gt;</code>.</p>
+<h2 id="how-to-report-a-problem">How to report a problem</h2>
+<p>Since 0.3.0: <strong>Impostazioni › Abbinamento e registri › «Rapporto per un problema…»</strong> (problem report).</p>
+<ol>
+<li>Write (if you like) what happened.</li>
+<li><strong>Salva il rapporto…</strong> (save the report): a text file with version, system, role, radio, PTT and CW methods, safety options, panadapter, MQTT broker and the last parts of <code>errori.log</code> (200 kB) and <code>sessioni.log</code> (400 kB).</li>
+<li><strong>Apri la pagina delle segnalazioni</strong> (open the reports page): the repository's <strong>Issues</strong> page opens; attach the file.</li>
+</ol>
+<p>In the report <strong>public IP addresses are masked</strong>: each becomes <code>[IP-1]</code>, <code>[IP-2]</code>… (the same address always gets the same name, so the log stays readable). Only local network addresses stay visible (192.168.x.x, 10.x.x.x, 172.16–31.x.x, CGNAT 100.64–127.x.x, 127.x.x.x, 169.254.x.x), which lead to nobody from the internet; IPv6 addresses are all masked. The report contains no keys or pairing codes. You can open and read it before attaching it.</p>
+<p>Without the report: open the data folder and attach <code>errori.log</code> and <code>sessioni.log</code>, stating operating system, version, role and radio. <code>sessioni.log</code> contains IP addresses and callsigns. Never attach the key files (<code>pairing-….key</code>).</p>
+<h2 id="new-version-and-automatic-updates">New version and automatic updates</h2>
+<p>At start-up and then every 6 hours the program asks GitHub which is the latest published release (<code>api.github.com/repos/ic8tem/IP-TRX-CTRL/releases/latest</code>, no account).</p>
+<p>Since <strong>0.3.2</strong>, if it is newer, the program updates itself: it downloads the package suited to the PC, checks its size and SHA-256 fingerprint (the one GitHub publishes for each file) and restarts in the new version, <strong>only when no session is in progress and nothing is being transmitted</strong>. With a session open, the new version stays ready and installs as soon as it ends; the line at the top says so and offers <strong>Aggiorna adesso</strong> (update now). In <code>sessioni.log</code> every step is written with the prefix <code>AGGIORNAMENTI</code>.</p>
+<p>These update themselves: Windows Setup and portable zip (since 0.3.2 the Setup makes the program folder writable for this), portable tar.gz (Linux, Raspberry Pi, Alpine), AppImage, IP-TRX-CTRL.app on the Mac in a writable folder. System packages <strong>.deb, .rpm, Arch and Slackware</strong> do <strong>not</strong> update themselves: the new-version line appears with <strong>Apri la pagina</strong> (open the page), and the new package is installed with the same command as the first time.</p>
+<p>Automatic updates are turned off in <strong>Impostazioni › Finestra principale</strong>: the line at the top stays, with <strong>Aggiorna adesso</strong>, <strong>Apri la pagina</strong> and <strong>Chiudi</strong> (close; it no longer appears for that version). If the update fails (network, folder not writable) the program carries on with the current version and tries again at the next check.</p>
+<h2 id="common-problems">Common problems</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pop-up «Io mi spengo perché non riesco a funzionare» (I am shutting down because I cannot work) with the Exit button (server)</td>
+<td>the router did not open the two ports with UPnP: turn on UPnP on the router and restart. The <code>PORTE</code> lines of <code>sessioni.log</code> say which step failed</td>
+</tr>
+<tr>
+<td>Pairing stops with «la porta … non risponde» (port … does not answer)</td>
+<td>UPnP active on the server's router; if the provider uses CGNAT, the server cannot be reached from the internet</td>
+</tr>
+<tr>
+<td>«nessun broker disponibile» (no broker available)</td>
+<td>the PC's internet connection, port 1883 not blocked by the network</td>
+</tr>
+<tr>
+<td>«Hamlib non trovato» (Hamlib not found) (Linux, Raspberry, macOS)</td>
+<td><code>sudo apt install libhamlib-utils</code> or <code>brew install hamlib</code></td>
+</tr>
+<tr>
+<td>The radio does not answer CAT</td>
+<td>model, serial port and speed in Settings; on Linux/Raspberry the user must be in the <code>dialout</code> group</td>
+</tr>
+<tr>
+<td>No microphone audio on macOS</td>
+<td>System Settings › Privacy &amp; Security › Microphone: enable IP-TRX-CTRL</td>
+</tr>
+<tr>
+<td>Server audio muted</td>
+<td>«Schede audio del server» box: unmute, or turn on «Togli il mute da solo»</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-Logs-and-troubleshooting">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html">IP-TRX-CTRL</a></li><li><a href="English.html">IP-TRX-CTRL</a></li><li><a href="EN-Video-course.html">Video course</a></li><li><a href="EN-Digital-modes-and-pedal.html">Digital modes, PTT pedal and CW key</a></li><li><a href="EN-Ports-and-connection.html">Ports and connection</a></li><li><a href="EN-Panadapter.html">Radio panadapter</a></li><li><a href="EN-Radio-split-and-power.html">Radio, split and power</a></li><li><a href="EN-Main-window.html">Main window</a></li><li><a href="EN-Browser-access.html">Browser access</a></li><li><a href="EN-Logs-and-troubleshooting.html" aria-current=page>Logs and troubleshooting</a></li><li><a href="EN-New-in-0.3.7.html">New in 0.3.7</a></li><li><a href="EN-New-in-0.3.6.html">New in 0.3.6</a></li><li><a href="EN-Colour-themes.html">Colour themes</a></li><li><a href="EN-Compatible-versions.html">Compatible versions</a></li><li><a href="EN-New-in-0.4.0.html">New in 0.4.0</a></li><li><a href="EN-New-in-0.3.9.html">New in 0.3.9</a></li><li><a href="EN-Pairing-and-MQTT.html">Pairing and meeting through MQTT</a></li><li><a href="EN-Audio-and-server-sound-cards.html">Audio and the server&#x27;s sound cards</a></li><li><a href="EN-Keyer-WAV-messages-and-CW-macros.html">Keyer: WAV messages and CW macros</a></li><li><a href="EN-CW-mode.html">CW mode</a></li><li><a href="EN-TCI-connection.html">TCI connection</a></li><li><a href="EN-Platforms-and-building.html">Platforms and building</a></li><li><a href="EN-Licenses.html">Third-party component licenses</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

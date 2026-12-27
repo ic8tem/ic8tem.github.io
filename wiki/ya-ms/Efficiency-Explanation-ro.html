@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explicația calculului eficienței – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Explicația calculului eficienței">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ro.html">
+<meta property="og:title" content="Explicația calculului eficienței – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../ro/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../ro/#news">Noutăți</a>
+    <a href="../../ro/#programmi">Programe</a>
+    <a href="../../ro/#download">Download</a>
+    <a href="../../ro/#video">Video</a>
+    <a href="../../ro/#contatti">Contact</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Culori" title="Culori"><option value="notte">Noapte</option><option value="nero">Negru</option><option value="blu">Albastru</option><option value="verde">Verde</option><option value="viola">Violet</option><option value="chiaro">Deschis</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Explanation-it.html">Italiano</option><option value="Efficiency-Explanation.html">English</option><option value="Efficiency-Explanation-fr.html">Français</option><option value="Efficiency-Explanation-de.html">Deutsch</option><option value="Efficiency-Explanation-es.html">Español</option><option value="Efficiency-Explanation-pt.html">Português</option><option value="Efficiency-Explanation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Explanation-hi.html">हिन्दी</option><option value="Efficiency-Explanation-ja.html">日本語</option><option value="Efficiency-Explanation-zh.html">中文</option><option value="Efficiency-Explanation-zh-tw.html">繁體中文</option><option value="Efficiency-Explanation-id.html">Bahasa Indonesia</option><option value="Efficiency-Explanation-ru.html">Русский</option><option value="Efficiency-Explanation-uk.html">Українська</option><option value="Efficiency-Explanation-pl.html">Polski</option><option value="Efficiency-Explanation-cs.html">Čeština</option><option value="Efficiency-Explanation-hu.html">Magyar</option><option value="Efficiency-Explanation-ro.html" selected>Română</option><option value="Efficiency-Explanation-el.html">Ελληνικά</option><option value="Efficiency-Explanation-nl.html">Nederlands</option><option value="Efficiency-Explanation-sv.html">Svenska</option><option value="Efficiency-Explanation-da.html">Dansk</option><option value="Efficiency-Explanation-nb.html">Norsk bokmål</option><option value="Efficiency-Explanation-is.html">Íslenska</option><option value="Efficiency-Explanation-et.html">Eesti</option><option value="Efficiency-Explanation-lv.html">Latviešu</option><option value="Efficiency-Explanation-lt.html">Lietuvių</option><option value="Efficiency-Explanation-tr.html">Türkçe</option><option value="Efficiency-Explanation-ar.html">العربية</option><option value="Efficiency-Explanation-he.html">עברית</option><option value="Efficiency-Explanation-ur.html">اردو</option><option value="Efficiency-Explanation-bn.html">বাংলা</option><option value="Efficiency-Explanation-th.html">ไทย</option><option value="Efficiency-Explanation-ko.html">한국어</option><option value="Efficiency-Explanation-tl.html">Tagalog</option><option value="Efficiency-Explanation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../ro/">Acasă</a> › <a href="../../ro/#programmi">Programe</a> › <a href="../../ro/programs/ya-ms.html">YA-MS</a> › <a href="Home-ro.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="explicația-calculului-eficienței">Explicația calculului eficienței</h1>
+<p><em>Filă: Documente tehnice › Explicația calculului eficienței.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png" alt="Explicația calculului eficienței"></a></p>
+<p>Un document tehnic, <em>"Come YA-MS calcola l'efficienza di uno sciame"</em> (Cum calculează YA-MS eficiența unui roi), afișat în program ca o pagină luminoasă. Explică <strong>pas cu pas</strong> cum se obține eficiența și spune pentru fiecare pas <strong>de unde provine</strong>. Programul îl afișează <strong>în limba interfeței</strong> (toate cele 36 de limbi), la fel ca manualul de calcul; acest wiki îi prezintă conținutul și în <a href="Efficiency-Calculation-ro.html#modelul">Calculul eficienței</a> și <a href="Geometry-and-Path-Loss-ro.html">Geometrie și atenuare pe traseu</a>.</p>
+<h2 id="etichete">Etichete</h2>
+<p>Fiecare pas poartă o etichetă colorată:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Etichetă</th>
+<th>Culoare</th>
+<th>Semnificație</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FONTE</strong> (sursă)</td>
+<td>albastru</td>
+<td>pasul preia o sursă citată; numărul dintre paranteze se referă la lista de la final</td>
+</tr>
+<tr>
+<td><strong>RILIEVO</strong> (verificare)</td>
+<td>verde</td>
+<td>comparație între program și surse, cu rezultatul</td>
+</tr>
+<tr>
+<td><strong>SCELTA</strong> (alegere)</td>
+<td>portocaliu</td>
+<td>o alegere a programului, nepreluată dintr-o sursă: de verificat cu experiența din eter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="capitole">Capitole</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Capitol</th>
+<th>Conținut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Introducere</td>
+<td>Scopul, etichetele, ce înseamnă eficiența (OH5IY, MCG_MS; YA-MS folosește traseul real)</td>
+</tr>
+<tr>
+<td>2. Unde au loc reflexiile: stratul E</td>
+<td>Urme la 80–120 km; înălțimea urmei = moda histogramei Collm (verificare: 89,5 km pe 5/11/2026)</td>
+</tr>
+<tr>
+<td>3. Geometria traseului</td>
+<td>Pământul și punctul median; elevația antenei (formula articolului); zona comună și limitele sale; Hot A / Hot B; lobul antenei (VE7BQH, DL6WU, Kraus, W4RNL)</td>
+</tr>
+<tr>
+<td>4. Radiantul roiului</td>
+<td>Poziția radiantului (IMO 2026/2027), data maximului (IMO sau longitudinea solară), profilul de activitate</td>
+</tr>
+<tr>
+<td>5. Condiția de reflexie</td>
+<td>Reflexia speculară (McKinley), toleranța gaussiană 0,05 rad, direcția optimă (SM6FHZ), formula DH9GCD</td>
+</tr>
+<tr>
+<td>6. De la un punct la eficiență</td>
+<td>Puncte de reflexie la fiecare 15 km, ponderea fiecărui punct, procentul; comparația cu QTFGUI (DJ5HG)</td>
+</tr>
+<tr>
+<td>7. Citirea rezultatelor</td>
+<td>Latura A / B, indicele traseului, culorile radianților, zonele PREV, secțiunea văzută de la antenă</td>
+</tr>
+<tr>
+<td>8. Frecvența de lucru și atenuarea pe traseu</td>
+<td>Regulile λ³ / λ², de la radar la banda de radioamatori, referințe pentru atenuarea pe traseu</td>
+</tr>
+<tr>
+<td>9. Limite cunoscute</td>
+<td>Doar urme subdense, antene izotrope (în azimut; diagramă verticală opțională), valori de lucru</td>
+</tr>
+<tr>
+<td>10. Surse</td>
+<td>17 surse numerotate</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="butoane">Butoane</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Buton</th>
+<th>Ce face</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exportă în Word (.docx)...</strong></td>
+<td>Salvează o copie a <code>data/efficienza_spiegazione.docx</code> unde alegeți (nume sugerat <em>YA-MS - calcolo dell'efficienza.docx</em>)</td>
+</tr>
+<tr>
+<td><strong>Deschide în Word</strong></td>
+<td>Deschide același <code>.docx</code> cu programul implicit pentru documente Word (Word, LibreOffice, …)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="fișiere">Fișiere</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Fișier</th>
+<th>Conținut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/efficienza_spiegazione.txt</code></td>
+<td>Textul afișat în filă, câte un bloc pe linie (<code>TITLE</code>, <code>SUB</code>, <code>H1</code>, <code>H2</code>, <code>P</code>, `TAG</td>
+</tr>
+<tr>
+<td><code>data/efficienza_spiegazione.docx</code></td>
+<td>Versiunea Word</td>
+</tr>
+<tr>
+<td><code>data/spiegazione/efficienza_spiegazione_&lt;code&gt;.txt</code> / <code>.docx</code></td>
+<td>Același document în celelalte 35 de limbi (de ex. <code>_en</code>, <code>_de</code>, <code>_pt-br</code>)</td>
+</tr>
+<tr>
+<td><code>doc/YA-MS_manuale_calcoli.docx</code></td>
+<td><strong>Manualul de calcul</strong> (în italiană): toate ecuațiile (editorul de ecuații Word), numerotate, cu sursele lor</td>
+</tr>
+<tr>
+<td><code>doc/manuali/YA-MS_manuale_calcoli_&lt;code&gt;.docx</code></td>
+<td>Manualul de calcul în celelalte 35 de limbi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cele două documente sunt regenerate din sursă cu <code>tools/build_spiegazione.py data [code]</code> și <code>node tools/build_manuale.js &lt;file.docx&gt; [code]</code>; traducerile se află în <code>tools/traduzioni_doc/</code> (<code>tools/build_documenti.sh</code> reconstruiește toate limbile).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Explanation-ro">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-ro.html">YA-MS – previziuni meteor-scatter și eficiența roiurilor în timp real</a></li><li><a href="Installation-ro.html">Instalare</a></li><li><a href="Getting-Started-ro.html">Primii pași</a></li><li><a href="Video-ro.html">Video de prezentare</a></li><li><a href="Live-Traffic-ro.html">Trafic live</a></li><li><a href="Radar-Flux-ro.html">Flux radar</a></li><li><a href="GRAVES-Radar-ro.html">Radar GRAVES</a></li><li><a href="Data-Collection-ro.html">Colectare date</a></li><li><a href="Sky-View-ro.html">Bolta cerească</a></li><li><a href="Geometry-and-Path-Loss-ro.html">Geometrie și atenuare pe traseu</a></li><li><a href="Efficiency-Calculation-ro.html">Calculul eficienței</a></li><li><a href="Experimental-Forecasts-ro.html">Previziuni experimentale</a></li><li><a href="Live-Showers-ro.html">Roiuri live</a></li><li><a href="Showers-ro.html">Roiuri</a></li><li><a href="Grid-Square-Map-ro.html">Harta pătratelor</a></li><li><a href="Sources-ro.html">Surse</a></li><li><a href="European-Radar-Map-ro.html">Harta radarelor europene</a></li><li><a href="Efficiency-Explanation-ro.html" aria-current=page>Explicația calculului eficienței</a></li><li><a href="Settings-and-Data-Folder-ro.html">Setări și dosarul de date</a></li><li><a href="Troubleshooting-FAQ-ro.html">Rezolvarea problemelor și întrebări frecvente</a></li><li><a href="Operating-Links-ro.html">Linkuri practice</a></li><li><a href="Credits-and-Thanks-ro.html">Mulțumiri și credite</a></li><li><a href="Contributing-and-Contacts-ro.html">Contribuții și contacte</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupul de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../ro/privacy.html">Confidențialitate și cookie-uri</a><button type="button" class="cambia-consenso">Schimbă alegerea privind cookie-urile</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Pot să număr vizitele?</strong><p>Cu cookie-urile Google Analytics văd din ce țări vin vizitele și ce programe sunt descărcate. Le activez doar dacă accepți. Dacă refuzi, site-ul și descărcările funcționează la fel. <a href="../../ro/privacy.html">Confidențialitate și cookie-uri</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuz</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

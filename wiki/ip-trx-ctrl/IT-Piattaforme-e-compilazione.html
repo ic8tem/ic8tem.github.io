@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piattaforme e compilazione – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Piattaforme e compilazione">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Piattaforme-e-compilazione.html">
+<meta property="og:title" content="Piattaforme e compilazione – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Piattaforme-e-compilazione.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Platforms-and-building.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Plateformes-et-compilation.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Plattformen-und-Kompilierung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Plataformas-y-compilacion.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Piattaforme-e-compilazione.html" selected>Italiano</option><option value="EN-Platforms-and-building.html">English</option><option value="FR-Plateformes-et-compilation.html">Français</option><option value="DE-Plattformen-und-Kompilierung.html">Deutsch</option><option value="ES-Plataformas-y-compilacion.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="piattaforme-e-compilazione">Piattaforme e compilazione</h1>
+<p>IP-TRX-CTRL è scritto in <strong>C# (.NET 8)</strong> con interfaccia <strong>Avalonia</strong>, per avere un unico codice sorgente su tutti i sistemi.</p>
+<h2 id="eseguibili-previsti">Eseguibili previsti</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Identificativo .NET</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64 bit</td>
+<td><code>win-x64</code></td>
+</tr>
+<tr>
+<td>Windows 32 bit</td>
+<td><code>win-x86</code></td>
+</tr>
+<tr>
+<td>Windows ARM (Snapdragon)</td>
+<td><code>win-arm64</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1 (64 e 32 bit)</td>
+<td><code>win-x64</code> e <code>win-x86</code> con .NET 6, pacchetti <code>win7-x64</code> e <code>win7-x86</code></td>
+</tr>
+<tr>
+<td>macOS Apple Silicon</td>
+<td><code>osx-arm64</code></td>
+</tr>
+<tr>
+<td>macOS Intel</td>
+<td><code>osx-x64</code></td>
+</tr>
+<tr>
+<td>Linux 64 bit</td>
+<td><code>linux-x64</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi 64 bit</td>
+<td><code>linux-arm64</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi 32 bit</td>
+<td><code>linux-arm</code></td>
+</tr>
+<tr>
+<td>Alpine e altri Linux con musl, 64 bit</td>
+<td><code>linux-musl-x64</code></td>
+</tr>
+<tr>
+<td>Alpine e altri Linux con musl, ARM64</td>
+<td><code>linux-musl-arm64</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Ogni eseguibile è autonomo (non serve installare .NET) e in un solo file.</p>
+<h2 id="componenti-per-sistema">Componenti per sistema</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Funzione</th>
+<th>Soluzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interfaccia</td>
+<td>Avalonia</td>
+</tr>
+<tr>
+<td>Audio</td>
+<td>nativo, a 8 kHz: MME (winmm) su Windows, ALSA su Linux/Raspberry (con PipeWire/PulseAudio tramite il dispositivo «default»), AudioQueue su macOS</td>
+</tr>
+<tr>
+<td>Chiavi salvate</td>
+<td>Windows: DPAPI · macOS: Portachiavi · Linux/Raspberry: file cifrato leggibile solo dall'utente</td>
+</tr>
+<tr>
+<td>Controllo radio</td>
+<td>Hamlib <code>rigctld</code>: incluso per Windows 64 e 32 bit e ARM (per ARM la versione x64, eseguita dall'emulazione di Windows 11); su Linux/Raspberry pacchetto del sistema (<code>sudo apt install libhamlib-utils</code>); su macOS Homebrew (<code>brew install hamlib</code>)</td>
+</tr>
+<tr>
+<td>Seriale RTS/DTR, MQTT, UPnP, cifratura</td>
+<td>librerie .NET già multipiattaforma</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="limiti-noti">Limiti noti</h2>
+<ul>
+<li><strong>Raspberry Pi</strong>: servono Pi 2, 3, 4 o 5; .NET non funziona su Pi Zero e Pi 1.</li>
+<li><strong>Linux con Wayland</strong>: i tasti globali Ctrl+Alt+F1…F8 di solito non sono permessi dal sistema; funzionano con X11. Con Wayland restano F1…F8 a finestra in primo piano.</li>
+<li><strong>macOS</strong>: al primo avvio il sistema chiede il permesso per il microfono e, per i tasti globali, quello di "Accessibilità". Per distribuire il programma senza avvisi va firmato e notarizzato, operazione che richiede un Mac.</li>
+</ul>
+<h2 id="compilazione-automatica">Compilazione automatica</h2>
+<p>Ogni push sul ramo <code>main</code> avvia la compilazione su GitHub Actions (file <code>.github/workflows/build.yml</code>)
+per tutte e undici le versioni. I pacchetti si scaricano dalla scheda <strong>Actions</strong> del repository
+(sezione <em>Artifacts</em>) e vengono pubblicati nella pagina <strong>Releases</strong> con il numero di versione scritto
+nel file <code>VERSION</code>: per una nuova versione basta cambiare quel numero.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Installatore o pacchetto</th>
+<th>Versione portatile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64 bit</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-win-x64-setup.exe</code></td>
+<td><code>…-win-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 32 bit</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-win-x86-setup.exe</code></td>
+<td><code>…-win-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows ARM</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-win-arm64-setup.exe</code></td>
+<td><code>…-win-arm64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-win7-x64-setup.exe</code>, <code>…-win7-x86-setup.exe</code></td>
+<td><code>…-win7-x64-portatile.zip</code>, <code>…-win7-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Linux 64 bit</td>
+<td><code>ip-trx-ctrl_&lt;versione&gt;_amd64.deb</code>, <code>ip-trx-ctrl-&lt;versione&gt;.x86_64.rpm</code>, <code>ip-trx-ctrl-&lt;versione&gt;-1-x86_64.pkg.tar.zst</code>, <code>ip-trx-ctrl-&lt;versione&gt;-x86_64-1_ic8tem.txz</code>, <code>IP-TRX-CTRL-&lt;versione&gt;-x86_64.AppImage</code></td>
+<td><code>…-linux-x64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi / Linux ARM64</td>
+<td><code>ip-trx-ctrl_&lt;versione&gt;_arm64.deb</code>, <code>….aarch64.rpm</code>, <code>…-aarch64.pkg.tar.zst</code>, <code>…-aarch64-1_ic8tem.txz</code>, <code>…-aarch64.AppImage</code></td>
+<td><code>…-linux-arm64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi / Linux ARM 32 bit</td>
+<td><code>ip-trx-ctrl_&lt;versione&gt;_armhf.deb</code>, <code>….armv7hl.rpm</code></td>
+<td><code>…-linux-arm-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Alpine (musl)</td>
+<td>—</td>
+<td><code>…-linux-musl-x64-portatile.tar.gz</code>, <code>…-linux-musl-arm64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>macOS Apple Silicon</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-osx-arm64.dmg</code></td>
+<td><code>…-osx-arm64-app.zip</code></td>
+</tr>
+<tr>
+<td>macOS Intel</td>
+<td><code>IP-TRX-CTRL-&lt;versione&gt;-osx-x64.dmg</code></td>
+<td><code>…-osx-x64-app.zip</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>I pacchetti <code>.rpm</code>, Arch e Slackware si ricavano dal <code>.deb</code> (stessi file in <code>/opt/ip-trx-ctrl</code>); gli script sono in <code>packaging/linux</code>. Nei pacchetti di sistema il file <code>/opt/ip-trx-ctrl/PACCHETTO</code> dice al programma di non aggiornarsi da solo. Su Linux x86_64, ARM64 e Alpine la compilazione prova anche l'avvio dell'eseguibile (<code>IP-TRX-CTRL --versione</code>).</p>
+<p>Il <code>.deb</code> si installa con <code>sudo apt install ./ip-trx-ctrl_&lt;versione&gt;_&lt;arch&gt;.deb</code>: installa anche Hamlib
+(<code>libhamlib-utils</code>) e crea la voce nel menu delle applicazioni. Per usare la porta seriale della radio
+aggiungi il tuo utente al gruppo <code>dialout</code> (<code>sudo usermod -aG dialout $USER</code>, poi esci e rientra).</p>
+<p>Su macOS, al primo avvio: clic destro sull'app › Apri (l'app non è notarizzata).</p>
+<h2 id="compilare-a-mano">Compilare a mano</h2>
+<p>Serve il .NET SDK 8:</p>
+<pre><code>dotnet publish src/IpTrxCtrl/IpTrxCtrl.csproj -c Release -r &lt;identificativo&gt; -o dist/&lt;identificativo&gt;
+</code></pre>
+<p>Per includere Hamlib nella versione Windows, prima: <code>pwsh scripts/get_hamlib.ps1 -Arch w64</code> (oppure <code>w32</code>).</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Piattaforme-e-compilazione">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Italiano.html">IP-TRX-CTRL</a></li><li><a href="IT-Video-corso.html">Video corso</a></li><li><a href="IT-Programmi-digitali-e-pedale.html">Programmi digitali, pedale PTT e tasto CW</a></li><li><a href="IT-Porte-e-collegamento.html">Porte e collegamento</a></li><li><a href="IT-Panadapter.html">Panadapter della radio</a></li><li><a href="IT-Radio-split-e-potenza.html">Radio, split e potenza</a></li><li><a href="IT-Finestra-principale.html">Finestra principale</a></li><li><a href="IT-Accesso-dal-browser.html">Accesso dal browser</a></li><li><a href="IT-Registri-e-risoluzione-dei-problemi.html">Registri e risoluzione dei problemi</a></li><li><a href="IT-Funzioni-nuove-della-0.3.7.html">Funzioni nuove della 0.3.7</a></li><li><a href="IT-Funzioni-nuove-della-0.3.6.html">Funzioni nuove della 0.3.6</a></li><li><a href="IT-Temi-di-colore.html">Temi di colore</a></li><li><a href="IT-Versioni-compatibili.html">Versioni compatibili</a></li><li><a href="IT-Funzioni-nuove-della-0.4.0.html">Funzioni nuove della 0.4.0</a></li><li><a href="IT-Funzioni-nuove-della-0.3.9.html">Funzioni nuove della 0.3.9</a></li><li><a href="IT-Abbinamento-e-MQTT.html">Abbinamento e ritrovo tramite MQTT</a></li><li><a href="IT-Audio-e-schede-audio-del-server.html">Audio e schede audio del server</a></li><li><a href="IT-Keyer-messaggi-WAV-e-macro-CW.html">Keyer: messaggi WAV e macro CW</a></li><li><a href="IT-Modo-CW.html">Modo CW</a></li><li><a href="IT-Collegamento-TCI.html">Collegamento TCI</a></li><li><a href="IT-Piattaforme-e-compilazione.html" aria-current=page>Piattaforme e compilazione</a></li><li><a href="IT-Licenze.html">Licenze dei componenti di terze parti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bandeaux et modules – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Bandeaux et modules">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Strisce-fr.html">
+<meta property="og:title" content="Bandeaux et modules – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Strisce.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Strisce-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Strisce-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Strisce-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Strisce-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Strisce.html">Italiano</option><option value="Strisce-en.html">English</option><option value="Strisce-fr.html" selected>Français</option><option value="Strisce-de.html">Deutsch</option><option value="Strisce-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ya-rot.html">YA-ROT</a> › <a href="Home-fr.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="bandeaux-et-modules">Bandeaux et modules</h1>
+<p><img loading="lazy" src="immagini/06-striscia-orizzontale.png" alt="Striscia orizzontale"></p>
+<p>YA-ROT est fait pour les petits écrans. Par défaut il s'ouvre en <strong>bandeau</strong> ; la fenêtre avec la grande carte est facultative et s'ouvre avec <strong>Carte</strong>.</p>
+<h2 id="bandeau-horizontal">Bandeau horizontal</h2>
+<p>108 pixels de haut par défaut, en bas (ou en haut) de l'écran.</p>
+<ul>
+<li><strong>Taille</strong> : faites glisser le bord intérieur (hauteur, 80–260 px) ou les bords gauche et droit (largeur). Double clic sur un bord = taille par défaut. Les valeurs se saisissent aussi dans Paramètres › Vues et modules.</li>
+<li><strong>Position</strong> : faites glisser le bandeau depuis une zone libre où vous voulez. Près du bord haut ou bas il s'accroche, sinon il reste où vous le lâchez.</li>
+<li>Si le bandeau est plus étroit que son contenu, le contenu défile latéralement ; les boutons Carte, ?, Vertical, ⇅, Paramètres et × restent toujours visibles à droite.</li>
+<li><strong>Clic droit</strong> sur le bandeau : Carte, Paramètres, Aide, Taille par défaut et <strong>Fermer YA-ROT</strong>.</li>
+</ul>
+<p>De gauche à droite : <strong>horloge azimutale</strong> avec carte stylisée et lobes ; azimut, destination, rotor et alerte <strong>OVERLAP</strong> ; azimut à la main avec <strong>Aller</strong>, <strong>STOP</strong>, <strong>−10</strong>, <strong>+10</strong> et «Pointer avec» ; <strong>zones</strong> avec leur azimut ; <strong>relais</strong> (si le module est actif) ; <strong>poursuite</strong> et la dernière commande reçue d'AirScout ou des programmes FT8.</p>
+<h2 id="bandeau-vertical">Bandeau vertical</h2>
+<p>200 pixels de large, à droite (ou à gauche) : les mêmes éléments les uns sous les autres, avec une horloge plus grande.</p>
+<h2 id="lhorloge-azimutale">L'horloge azimutale</h2>
+<ul>
+<li><strong>Un clic</strong> : l'antenne choisie pointe dans cette direction.</li>
+<li>En survolant, vous lisez azimut et distance.</li>
+<li><strong>Molette</strong> : change le rayon de la carte stylisée, du monde entier jusqu'à 200 km.</li>
+</ul>
+<h2 id="vues-et-modules">Vues et modules</h2>
+<p>Dans <strong>Paramètres › Vues et modules</strong> choisissez la vue au démarrage, les bords et la taille des bandeaux. Les <strong>modules</strong> se désactivent : satellites, Lune/Soleil/radiosources, propagation, commandes UDP et FT8, horizon du terrain, carte relais. Ce qui est désactivé n'apparaît pas et ne télécharge rien.</p>
+<h2 id="icône-dans-la-zone-de-notification">Icône dans la zone de notification</h2>
+<p>YA-ROT affiche une icône avec l'azimut dans la zone de notification de Windows, la zone d'état de Linux ou la barre des menus du Mac. La couleur indique l'état : bleu normal, orange en overlap, rouge avec un avertissement, gris rotor déconnecté. Un clic ramène la fenêtre au premier plan ; le menu propose STOP, Parking, ±10°, mémoires, zones, balises, poursuite, bande, carte, réglages, journal et Fermer. L'azimut apparaît aussi sur le bouton de la barre des tâches. Désactivable dans Réglages › Vues et modules.</p>
+<h2 id="fenêtre-latérale-avec-la-carte">Fenêtre latérale avec la carte</h2>
+<p>Avec la vue «Fenêtre avec la carte», la bande (verticale ou horizontale) peut rester ouverte, ancrée sur un côté de l'écran : Réglages › Vues et modules › «Avec la carte, aussi la fenêtre latérale». Avec «La fenêtre latérale se déplace librement», la bande garde sa taille mais se déplace où vous voulez, sans s'accrocher aux bords.</p>
+<p><img loading="lazy" src="immagini/06-striscia-verticale.png" alt="Striscia verticale">
+<img loading="lazy" src="immagini/11-impostazioni-viste-moduli.png" alt="Viste e moduli"></p>
+<p><a href="Home-fr.html">Home</a> · 🇮🇹 <a href="Strisce.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Strisce-fr">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-fr.html">YA-ROT (Français)</a></li><li><a href="Installazione-fr.html">Installation</a></li><li><a href="Primo-avvio-fr.html">Premier démarrage</a></li><li><a href="Strisce-fr.html" aria-current=page>Bandeaux et modules</a></li><li><a href="Mappa-fr.html">La carte</a></li><li><a href="Zone-fr.html">Zones de pointage</a></li><li><a href="Antenne-fr.html">Antennes sur le rotor</a></li><li><a href="Rotori-fr.html">Rotors</a></li><li><a href="Limiti-e-overlap-fr.html">Limites, overlap et horizon</a></li><li><a href="Inseguimento-fr.html">Poursuite : Lune, Soleil, satellites, radiosources</a></li><li><a href="Propagazione-fr.html">Propagation</a></li><li><a href="Altri-programmi-fr.html">Autres programmes : AirScout, FT8, logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-fr.html">Carte relais</a></li><li><a href="Beacon-fr.html">Balises</a></li><li><a href="Memorie-fr.html">Mémoires, parking, étalonnage, touches</a></li><li><a href="Aiuto-fr.html">Aide et manuel PDF</a></li><li><a href="CALL3.TXT-fr.html">CALL3.TXT</a></li><li><a href="Dati-e-file-fr.html">Données et fichiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

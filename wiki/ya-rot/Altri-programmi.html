@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Altri programmi: AirScout, FT8, log – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Altri programmi: AirScout, FT8, log">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi.html">
+<meta property="og:title" content="Altri programmi: AirScout, FT8, log – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Altri-programmi.html" selected>Italiano</option><option value="Altri-programmi-en.html">English</option><option value="Altri-programmi-fr.html">Français</option><option value="Altri-programmi-de.html">Deutsch</option><option value="Altri-programmi-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="altri-programmi-airscout-ft8-log">Altri programmi: AirScout, FT8, log</h1>
+<p><img loading="lazy" src="immagini/17-impostazioni-udp-ft8.png" alt="Impostazioni, UDP e FT8"></p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Programma</th>
+<th>Porta</th>
+<th>Cosa fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AirScout</strong></td>
+<td>UDP 9872</td>
+<td>segue gli aerei per l'aircraft scatter, anche <strong>senza rotore di elevazione</strong></td>
+</tr>
+<tr>
+<td><strong>Win-Test</strong> (anche AirScout in modo Win-Test)</td>
+<td>UDP 9871</td>
+<td>SETAZIMUTH</td>
+</tr>
+<tr>
+<td><strong>PstRotator UDP</strong> (log, tracker, SatDump…)</td>
+<td>UDP 12000</td>
+<td><code>&lt;PST&gt;&lt;AZIMUTH&gt;…&lt;/AZIMUTH&gt;&lt;/PST&gt;</code>, ELEVATION, STOP, QRA; risponde ad AZ? ed EL? sulla porta 12001</td>
+</tr>
+<tr>
+<td><strong>N1MM Logger+</strong></td>
+<td>UDP 12040</td>
+<td>messaggi del rotore (goazi, stop)</td>
+</tr>
+<tr>
+<td><strong>WSJT-X, JTDX, MSHV</strong></td>
+<td>UDP 2237 (spento di serie)</td>
+<td>DX Call e DX Grid dal messaggio Status</td>
+</tr>
+<tr>
+<td><strong>WSJT-X, JTDX, NBMODES-IC8TEM, MSHV</strong></td>
+<td>file di stato</td>
+<td><code>wsjtx_status.txt</code> e <code>mshv_status.txt</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="airscout">AirScout</h2>
+<p>In AirScout apri <strong>Options › Track</strong>:</p>
+<ol>
+<li>come uscita UDP scegli <strong>«AirScout»</strong> (porta 9872) oppure <strong>«Win-Test»</strong> (porta 9871);</li>
+<li>attiva il tracking.</li>
+</ol>
+<p>AirScout manda anche l'azimut da solo, quindi YA-ROT gira l'antenna dietro all'aereo anche se non hai il modulo di elevazione.</p>
+<h2 id="programmi-ft8">Programmi FT8</h2>
+<p>Quando in WSJT-X, JTDX, NBMODES-IC8TEM o MSHV fai doppio clic su una decodifica, il programma scrive nel suo file di stato il nominativo e il locatore del DX.</p>
+<ul>
+<li>YA-ROT legge il file ogni secondo, mostra la stazione in verde sulla mappa e, con <strong>«Gira verso la stazione scelta»</strong>, gira l'antenna. Settori vietati ed escursione restano rispettati.</li>
+<li>Se il locatore manca, lo cerca nel <a href="CALL3.TXT.html">CALL3.TXT</a>.</li>
+<li>I file di WSJT-X, JTDX e NBMODES si trovano da soli nella cartella temporanea. Per <strong>MSHV</strong> aggiungi nelle impostazioni la cartella del suo <code>mshv_status.txt</code>.</li>
+</ul>
+<p><strong>Segue FT8 / manuale.</strong> Per passare al volo da un modo all'altro: pulsante <strong>FT8</strong> sulla striscia (verde ● = l'antenna segue la stazione scelta; grigio ✋ = manuale, i programmi aggiornano solo la mappa), casella nella finestra della mappa o tasto <strong>F</strong>.</p>
+<p><strong>Solo su alcune bande.</strong> In Impostazioni › Programmi FT8 › «Solo su queste bande» spunti le bande in cui l'antenna deve seguire i programmi (HF, 50, 70, 144, 432, 1296 MHz, 2,3 GHz e oltre). YA-ROT legge la frequenza della radio dai programmi; sulle altre bande l'antenna resta ferma e la mappa si aggiorna lo stesso. Nessuna spunta = tutte le bande.</p>
+<p>L'ascolto UDP sulla porta 2237 è spento di serie, per non togliere i pacchetti ad altri programmi. Se lo accendi, puoi usare un indirizzo multicast come 224.0.0.1 per condividere la porta.</p>
+<p>Con <strong>«Accetta i comandi»</strong> spento, YA-ROT mostra cosa arriva ma non muove l'antenna.</p>
+<h2 id="controllo-esterno-rotctld-hamlib">Controllo esterno rotctld (Hamlib)</h2>
+<p>YA-ROT fa da server rotctld sulla porta TCP 4533 (Impostazioni › UDP e FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG e gli altri programmi Hamlib leggono la posizione e comandano il rotore, qualunque esso sia. In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, porta 4533. Comandi: p, P az el, S, K, M, _, \dump_state. Di serie accetta solo da questo PC; c'è l'opzione per la rete locale. Se anche il rotore è un rotctld sulla 4533 di questo PC, YA-ROT usa la 4534.</p>
+<h2 id="previsat">PreviSat</h2>
+<p>PreviSat manda la posizione del satellite in UDP nel formato di PstRotator, insieme al nome del satellite e all'AOS: YA-ROT lo insegue sulla porta UDP di PstRotator (12000) e non si muove quando il satellite è sotto l'orizzonte.</p>
+<h2 id="più-rotori-da-n1mm-win-test-e-airscout">Più rotori da N1MM, Win-Test e AirScout</h2>
+<ul>
+<li><strong>N1MM Logger+</strong>: il campo <code>&lt;rotor&gt;nome&lt;/rotor&gt;</code> sceglie il rotore con quel nome (il principale o uno dei rotori in più); con un nome sconosciuto vale il rotore scelto in «Comanda».</li>
+<li><strong>Win-Test e AirScout</strong>: il numero del rotore <code>00</code> è quello scelto in «Comanda», <code>01</code>, <code>02</code>, <code>03</code> i rotori in più.</li>
+</ul>
+<h2 id="server-per-gli-altri-pc">Server per gli altri PC</h2>
+<p>Un rotctld per ogni rotore (4533, 4534, 4535, 4536), UDP compatibile PstRotator e pagina web: vedi <a href="Server-e-Raspberry.html">Server e Raspberry</a>.</p>
+<h2 id="copia-da-pstrotator">Copia da PstRotator</h2>
+<p><strong>Impostazioni › Stazione › Copia da PstRotator…</strong> cerca <code>PstRotatorAz.ini</code> (cartella del programma, VirtualStore, AppData; su Linux anche Wine) e mostra cosa ha trovato: locatore, i 12 pulsanti preset (diventano memorie ★), la scheda relè KMTronic con indirizzo e nomi. Si copia solo quello che spunti.</p>
+<h2 id="la-mano-vince-per-60-s">La mano vince per 60 s</h2>
+<p>Dopo un comando dato a mano (clic sulla mappa, frecce, pulsanti, memorie, città) i comandi dei programmi (WSJT-X, JTDX, MSHV, NBMODES, N1MM, Win-Test, AirScout…) vengono ignorati per 60 s; il registro scrive quanti secondi mancano. Lo STOP da un programma passa sempre. Inseguimenti, percorsi a tappe, parcheggio automatico e rotctld non contano come comandi a mano. Durante il minuto il pulsante FT8 della striscia mostra i secondi che mancano. Finito il minuto, se nel frattempo un programma aveva chiesto una stazione, YA-ROT non gira da solo ma la propone: «Vai su …?» nel riquadro «Da altri programmi» e «FT8 ↻» sulla striscia (tasto destro: no). Un nuovo comando a mano scarta la proposta.</p>
+<h2 id="senza-clic-dalla-11">Senza clic (dalla 1.1)</h2>
+<p>L'attesa dopo un comando a mano si sceglie in Impostazioni › Programmi FT8 (di serie 60 s; 0 = i programmi comandano sempre). Con <strong>«Finita l'attesa, gira da solo sull'ultima stazione scelta nei programmi»</strong> (di serie acceso) YA-ROT va da solo sull'ultima stazione chiesta da NBMODES, JTDX, WSJT-X o MSHV, senza clic; spegnendola torna il pulsante «Vai su…?».</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Altri-programmi">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html" aria-current=page>Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

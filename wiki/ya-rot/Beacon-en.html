@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beacons – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Beacons">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Beacon-en.html">
+<meta property="og:title" content="Beacons – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Beacon.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Beacon-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Beacon-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Beacon-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Beacon-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Beacon.html">Italiano</option><option value="Beacon-en.html" selected>English</option><option value="Beacon-fr.html">Français</option><option value="Beacon-de.html">Deutsch</option><option value="Beacon-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ya-rot.html">YA-ROT</a> › <a href="Home-en.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="beacons">Beacons</h1>
+<p><img loading="lazy" src="immagini/21-beacon.png" alt="Beacon"></p>
+<p>YA-ROT shows the beacons of the <strong>IARU Region 1</strong> list, from 50 MHz to 47 GHz, especially those <strong>from 1296 MHz up</strong>. One click and the antenna points.</p>
+<h2 id="the-beacon-window">The beacon window</h2>
+<p>Open it with <strong>Beacon…</strong> in the map window, <strong>…</strong> in the strips or the <strong>B</strong> key.</p>
+<ul>
+<li><strong>Map on the left</strong>: beacons coloured by band. <strong>Filled dot</strong> = reachable; <strong>empty dot</strong> = behind the terrain horizon (Copernicus DEM) or beyond the typical range of the band. The closed horizon is orange on the edge, the antenna lobe blue. The wheel changes the radius; a click on a beacon points the antenna.</li>
+<li><strong>Bands</strong>: one button per band; by default 1296 MHz, 2.3, 3.4, 5.7, 10, 24 and 47 GHz are on.</li>
+<li><strong>Filters</strong>: «only reachable», «within N km», search by callsign or locator.</li>
+<li><strong>List</strong>: by distance, with frequency, locator, km, azimuth to a tenth, horizon elevation in that direction and <strong>Point</strong>. Below, the card of the chosen beacon.</li>
+</ul>
+<p>With 8- or 10-character locators the azimuth is precise enough for a dish.</p>
+<h2 id="the-list">The list</h2>
+<ul>
+<li><strong>Update list</strong> downloads it from <a href="http://iaru-r1-c5-beacons.org">iaru-r1-c5-beacons.org</a> and saves it in <code>Dati/beacon.txt</code>, so it also works offline. If the site moves, type the new address in Settings › Memories and more.</li>
+<li><strong>Import file…</strong> adds beacons from a CSV, a text or a saved HTML page.</li>
+<li><strong>Personal beacons</strong> are in <code>Dati/beacon-personali.csv</code>, one per line: <code>callsign;MHz;locator;notes</code>.</li>
+</ul>
+<p>Typical range used for the filled dot: 50 MHz 900 km, 144 MHz 800 km, 432 MHz 650 km, 1296 MHz 500 km, 2.3 GHz 400 km, 3.4 GHz 350 km, 5.7 and 10 GHz 300 km, 24 GHz 150 km, 47 GHz 80 km.</p>
+<h2 id="in-the-strips">In the strips</h2>
+<p>Above the zones there are <strong>Zones</strong> and <strong>Beacon</strong> buttons. With <strong>Beacon</strong> the reachable beacons of the chosen bands replace the zones, with band and azimuth: one click points.</p>
+<p><a href="Home-en.html">Home</a> · 🇮🇹 <a href="Beacon.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Beacon-en">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-en.html">YA-ROT (English)</a></li><li><a href="Installazione-en.html">Installation</a></li><li><a href="Primo-avvio-en.html">First start</a></li><li><a href="Strisce-en.html">Strips and modules</a></li><li><a href="Mappa-en.html">The map</a></li><li><a href="Zone-en.html">Pointing zones</a></li><li><a href="Antenne-en.html">Antennas on the rotator</a></li><li><a href="Rotori-en.html">Rotators</a></li><li><a href="Limiti-e-overlap-en.html">Limits, overlap and horizon</a></li><li><a href="Inseguimento-en.html">Tracking: Moon, Sun, satellites, radio sources</a></li><li><a href="Propagazione-en.html">Propagation</a></li><li><a href="Altri-programmi-en.html">Other programs: AirScout, FT8, loggers</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-en.html">Relay board</a></li><li><a href="Beacon-en.html" aria-current=page>Beacons</a></li><li><a href="Memorie-en.html">Memories, parking, calibration, keys</a></li><li><a href="Aiuto-en.html">Help and PDF manual</a></li><li><a href="CALL3.TXT-en.html">CALL3.TXT</a></li><li><a href="Dati-e-file-en.html">Data and files</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

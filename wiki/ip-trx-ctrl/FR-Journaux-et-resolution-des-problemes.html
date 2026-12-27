@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journaux et résolution des problèmes – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Journaux et résolution des problèmes">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Journaux-et-resolution-des-problemes.html">
+<meta property="og:title" content="Journaux et résolution des problèmes – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Registri-e-risoluzione-dei-problemi.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Logs-and-troubleshooting.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Journaux-et-resolution-des-problemes.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Protokolle-und-Fehlersuche.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Registros-y-solucion-de-problemas.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Registri-e-risoluzione-dei-problemi.html">Italiano</option><option value="EN-Logs-and-troubleshooting.html">English</option><option value="FR-Journaux-et-resolution-des-problemes.html" selected>Français</option><option value="DE-Protokolle-und-Fehlersuche.html">Deutsch</option><option value="ES-Registros-y-solucion-de-problemas.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="journaux-et-résolution-des-problèmes">Journaux et résolution des problèmes</h1>
+<h2 id="où-sont-les-fichiers-du-programme">Où sont les fichiers du programme</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Système</th>
+<th>Dossier des données</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\IP-TRX-CTRL</code> (c'est-à-dire <code>C:\Users\&lt;utilisateur&gt;\AppData\Roaming\IP-TRX-CTRL</code>)</td>
+</tr>
+<tr>
+<td>Linux et Raspberry Pi</td>
+<td><code>~/.config/IP-TRX-CTRL</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>~/.config/IP-TRX-CTRL</code> (dossier caché : dans le Finder Cmd+Maj+G et saisissez le chemin)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le dossier s'ouvre aussi depuis le programme : <strong>Impostazioni › Apri cartella dati</strong> (réglages › ouvrir le dossier des données).</p>
+<p>Sous Windows : Win+R, saisissez <code>%APPDATA%\IP-TRX-CTRL</code> et appuyez sur Entrée.</p>
+<h2 id="ce-quil-contient">Ce qu'il contient</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>errori.log</code></td>
+<td>erreurs imprévues, avec date, heure et endroit du programme où elles se sont produites. Le fichier n'apparaît qu'après la première erreur</td>
+</tr>
+<tr>
+<td><code>sessioni.log</code></td>
+<td>journal des liaisons : chaque étape sur les ports (lignes <code>PORTE</code> : recherche du routeur UPnP, ports ouverts ou refusés, IP publique, fermeture), type de réseau (lignes <code>RETE</code> : IPv4 / IPv6), appairage avec le dialogue MQTT, connexions, changements de rôle, relâchements du PTT de sécurité. Heure en UTC</td>
+</tr>
+<tr>
+<td><code>settings.json</code></td>
+<td>réglages</td>
+</tr>
+<tr>
+<td><code>pairing.key</code></td>
+<td>clé de l'appairage, chiffrée (Windows : avec l'utilisateur Windows ; Linux/Raspberry : liée à la machine et à l'utilisateur). Sous macOS, la clé est dans le Trousseau, entrée «IP-TRX-CTRL»</td>
+</tr>
+<tr>
+<td><code>WAV/</code></td>
+<td>les fichiers des messages du keyer</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sous Windows, Hamlib est extrait dans <code>%LOCALAPPDATA%\IP-TRX-CTRL\hamlib\&lt;version&gt;</code>.</p>
+<h2 id="comment-signaler-un-problème">Comment signaler un problème</h2>
+<p>Depuis la 0.3.0 : <strong>Impostazioni › Abbinamento e registri › «Rapporto per un problema…»</strong> (rapport de problème).</p>
+<ol>
+<li>Écrivez (si vous voulez) ce qui s'est passé.</li>
+<li><strong>Salva il rapporto…</strong> (enregistrer le rapport) : un fichier texte avec version, système, rôle, radio, méthodes PTT et CW, options de sécurité, panadapter, broker MQTT et les dernières parties de <code>errori.log</code> (200 ko) et <code>sessioni.log</code> (400 ko).</li>
+<li><strong>Apri la pagina delle segnalazioni</strong> (ouvrir la page des signalements) : la page <strong>Issues</strong> du dépôt s'ouvre ; joignez le fichier.</li>
+</ol>
+<p>Dans le rapport, <strong>les adresses IP publiques sont masquées</strong> : chacune devient <code>[IP-1]</code>, <code>[IP-2]</code>… (la même adresse a toujours le même nom, pour que le journal reste lisible). Seules restent visibles les adresses de réseau local (192.168.x.x, 10.x.x.x, 172.16–31.x.x, 100.64–127.x.x du CGNAT, 127.x.x.x, 169.254.x.x), qui depuis internet ne mènent à personne ; les IPv6 sont toutes masquées. Le rapport ne contient ni clés ni codes d'appairage. Avant de le joindre, vous pouvez l'ouvrir et le lire.</p>
+<p>Sans le rapport : ouvrez le dossier des données et joignez <code>errori.log</code> et <code>sessioni.log</code>, en indiquant système d'exploitation, version, rôle et radio. <code>sessioni.log</code> contient des adresses IP et des indicatifs. Ne joignez jamais les fichiers des clés (<code>pairing-….key</code>).</p>
+<h2 id="nouvelle-version-et-mises-à-jour-automatiques">Nouvelle version et mises à jour automatiques</h2>
+<p>Au démarrage puis toutes les 6 heures, le programme demande à GitHub quelle est la dernière version publiée (<code>api.github.com/repos/ic8tem/IP-TRX-CTRL/releases/latest</code>, sans compte).</p>
+<p>Depuis la <strong>0.3.2</strong>, si elle est plus récente, le programme se met à jour tout seul : il télécharge le paquet adapté au PC, vérifie sa taille et son empreinte SHA-256 (celle que GitHub publie pour chaque fichier) et redémarre dans la nouvelle version, <strong>seulement quand aucune session n'est en cours et qu'on n'émet pas</strong>. Avec une session ouverte, la nouvelle version reste prête et s'installe dès la fin ; la ligne du haut l'indique et propose <strong>Aggiorna adesso</strong> (mettre à jour maintenant). Dans <code>sessioni.log</code>, chaque étape est écrite avec le préfixe <code>AGGIORNAMENTI</code>.</p>
+<p>Se mettent à jour seuls : Setup et zip portable de Windows (depuis la 0.3.2 le Setup rend le dossier du programme accessible en écriture pour cela), tar.gz portables (Linux, Raspberry Pi, Alpine), AppImage, IP-TRX-CTRL.app sur Mac dans un dossier accessible en écriture. Les paquets système <strong>.deb, .rpm, Arch et Slackware</strong> ne se mettent <strong>pas</strong> à jour seuls : la ligne de nouvelle version apparaît avec <strong>Apri la pagina</strong> (ouvrir la page), et on installe le nouveau paquet avec la même commande que la première fois.</p>
+<p>Les mises à jour automatiques se désactivent dans <strong>Impostazioni › Finestra principale</strong> : la ligne du haut reste, avec <strong>Aggiorna adesso</strong>, <strong>Apri la pagina</strong> et <strong>Chiudi</strong> (fermer ; elle ne réapparaît plus pour cette version). Si la mise à jour échoue (réseau, dossier non accessible en écriture), le programme continue avec la version en cours et réessaie au contrôle suivant.</p>
+<h2 id="problèmes-fréquents">Problèmes fréquents</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Symptôme</th>
+<th>Que vérifier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fenêtre «Io mi spengo perché non riesco a funzionare» (je m'arrête car je ne peux pas fonctionner) avec le bouton Exit (serveur)</td>
+<td>le routeur n'a pas ouvert les deux ports avec UPnP : activez UPnP sur le routeur et relancez. Les lignes <code>PORTE</code> de <code>sessioni.log</code> disent quelle étape a échoué</td>
+</tr>
+<tr>
+<td>L'appairage s'arrête avec «la porta … non risponde» (le port … ne répond pas)</td>
+<td>UPnP actif sur le routeur du serveur ; si l'opérateur utilise le CGNAT, le serveur n'est pas joignable depuis internet</td>
+</tr>
+<tr>
+<td>«nessun broker disponibile» (aucun broker disponible)</td>
+<td>connexion internet du PC, port 1883 non bloqué par le réseau</td>
+</tr>
+<tr>
+<td>«Hamlib non trovato» (Hamlib introuvable) (Linux, Raspberry, macOS)</td>
+<td><code>sudo apt install libhamlib-utils</code> ou <code>brew install hamlib</code></td>
+</tr>
+<tr>
+<td>La radio ne répond pas au CAT</td>
+<td>modèle, port série et vitesse dans les réglages ; sous Linux/Raspberry l'utilisateur doit être dans le groupe <code>dialout</code></td>
+</tr>
+<tr>
+<td>Pas d'audio du micro sous macOS</td>
+<td>Réglages Système › Confidentialité et sécurité › Microphone : autorisez IP-TRX-CTRL</td>
+</tr>
+<tr>
+<td>Audio du serveur en sourdine</td>
+<td>cadre «Schede audio del server» : enlevez la sourdine ou activez «Togli il mute da solo»</td>
+</tr>
+</tbody>
+</table></div>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Journaux-et-r%C3%A9solution-des-probl%C3%A8mes">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html" aria-current=page>Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

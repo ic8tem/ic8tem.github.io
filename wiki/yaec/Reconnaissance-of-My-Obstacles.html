@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reconnaissance of my obstacles – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Reconnaissance of my obstacles">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Reconnaissance-of-My-Obstacles.html">
+<meta property="og:title" content="Reconnaissance of my obstacles – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Reconnaissance-of-My-Obstacles.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Reconnaissance-of-My-Obstacles.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="reconnaissance-of-my-obstacles">Reconnaissance of my obstacles</h1>
+<p><em>Group: Live.</em> (Formerly called <em>Pointing map</em>.)</p>
+<p>An <strong>aerial photo or topographic map centred on your station</strong>, with the sky dome drawn in plan on top of it: the horizon is the outer circle and the zenith is the centre. It lets you see, on the real terrain, which directions are blocked by buildings, trees or hills and whether the Moon will pass there.</p>
+<h2 id="what-is-drawn">What is drawn</h2>
+<ul>
+<li>the <strong>current Moon position</strong>;</li>
+<li>the <strong>Moon path over the next 24 hours</strong>, with moonrise and moonset;</li>
+<li>your <strong>antenna limits</strong> in yellow (azimuth sector, minimum and maximum elevation);</li>
+<li>the zones <strong>outside the limits</strong> covered by a grey veil (optionally blurred).</li>
+</ul>
+<h2 id="controls">Controls</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Map background</strong></td>
+<td>Aerial photo (Esri World Imagery) or topographic (OpenTopoMap, OpenStreetMap).</td>
+</tr>
+<tr>
+<td><strong>Zoom</strong></td>
+<td>Mouse wheel, or <strong>+</strong> / <strong>−</strong>.</td>
+</tr>
+<tr>
+<td><strong>Yellow handles</strong></td>
+<td>Drag them to change the azimuth sector and the minimum and maximum elevation. The values are the same as in the <a href="Moon-Position.html">Moon position</a> tab and change there too.</td>
+</tr>
+<tr>
+<td><strong>Grey veil</strong></td>
+<td>Applies the grey veil to the zones outside the limits and darkens the map outside the horizon. Unticked, the background image stays as it is.</td>
+</tr>
+<tr>
+<td><strong>Blur the zones outside the limits</strong></td>
+<td>Turns the blur on or off.</td>
+</tr>
+<tr>
+<td><strong>Grey opacity</strong></td>
+<td>Opacity of the veil, 0 % (transparent) to 100 % (opaque).</td>
+</tr>
+<tr>
+<td><strong>Grey tone</strong></td>
+<td>From white to black; it also applies to the <a href="Sky-View.html">Sky view</a>.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="choosing-your-exact-locator-on-the-map">Choosing your exact locator on the map</h2>
+<ul>
+<li><strong>Click outside the circle</strong> of the cardinal points: YAEC takes the <strong>10-character locator</strong> of that point, shows a red marker and asks <em>"You have changed the locator to …: do you accept the change?"</em>. <strong>Yes</strong> applies it everywhere in the program (the ground height is looked up again on the web and the map is centred on the new point); <strong>No</strong> keeps the old locator.</li>
+<li><strong>No locator entered yet?</strong> The map is centred on JJ00AA: click the point of your station to choose its 10-character locator.</li>
+</ul>
+<h2 id="why-8-or-10-characters">Why 8 or 10 characters</h2>
+<p>For the Moon direction, 6 characters are enough (±4.4 km changes azimuth and elevation by about 0.04°). Local obstacles, however, are tens or hundreds of metres away: with 6 characters the station could be anywhere in a 7.5 × 4.6 km rectangle. With 8 characters the error is about 450 m, with 10 about 20 m – the precision this tab needs to place the blocked zones correctly.</p>
+<blockquote>
+<p><strong>Tip (NJ9R).</strong> Before looking for the Moon, make a local noise map: turn the antenna through 360° in 15 – 30° steps and note the noise in each direction. Comparing it with this map helps to choose the best Moon windows.</p>
+</blockquote>
+<p>Map data: © OpenStreetMap contributors, OpenTopoMap (CC-BY-SA), Esri World Imagery. Map tiles are downloaded from the internet and stored in the <code>data</code> folder.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Reconnaissance-of-My-Obstacles">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html" aria-current=page>Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

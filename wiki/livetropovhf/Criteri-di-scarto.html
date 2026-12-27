@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Criteri di scarto dei contatti – LIVETROPOVHF Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="LIVETROPOVHF Wiki: Criteri di scarto dei contatti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/livetropovhf/Criteri-di-scarto.html">
+<meta property="og:title" content="Criteri di scarto dei contatti – LIVETROPOVHF Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/livetropovhf/Criteri-di-scarto.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Criteri-di-scarto.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/livetropovhf.html">LIVETROPOVHF</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="criteri-di-scarto-dei-contatti">Criteri di scarto dei contatti</h1>
+<p>Il programma vuole mostrare solo la propagazione troposferica in 144 MHz e oltre. Ogni dato in arrivo (riga di cluster, rapporto PSKReporter via MQTT, decodifica UDP) passa per una serie di filtri, sempre nello stesso ordine. Un dato scartato non sparisce nel nulla: viene contato (contatore degli esclusi nella barra in alto) e, quando il motivo è dubbio, compare nella linguetta Segnalazioni sospette.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>N.</th>
+<th>Criterio</th>
+<th>Dove vale</th>
+<th>Che cosa scarta</th>
+<th>Si può cambiare?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Banda</td>
+<td>cluster, MQTT, UDP</td>
+<td>Tutto sotto i 143 MHz (anche 50 e 70 MHz), tranne GRAVES 143,050 MHz. Le bande tenute sono 144, 222, 432, 1296, 2320 MHz e 10 GHz</td>
+<td>No</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Satellite QO-100</td>
+<td>cluster, MQTT, UDP</td>
+<td>2400,0–2400,5 MHz e 10489,5–10490 MHz: è traffico via satellite geostazionario, non tropo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Meteor scatter</td>
+<td>cluster, MQTT, UDP</td>
+<td>JT6M e ISCAT (anche ISCAT-A/B), i commenti con "&amp;" e le etichette di propagazione non troposferica (&lt;AU&gt;, &lt;AUE&gt;, &lt;ES&gt;, &lt;FAI&gt;, &lt;F2&gt;) sempre. MSK144, FSK441 e JTMS (anche con &lt;MS&gt;) solo oltre 250 km: entro 250 km si accettano, perché a quella distanza questi modi si usano anche in tropo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>4</td>
+<td>EME (via Luna)</td>
+<td>cluster, MQTT, UDP</td>
+<td>EME scritto nel commento; Q65 o JT65 oltre 1000 km quando la Luna è sopra l'orizzonte a entrambi i capi; stazioni imparate come EME</td>
+<td>Sì: regola Buono nelle Segnalazioni sospette</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ascoltatore non genuino</td>
+<td>MQTT</td>
+<td>Ricevitore PSKReporter che dice di sentire su 144 stazioni attive in quel momento su altre bande (almeno due): i suoi rapporti si scartano. Torna buono se i DX cluster umani confermano in banda le stesse stazioni</td>
+<td>Sì: Buono / Scarta</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Quarantena dei collegamenti lunghi</td>
+<td>tutte le linee</td>
+<td>Oltre 1000 km un collegamento resta nascosto finché non trova una conferma: stessa stazione nella stessa direzione, altro percorso in un corridoio di 200 km, o percorso parallelo entro 10° e 200 km lungo almeno la metà. Senza conferma scade dopo 60 minuti</td>
+<td>Sì: Buono / Scarta per stazione</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Sotto 100 km</td>
+<td>linee ed elenco</td>
+<td>Con la casella accesa, i collegamenti più corti di 100 km (onda di terra, portata ottica)</td>
+<td>Casella, spenta all'avvio</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Oltre la corona dal QTH</td>
+<td>linee</td>
+<td>Se una stazione è oltre 1000, 700 o 500 km (a scelta) dal tuo QTH, niente linea: solo i quadrati lilla tratteggiati delle due stazioni. Il quadrato del tuo QTH non si colora mai</td>
+<td>Casella e raggio, accesa a 1000 km</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Finestra temporale</td>
+<td>tutto</td>
+<td>Spot più vecchi dell'intervallo scelto (da 3 a 60 minuti)</td>
+<td>Menu in alto</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Doppioni</td>
+<td>cluster</td>
+<td>Lo stesso spot (stesso DX, stesso spotter, stessa banda, stessa fonte) ripetuto</td>
+<td>No</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nota sui criteri 4 e 6. Un collegamento in Q65 o JT65 oltre 1000 km senza Luna comune è possibile in tropo: non viene scartato dal criterio 4, ma passa per la quarantena del criterio 6 come ogni altro collegamento lungo. Le chiamate dirette a te (linea nera lampeggiante) sono l'unica eccezione ai criteri 7 e 8: si disegnano sempre.</p>
+<p>Che cosa non è uno scarto. Le correzioni del locatore (CALL3.TXT con voci a mano, correzioni dal cluster e locatori imparati, suffissi -SDR, centro del quadrato LL/MM) cambiano dove si disegna una stazione, non la scartano. Una stazione senza alcun locatore, invece, non si può disegnare: resta nell'elenco con la distanza «—».</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Criteri-di-scarto">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="LIVETROPOVHF Wiki"><strong>LIVETROPOVHF Wiki</strong><ul><li><a href="index.html">LIVETROPOVHF</a></li><li><a href="Guida-rapida.html">Guida rapida</a></li><li><a href="Criteri-di-scarto.html" aria-current=page>Criteri di scarto dei contatti</a></li><li><a href="Colori-e-simboli.html">Colori e simboli</a></li><li><a href="Previsioni-sperimentale.html">Previsioni</a></li><li><a href="Windows-7-e-8.1.html">Windows 7 e 8.1</a></li><li><a href="Storia-delle-versioni.html">LIVETROPOVHF – storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

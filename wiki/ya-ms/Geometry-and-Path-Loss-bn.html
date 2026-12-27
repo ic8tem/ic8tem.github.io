@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>জ্যামিতি ও পথ ক্ষয় – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: জ্যামিতি ও পথ ক্ষয়">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<meta property="og:title" content="জ্যামিতি ও পথ ক্ষয় – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../bn/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../bn/#news">খবর</a>
+    <a href="../../bn/#programmi">প্রোগ্রাম</a>
+    <a href="../../bn/#download">Download</a>
+    <a href="../../bn/#video">ভিডিও</a>
+    <a href="../../bn/#contatti">যোগাযোগ</a>
+  </nav>
+  <select class="langsel temasel" aria-label="রং" title="রং"><option value="notte">রাত</option><option value="nero">কালো</option><option value="blu">নীল</option><option value="verde">সবুজ</option><option value="viola">বেগুনি</option><option value="chiaro">হালকা</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html">Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html">Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html">Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html">العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html" selected>বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html">한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../bn/">প্রথম পাতা</a> › <a href="../../bn/#programmi">প্রোগ্রাম</a> › <a href="../../bn/programs/ya-ms.html">YA-MS</a> › <a href="Home-bn.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="জযমত-ও-পথ-কষয">জ্যামিতি ও পথ ক্ষয়</h1>
+<p><em>ট্যাব: পূর্বাভাস গণনা › জ্যামিতি ও পথ ক্ষয়।</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="জ্যামিতি ও পথ ক্ষয়"></a></p>
+<p>পথের একটি লিখিত প্রতিবেদন (নির্বাচনযোগ্য, তাই কপি করা যায়) এবং ডান দিকে <strong>স্ক্যাটার পয়েন্ট থেকে দূরত্ব অনুযায়ী অ্যান্টেনার এলিভেশন</strong> চার্ট। বন্ধনীর সংখ্যাগুলো হিসাবের ম্যানুয়ালের (<code>doc/YA-MS_manuale_calcoli.docx</code>) সমীকরণ নির্দেশ করে।</p>
+<h2 id="এই-টযবর-ইনপট">এই ট্যাবের ইনপুট</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>ঘর</th>
+<th>ডিফল্ট</th>
+<th>ব্যবহার</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ক্ষমতা W</strong></td>
+<td>400</td>
+<td>লিংক বাজেটের জন্য ট্রান্সমিটারের ক্ষমতা</td>
+</tr>
+<tr>
+<td><strong>অ্যান্টেনা গেইন dBi (tx = rx)</strong></td>
+<td>14</td>
+<td>দুই প্রান্তে একই অ্যান্টেনা</td>
+</tr>
+<tr>
+<td><strong>ন্যূনতম সংকেত dBm</strong></td>
+<td>−130</td>
+<td>ন্যূনতম শনাক্তযোগ্য সংকেত (প্রবন্ধ: 8-এলিমেন্ট ইয়াগি + প্রি-অ্যাম্প)</td>
+</tr>
+<tr>
+<td><strong>উল্কা-রেখার ঘনত্ব q = 10^ … ইলেকট্রন/m</strong></td>
+<td>14</td>
+<td>আন্ডারডেন্স উল্কা-রেখার রৈখিক ইলেকট্রন ঘনত্ব</td>
+</tr>
+</tbody>
+</table></div>
+<p>স্টেশন, ব্যান্ড, উল্কা-রেখার উচ্চতা, লোবের এলিভেশন, বুম ও হট স্পটের দূরত্ব আসে <a href="Getting-Started-bn.html#1-%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%a3%e0%a7%87%e0%a6%b0-%e0%a6%a4%e0%a6%bf%e0%a6%a8%e0%a6%9f%e0%a6%bf-%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a6%bf">নিয়ন্ত্রণের সারিগুলো</a> থেকে।</p>
+<h2 id="পরতবদনর-অশসমহ">প্রতিবেদনের অংশসমূহ</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>অংশ</th>
+<th>বিষয়বস্তু</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>পথের জ্যামিতি (WGS84 উপগোলক)</strong></td>
+<td>উচ্চতাসহ স্টেশন ও DX; দূরত্ব, অ্যাজিমুথ ও বিপরীত অ্যাজিমুথ; মধ্যবিন্দু (লোকেটর ও স্থানাঙ্ক); উল্কা-রেখার উচ্চতা (রাডার থেকে নেওয়া হলে <em>← Collm রাডারে মাপা মোড</em>); মধ্যবিন্দুর দিকে অ্যান্টেনার এলিভেশন</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (প্রচলিত হট স্পট, অ্যান্টেনা তাক করার জন্য)</strong></td>
+<td>প্রতিটির জন্য: লোকেটর, আপনার থেকে অ্যাজিমুথ ও সরাসরি পথ থেকে বিচ্যুতি, DX থেকে অ্যাজিমুথ, দূরত্ব, এলিভেশন</td>
+</tr>
+<tr>
+<td><strong>সাধারণ অঞ্চলের সীমা</strong></td>
+<td>লোবের এলিভেশনসহ উল্কা-রেখার উচ্চতায় পাল্লা; অ্যাজিমুথসহ সীমা A / সীমা B</td>
+</tr>
+<tr>
+<td>অ্যান্টেনা</td>
+<td>λ-এ বুম, গেইন, অনুভূমিক / উল্লম্ব লোব; Hot A ও Hot B লোবের ভেতরে না বাইরে</td>
+</tr>
+<tr>
+<td><strong>পথ ক্ষয় (আন্ডারডেন্স উল্কা-রেখা, McKinley 1961; অ্যান্টেনা গেইন বাদে)</strong></td>
+<td>মধ্যবিন্দু (forward), Hot A ও Hot B-র জন্য 28, 50, 70, 144, 222 ও 432 MHz-এ টেবিল</td>
+</tr>
+<tr>
+<td><strong>… MHz-এ লিংক বাজেট (মধ্যবিন্দু)</strong></td>
+<td>ক্ষমতা ও EIRP, পথ ক্ষয়, অ্যান্টেনায় সংকেত, ন্যূনতম শনাক্তযোগ্য, <strong>মার্জিন</strong>; OH5IY-এর গড় ক্ষয় ধরে একই মার্জিন</td>
+</tr>
+<tr>
+<td><strong>ব্যান্ডগুলোর মধ্যে পরীক্ষামূলক নিয়ম (SM6FHZ, VUSHF 2025)</strong></td>
+<td>144 MHz-এর তুলনায় সংখ্যা/তীব্রতা ও স্থায়িত্ব; IARU সর্বোচ্চ পিং</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="লকটর-ও-পথ">লোকেটর ও পথ</h2>
+<p>লোকেটর (4, 6 বা 8 অক্ষর; বর্গের কেন্দ্র, IARU Maidenhead পদ্ধতি) [14]। <strong>WGS84</strong> উপগোলকের জিওডেসিকের উপর Karney-র পদ্ধতিতে দূরত্ব, দিগংশ ও মধ্যবিন্দু (সংস্করণ 1.8.24 থেকে; আগে Cerrotta–Sartori প্রবন্ধের r = 6372.7955 km ব্যাসার্ধের গোলক [15–16])। সময়-নির্ভর হিসাবগুলো <strong>মধ্যবিন্দু</strong>র সাপেক্ষে করা হয়, কারণ দুই প্রান্তের মধ্যে সেরা সময় 1.5 ঘণ্টা পর্যন্ত আলাদা হতে পারে (SM6FHZ)।</p>
+<h2 id="অযনটনর-এলভশন">অ্যান্টেনার এলিভেশন</h2>
+<p><strong>উৎস:</strong> Cerrotta–Sartori প্রবন্ধের সূত্র (চিত্র 7), যেখানে x = d/r, d প্রতিফলন বিন্দু পর্যন্ত ভূমি-দূরত্ব, H উল্কা-রেখার উচ্চতা এবং h স্টেশনের উচ্চতা [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>যাচাই:</strong> এটি সঠিক গোলীয় জ্যামিতির সাথে 0.03°-এর মধ্যে মেলে। প্রোগ্রামটি দুই-আর্গুমেন্টের arctangent ব্যবহার করে, যা দিগন্তের বাইরে ঋণাত্মক মান দেয় এবং প্রবন্ধে উল্লিখিত পর্যাবৃত্তির সমস্যা এড়ায়। মধ্যবিন্দুর দিকে ঋণাত্মক এলিভেশনের অর্থ <em>একক হপের জ্যামিতিক পাল্লার বাইরের পথ</em>।</p>
+<h2 id="দগনতর-পলল">দিগন্তের পাল্লা</h2>
+<p>যে ভূমি-দূরত্বে e এলিভেশনের একটি রশ্মি H উচ্চতায় পৌঁছায় (ওপরের সূত্রের জ্যামিতিক বিপরীত) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>যাচাই:</strong> H = 89.5 km, e = 0° → <strong>1062 km</strong>। প্রবন্ধের উদাহরণে (JN44BB–IO53RT) ছবিতে দিগন্তের ছেদবিন্দুগুলো স্টেশন থেকে প্রায় 870 km দূরে, যা প্রায় 2° উঁচু করা লোবের সাথে মেলে (865 km)।</p>
+<h2 id="টরপসফযরক-পরতসরণ-gfs">ট্রপোস্ফিয়ারিক প্রতিসরণ (GFS)</h2>
+<p>ট্রপোস্ফিয়ারিক প্রতিসরণ ("ট্রপোস্ফিয়ারিক প্রতিসরণ (GFS)" বাক্স, শুরুতে বন্ধ)। বাক্স চালু থাকলে প্রোগ্রাম Open-Meteo থেকে দুই স্টেশনের ওপরের GFS মডেলের প্রোফাইল নামায় (ভূপৃষ্ঠে এবং 1000 থেকে 500 hPa স্তরে চাপ, তাপমাত্রা ও আর্দ্রতা, 6 ঘণ্টার মধ্যে নিকটতম সময়ের জন্য), হিপসোমেট্রিক সমীকরণ (ভার্চুয়াল তাপমাত্রা) দিয়ে স্তরগুলোর উচ্চতা এবং ITU-R P.453 সুপারিশের সূত্র দিয়ে প্রতিসরণাঙ্ক বের করে:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>যেখানে P ও e (বাষ্পচাপ, ম্যাগনাস সূত্র থেকে) hPa-তে এবং T কেলভিনে। সর্বোচ্চ স্তরের ওপরে N 7.35 km স্কেল উচ্চতায় সূচকীয়ভাবে কমে। GFS সাড়া না দিলে P.453-এর রেফারেন্স বায়ুমণ্ডল N = 315·exp(−h/7.35) ব্যবহৃত হয় এবং প্রতিবেদন তা জানায়।</p>
+<p>রশ্মিকে গোলীয় আকারের স্নেলের সূত্র (n·r·cos e ধ্রুবক) দিয়ে পাতলা গোলীয় খোলসের মধ্য দিয়ে চিহ্নের উচ্চতা পর্যন্ত অনুসরণ করা হয়; এতে উচ্চতা H-এ নাগাল ও উন্নতি কোণের সংশোধন পাওয়া যায়:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>রেফারেন্স বায়ুমণ্ডল ও 89.5 km উচ্চতার চিহ্নসহ উদাহরণ: 0°-তে নাগাল 1061.5 থেকে প্রায় 1133 km (+72 km) হয় এবং বিন্দুটি 0.62° উঁচু দেখায়; 4°-তে নাগাল 14 km বাড়ে এবং সংশোধন 0.20°; 10°-এর ওপরে প্রভাব নগণ্য। সংশোধন প্রযোজ্য মধ্যবিন্দুর দিকে উন্নতি কোণ, সাধারণ অঞ্চলের ব্যাসার্ধ, হট স্পট এবং দক্ষতা মানচিত্রের বিন্দুগুলোর ক্ষেত্রে; প্রতিসৃত দিগন্তের নিচের বিন্দু বাদ যায়। প্রতিবেদন এটি "প্রতিসরণ" লাইনে দেয়।</p>
+<p>সমতুল্য পৃথিবী ব্যাসার্ধ k = 4/3 প্রযোজ্য সেই রশ্মির জন্য যা ট্রপোস্ফিয়ারের প্রথম কয়েক কিলোমিটারে থাকে, যেখানে N প্রতি km-এ প্রায় 40 একক কমে। 90 km-এর চিহ্নের দিকে যাওয়া রশ্মি পুরো ট্রপোস্ফিয়ার পার হয় এবং 10-15 km-এর ওপরে, যেখানে N প্রায় শূন্য, প্রায় সোজা চলে: পুরো আরোহণে k = 4/3 নিলে 0°-তে নাগাল হতো প্রায় 1230 km, অনুসৃত রশ্মির চেয়ে প্রায় 100 km বেশি। তাই প্রোগ্রাম k = 4/3 ব্যবহার না করে রশ্মিকে GFS প্রোফাইলে অনুসরণ করে, যেমন লেখকের LIVETROPOVHF ট্রপোস্ফিয়ারিক প্রসারণে করে।</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="সধরণ-অঞচলর-সম">সাধারণ অঞ্চলের সীমা</h2>
+<p><strong>উৎস:</strong> প্রবন্ধটি সেই বক্ররেখাগুলোর ছেদবিন্দু নির্ণয় করে যেখানে প্রতিটি স্টেশনের দিগন্ত E স্তরে মেলে: A ও B কেন্দ্রিক ρ = d_H/r কৌণিক ব্যাসার্ধের দুটি বৃত্তের ছেদবিন্দু [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>যদি 1 − |p0|² &lt; 0 হয় তবে পথটি 2·d_H-এর চেয়ে দীর্ঘ এবং স্টেশনগুলো <strong>E স্তরের কোনো সাধারণ অঞ্চল</strong> দেখে না।</p>
+<p><strong>যাচাই:</strong> এগুলো দুই স্টেশনের দেখা আকাশের <strong>সবচেয়ে দূরের প্রান্ত</strong>, <strong>তাক করার বিন্দু নয়</strong>। JN70CN–IN78UO-তে (1710 km, অ্যাজিমুথ 308°) এগুলো স্টেশন থেকে 1062 km দূরে, সরাসরি পথের 37° বাঁয়ে ও ডানে পড়ে, যেখানে MSHV 10° প্রস্তাব করে। সেজন্যই এদের নাম <em>সীমা A</em> / <em>সীমা B</em> এবং মানচিত্রে হালকাভাবে আঁকা হয়।</p>
+<h2 id="hot-a-ও-hot-b">Hot A ও Hot B</h2>
+<p><strong>উৎস:</strong> বিক্ষিপ্ত উল্কার প্রতিফলন মধ্যবিন্দুর দুই পাশে দুটি অঞ্চলে ("হট স্পট") কেন্দ্রীভূত হয়। J. Richardson (AMS), DJ5HG-এর উদ্ধৃত টেবিলে (<em>Die Geometrie von Meteorscatterverbindungen</em>, 2004), সরাসরি দিক থেকে অ্যান্টেনা বিচ্যুতি দেন: <strong>1000 km-এ 13°, 1250 km-এ 11°, 1500 ও 2000 km-এ 10°</strong>। W8WN-এর গৃহীত AMS Bulletin No. 203 দেয় 1500 ও 1800 km-এ 10°।</p>
+<p><strong>নির্বাচন:</strong> Hot A ও Hot B হলো মধ্যবিন্দু M থেকে s দূরত্বে, পথের সাথে লম্বভাবে অবস্থিত বিন্দু। <em>auto (AMS)</em> টিক দেওয়া থাকলে (ডিফল্ট) s আসে Richardson-এর টেবিলের বিচ্যুতি থেকে, রৈখিক ইন্টারপোলেশনে (1000 km-এর নিচে 13°, 2000 km-এর ওপরে 10°): s = (D/2)·tan(বিচ্যুতি)। টিক না থাকলে s হাতে দেওয়া হয়, 30–400 km (MSHV 150 km ব্যবহার করে); আপনার স্টেশন থেকে DX-এর দিকে তাকালে A বাঁয়ে, B ডানে [21]। স্টেশন থেকে দেখা বিচ্যুতি মোটামুটি [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>যাচাই:</strong> AMS টেবিল অনুযায়ী, 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km। JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, অর্থাৎ আগে ও MSHV-তে ব্যবহৃত সেই 150 km-ই; ছোট পথে টেবিলটি হট স্পটকে মধ্যবিন্দুর কাছে নিয়ে আসে।</p>
+<h2 id="আনডরডনস-পথ-কষয">আন্ডারডেন্স পথ ক্ষয়</h2>
+<p><strong>উৎস:</strong> আন্ডারডেন্স উল্কা-রেখার জন্য McKinley-র সমীকরণ ও ITU-R সুপারিশ P.843 (sin α = 1), অ্যান্টেনা গেইন বাদে; q = রৈখিক ইলেকট্রন ঘনত্ব, r_e = ইলেকট্রনের ক্লাসিক্যাল ব্যাসার্ধ = 2.818·10⁻¹⁵ m, R1, R2 উল্কা-রেখা থেকে দূরত্ব, φ বিচ্ছুরণ কোণের অর্ধেক, β উল্কা-রেখা ও পথের তলের মধ্যকার কোণ, a₁ প্রাথমিক ব্যাসার্ধের গুণক, r₀ m-এ এবং h km-এ (P.843, সমীকরণ 4 ও 7) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>নির্বাচন:</strong> লিংক বাজেট ও ক্ষয়ের সারণিতে β = 90° ব্যবহার করা হয় (উল্কা-রেখা পথের তল অতিক্রম করে, সবচেয়ে প্রতিকূল ক্ষেত্র: সতর্ক মান) এবং বাজেটে সেরা ক্ষেত্র, β = 0-ও দেখানো হয়। r₀ নেওয়া হয় ফ্রিকোয়েন্সির গড় প্রতিধ্বনি-উচ্চতায়, h = 124 − 17 log f (P.843, সমীকরণ 15): 50 MHz-এর জন্য 95 km-এ 0.76 m, 144 MHz-এর জন্য 87 km-এ 0.40 m, 432 MHz-এর জন্য 79 km-এ 0.21 m। 1000 km-এ a₁ হয় 50 MHz-এ 0.2 dB, 144 MHz-এ 0.6 dB এবং 432 MHz-এ 1.4 dB (600 km-এ 2.9 dB); DJ5HG-এর স্থির 102 km-এ এটি 432 MHz-এ প্রায় 70 dB হত, অর্থাৎ কোনো প্রতিধ্বনিই নয়।</p>
+<p><strong>যাচাই:</strong> 144 MHz-এ q = 10¹⁴ ইলেকট্রন/m, 89.5 km-এ উল্কা-রেখা ও β = 0 ধরে: 600 থেকে 2100 km-এর মধ্যে <strong>182–192 dB</strong> (1000 km-এ 185 dB), যা John Worsnop <strong>G4BAO</strong>-র PhD থিসিসে গণনা করা <strong>172–190 dB</strong> পরিসরের মধ্যে, যেমন GM8JBJ উল্লেখ করেছেন। β = 90°-এ ক্ষয় বাড়ে 600 km-এ 10 dB, 1000 km-এ 13 dB এবং 2100 km-এ 16 dB; OH5IY-এর <strong>200 dB গড়</strong> দুই ক্ষেত্রের মাঝখানে পড়ে। GM8JBJ-এর সারণির 182 dB কোনো নিশ্চিতকরণ নয়: সারণিতে কোনো ফ্রিকোয়েন্সি নেই, প্রতি অংশে তার 86.4 dB হল 1 MHz-এ 500 km-এর মুক্ত-স্থান ক্ষয় (20 log f পদটি নেই: 144 MHz-এ 129.6 dB) এবং তার উপাদানগুলোর যোগফল 163.8 dB, 182 নয়; পাতাটিতে "ন্যূনতম" বা "144 MHz" কোনোটিই লেখা নেই।</p>
+<h2 id="লক-বজট">লিংক বাজেট</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]। গেইন dBi-তে লেখা হয় এবং dBi-তেই ব্যবহৃত হয়: McKinley-র ক্ষয় আইসোট্রপিক অ্যান্টেনার জন্য, তাই ডাইপোলের 2.15 dB সংশোধন বিয়োগ করা হয় না (EIRP = শক্তি + গেইন)। প্রতিবেদনটি <strong>OH5IY-এর গড় পথ ক্ষয়</strong> ধরেও মার্জিন দেয় (144 MHz-এ 200 dB, নির্বাচিত ব্যান্ডে λ³ অনুপাতে রূপান্তরিত)। প্রবন্ধের তথ্যসূত্র: প্রায় <strong>70 dBm EIRP</strong> দরকার (−130 dBm + 200 dB, যেমন 14 dBi অ্যান্টেনায় প্রায় 400 W)।</p>
+<h2 id="অযনটনর-গইন-ও-লব">অ্যান্টেনার গেইন ও লোব</h2>
+<p><strong>VE7BQH</strong> – বুমের দৈর্ঘ্য L অনুযায়ী Yagi-এর গেইন: প্রতিটি ব্যান্ডের জন্য VE7BQH সারণির গড় সরলরেখা (প্রতি ব্যান্ডে প্রায় 60টি Yagi, NEC গেইন)। বন্ধনীতে নমুনার পরিসর ও আদর্শ বিচ্যুতি:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0.3–5 λ, 0.25 dB · 144 MHz: 0.75–8.9 λ, 0.15 dB · 432 MHz: 1.8–16 λ, 0.17 dB)</p>
+<p>নিকটতম ব্যান্ডের রেখা ব্যবহৃত হয়: 100 MHz-এর নিচে 50 MHz-এর, 100 থেকে 300 MHz-এ 144 MHz-এর, 300 MHz-এর ওপরে 432 MHz-এর (1296 MHz-এর জন্য এটি বহির্পাতন)। নমুনার পরিসরের বাইরে প্রধান উইন্ডো সতর্ক করে যে হিসাবটি আনুমানিক।</p>
+<p>DL6WU-এর ঐতিহাসিক বক্ররেখা (VHF Communications 3/1982, চিত্র 1): 1981 সালের 432 ও 1296 MHz-এ পরিমাপ, বুমের প্রতি অক্টেভে 2.35 dB, ঘোষিত নির্ভুলতা 0.5 dB; G ≈ 9.2 + 7.81 log10(L/λ) dBd। W8IO এটি 7.773 log10(L/λ) + 11.43 dBi হিসেবে দেয় (পার্থক্য 0.1 dB-এর কম)। প্রোগ্রাম তুলনার জন্য এটি প্রতিবেদনে লেখে:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>432 MHz-এ L.B. Cebik W4RNL-এর NEC মডেলের সাথে যাচাই</strong> (<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>; <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>ইয়াগি</th>
+<th>এলিমেন্ট</th>
+<th>বুম (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>সূত্র (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3.23 / 6.82 / 10.42</td>
+<td>15.28 / 17.82 / 19.35</td>
+<td>15.38 / 17.91 / 19.34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3.12 / 6.88 / 10.79</td>
+<td>15.17 / 17.91 / 19.46</td>
+<td>15.27 / 17.94 / 19.45</td>
+</tr>
+</tbody>
+</table></div>
+<p>পার্থক্য কখনো <strong>0.1 dB</strong> ছাড়ায় না: গেইন নকশার চেয়ে বুমের দৈর্ঘ্যের ওপর বেশি নির্ভর করে (একই সংখ্যক এলিমেন্টে VK3AUU ইয়াগির বুম ছোট)। VK5DJ-এর Yagi Calculator VK3AUU, WA2PHW ও DJ9BV রূপগুলোর জন্যও অনুমান দেয়, যাদের সূত্র প্রকাশিত নয়।</p>
+<p>VE7BQH গড় বিয়োগ DL6WU বক্ররেখা: 50 MHz-এ 2 থেকে 16 λ পর্যন্ত 0.25 dB-এর মধ্যে; 144 MHz-এ 1 λ-এ −0.04 dB থেকে 10 λ-এ +0.42 dB; 432 MHz-এ 2 λ-এ −0.06 dB থেকে 10 λ-এ +0.55 dB। W4RNL-এর 432 MHz-এ সিমুলেট করা DL6WU ও VK3AUU Yagi-তে VE7BQH গড় NEC-এর চেয়ে 0.15–0.55 dB বেশি: লম্বা বুমে সারণির কম্পিউটার-অপ্টিমাইজড Yagi মূল নকশার চেয়ে বেশি দেয়।</p>
+<p><strong>লোব – উৎস:</strong> Kraus-এর নিয়ম, বৃত্তাকার লোব ধরে θE = θH = θK [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>যাচাই:</strong> DL6WU ইয়াগির W4RNL NEC মডেল Kraus-এর চেয়ে <strong>5–10 % সরু অনুভূমিক লোব</strong> দেয়: 12, 19 ও 26 এলিমেন্টে 33.8° / 26.4° / 22.6°, বিপরীতে 37.3° / 28.0° / 23.9°। সরল সূত্রগুলো সামনের পার্শ্ব-লোব উপেক্ষা করে (W4RNL, <em>Long-Boom Yagi Rules of Thumb</em>)। দীর্ঘ বুমে উল্লম্ব লোব অনুভূমিকের চেয়ে সামান্য চওড়া (14 λ: 18.4° / 18.8°)।</p>
+<p><strong>নির্বাচন</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>উদাহরণ: 432 MHz-এ 14 λ ইয়াগি → 20.3 dBi, লোব অনুভূমিক 18.1° ও উল্লম্ব 19.5°; W4RNL-এর মডেল দেয় 20.4 dBi এবং 18.4° / 18.8°। এগুলো কয়েকটি DL6WU অ্যান্টেনা থেকে নির্ণীত আনুমানিক নিয়ম।</p>
+<p>VE7BQH গড়ে একই 14 λ Yagi 21.0 dBi এবং 16.9° অনুভূমিক ও 18.1° উল্লম্ব লোব দেয়; ওপরের 20.3 dBi DL6WU বক্ররেখা থেকে। লোব সংশোধন (0.93 · θK ও θK) DL6WU Yagi থেকে পাওয়াগুলোই থাকে।</p>
+<p>অ্যান্টেনাকে সবসময় DX-এর দিকে ঘোরানো ধরা হয়। একটি hot spot <strong>লোবের ভেতরে</strong> থাকে যদি |Az(Hot) − Az(antenna)| ≤ θ_horizontal/2: তখন সেটি <a href="Sky-View-bn.html">আকাশ-গম্বুজ</a>-এ ধূসর আঁকা হয় এবং একটি সতর্কবার্তা আসে। উল্লম্ব লোব দক্ষতার হিসাবেও ঢোকে: বাক্স <em>অ্যান্টেনা নকশা</em> চালু থাকলে প্রতিফলন বিন্দুগুলো দুই অ্যান্টেনার উল্লম্ব লাভ দিয়ে ভার পায় (প্রস্থ θ_vertical, শীর্ষ লোবের উচ্চতায়, মাটির গুণক দিগন্তে শূন্য পর্যন্ত)।</p>
+<h2 id="বযনডগলর-মধয-পরকষমলক-নযম">ব্যান্ডগুলোর মধ্যে পরীক্ষামূলক নিয়ম</h2>
+<p>144 MHz-এর তুলনায়: সংখ্যা/তীব্রতা × (144/f)³ (dB-তে), স্থায়িত্ব × (144/f)² (SM6FHZ, VUSHF 2025)। IARU Region 1-এর সর্বোচ্চ পিং-স্থায়িত্ব: 50 MHz-এ 1000 ms, 70 MHz-এ 500 ms, 144 MHz-এ 100 ms, 432 MHz-এ 13 ms (VHF Handbook, প্রবন্ধে উদ্ধৃত)। আরও দেখুন <a href="Experimental-Forecasts-bn.html">পরীক্ষামূলক পূর্বাভাস</a>।</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-bn">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-bn.html">YA-MS – মিটিওর স্ক্যাটারের পূর্বাভাস ও উল্কাবৃষ্টির সরাসরি দক্ষতা</a></li><li><a href="Installation-bn.html">ইনস্টলেশন</a></li><li><a href="Getting-Started-bn.html">শুরু করা</a></li><li><a href="Video-bn.html">পরিচিতি ভিডিও</a></li><li><a href="Live-Traffic-bn.html">সরাসরি ট্রাফিক</a></li><li><a href="Radar-Flux-bn.html">রাডার ফ্লাক্স</a></li><li><a href="GRAVES-Radar-bn.html">GRAVES রাডার</a></li><li><a href="Data-Collection-bn.html">ডেটা সংগ্রহ</a></li><li><a href="Sky-View-bn.html">আকাশ-গম্বুজ</a></li><li><a href="Geometry-and-Path-Loss-bn.html" aria-current=page>জ্যামিতি ও পথ ক্ষয়</a></li><li><a href="Efficiency-Calculation-bn.html">দক্ষতার হিসাব</a></li><li><a href="Experimental-Forecasts-bn.html">পরীক্ষামূলক পূর্বাভাস</a></li><li><a href="Live-Showers-bn.html">সরাসরি উল্কাবৃষ্টি</a></li><li><a href="Showers-bn.html">উল্কাবৃষ্টি</a></li><li><a href="Grid-Square-Map-bn.html">বর্গের মানচিত্র</a></li><li><a href="Sources-bn.html">উৎস</a></li><li><a href="European-Radar-Map-bn.html">ইউরোপীয় রাডারের মানচিত্র</a></li><li><a href="Efficiency-Explanation-bn.html">দক্ষতার হিসাবের ব্যাখ্যা</a></li><li><a href="Settings-and-Data-Folder-bn.html">সেটিংস ও ডেটা ফোল্ডার</a></li><li><a href="Troubleshooting-FAQ-bn.html">সমস্যা সমাধান ও প্রশ্নোত্তর</a></li><li><a href="Operating-Links-bn.html">কাজের লিংক</a></li><li><a href="Credits-and-Thanks-bn.html">কৃতজ্ঞতা ও ধন্যবাদ</a></li><li><a href="Contributing-and-Contacts-bn.html">অবদান ও যোগাযোগ</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">ফেসবুক গ্রুপ</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../bn/privacy.html">গোপনীয়তা ও কুকি</a><button type="button" class="cambia-consenso">কুকির পছন্দ বদলান</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">আমি কি ভিজিট গুনতে পারি?</strong><p>Google Analytics-এর কুকি দিয়ে আমি দেখি কোন কোন দেশ থেকে ভিজিট আসে এবং কোন প্রোগ্রাম ডাউনলোড হয়। আপনি সম্মতি দিলে তবেই এগুলো চালু করি। প্রত্যাখ্যান করলেও সাইট ও ডাউনলোড একইভাবে কাজ করে। <a href="../../bn/privacy.html">গোপনীয়তা ও কুকি</a></p></div><div class="scelte"><button type="button" id="consenso-no">প্রত্যাখ্যান করুন</button><button type="button" id="consenso-si">গ্রহণ করুন</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

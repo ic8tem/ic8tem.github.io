@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EME budget Yagi – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: EME budget Yagi">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/EME-Budget.html">
+<meta property="og:title" content="EME budget Yagi – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/EME-Budget.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="EME-Budget.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="eme-budget-yagi">EME budget Yagi</h1>
+<p><em>Group: Link.</em> The <strong>link budget</strong> between you and the DX for each selected band (50, 70, 144, 222, 432, 902 MHz and 23 cm), with the data of <strong>each band stored separately</strong>. It is also a test bench: change a cable, a preamplifier or the antenna and see at once what it is worth.</p>
+<blockquote>
+<p><strong>Tab name.</strong> This tab was called <strong>EME budget</strong> up to 1.5. Since 1.6 it is called <strong>EME budget Yagi</strong>, and next to it there is the <strong><a href="EME-Budget-Dishes.html">EME budget dishes</a></strong> tab (432 MHz, 902 MHz and 23 cm) with the same layout and calculation for dish antennas.</p>
+</blockquote>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg" alt="EME budget"></a></p>
+<h2 id="layout">Layout</h2>
+<ul>
+<li><strong>Top bar:</strong> <strong>Band</strong> (the 1296 MHz band is shown as <em>23 cm</em>), <strong>Instant (UTC)</strong> (<strong>Now</strong> or <strong>Use the table row</strong> – the row selected in <a href="Moon-Position.html">Moon position</a>), <strong>Bandwidth</strong>, the <strong>polarisation loss</strong> box (adds the spatial polarization loss due to Dpol with linear antennas, without Faraday rotation) and the <strong>IN-DEPTH CALCULATIONS</strong> box (the same box as on the main screen).</li>
+<li><strong>Left:</strong> the two station cards (<strong>My station</strong>, <strong>DX station</strong>), the six indicators and the table of all the steps, in three bands: TRANSMISSION, PATH, RECEPTION.</li>
+<li><strong>Right:</strong> the <strong>TRANSMIT AND RECEIVE SYSTEM</strong> diagram of the chosen station. Drag its edge to widen or narrow it; double-click to go back to the initial width.</li>
+</ul>
+<h2 id="echo-calculation-since-17">Echo calculation (since 1.7)</h2>
+<p>With the <strong>echo calculation</strong> box ticked (EME budget Yagi and EME budget dishes) you transmit and receive your own echo: the DX column disappears and the table header becomes <em>I transmit and receive my own echo</em>. The budget uses your station both ways, with your Moon distance out and back and no spatial polarization loss (same antenna). Extra rows give the <strong>echo delay</strong> and the <strong>echo Doppler</strong>; the indicators become Echo possible, My EIRP, Echo delay, EME path loss, S/N of my echo and Margin above the threshold of the chosen mode. It works even without a DX locator.</p>
+<p>In <strong>Calculation check</strong> a <strong>Budget</strong> drop-down chooses whether to check the EME budget Yagi or the EME budget dishes.</p>
+<h2 id="the-six-indicators-kpis">The six indicators (KPIs)</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Indicator</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>QSO POSSIBLE</strong></td>
+<td>YES if the Moon is pointable from both stations at the chosen instant (common window).</td>
+</tr>
+<tr>
+<td><strong>My EIRP</strong></td>
+<td>Your radiated power, including antenna power and TX losses.</td>
+</tr>
+<tr>
+<td><strong>DX EIRP</strong></td>
+<td>The same for the DX.</td>
+</tr>
+<tr>
+<td><strong>EME PATH LOSS</strong></td>
+<td>Radar-equation path loss at the topocentric distances of the two stations.</td>
+</tr>
+<tr>
+<td><strong>S/N me → DX</strong></td>
+<td>Estimated S/N at the DX, in the chosen bandwidth, with the Sun when it is calculated, and referred to 2500 Hz.</td>
+</tr>
+<tr>
+<td><strong>S/N DX → me</strong></td>
+<td>Estimated S/N at your station, likewise.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The S/N is shown <strong>referred to 2500 Hz</strong> (the WSJT-X reference) next to the <strong>typical threshold</strong> of the chosen mode, as a reference only: with Deep Search, message averaging or AP decoding you can decode lower. YAEC does not show a "margin" because decoding is all-or-nothing.</p>
+<h2 id="station-diagram">Station diagram</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Box</th>
+<th>Fields</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ANTENNA</strong></td>
+<td>Single antenna gain (dBi = dBd + 2.15), number of antennas, antenna temperature <strong>Tant (K)</strong></td>
+<td>Total gain = G + 10·log10(N) (ideal combining). Take Tant from the VE7BQH tables (computed at 30° elevation).</td>
+</tr>
+<tr>
+<td>BETA- antenna without elevation</td>
+<td>Height above ground (m)</td>
+<td>Adds the <strong>ground gain</strong> for antennas fixed on the horizon (see below).</td>
+</tr>
+<tr>
+<td><strong>ANTENNA – RELAY CABLE</strong></td>
+<td>Type, length (m)</td>
+<td>Counts in TX and, in RX, before the preamp.</td>
+</tr>
+<tr>
+<td><strong>TX / RX COAXIAL RELAY</strong></td>
+<td>Insertion loss (dB, typically 0.3), <strong>TX connectors</strong>, <strong>RX connectors</strong></td>
+<td>NJ9R's advice: about 1 dB every 8 – 10 connectors, 0.11 dB each (NJ9R's rule is for 144 MHz; YAEC applies it to all bands). TX connectors = those between the PA and the antenna (they count in transmission); RX connectors = those between the antenna and the preamplifier (they count in reception, before the preamp).</td>
+</tr>
+<tr>
+<td><strong>TRANSMITTER · PA</strong></td>
+<td>Output power (W), <strong>Required drive</strong> (W), PA – relay cable type and length</td>
+<td>Required drive = the drive power the amplifier needs to deliver the set output power.</td>
+</tr>
+<tr>
+<td><strong>PREAMPLIFIER</strong></td>
+<td><strong>Stages</strong> (<em>single stage</em> / <em>two stages</em>), gain (dB), noise figure (dB)</td>
+<td>The most important figure for reception. With two stages the total gain reaches about 30 dB and the noise of cable and transverter becomes negligible.</td>
+</tr>
+<tr>
+<td><strong>DOWNLEAD CABLE</strong></td>
+<td>Type, length (m)</td>
+<td>Between the mast-head preamplifier and the station.</td>
+</tr>
+<tr>
+<td><strong>TRANSVERTER</strong></td>
+<td>Tick it if the radio does not work directly on the band; model, noise figure, gain; <strong>TX output</strong> (W) and <strong>Cable to PA</strong> (type, length)</td>
+<td>Models from the table in THEORY AND TIPS ON EME § 1.7.1 (NF and gain filled in) or <em>custom</em>. With gain 0 it is ignored. The box compares the power that reaches the PA after the cable with the required drive and writes <em>drive sufficient</em> or <em>insufficient drive</em>.</td>
+</tr>
+<tr>
+<td>Cables to the radio</td>
+<td>Loss (dB)</td>
+<td>Jumpers between transverter output and radio input.</td>
+</tr>
+<tr>
+<td><strong>RADIO</strong></td>
+<td><strong>Radio MDS</strong> (dBm), <strong>Mode · required S/N</strong></td>
+<td>MDS between −100 and −140 dBm. With <em>custom</em> mode, <strong>Required S/N in 2500 Hz</strong> is entered by hand.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cable types come from the <a href="Coaxial-Cables.html">COAXIAL CABLES</a> database; losses are computed automatically for the band and length, on every band from 50 MHz to 23 cm. The <strong>use in the EME budget</strong> button in that tab sends a cable here.</p>
+<h2 id="modes-60-s-period">Modes (60 s period)</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Typical threshold, single message (2500 Hz)</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JT65</td>
+<td>−25 dB</td>
+<td>WSJT-X User Guide § 7.1</td>
+</tr>
+<tr>
+<td>Q65-60A</td>
+<td>−27.6 dB</td>
+<td>K1JT et al., <em>Quick-Start Guide to Q65</em> (2021)</td>
+</tr>
+<tr>
+<td>Q65-60B</td>
+<td>≈ −27.6 dB</td>
+<td>estimate (same symbol length as Q65-60A)</td>
+</tr>
+<tr>
+<td>Q65-60C</td>
+<td>≈ −27.6 dB</td>
+<td>estimate (same symbol length as Q65-60A)</td>
+</tr>
+<tr>
+<td>custom</td>
+<td>your value</td>
+<td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Q65 Quick-Start Guide gives only the Q65-60A value; YAEC uses the same value for Q65-60B and Q65-60C because, without spread, the sensitivity depends on the symbol duration, which is the same in the three submodes. All thresholds are for 50 % decode on an AWGN channel (no fading, no Doppler spread) without AP. For Q65, AP decoding adds 1.5 – 3.6 dB (Q65-60A: −30.2 dB); a Doppler spread of 5 Hz worsens Q65-60A by about 2 dB, 10 Hz by about 3 dB. The Q65 guide recommends <strong>Q65-60A on 50 and 144 MHz</strong> and <strong>Q65-60B on 432 MHz</strong>; for EME on 1296 MHz the Q65 submode table of the manual gives <strong>Q65-60C</strong>.</p>
+<p>JT65 limits by kind of decoding (K1JT, EME 2006, JT65B simulations):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>JT65 decoding</th>
+<th>S/N (2500 Hz)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Any message, including plain text</td>
+<td>−24 dB</td>
+</tr>
+<tr>
+<td>Callsign in the database (Deep Search)</td>
+<td>−28 dB</td>
+</tr>
+<tr>
+<td>Any message with averaging</td>
+<td>−29 dB</td>
+</tr>
+<tr>
+<td>Synchronization only</td>
+<td>−30 dB</td>
+</tr>
+<tr>
+<td>Shorthand RO, RRR, 73</td>
+<td>−32 dB</td>
+</tr>
+</tbody>
+</table></div>
+<p>More in THEORY AND TIPS ON EME § 1.12 (Q65 submodes, JT65 vs Q65, WSJT-X settings, W7GJ DXpedition procedure).</p>
+<h2 id="how-it-is-calculated">How it is calculated</h2>
+<p>Path loss (radar equation, lunar reflectivity 0.065, lunar radius 1737.4 km, topocentric distances $d_1$, $d_2$ at the chosen instant – so perigee/apogee, about 2.3 dB, is included):</p>
+<p>$$\lambda = c/f,\quad \sigma = 0.065,\pi R_M^2,\quad L_{EME} = 10\log_{10}\frac{(4\pi)^3 d_1^2 d_2^2}{\sigma\lambda^2}\ \text{dB}$$</p>
+<p>Path loss band by band, with both stations at the same distance from the centre of the Earth (THEORY AND TIPS ON EME § 1.6):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Band</th>
+<th>Perigee (356 900 km)</th>
+<th>Mean distance (384 400 km)</th>
+<th>Apogee (406 700 km)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50 MHz</td>
+<td>241.7 dB</td>
+<td>242.9 dB</td>
+<td>243.9 dB</td>
+</tr>
+<tr>
+<td>70 MHz</td>
+<td>244.6 dB</td>
+<td>245.9 dB</td>
+<td>246.8 dB</td>
+</tr>
+<tr>
+<td>144 MHz</td>
+<td>250.8 dB</td>
+<td>252.1 dB</td>
+<td>253.1 dB</td>
+</tr>
+<tr>
+<td>222 MHz</td>
+<td>254.6 dB</td>
+<td>255.9 dB</td>
+<td>256.8 dB</td>
+</tr>
+<tr>
+<td>432 MHz</td>
+<td>260.4 dB</td>
+<td>261.6 dB</td>
+<td>262.6 dB</td>
+</tr>
+<tr>
+<td>902 MHz</td>
+<td>266.7 dB</td>
+<td>268.0 dB</td>
+<td>269.0 dB</td>
+</tr>
+<tr>
+<td>1296 MHz</td>
+<td>269.9 dB</td>
+<td>271.2 dB</td>
+<td>272.2 dB</td>
+</tr>
+</tbody>
+</table></div>
+<p>Moving up in band costs path loss (from 50 to 1296 MHz about 28 dB more), but for the same size the antenna gains more: a dish of fixed diameter gains 6 dB for every doubling of the frequency, in transmission and in reception, and the sky noise drops.</p>
+<p>EIRP and signal at the receiving antenna:</p>
+<p>$$EIRP = P_{dBW} - L_{TX} + G_{ant} + 10\log_{10}N + G_g, \qquad S_{ant} = EIRP + 30 - L_{EME} - L_{pol} + G_{RX}$$</p>
+<p>Receiver noise figure with the <strong>Friis formula</strong> (HP/Agilent AN 57-1); the radio NF comes from its MDS in bandwidth B:</p>
+<p>$$F_{tot} = F_1 + \frac{F_2-1}{G_1} + \frac{F_3-1}{G_1G_2}+\dots,\qquad NF_{radio} = MDS + 174 - 10\log_{10}B$$</p>
+<blockquote>
+<p>Choose the bandwidth in which your radio MDS is specified (usually 500 Hz) for a correct radio NF.</p>
+</blockquote>
+<p>System temperature, noise and S/N:</p>
+<p>$$T_{sys} = T_{ant} + \Delta T_{sky} + T_{sun} + T_e,\qquad N = 10\log_{10}(kT_{sys}B)+30,\qquad S/N = S_{ant} - N$$</p>
+<p>with $\Delta T_{sky}$ = excess of the sky behind the Moon over the reference (200 K at 144 MHz, scaled with index 2.6), and $T_{sun}$ from <a href="Solar-Noise.html">Solar noise</a>. Conversion to 2500 Hz: $S/N_{2500} = S/N_B + 10\log_{10}(B/2500)$.</p>
+<p>Every step, with the values substituted, is in <a href="Excel-Export-and-Calculation-Check.html">Calculation check</a>.</p>
+<h2 id="ground-gain-beta">Ground gain (BETA)</h2>
+<p>For antennas <strong>without elevation</strong>, tick <strong>BETA- antenna without elevation</strong> and enter the height of the antenna electrical centre above ground. Model: flat reflecting ground, horizontal polarization, computed at the Moon elevation:</p>
+<p>$$G_g = 20\log_{10}\left|2\sin\left(\frac{2\pi h \sin El}{\lambda}\right)\right| \quad (\le +6\ \text{dB}),\qquad \text{first lobe at } \arcsin(\lambda/4h)$$</p>
+<p>With height 0 a fixed +6 dB is applied. It is marked BETA because +6 dB is a theoretical limit: tests by IK1UWL with an array high above the sea measured about 3 dB, many close peaks and nulls (strong QSB at low elevation), and a gain hole below 2°. IK3XTV notes it is lower in town, better in open country and near the sea; it is used between about 1° and 18 – 20° elevation.</p>
+<p>From the manual (THEORY AND TIPS ON EME § 1.6, ground gain in practice):</p>
+<ul>
+<li>The <strong>antenna height</strong> decides how wide the lobes are: the peaks are at $\sin\alpha = (n+\tfrac12),\lambda/2H$ (n = 0, 1, 2 …), so a higher antenna gives narrower, closer lobes.</li>
+<li>The Moon rises at about <strong>15°/h × cos(latitude)</strong>, i.e. <strong>10 – 11°/h at 40 – 45° N</strong>: this tells how quickly it crosses each lobe.</li>
+<li>In a QSO the ground gain counts <strong>once per station</strong> (on the path of each station); in your own echoes it counts <strong>twice</strong> (transmission and reception).</li>
+</ul>
+<h2 id="practical-advice">Practical advice</h2>
+<ul>
+<li><strong>Published gains are optimistic</strong> (NJ9R): take about 2 dB off the data-sheet figure and think in dBd. Try it here: lower the gain by 2 dB and see what margin is left. NJ9R suggests about 14 dBd as a starting point for receiving with some margin.</li>
+<li><strong>Preamp at the antenna</strong>, right after the relay; its gain should be at least 10 dB more than cable loss + radio NF. If the Friis NF is much higher than the preamp NF, the preamp gain is not enough.</li>
+<li>Antenna tables: <a href="https://dxmaps.com/ve7bqh_e.html">VE7BQH tables on DXMaps</a> (Lionel Edwards VE7BQH; gain, G/T and Tant).</li>
+</ul>
+<blockquote>
+<p>The budget describes an ideal path. Local noise and Faraday rotation can wipe out the calculated margin in a few moments: the calculation is a reference, not a promise.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/EME-Budget">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html" aria-current=page>EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

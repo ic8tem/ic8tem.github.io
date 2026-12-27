@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveautés de la 0.3.7 – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Nouveautés de la 0.3.7">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.3.7.html">
+<meta property="og:title" content="Nouveautés de la 0.3.7 – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Funzioni-nuove-della-0.3.7.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-New-in-0.3.7.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.3.7.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.3.7.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Novedades-de-la-0.3.7.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Funzioni-nuove-della-0.3.7.html">Italiano</option><option value="EN-New-in-0.3.7.html">English</option><option value="FR-Nouveautes-de-la-0.3.7.html" selected>Français</option><option value="DE-Neu-in-0.3.7.html">Deutsch</option><option value="ES-Novedades-de-la-0.3.7.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="nouveautés-de-la-037">Nouveautés de la 0.3.7</h1>
+<p>La 0.3.7 reprend les meilleures solutions d'autres programmes de commande à distance : remoteAudio (DH1TW), PiRO (VK3TR), RustyRig, RigControl (K6BP) et CAESAR (RA0SMS). Ce qu'IP-TRX-CTRL avait déjà (Opus, plusieurs auditeurs, STUN et UPnP, port rigctl, panadapter, macros CW, Icom en réseau) n'a pas été dupliqué.</p>
+<h2 id="vox-sur-le-client-de-remoteaudio">VOX sur le client (de remoteAudio)</h2>
+<p>Bouton <strong>VOX</strong> à côté du PTT du client : c'est le seul moyen de l'activer, et il est éteint à chaque démarrage. Le PTT passe seul en émission quand vous parlez et retombe après le temps de maintien. Seuil (dBFS) et maintien (ms) dans <strong>Impostazioni › VOX, squelch vocale e registrazione</strong>. Utilisez un casque : le programme reconnaît et ignore l'audio de la radio qui revient dans le micro, mais avec un haut-parleur le VOX reste peu fiable. Les sécurités du PTT s'appliquent (durée maximale, ROS, priorité à qui est à la radio).</p>
+<h2 id="débit-opus-de-remoteaudio">Débit Opus (de remoteAudio)</h2>
+<p>Les Réglages permettent de choisir la bande de l'audio compressé : 8, 12, <strong>16</strong> (par défaut), 24 ou 32 kbit/s.</p>
+<h2 id="notes-entre-opérateur-et-auditeurs-de-piro-et-rustyrig">Notes entre opérateur et auditeurs (de PiRO et RustyRig)</h2>
+<p>Onglet <strong>Note</strong> : messages courts (« sur 40 m en FT8 jusqu'à 16 h 30 », « je peux la prendre après le net ? »), aussi depuis la page web. Le serveur les garde une heure et les envoie à qui se connecte ensuite.</p>
+<h2 id="les-auditeurs-entendent-aussi-lopérateur-de-piro">Les auditeurs entendent aussi l'opérateur (de PiRO)</h2>
+<p>Avec des auditeurs connectés, la voix de l'opérateur qui émet leur parvient aussi, comme dans un net. Pas en modes données ni en CW. À désactiver dans <strong>Impostazioni › Sicurezza in trasmissione (server)</strong>.</p>
+<h2 id="réduction-de-bruit-neuronale-hamnoise-de-piro">Réduction de bruit neuronale (HamNoise, de PiRO)</h2>
+<p><strong>Audio › NR neurale</strong> (client) : le réseau neuronal <a href="https://github.com/e04/HamNoise">HamNoise</a> de e04, entraîné sur des signaux HF, le même que le bouton « HamNoise » de PiRO. Un modèle pour la phonie (SSB, AM, FM) et un pour la CW, choisis selon le mode de la radio ; il n'agit pas en modes données. La valeur à côté (25-100 %) règle la force du filtrage : sur les signaux faibles, une valeur plus basse laisse passer plus de signal. Il tourne sur le PC client, ajoute environ 60 ms de retard et très peu de charge.</p>
+<h2 id="squelch-vocal-de-piro">Squelch vocal (de PiRO)</h2>
+<p><strong>Audio › Squelch vocale</strong> (client) : en SSB, AM et FM il coupe le souffle entre deux interventions. Il s'ouvre quand il reconnaît la périodicité d'une voix, pas sur les porteuses, les tonalités CW ou les parasites : aucun seuil à régler. Maintien réglable.</p>
+<h2 id="enregistrement-de-laudio-de-rustyrig">Enregistrement de l'audio (de RustyRig)</h2>
+<p><strong>Audio › ● Registra</strong> : un fichier WAV à 8 kHz avec réception et émission, dans le dossier <code>registrazioni</code> à côté des réglages (bouton « Cartella »). Avec <strong>« Registra l'audio di ogni QSO »</strong> l'enregistrement démarre seul quand vous tapez un indicatif dans le <a href="FR-Nouveautes-de-la-0.3.6.html">journal</a> et s'arrête sur « Registra », avec l'indicatif dans le nom du fichier.</p>
+<h2 id="liaison-ipv6-directe-avec-pcp-de-rigcontrol">Liaison IPv6 directe avec PCP (de RigControl)</h2>
+<p>En IPv6 il n'y a ni NAT ni CGNAT : si serveur et client ont une adresse IPv6 publique, le serveur écoute aussi dessus avec les mêmes ports et le client l'essaie en premier. Le serveur demande au routeur de laisser passer les deux ports avec <strong>PCP</strong> (RFC 6887). Sans PCP sur le routeur, autorisez les ports dans le pare-feu IPv6 du routeur pour le PC serveur ; si IPv6 ne répond pas, le client revient en IPv4 et ne réessaie pas pendant une demi-heure. À désactiver dans <strong>Impostazioni › Porte aperte sul router</strong>. Voir aussi <a href="FR-Ports-et-liaison.html">Ports et liaison</a>.</p>
+<h2 id="serveur-sans-fenêtre-de-caesar">Serveur sans fenêtre (de CAESAR)</h2>
+<p>Pour un Raspberry Pi ou un PC sans écran à côté de la radio : tout se règle une fois avec la fenêtre (rôle serveur, radio, audio, appairage ou code fixe), puis :</p>
+<pre><code>IP-TRX-CTRL --senza-finestra
+</code></pre>
+<p>Le paquet <code>.deb</code> installe aussi un service systemd qui démarre à l'allumage et redémarre tout seul :</p>
+<pre><code>sudo systemctl enable --now ip-trx-ctrl-server@UTILISATEUR
+journalctl -u ip-trx-ctrl-server@UTILISATEUR -f
+</code></pre>
+<h2 id="winkeyer-pour-les-logiciels-de-log-de-caesar">WinKeyer pour les logiciels de log (de CAESAR)</h2>
+<p><strong>Impostazioni › WinKeyer per i programmi di log (client)</strong>. N1MM, DXLog, TR4W, Win-Test, QLog et les autres voient un WinKeyer : le CW qu'ils envoient part de la radio à la vitesse demandée, et la touche Échap du logiciel l'arrête.</p>
+<ul>
+<li><strong>Windows</strong> : il faut une paire de ports virtuels com0com (par exemple COM10 et COM11) : l'un dans IP-TRX-CTRL, l'autre dans le logiciel de log.</li>
+<li><strong>Linux et macOS</strong> : avec le port <strong>« virtuale »</strong> le programme crée un port série virtuel ; dans le logiciel de log, indiquez le chemin <code>winkeyer</code> du dossier des réglages.</li>
+</ul>
+<blockquote>
+<p>Fonctions nouvelles, compilées mais pas encore essayées avec une vraie radio : en cas de problème, joignez le rapport de problème.</p>
+</blockquote>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Nouveaut%C3%A9s-de-la-0.3.7">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html" aria-current=page>Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

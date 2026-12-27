@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기하와 경로 손실 – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: 기하와 경로 손실">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<meta property="og:title" content="기하와 경로 손실 – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../ko/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../ko/#news">소식</a>
+    <a href="../../ko/#programmi">프로그램</a>
+    <a href="../../ko/#download">Download</a>
+    <a href="../../ko/#video">동영상</a>
+    <a href="../../ko/#contatti">연락처</a>
+  </nav>
+  <select class="langsel temasel" aria-label="색상" title="색상"><option value="notte">야간</option><option value="nero">검정</option><option value="blu">파랑</option><option value="verde">초록</option><option value="viola">보라</option><option value="chiaro">밝게</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html">Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html">Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html">Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html">العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html">বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html" selected>한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../ko/">홈</a> › <a href="../../ko/#programmi">프로그램</a> › <a href="../../ko/programs/ya-ms.html">YA-MS</a> › <a href="Home-ko.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="기하와-경로-손실">기하와 경로 손실</h1>
+<p><em>탭: 예보 계산 › 기하와 경로 손실.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="기하와 경로 손실"></a></p>
+<p>경로에 대한 텍스트 보고서(선택 가능하므로 복사할 수 있음)와, 오른쪽에 <strong>스캐터 포인트까지 거리에 따른 안테나 앙각</strong> 그래프가 있습니다. 대괄호 안의 숫자는 계산 매뉴얼(<code>doc/YA-MS_manuale_calcoli.docx</code>)의 식 번호입니다.</p>
+<h2 id="이-탭의-입력값">이 탭의 입력값</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>기본값</th>
+<th>용도</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>출력 W</strong></td>
+<td>400</td>
+<td>링크 버짓용 송신 출력</td>
+</tr>
+<tr>
+<td><strong>안테나 이득 dBi (송신 = 수신)</strong></td>
+<td>14</td>
+<td>양쪽이 같은 안테나</td>
+</tr>
+<tr>
+<td><strong>최소 신호 dBm</strong></td>
+<td>−130</td>
+<td>최소 검출 가능 신호(논문: 8소자 야기 + 프리앰프)</td>
+</tr>
+<tr>
+<td><strong>흔적 밀도 q = 10^ … 전자/m</strong></td>
+<td>14</td>
+<td>저밀도 흔적의 전자 선밀도</td>
+</tr>
+</tbody>
+</table></div>
+<p>국, 밴드, 흔적 고도, 로브 앙각, 붐, 핫스폿 거리는 <a href="Getting-Started-ko.html#1-%ec%84%b8-%ec%a4%84%ec%9d%98-%ec%a1%b0%ec%9e%91-%ed%95%ad%eb%aa%a9">조작 항목</a>에서 가져옵니다.</p>
+<h2 id="보고서-구성">보고서 구성</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>섹션</th>
+<th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>경로 기하 (WGS84 타원체)</strong></td>
+<td>내 국과 DX의 고도; 거리, 방위와 역방위; 중간점(로케이터와 좌표); 흔적 고도(레이더에서 가져왔으면 <em>&lt;- Collm 레이더로 측정한 최빈값</em>); 중간점 방향 안테나 앙각</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (안테나 지향용 고전적 핫스폿)</strong></td>
+<td>각각에 대해: 로케이터, 내 국 기준 방위와 직선 경로로부터의 오프셋, DX 기준 방위, 거리, 앙각</td>
+</tr>
+<tr>
+<td><strong>공통 영역 한계</strong></td>
+<td>로브 앙각에서의 흔적 고도 도달 거리; 한계 A / 한계 B와 방위</td>
+</tr>
+<tr>
+<td>안테나</td>
+<td>λ 단위 붐, 이득, 수평 / 수직 로브; Hot A와 Hot B가 로브 안인지 밖인지</td>
+</tr>
+<tr>
+<td><strong>경로 손실 (저밀도 흔적, McKinley 1961; 안테나 이득 제외)</strong></td>
+<td>중간점(전방), Hot A, Hot B에 대한 28, 50, 70, 144, 222, 432 MHz 표</td>
+</tr>
+<tr>
+<td><strong>… MHz 링크 버짓 (중간점)</strong></td>
+<td>출력과 EIRP, 경로 손실, 안테나 신호, 최소 수신 가능, <strong>마진</strong>; OH5IY 평균 손실로 계산한 같은 마진</td>
+</tr>
+<tr>
+<td><strong>밴드 간 경험 규칙 (SM6FHZ, VUSHF 2025)</strong></td>
+<td>144 MHz 대비 수/세기와 지속 시간; IARU 최대 핑</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="로케이터와-경로">로케이터와 경로</h2>
+<p>로케이터(4, 6 또는 8자리; 그리드 중심, IARU Maidenhead 체계) [14]. 거리, 방위각, 중간점은 Karney의 방법으로 <strong>WGS84</strong> 타원체의 측지선 위에서 계산(버전 1.8.24부터. 이전에는 Cerrotta–Sartori 논문의 반경 r = 6372.7955 km 구 [15–16]). 시각에 따라 달라지는 계산은 <strong>중간점</strong>을 기준으로 합니다. 두 끝에서 최적 시각이 최대 1.5시간까지 차이 날 수 있기 때문입니다(SM6FHZ).</p>
+<h2 id="안테나-앙각">안테나 앙각</h2>
+<p><strong>출처:</strong> Cerrotta–Sartori 논문의 공식(그림 7). x = d/r, d는 반사점까지의 지상 거리, H는 흔적 고도, h는 국의 고도 [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>검증:</strong> 정확한 구면 기하와 0.03° 이내로 일치합니다. 프로그램은 2인수 아크탄젠트를 사용하여 수평선 너머에서는 음수 값을 주고, 논문에서 언급한 주기성 문제를 피합니다. 중간점 방향의 앙각이 음수이면 <em>단일 홉의 기하학적 도달 거리를 넘는 경로</em>라는 뜻입니다.</p>
+<h2 id="수평선-도달-거리">수평선 도달 거리</h2>
+<p>앙각 e의 전파가 고도 H에 닿는 지상 거리(위 공식의 기하학적 역) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>검증:</strong> H = 89.5 km, e = 0° → <strong>1062 km</strong>. 논문의 예(JN44BB–IO53RT)에서는 그림상 수평선 교차점이 국에서 약 870 km에 있으며, 이는 로브를 약 2° 올린 경우(865 km)에 해당합니다.</p>
+<h2 id="대류권-굴절-gfs">대류권 굴절 (GFS)</h2>
+<p>대류권 굴절("대류권 굴절 (GFS)" 체크박스, 시작 시 꺼짐). 체크하면 프로그램은 Open-Meteo에서 두 국 상공의 GFS 모델 프로파일(지상과 1000~500 hPa 각 등압면의 기압·기온·습도, 6시간 이내 가장 가까운 시각)을 받아, 측고 방정식(가온도)으로 각 면의 고도를, ITU-R 권고 P.453의 식으로 굴절률을 구한다:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>여기서 P와 e(수증기압, 마그누스 식)는 hPa, T는 켈빈이다. 최상층 위에서 N은 척도 높이 7.35 km로 지수적으로 감소한다. GFS가 응답하지 않으면 P.453 기준 대기 N = 315·exp(−h/7.35)를 쓰고 보고서에 그렇게 표시한다.</p>
+<p>광선은 구면 형태의 스넬 법칙(n·r·cos e 일정)으로 얇은 구각을 지나 유성 흔적 고도까지 추적한다. 이로써 고도 H에서의 도달 거리와 앙각 보정을 얻는다:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>기준 대기, 흔적 고도 89.5 km의 예: 0°에서 도달 거리는 1061.5 km에서 약 1133 km(+72 km)로 늘고 점은 0.62° 높게 보인다. 4°에서는 도달 거리가 14 km 늘고 보정은 0.20°이다. 10° 이상에서는 영향이 무시할 만하다. 보정은 중간점 방향 앙각, 공통 영역 반경(4.4), 핫스팟, 효율 지도의 점에 적용되며, 굴절된 지평선 아래의 점은 제외된다. 보고서는 "대기 굴절" 줄에 표시한다.</p>
+<p>등가 지구 반경 k = 4/3은 N이 km당 약 40 단위씩 줄어드는 대류권의 처음 몇 km에 머무는 광선에 해당한다. 90 km의 흔적으로 향하는 광선은 대류권 전체를 지나고, N이 거의 0인 10~15 km 위에서는 거의 직진한다. 상승 전 구간에 k = 4/3을 쓰면 0°에서 도달 거리가 약 1230 km로, 추적한 광선보다 100 km 가까이 길어진다. 그래서 프로그램은 k = 4/3 대신, 저자의 LIVETROPOVHF가 대류권 전파에 하듯 GFS 프로파일 안에서 광선을 추적한다.</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="공통-영역-한계">공통 영역 한계</h2>
+<p><strong>출처:</strong> 논문은 각 국의 수평선이 E층과 만나는 곡선들의 교점을 구합니다. 즉 A와 B를 중심으로 각반경 ρ = d_H/r인 두 원의 교점입니다 [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>1 − |p0|² &lt; 0이면 경로가 2·d_H보다 길어 두 국이 <strong>E층 공통 영역을 볼 수 없습니다</strong>.</p>
+<p><strong>검증:</strong> 이 점들은 두 국이 함께 보는 하늘의 <strong>가장 먼 가장자리</strong>이지 <strong>겨냥할 점이 아닙니다</strong>. JN70CN–IN78UO(1710 km, 방위 308°)에서는 국에서 1062 km, 직선 경로의 좌우 37°에 위치하지만 MSHV는 10°를 제시합니다. 그래서 <em>한계 A</em> / <em>한계 B</em>라고 부르고 지도에 흐리게 그립니다.</p>
+<h2 id="hot-a와-hot-b">Hot A와 Hot B</h2>
+<p><strong>출처:</strong> 산발 유성의 반사는 중간점 양쪽의 두 영역("핫스폿")에 집중됩니다. J. Richardson(AMS)은 DJ5HG가 인용한 표(<em>Die Geometrie von Meteorscatterverbindungen</em>, 2004)에서 직접 방향에 대한 안테나 오프셋을 제시합니다: <strong>1000 km에서 13°, 1250 km에서 11°, 1500 km와 2000 km에서 10°</strong>. W8WN이 이어받은 AMS Bulletin No. 203은 1500 km와 1800 km에서 10°를 제시합니다.</p>
+<p><strong>선택:</strong> Hot A와 Hot B는 중간점 M에서 경로에 수직으로 거리 s만큼 떨어진 점입니다. *auto (AMS)*를 선택하면(기본값) s는 Richardson 표의 오프셋을 선형 보간하여 구합니다(1000 km 미만은 13°, 2000 km 초과는 10°): s = (D/2)·tan(오프셋). 선택을 해제하면 s를 30–400 km 범위에서 직접 입력합니다(MSHV는 150 km 사용). 내 국에서 DX를 바라볼 때 A는 왼쪽, B는 오른쪽입니다 [21]. 국에서 본 오프셋은 대략 다음과 같습니다 [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>검증:</strong> AMS 표로 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO(1710 km) → 10°, s ≈ 151 km로, 이전에 쓰던 값 및 MSHV의 150 km와 같습니다. 짧은 경로에서는 표에 따라 핫스폿이 중간점에 더 가까워집니다.</p>
+<h2 id="저밀도-흔적-경로-손실">저밀도 흔적 경로 손실</h2>
+<p><strong>출처:</strong> 저밀도 흔적에 대한 McKinley의 식과 ITU-R 권고 P.843(sin α = 1), 안테나 이득 제외. q = 전자 선밀도, r_e = 고전 전자 반경 = 2.818·10⁻¹⁵ m, R1, R2는 흔적까지의 거리, φ는 산란각의 절반, β는 흔적과 경로면 사이의 각, a₁은 초기 반경 계수(r₀는 m, h는 km; P.843, 식 4와 7) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>선택:</strong> 링크 버짓과 손실 표는 β = 90°(흔적이 경로면을 가로지르는, 가장 불리한 경우: 신중한 값)를 사용하고, 링크 버짓은 최선의 경우인 β = 0도 표시합니다. r₀는 주파수별 평균 에코 고도 h = 124 − 17 log f(P.843, 식 15)에서 취합니다: 50 MHz는 95 km에서 0.76 m, 144 MHz는 87 km에서 0.40 m, 432 MHz는 79 km에서 0.21 m. 1000 km에서 a₁은 50 MHz에서 0.2 dB, 144 MHz에서 0.6 dB, 432 MHz에서 1.4 dB입니다(600 km에서는 2.9 dB). DJ5HG의 고정 고도 102 km에서는 432 MHz에서 약 70 dB가 되어 에코가 전혀 없습니다.</p>
+<p><strong>검증:</strong> q = 10¹⁴ 전자/m, 흔적 고도 89.5 km, β = 0일 때 144 MHz에서 600–2100 km 사이 <strong>182–192 dB</strong>(1000 km에서 185 dB)로, GM8JBJ가 소개한 John Worsnop <strong>G4BAO</strong>의 박사 논문 계산값 <strong>172–190 dB</strong> 범위 안에 있습니다. β = 90°에서는 손실이 600 km에서 10 dB, 1000 km에서 13 dB, 2100 km에서 16 dB 늘어납니다. OH5IY의 <strong>평균 200 dB</strong>는 두 경우 사이에 있습니다. GM8JBJ 표의 182 dB는 확인 근거가 아닙니다: 표에는 주파수가 없고, 구간당 86.4 dB는 1 MHz에서 500 km의 자유 공간 손실이며(20 log f 항이 빠져 있음: 144 MHz에서 129.6 dB), 항목의 합은 182가 아니라 163.8 dB입니다. 그 페이지에는 "최소"도 "144 MHz"도 적혀 있지 않습니다.</p>
+<h2 id="링크-버짓">링크 버짓</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]. 이득은 dBi로 입력하고 dBi로 사용합니다. McKinley의 손실은 등방성 안테나를 기준으로 하므로 2.15 dB의 다이폴 보정을 빼지 않습니다(EIRP = 전력 + 이득). 보고서는 <strong>OH5IY의 평균 경로 손실</strong>(144 MHz에서 200 dB, 선택한 밴드로 λ³ 환산)을 쓴 마진도 제시합니다. 논문의 기준: 약 <strong>70 dBm EIRP</strong>가 필요합니다(−130 dBm + 200 dB, 예: 14 dBi 안테나에 약 400 W).</p>
+<h2 id="안테나-이득과-로브">안테나 이득과 로브</h2>
+<p><strong>VE7BQH</strong> – 붐 길이 L에 따른 야기 이득: VE7BQH 표의 밴드별 평균 직선 (밴드당 약 60개 야기, NEC 이득). 괄호 안은 표본 범위와 표준편차:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0.3–5 λ, 0.25 dB · 144 MHz: 0.75–8.9 λ, 0.15 dB · 432 MHz: 1.8–16 λ, 0.17 dB)</p>
+<p>가장 가까운 밴드의 직선을 쓴다: 100 MHz 미만은 50 MHz, 100~300 MHz는 144 MHz, 300 MHz 초과는 432 MHz 직선 (1296 MHz에서는 외삽). 표본 범위를 벗어나면 메인 창이 추정이 대략적이라고 경고한다.</p>
+<p>DL6WU의 역사적 곡선 (VHF Communications 3/1982, 그림 1): 1981년 432 및 1296 MHz 측정, 붐 길이 옥타브당 2.35 dB, 명시된 정확도 0.5 dB; G ≈ 9.2 + 7.81 log10(L/λ) dBd. W8IO는 이를 7.773 log10(L/λ) + 11.43 dBi로 제시한다 (차이 0.1 dB 미만). 프로그램은 비교를 위해 이를 보고서에 쓴다:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>432 MHz에서 L.B. Cebik W4RNL의 NEC 모델과 비교한 검증</strong>(<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>; <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>야기</th>
+<th>소자 수</th>
+<th>붐 (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>공식 (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3.23 / 6.82 / 10.42</td>
+<td>15.28 / 17.82 / 19.35</td>
+<td>15.38 / 17.91 / 19.34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3.12 / 6.88 / 10.79</td>
+<td>15.17 / 17.91 / 19.46</td>
+<td>15.27 / 17.94 / 19.45</td>
+</tr>
+</tbody>
+</table></div>
+<p>차이는 <strong>0.1 dB</strong>를 넘지 않습니다: 이득은 설계보다 붐 길이에 더 좌우됩니다(VK3AUU 야기는 같은 소자 수에서 붐이 더 짧습니다). VK5DJ의 Yagi Calculator도 VK3AUU, WA2PHW, DJ9BV 변형에 대한 추정값을 주지만 그 공식은 공개되어 있지 않습니다.</p>
+<p>VE7BQH 평균 − DL6WU 곡선: 50 MHz에서는 2~16 λ에서 0.25 dB 이내; 144 MHz에서는 1 λ에서 −0.04 dB부터 10 λ에서 +0.42 dB까지; 432 MHz에서는 2 λ에서 −0.06 dB부터 10 λ에서 +0.55 dB까지. W4RNL이 432 MHz에서 시뮬레이션한 DL6WU와 VK3AUU 야기에서 VE7BQH 평균은 NEC보다 0.15–0.55 dB 높다: 긴 붐에서는 컴퓨터로 최적화된 표의 야기가 원래 설계보다 성능이 좋다.</p>
+<p><strong>로브 – 출처:</strong> Kraus 규칙, 원형 로브 θE = θH = θK로 가정 [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>검증:</strong> W4RNL의 DL6WU 야기 NEC 모델은 Kraus보다 <strong>수평 로브가 5–10 % 좁습니다</strong>: 12, 19, 26소자에서 33.8° / 26.4° / 22.6°, Kraus는 37.3° / 28.0° / 23.9°. 단순 공식은 전방 사이드로브를 무시합니다(W4RNL, <em>Long-Boom Yagi Rules of Thumb</em>). 긴 붐에서는 수직 로브가 수평보다 약간 넓습니다(14 λ: 18.4° / 18.8°).</p>
+<p><strong>선택</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>예: 432 MHz의 14 λ 야기 → 20.3 dBi, 로브 수평 18.1°, 수직 19.5°. W4RNL 모델은 20.4 dBi, 18.4° / 18.8°입니다. 이는 몇몇 DL6WU 안테나에서 얻은 근사 규칙입니다.</p>
+<p>VE7BQH 평균으로 같은 14 λ 야기는 21.0 dBi, 로브 수평 16.9°, 수직 18.1°가 된다. 위의 20.3 dBi는 DL6WU 곡선의 값이다. 로브 보정 (0.93 · θK와 θK)은 DL6WU 야기에서 얻은 것을 그대로 쓴다.</p>
+<p>안테나는 항상 DX를 향한다고 봅니다. |Az(Hot) − Az(antenna)| ≤ θ_horizontal/2이면 hot spot은 <strong>로브 안</strong>에 있으며, <a href="Sky-View-ko.html">천구</a>에서 회색으로 그려지고 경고가 나타납니다. 수직 로브는 효율 계산에도 들어갑니다: <em>안테나 패턴</em> 상자를 켜면 반사점에 두 안테나의 수직 이득으로 가중치를 줍니다(폭 θ_vertical, 최대는 로브 앙각, 지면 계수로 지평선에서 0).</p>
+<h2 id="밴드-간-경험-규칙">밴드 간 경험 규칙</h2>
+<p>144 MHz 대비: 수/세기 × (144/f)³(dB), 지속 시간 × (144/f)²(SM6FHZ, VUSHF 2025). IARU Region 1 최대 핑 지속 시간: 50 MHz 1000 ms, 70 MHz 500 ms, 144 MHz 100 ms, 432 MHz 13 ms(VHF Handbook, 논문에서 인용). <a href="Experimental-Forecasts-ko.html">예보 실험 적용</a>도 참조하세요.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-ko">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-ko.html">YA-MS – 유성 산란 예보와 실시간 유성우 효율</a></li><li><a href="Installation-ko.html">설치</a></li><li><a href="Getting-Started-ko.html">시작하기</a></li><li><a href="Video-ko.html">소개 영상</a></li><li><a href="Live-Traffic-ko.html">실시간 트래픽</a></li><li><a href="Radar-Flux-ko.html">레이더 플럭스</a></li><li><a href="GRAVES-Radar-ko.html">GRAVES 레이더</a></li><li><a href="Data-Collection-ko.html">데이터 수집</a></li><li><a href="Sky-View-ko.html">천구</a></li><li><a href="Geometry-and-Path-Loss-ko.html" aria-current=page>기하와 경로 손실</a></li><li><a href="Efficiency-Calculation-ko.html">효율 계산</a></li><li><a href="Experimental-Forecasts-ko.html">예보 실험 적용</a></li><li><a href="Live-Showers-ko.html">실시간 유성우</a></li><li><a href="Showers-ko.html">유성우</a></li><li><a href="Grid-Square-Map-ko.html">그리드 지도</a></li><li><a href="Sources-ko.html">출처</a></li><li><a href="European-Radar-Map-ko.html">유럽 레이더 지도</a></li><li><a href="Efficiency-Explanation-ko.html">효율 계산 설명</a></li><li><a href="Settings-and-Data-Folder-ko.html">설정과 데이터 폴더</a></li><li><a href="Troubleshooting-FAQ-ko.html">문제 해결과 FAQ</a></li><li><a href="Operating-Links-ko.html">유용한 링크</a></li><li><a href="Credits-and-Thanks-ko.html">크레디트와 감사의 말</a></li><li><a href="Contributing-and-Contacts-ko.html">기여와 연락처</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 그룹</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../ko/privacy.html">개인정보 보호와 쿠키</a><button type="button" class="cambia-consenso">쿠키 선택 변경</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">방문 수를 세어도 될까요?</strong><p>Google Analytics 쿠키로 어느 나라에서 방문하는지, 어떤 프로그램을 내려받는지 확인합니다. 동의하실 때만 켭니다. 거부하셔도 사이트와 다운로드는 똑같이 작동합니다. <a href="../../ko/privacy.html">개인정보 보호와 쿠키</a></p></div><div class="scelte"><button type="button" id="consenso-no">거부</button><button type="button" id="consenso-si">동의</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

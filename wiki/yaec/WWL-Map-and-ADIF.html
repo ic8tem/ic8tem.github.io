@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WWL map and ADIF – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: WWL map and ADIF">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/WWL-Map-and-ADIF.html">
+<meta property="og:title" content="WWL map and ADIF – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/WWL-Map-and-ADIF.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="WWL-Map-and-ADIF.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="wwl-map-and-adif">WWL map and ADIF</h1>
+<p><em>Group: Log.</em></p>
+<p>A world map with the <strong>Maidenhead grid</strong>. Loading your log colours the squares you have worked and confirmed – also per band and for EME QSOs only.</p>
+<h2 id="colours">Colours</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Colour</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orange</td>
+<td>worked square</td>
+</tr>
+<tr>
+<td>Green</td>
+<td>confirmed via <strong>LoTW</strong></td>
+</tr>
+<tr>
+<td>Blue</td>
+<td>confirmed by <strong>QSL only</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Hover over a square for the details. The status line gives the number of QSOs with locator, worked squares, and squares confirmed via LoTW and in total.</p>
+<h2 id="loading-the-log">Loading the log</h2>
+<ul>
+<li><strong>Open ADIF file…</strong> – choose the <code>.adi</code> / <code>.adif</code> file exported by your logging program.</li>
+<li><strong>Download from LoTW…</strong> – downloads the log directly from ARRL Logbook of the World with your LoTW username and password (it may take a few minutes). You can <strong>save username and password in the settings</strong>: the password is stored <strong>encrypted</strong> for the current user (DPAPI on Windows, the Mono key store on Linux and macOS). On another computer or another Windows user it must be entered again. The downloaded log is saved as <code>lotw.adi</code> in the data folder and refreshed at start-up if it is missing.</li>
+<li><strong>Clear ADIF data</strong> – removes the loaded data from the map.</li>
+</ul>
+<h2 id="filters-and-view">Filters and view</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Map</strong></td>
+<td>OpenStreetMap, OpenTopoMap (relief), CARTO light, CARTO dark, or <em>No map (grid only, no internet)</em>.</td>
+</tr>
+<tr>
+<td><strong>Maidenhead grid</strong></td>
+<td>Shows or hides the locator grid.</td>
+</tr>
+<tr>
+<td><strong>All bands</strong> / a band</td>
+<td>Squares worked on all bands or on one only.</td>
+</tr>
+<tr>
+<td><strong>EME QSOs only (PROP_MODE = EME)</strong></td>
+<td>Counts only the QSOs marked as EME in the log.</td>
+</tr>
+<tr>
+<td><strong>Distinguish confirmed (green = LoTW, blue = QSL only)</strong></td>
+<td>Colours confirmed squares differently.</td>
+</tr>
+<tr>
+<td><strong>Centre on me</strong> / <strong>Whole world</strong></td>
+<td>Quick views.</td>
+</tr>
+<tr>
+<td>Mouse</td>
+<td>Wheel or double click = zoom, drag = move.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>For <strong>EME only</strong> to work, your logging program must write <code>PROP_MODE</code> = <code>EME</code> in the ADIF records.</p>
+</blockquote>
+<p>Map tiles are downloaded from the internet and stored in the <code>data\tiles</code> folder. Map data © OpenStreetMap contributors (ODbL), OpenTopoMap (CC-BY-SA), CARTO basemaps.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/WWL-Map-and-ADIF">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html" aria-current=page>WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

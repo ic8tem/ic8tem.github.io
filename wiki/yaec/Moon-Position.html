@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon position – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Moon position">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Moon-Position.html">
+<meta property="og:title" content="Moon position – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Moon-Position.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Moon-Position.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="moon-position">Moon position</h1>
+<p><em>Group: Planning.</em> A table of the Moon position for any period, coloured by <strong>pointability</strong>, with the list of <strong>useful windows</strong> and <strong>common windows</strong> with the DX. This tab also holds the station parameters (locator, height, antenna limits) used by the whole program.</p>
+<h2 id="station-parameters">Station parameters</h2>
+<p>There are two station cards, <strong>My station</strong> and <strong>Second station (DX)</strong>, each with:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>WWL locator</strong></td>
+<td>Maidenhead locator; the centre of the square is used.</td>
+</tr>
+<tr>
+<td><strong>Height (m)</strong></td>
+<td>Ground height above sea level (very small effect on parallax). With a 10-character locator it is taken from the web.</td>
+</tr>
+<tr>
+<td><strong>Azimuth from (°) / to (°)</strong></td>
+<td>Useful azimuth sector, travelled clockwise. 0 → 360 = no limit; 270 → 90 = north sector through 0°.</td>
+</tr>
+<tr>
+<td><strong>Elevation min (°) / max (°)</strong></td>
+<td>Minimum and maximum reachable elevation (obstacles, rotator, fixed antenna). Max 0 for an antenna fixed on the horizon, 90 with a full elevation rotator.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tick <strong>Compare with the second station</strong> (or <strong>COMPARE</strong> in the DX card) to compute the DX too and show the common windows.</p>
+<h2 id="period-and-calculation">Period and calculation</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Start (UTC)</strong></td>
+<td>Date and time at which the table starts.</td>
+</tr>
+<tr>
+<td><strong>Duration (days)</strong></td>
+<td>Length of the period; fractions allowed (0.5 = 12 hours).</td>
+</tr>
+<tr>
+<td><strong>Interval (min)</strong></td>
+<td>Step between rows. Window start and end have this resolution.</td>
+</tr>
+<tr>
+<td><strong>Frequency (MHz + kHz)</strong></td>
+<td>Working (CFOM) frequency, used for Tsky, Dgrd, Doppler and CFOM. The MHz list always contains all the bands (50, 70, 144, 222, 432, 902 MHz and, for the 23 cm band, 1296 or 1298 MHz).</td>
+</tr>
+<tr>
+<td><strong>Correct for atmospheric refraction</strong></td>
+<td>Adds refraction (near the horizon the Moon appears higher). Unticked = geometric topocentric elevation, as in the most common EME programs.</td>
+</tr>
+<tr>
+<td><strong>Show only pointable rows</strong></td>
+<td>Hides rows with the Moon outside the limits (common ones, if the DX is active).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Press <strong>Compute table</strong>. Green rows are the useful ones; the <strong>Useful windows</strong> box at the bottom lists each window with start, end, duration, azimuth range, maximum elevation, Dgrd and, with the DX, the Dpol range and the best moment (highest minimum elevation).</p>
+<h2 id="columns">Columns</h2>
+<p>Date to MNR are always visible. The <strong>Columns</strong> button opens a window with switches for the additional columns, grouped as <em>Noise and degradation</em>, <em>Doppler and frequencies</em> and <em>Moon geometry</em> (e.g. Tsky, Dgrd of both stations, Doppler, echo, Doppler DX → me, TX/RX CFOM, declination, hour angle, distance, DX distance, Sun–Moon (°), Moon illuminated (%)). Columns marked [DX] appear only with the second station active. The choice is saved and also applies to <strong>Export CSV</strong>. Additional columns are shown with the <strong>IN-DEPTH CALCULATIONS</strong> box. Hover over a column header for its explanation. The Dgrd columns use the noise model chosen in <a href="DGRD-by-Frequency.html">DGRD by frequency</a>.</p>
+<p>At the top, live "pills" show the current time, the Moon from you and from the DX, Dgrd, Dpol and CFOM.</p>
+<h2 id="export">Export</h2>
+<p><strong>Export CSV…</strong> saves the table as a CSV file for Excel.</p>
+<h2 id="links-with-other-tabs">Links with other tabs</h2>
+<ul>
+<li>The selected row can be used as the instant of the <a href="EME-Budget.html">EME budget</a> (<strong>Use the table row</strong>).</li>
+<li><a href="Moon-over-the-World.html">Moon over the world</a> uses the same moment as this tab.</li>
+<li>The limits are the same as the yellow handles of <a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a>.</li>
+<li>Locator and frequency are shared with <a href="Live-Position.html">Live position and +- 24h</a>.</li>
+</ul>
+<h2 id="accuracy">Accuracy</h2>
+<p>Moon positions are computed with the ELP-2000/82 theory in J. Meeus' abridged form (<em>Astronomical Algorithms</em>, ch. 47), with nutation, sidereal time and topocentric parallax: about <strong>0.01°</strong>. Refraction, when enabled, uses Sæmundsson's formula. Tsky, Dgrd and similar values are model-based estimates.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Moon-Position">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html" aria-current=page>Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

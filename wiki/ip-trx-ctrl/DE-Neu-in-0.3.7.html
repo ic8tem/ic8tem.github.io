@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neu in 0.3.7 – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Neu in 0.3.7">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.3.7.html">
+<meta property="og:title" content="Neu in 0.3.7 – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Funzioni-nuove-della-0.3.7.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-New-in-0.3.7.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.3.7.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.3.7.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Novedades-de-la-0.3.7.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Funzioni-nuove-della-0.3.7.html">Italiano</option><option value="EN-New-in-0.3.7.html">English</option><option value="FR-Nouveautes-de-la-0.3.7.html">Français</option><option value="DE-Neu-in-0.3.7.html" selected>Deutsch</option><option value="ES-Novedades-de-la-0.3.7.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="neu-in-037">Neu in 0.3.7</h1>
+<p>0.3.7 übernimmt die besten Lösungen anderer Fernsteuerprogramme: remoteAudio (DH1TW), PiRO (VK3TR), RustyRig, RigControl (K6BP) und CAESAR (RA0SMS). Was IP-TRX-CTRL schon hatte (Opus, mehrere Zuhörer, STUN und UPnP, rigctl-Port, Panadapter, CW-Makros, Icom im Netzwerk), wurde nicht doppelt gebaut.</p>
+<h2 id="vox-am-client-aus-remoteaudio">VOX am Client (aus remoteAudio)</h2>
+<p>Schaltfläche <strong>VOX</strong> neben dem PTT des Clients: nur so lässt er sich einschalten, und bei jedem Start ist er aus. PTT schaltet von selbst, wenn du sprichst, und fällt nach der Haltezeit ab. Schwelle (dBFS) und Haltezeit (ms) in <strong>Impostazioni › VOX, squelch vocale e registrazione</strong>. Kopfhörer verwenden: Das Programm erkennt und ignoriert Funkgeräte-Audio, das ins Mikrofon zurückkommt, mit Lautsprecher bleibt VOX aber unzuverlässig. Es gelten die Sicherheiten des PTT (Höchstdauer, SWR, Vorrang für den Operator am Gerät).</p>
+<h2 id="opus-bitrate-aus-remoteaudio">Opus-Bitrate (aus remoteAudio)</h2>
+<p>In den Einstellungen wählbar: 8, 12, <strong>16</strong> (voreingestellt), 24 oder 32 kbit/s.</p>
+<h2 id="notizen-zwischen-operator-und-zuhörern-aus-piro-und-rustyrig">Notizen zwischen Operator und Zuhörern (aus PiRO und RustyRig)</h2>
+<p>Reiter <strong>Note</strong>: kurze Nachrichten („auf 40 m FT8 bis 16:30“, „kann ich nach der Runde übernehmen?“), auch von der Webseite. Der Server hebt sie eine Stunde auf und schickt sie an alle, die sich später verbinden.</p>
+<h2 id="zuhörer-hören-auch-den-sendenden-aus-piro">Zuhörer hören auch den Sendenden (aus PiRO)</h2>
+<p>Mit verbundenen Zuhörern erreicht sie auch die Stimme des sendenden Operators, wie in einer Runde. Nicht in Datenbetriebsarten und CW. Abschaltbar in <strong>Impostazioni › Sicurezza in trasmissione (server)</strong>.</p>
+<h2 id="neuronale-rauschunterdrückung-hamnoise-aus-piro">Neuronale Rauschunterdrückung (HamNoise, aus PiRO)</h2>
+<p><strong>Audio › NR neurale</strong> (Client): das neuronale Netz <a href="https://github.com/e04/HamNoise">HamNoise</a> von e04, auf HF-Signale trainiert, dasselbe wie PiROs Schaltfläche „HamNoise“. Ein Modell für Sprache (SSB, AM, FM) und eines für CW, je nach Betriebsart des Funkgeräts; in Datenbetriebsarten wirkt es nicht. Der Wert daneben (25-100 %) bestimmt, wie stark gefiltert wird: bei schwachen Signalen lässt ein niedrigerer Wert mehr Signal durch. Läuft am Client-PC, fügt etwa 60 ms Verzögerung und sehr wenig Last hinzu.</p>
+<h2 id="sprach-squelch-aus-piro">Sprach-Squelch (aus PiRO)</h2>
+<p><strong>Audio › Squelch vocale</strong> (Client): In SSB, AM und FM schaltet er das Rauschen zwischen den Durchgängen stumm. Er öffnet, wenn er die Periodizität einer Stimme erkennt, nicht bei Trägern, CW-Tönen oder Störungen: keine Schwelle einzustellen. Haltezeit einstellbar.</p>
+<h2 id="audioaufnahme-aus-rustyrig">Audioaufnahme (aus RustyRig)</h2>
+<p><strong>Audio › ● Registra</strong>: eine WAV-Datei mit 8 kHz, Empfang und Senden, im Ordner <code>registrazioni</code> neben den Einstellungen (Schaltfläche „Cartella“). Mit <strong>„Registra l'audio di ogni QSO“</strong> startet die Aufnahme von selbst, wenn du im <a href="DE-Neu-in-0.3.6.html">Logbuch</a> ein Rufzeichen tippst, und endet mit „Registra“, mit dem Rufzeichen im Dateinamen.</p>
+<h2 id="direkte-ipv6-verbindung-mit-pcp-aus-rigcontrol">Direkte IPv6-Verbindung mit PCP (aus RigControl)</h2>
+<p>IPv6 hat kein NAT und kein CGNAT: Haben Server und Client eine öffentliche IPv6-Adresse, lauscht der Server auch dort auf denselben Ports und der Client probiert sie zuerst. Der Server bittet den Router per <strong>PCP</strong> (RFC 6887), die beiden Ports durchzulassen. Ohne PCP im Router die Ports in der IPv6-Firewall des Routers für den Server-PC freigeben; antwortet IPv6 nicht, geht der Client zurück auf IPv4 und versucht es eine halbe Stunde lang nicht erneut. Abschaltbar in <strong>Impostazioni › Porte aperte sul router</strong>. Siehe auch <a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a>.</p>
+<h2 id="server-ohne-fenster-aus-caesar">Server ohne Fenster (aus CAESAR)</h2>
+<p>Für einen Raspberry Pi oder PC ohne Bildschirm neben dem Funkgerät: einmal alles mit Fenster einrichten (Rolle Server, Funkgerät, Audio, Kopplung oder fester Code), dann:</p>
+<pre><code>IP-TRX-CTRL --senza-finestra
+</code></pre>
+<p>Das <code>.deb</code>-Paket bringt auch einen systemd-Dienst mit, der beim Einschalten startet und sich selbst neu startet:</p>
+<pre><code>sudo systemctl enable --now ip-trx-ctrl-server@BENUTZER
+journalctl -u ip-trx-ctrl-server@BENUTZER -f
+</code></pre>
+<h2 id="winkeyer-für-logprogramme-aus-caesar">WinKeyer für Logprogramme (aus CAESAR)</h2>
+<p><strong>Impostazioni › WinKeyer per i programmi di log (client)</strong>. N1MM, DXLog, TR4W, Win-Test, QLog und andere sehen einen WinKeyer: Das CW, das sie schicken, geht mit der gewünschten Geschwindigkeit vom Funkgerät aus, und die Esc-Taste des Programms stoppt es.</p>
+<ul>
+<li><strong>Windows</strong>: Ein virtuelles Portpaar von com0com wird gebraucht (z. B. COM10 und COM11): eines in IP-TRX-CTRL, das andere im Logprogramm.</li>
+<li><strong>Linux und macOS</strong>: Mit dem Port <strong>„virtuale“</strong> legt das Programm eine virtuelle serielle Schnittstelle an; im Logprogramm den Pfad <code>winkeyer</code> im Einstellungsordner angeben.</li>
+</ul>
+<blockquote>
+<p>Neue Funktionen, kompiliert, aber noch nicht mit einem echten Funkgerät getestet: bei Problemen den Problembericht anhängen.</p>
+</blockquote>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/DE-Neu-in-0.3.7">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Deutsch.html">IP-TRX-CTRL</a></li><li><a href="DE-Videokurs.html">Videokurs</a></li><li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a></li><li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li><li><a href="DE-Panadapter.html">Panadapter des Funkgeräts</a></li><li><a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a></li><li><a href="DE-Hauptfenster.html">Hauptfenster</a></li><li><a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a></li><li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li><li><a href="DE-Neu-in-0.3.7.html" aria-current=page>Neu in 0.3.7</a></li><li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li><li><a href="DE-Farbthemen.html">Farbthemen</a></li><li><a href="DE-Kompatible-Versionen.html">Kompatible Versionen</a></li><li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li><li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li><li><a href="DE-Kopplung-und-MQTT.html">Kopplung und Treffpunkt über MQTT</a></li><li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li><li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer: WAV-Meldungen und CW-Makros</a></li><li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li><li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li><li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li><li><a href="DE-Lizenzen.html">Lizenzen der Fremdkomponenten</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

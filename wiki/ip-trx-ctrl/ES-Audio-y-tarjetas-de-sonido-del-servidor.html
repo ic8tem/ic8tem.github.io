@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio y tarjetas de sonido del servidor – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Audio y tarjetas de sonido del servidor">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Audio-y-tarjetas-de-sonido-del-servidor.html">
+<meta property="og:title" content="Audio y tarjetas de sonido del servidor – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Audio-e-schede-audio-del-server.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Audio-and-server-sound-cards.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Audio-et-cartes-son-du-serveur.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Audio-und-Soundkarten-des-Servers.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Audio-y-tarjetas-de-sonido-del-servidor.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../es/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../es/#news">Novedades</a>
+    <a href="../../es/#programmi">Programas</a>
+    <a href="../../es/#download">Download</a>
+    <a href="../../es/#video">Vídeos</a>
+    <a href="../../es/#contatti">Contacto</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colores" title="Colores"><option value="notte">Noche</option><option value="nero">Negro</option><option value="blu">Azul</option><option value="verde">Verde</option><option value="viola">Violeta</option><option value="chiaro">Claro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Audio-e-schede-audio-del-server.html">Italiano</option><option value="EN-Audio-and-server-sound-cards.html">English</option><option value="FR-Audio-et-cartes-son-du-serveur.html">Français</option><option value="DE-Audio-und-Soundkarten-des-Servers.html">Deutsch</option><option value="ES-Audio-y-tarjetas-de-sonido-del-servidor.html" selected>Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../es/">Inicio</a> › <a href="../../es/#programmi">Programas</a> › <a href="../../es/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="audio-y-tarjetas-de-sonido-del-servidor">Audio y tarjetas de sonido del servidor</h1>
+<h2 id="audio-siempre-a-8-khz">Audio siempre a 8 kHz</h2>
+<p>Todo el audio se trata a <strong>8 kHz, 16 bits mono</strong>:</p>
+<ul>
+<li>el sistema operativo abre micrófono y altavoz en modo compartido a la frecuencia de la tarjeta; el programa convierte a 8 kHz en cuanto llega la señal y vuelve a la frecuencia de la tarjeta solo para la salida;</li>
+<li>filtros, compresor, mezcla micrófono/mensajes, red y decodificador CW trabajan a 8 kHz;</li>
+<li>la banda útil llega a unos 4 kHz, suficiente para SSB y para la cascada CW de 0–2000 Hz.</li>
+</ul>
+<h2 id="elegir-las-tarjetas-de-sonido-del-servidor-desde-el-cliente">Elegir las tarjetas de sonido del servidor desde el cliente</h2>
+<p>En el recuadro <strong>Schede audio del server</strong> (tarjetas de sonido del servidor), las filas <em>Ingresso</em> (entrada) y <em>Uscita</em> (salida) son dos listas con las tarjetas presentes en el PC servidor:</p>
+<ul>
+<li><strong>Ingresso</strong>: la tarjeta de la que el servidor toma el audio de la radio (recepción);</li>
+<li><strong>Uscita</strong>: la tarjeta con la que el servidor envía el audio a la radio (transmisión).</li>
+</ul>
+<p>Al elegir una tarjeta desde el cliente, el servidor reinicia su audio en la tarjeta nueva y guarda la elección. Si la tarjeta no se abre (desconectada, ocupada, permiso denegado), el servidor vuelve enseguida a las tarjetas anteriores y el cliente ve un aviso; en el registro <code>sessioni.log</code> del servidor queda una línea <code>AUDIO</code>. La lista de tarjetas del servidor se actualiza sola cada 30 segundos, por ejemplo tras conectar una interfaz USB.</p>
+<p>La misma lista funciona también en el servidor: cambiar la tarjeta allí equivale a cambiarla en el recuadro del audio local.</p>
+<p>Con el CAT por TCI (desde la 0.2.5) en las listas aparece también <strong>«TCI · audio della radio»</strong> (TCI · audio de la radio): elegida como entrada y salida, el audio pasa por el TCI del programa de la radio, sin tarjetas ni cables virtuales (ver <em>Conexión TCI</em>).</p>
+<h2 id="silencio-mute-de-las-tarjetas-de-sonido-del-servidor">Silencio (mute) de las tarjetas de sonido del servidor</h2>
+<p>El cliente ve si las dos tarjetas de sonido del servidor conectadas a la radio (recepción y transmisión) están silenciadas por el sistema operativo, junto con su volumen de sistema, y puede:</p>
+<ul>
+<li>quitar el silencio a distancia;</li>
+<li>ajustar el volumen de sistema;</li>
+<li>activar <strong>Togli il mute da solo</strong> (quitar el silencio automáticamente): el servidor lo desactiva en cuanto alguien lo activa y lo avisa al cliente.</li>
+</ul>
+<p>Cómo se hace en cada sistema:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Interfaz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td>Core Audio</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td>CoreAudio</td>
+</tr>
+<tr>
+<td>Linux / Raspberry Pi</td>
+<td>PipeWire o PulseAudio; ALSA si faltan</td>
+</tr>
+</tbody>
+</table></div>
+<p>Límites:</p>
+<ul>
+<li>el programa servidor debe ejecutarse en la sesión del usuario, no como servicio;</li>
+<li>si el sistema deniega el acceso al micrófono por privacidad, el programa lo indica pero no lo cambia: hay que desbloquearlo a mano en el servidor una vez;</li>
+<li>un silencio interno del driver USB de la radio no es visible para el sistema operativo.</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/ES-Audio-y-tarjetas-de-sonido-del-servidor">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Espanol.html">IP-TRX-CTRL</a></li><li><a href="ES-Videocurso.html">Videocurso</a></li><li><a href="ES-Modos-digitales-y-pedal.html">Modos digitales, pedal PTT y manipulador CW</a></li><li><a href="ES-Puertos-y-conexion.html">Puertos y conexión</a></li><li><a href="ES-Panadaptador.html">Panadaptador de la radio</a></li><li><a href="ES-Radio-split-y-potencia.html">Radio, split y potencia</a></li><li><a href="ES-Ventana-principal.html">Ventana principal</a></li><li><a href="ES-Acceso-desde-el-navegador.html">Acceso desde el navegador</a></li><li><a href="ES-Registros-y-solucion-de-problemas.html">Registros y solución de problemas</a></li><li><a href="ES-Novedades-de-la-0.3.7.html">Novedades de la 0.3.7</a></li><li><a href="ES-Novedades-de-la-0.3.6.html">Novedades de la 0.3.6</a></li><li><a href="ES-Temas-de-color.html">Temas de color</a></li><li><a href="ES-Versiones-compatibles.html">Versiones compatibles</a></li><li><a href="ES-Novedades-de-la-0.4.0.html">Novedades de la 0.4.0</a></li><li><a href="ES-Novedades-de-la-0.3.9.html">Novedades de la 0.3.9</a></li><li><a href="ES-Emparejamiento-y-MQTT.html">Emparejamiento y encuentro mediante MQTT</a></li><li><a href="ES-Audio-y-tarjetas-de-sonido-del-servidor.html" aria-current=page>Audio y tarjetas de sonido del servidor</a></li><li><a href="ES-Keyer-mensajes-WAV-y-macros-CW.html">Keyer: mensajes WAV y macros CW</a></li><li><a href="ES-Modo-CW.html">Modo CW</a></li><li><a href="ES-Conexion-TCI.html">Conexión TCI</a></li><li><a href="ES-Plataformas-y-compilacion.html">Plataformas y compilación</a></li><li><a href="ES-Licencias.html">Licencias de los componentes de terceros</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../es/privacy.html">Privacidad y cookies</a><button type="button" class="cambia-consenso">Cambiar la elección sobre cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">¿Puedo contar las visitas?</strong><p>Con las cookies de Google Analytics veo de qué países llegan las visitas y qué programas se descargan. Solo las activo si aceptas. Si las rechazas, el sitio y las descargas funcionan igual. <a href="../../es/privacy.html">Privacidad y cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rechazar</button><button type="button" id="consenso-si">Aceptar</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

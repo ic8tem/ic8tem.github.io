@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relay board – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Relay board">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Rele-en.html">
+<meta property="og:title" content="Relay board – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Rele.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Rele-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Rele-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Rele-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Rele-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rele.html">Italiano</option><option value="Rele-en.html" selected>English</option><option value="Rele-fr.html">Français</option><option value="Rele-de.html">Deutsch</option><option value="Rele-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ya-rot.html">YA-ROT</a> › <a href="Home-en.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="relay-board">Relay board</h1>
+<p><img loading="lazy" src="immagini/07-rele-mappa.png" alt="Relè nella finestra con la mappa"></p>
+<p>YA-ROT drives a network or USB relay board, as PstRotator does with KMTronic boards: it selects the antenna, switches fixed antennas by sector, selects the band read from FT8 programs and blocks transmission while the rotator turns.</p>
+<h2 id="supported-boards">Supported boards</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Connection</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMTronic WEB</td>
+<td>network, HTTP port 80</td>
+<td>W8CR (8 relays) and W16CR (16 relays); factory address 192.168.1.199, user and password admin / admin</td>
+</tr>
+<tr>
+<td>KMTronic UDP</td>
+<td>network, port 12345</td>
+<td>same commands as the web page, faster</td>
+</tr>
+<tr>
+<td>KMTronic USB</td>
+<td>serial 9600 baud</td>
+<td>USB boards with 1, 2, 4, 8 relays</td>
+</tr>
+<tr>
+<td>Modbus RTU</td>
+<td>RS-485 serial</td>
+<td>generic boards: function 05 to write, 01 to read coils</td>
+</tr>
+<tr>
+<td>Modbus TCP</td>
+<td>network, port 502</td>
+<td>as above, over the network</td>
+</tr>
+</tbody>
+</table></div>
+<p>Switch the module on in <strong>Settings › Views and modules › Relay board</strong>. When it is off it is not shown and opens no connection.</p>
+<h2 id="settings--relays">Settings › Relays</h2>
+<ul>
+<li><strong>Type and channels</strong>: 8 or 16 relays.</li>
+<li><strong>IP address and port</strong>, <strong>user and password</strong>: those of the board web page.</li>
+<li><strong>Serial port and baud</strong>: for USB and Modbus RTU boards.</li>
+<li><strong>Test the board</strong>: reads the relay state and tells you whether the board answers.</li>
+</ul>
+<p>For each relay you write a <strong>name</strong> and one or more rules:</p>
+<ul>
+<li><strong>Antenna</strong>: the relay switches on when you point with that antenna ("Point with"). With several antennas on the same rotator, YA-ROT switches the right coax by itself.</li>
+<li><strong>Sector (°)</strong>: for example <code>300-60</code>. The relay switches on when the chosen azimuth falls in the sector. For fixed antennas: verticals, yagis pointed north and south, etc.</li>
+<li><strong>Bands (MHz)</strong>: for example <code>144</code> or <code>14 21 28</code>. The relay switches on when WSJT-X, JTDX, MSHV or NBMODES-IC8TEM move to that band (the integer part of the frequency is used).</li>
+<li><strong>TX</strong>: transmit inhibit. The relay stays on while the rotator turns: connect it to the PTT-inhibit input of the amplifier or transceiver.</li>
+</ul>
+<p>Other options:</p>
+<ul>
+<li><strong>Interlock</strong>: only one antenna or sector relay on at a time. YA-ROT switches off first, then on, so two antennas are never connected together.</li>
+<li><strong>Fixed sector antennas also without a rotator</strong>: if the rotator is not connected, pointing (click on the map, zone, FT8 station) only selects the sector relay.</li>
+<li><strong>Switch all relays off at start</strong>.</li>
+</ul>
+<h2 id="in-the-strips">In the strips</h2>
+<p>The numbered buttons switch the relays on and off by hand (green = on). Below them is the board state: filled dot if it answers, empty if it does not. When the rotator turns and a TX relay is on, <strong>TX blocked: rotator turning</strong> appears in red.</p>
+<h2 id="commands-used">Commands used</h2>
+<p>KMTronic WEB: <code>http://IP/FF0101</code> switches relay 1 on, <code>FF0100</code> off, <code>FF0000</code> reads the state. KMTronic UDP uses the same strings on port 12345. KMTronic USB uses the bytes <code>FF 01 01</code> / <code>FF 01 00</code>. Modbus: function 05 (write coil) and 01 (read coils), CRC16 for RTU.</p>
+<p><img loading="lazy" src="immagini/18-impostazioni-rele.png" alt="Impostazioni dei relè">
+<img loading="lazy" src="immagini/06-striscia-orizzontale.png" alt="Striscia orizzontale con i relè"></p>
+<p><a href="Home-en.html">Home</a> · 🇮🇹 <a href="Rele.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rele-en">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-en.html">YA-ROT (English)</a></li><li><a href="Installazione-en.html">Installation</a></li><li><a href="Primo-avvio-en.html">First start</a></li><li><a href="Strisce-en.html">Strips and modules</a></li><li><a href="Mappa-en.html">The map</a></li><li><a href="Zone-en.html">Pointing zones</a></li><li><a href="Antenne-en.html">Antennas on the rotator</a></li><li><a href="Rotori-en.html">Rotators</a></li><li><a href="Limiti-e-overlap-en.html">Limits, overlap and horizon</a></li><li><a href="Inseguimento-en.html">Tracking: Moon, Sun, satellites, radio sources</a></li><li><a href="Propagazione-en.html">Propagation</a></li><li><a href="Altri-programmi-en.html">Other programs: AirScout, FT8, loggers</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-en.html" aria-current=page>Relay board</a></li><li><a href="Beacon-en.html">Beacons</a></li><li><a href="Memorie-en.html">Memories, parking, calibration, keys</a></li><li><a href="Aiuto-en.html">Help and PDF manual</a></li><li><a href="CALL3.TXT-en.html">CALL3.TXT</a></li><li><a href="Dati-e-file-en.html">Data and files</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

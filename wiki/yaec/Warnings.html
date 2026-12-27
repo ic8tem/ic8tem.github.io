@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Warnings: polar and auroral absorption, polarization, Sun near the Moon – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Warnings: polar and auroral absorption, polarization, Sun near the Moon">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Warnings.html">
+<meta property="og:title" content="Warnings: polar and auroral absorption, polarization, Sun near the Moon – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Warnings.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Warnings.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="warnings-polar-and-auroral-absorption-polarization-sun-near-the-moon">Warnings: polar and auroral absorption, polarization, Sun near the Moon</h1>
+<p>YAEC warns you about conditions that a simple Moon-position calculation does not show.</p>
+<h2 id="polar-cap-pca-and-auroral-absorption">Polar cap (PCA) and auroral absorption</h2>
+<h3 id="when-it-appears">When it appears</h3>
+<p>When you enter a locator – yours or the DX's – that falls in one of these zones, a <strong>"Possible ionospheric absorption"</strong> message appears and then <strong>stays on the main screen</strong>:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Criterion</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Polar cap</strong></td>
+<td>beyond the polar circles (|latitude| ≥ 66.56°) or geomagnetic latitude above 75°</td>
+<td><strong>PCA</strong> (Polar Cap Absorption) after strong solar proton events; can last a few days</td>
+</tr>
+<tr>
+<td><strong>Auroral zone</strong></td>
+<td>geomagnetic latitude between 60° and 75°</td>
+<td>auroral absorption during geomagnetic storms</td>
+</tr>
+</tbody>
+</table></div>
+<p>The geomagnetic latitude is computed with the centred dipole of the <strong>IGRF-14</strong> model (2025 north geomagnetic pole at 80.8° N, 72.8° W).</p>
+<h3 id="what-it-means">What it means</h3>
+<p>During solar proton events, energetic protons guided by the Earth's magnetic field ionize the D region above the polar caps for hours or days; in the auroral zone, electron precipitation during geomagnetic storms causes a similar, more localized and variable absorption.</p>
+<p>Absorption falls quickly with frequency (roughly 1/f²): it matters mostly at <strong>50 MHz</strong>, less at <strong>144 MHz</strong> (where, with the Moon low and an oblique path through the D region, it can still take a few dB from a weak EME signal), and is usually negligible from <strong>432 MHz</strong> upwards.</p>
+<h3 id="what-to-do">What to do</h3>
+<p>Before a QSO with polar or auroral stations, check the NOAA <strong>D-RAP</strong> forecasts and the proton event alerts: <a href="https://www.swpc.noaa.gov/products/d-region-absorption-predictions-d-rap">https://www.swpc.noaa.gov/products/d-region-absorption-predictions-d-rap</a></p>
+<p>Sources: H. H. Sauer and D. C. Wilkinson, "Global mapping of ionospheric HF/VHF radio wave absorption due to solar energetic protons", <em>Space Weather</em> 6 (2008), doi:10.1029/2008SW000399; NOAA SWPC D-RAP; IGRF poles from the World Data Center for Geomagnetism, Kyoto.</p>
+<h2 id="polarization-between-the-two-stations">Polarization between the two stations</h2>
+<p>When both locators are entered, YAEC checks the next 24 hours (Moon up for both stations). If the <strong>spatial polarization offset Dpol reaches 60° or more</strong>, a message gives the maximum, the time and the loss with linearly polarized antennas.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Dpol</th>
+<th>Loss with linear antennas, −20·log|cos Dpol|</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>45°</td>
+<td>≈ 3 dB</td>
+</tr>
+<tr>
+<td>60°</td>
+<td>≈ 6 dB</td>
+</tr>
+<tr>
+<td>90°</td>
+<td>&gt; 20 dB (the signal disappears)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Between distant stations – for example northern and southern hemisphere – the geographic position alone can rotate the polarization a lot, and the unpredictable <strong>Faraday rotation</strong> adds to it (only the spatial part is calculated). Consider circular polarization or H/V switching; with H and V antennas, receive on the better polarization and, if the other station does not answer, switch the transmit one. Never switch the polarization relay while transmitting.</p>
+<p>Sources: Franco I2FAK video interviews; Paul Bock K4MSG, <em>Beginner's Guide to Small-station EME</em> (2015); SM5BSZ, <a href="https://sm5bsz.com/polarity/emepol.htm">Selecting Polarisation for EME</a>.</p>
+<h2 id="sun-near-the-moon">Sun near the Moon</h2>
+<p>In <a href="Distance-and-Dgrd.html">Distance and Dgrd</a> the days when the Moon is close to the Sun are marked <strong>☀</strong>: <strong>red</strong> within 3 beamwidths of your antenna, <strong>orange</strong> within 6 (beamwidth θ ≈ 0.93·√(41253/G) for Yagis, 70·λ/D for dishes). The <em>Sun-Moon (°)</em> column of <a href="Moon-Position.html">Moon position</a> gives the separation, and <a href="Solar-Noise.html">Solar noise</a> estimates the noise increase.</p>
+<h2 id="other-messages">Other messages</h2>
+<ul>
+<li><strong>Invalid locator</strong> – use 4 to 14 characters, e.g. JN70CN.</li>
+<li><strong>The minimum elevation is greater than the maximum</strong> – check the antenna limits.</li>
+<li><strong>No useful window</strong> / <strong>No common window</strong> in the chosen period – the Moon never enters your limits (or both stations' limits): widen the period or the limits.</li>
+<li>Unexpected errors are shown in a message and written to <code>data/errori.txt</code> – send that file to the author.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Warnings">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html" aria-current=page>Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

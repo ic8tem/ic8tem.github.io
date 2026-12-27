@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finestra principale – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Finestra principale">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Finestra-principale.html">
+<meta property="og:title" content="Finestra principale – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Finestra-principale.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Main-window.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Fenetre-principale.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Hauptfenster.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Ventana-principal.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Finestra-principale.html" selected>Italiano</option><option value="EN-Main-window.html">English</option><option value="FR-Fenetre-principale.html">Français</option><option value="DE-Hauptfenster.html">Deutsch</option><option value="ES-Ventana-principal.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="finestra-principale">Finestra principale</h1>
+<p>Dalla 0.3.0 la finestra è più piccola: si apre a <strong>1080 × 760</strong> punti (prima 1240 × 816) e si può stringere fino a 900 × 520; se il contenuto non entra compare la barra di scorrimento. È organizzata così:</p>
+<ol>
+<li><strong>Intestazione</strong> su una riga: nome del programma, stato del collegamento, LED UPnP, ruolo (CLIENT o SERVER), colori, <strong>Impostazioni</strong>, <strong>Inverti ruoli</strong>, <strong>Help</strong>. Sotto, quando c'è, la riga della <strong>versione nuova</strong> con <strong>Aggiorna adesso</strong> (vedi <em>Registri e risoluzione dei problemi</em>).</li>
+<li><strong>Tre colonne</strong>: radio · strumenti e PTT · l'altro PC.</li>
+<li><strong>Panadapter della radio</strong>, se attivo (vedi <em>Panadapter</em>).</li>
+<li><strong>Schede</strong> in basso: <strong>Keyer</strong>, <strong>CW</strong> (solo in modo CW), <strong>Audio</strong>, <strong>Collegamento</strong>.</li>
+<li>Riga degli <strong>avvisi</strong> (server occupato, trasmissione non permessa, tempo massimo…).</li>
+</ol>
+<p>Le parti nuove si nascondono da <strong>Impostazioni › Finestra principale</strong>: pulsanti delle bande e passo, comandi della radio, memorie, strumento ALC, panadapter, controllo della versione nuova e aggiornamenti automatici. Così la finestra resta ancora più bassa.</p>
+<h2 id="radio">Radio</h2>
+<ul>
+<li><strong>VFO A</strong> in grande, con il modo. <strong>Rotella sulle cifre</strong>: con il mouse su una cifra la rotella la fa salire o scendere, con riporto (vale anche per il VFO B).</li>
+<li>Casella <strong>Nuova QRG</strong> (Hz), modo, <strong>Imposta</strong>.</li>
+<li><strong>Passo di sintonia</strong> (da 1 Hz a 25 kHz) con i pulsanti ◀ ▶ (anche con la rotella sopra i pulsanti).</li>
+<li><strong>Bande</strong> da 160 m a 70 cm: un clic porta all'ultima frequenza e all'ultimo modo usati su quella banda (la prima volta a una frequenza tipica). La banda in uso è evidenziata.</li>
+<li><strong>VFO B</strong> su una riga con <strong>A/B</strong>, <strong>A=B</strong>, <strong>SPLIT</strong> e lo scostamento (−, valore, +). La spiegazione dello split è nel suggerimento del pulsante.</li>
+<li><strong>Potenza</strong> TX.</li>
+<li><strong>Comandi della radio</strong> (vedi <em>Radio, split e potenza</em>): NR, NB, NOTCH, COMP, ATT, PRE, AGC, SQL.</li>
+<li><strong>Memorie</strong> (vedi <em>Radio, split e potenza</em>).</li>
+</ul>
+<h2 id="strumenti-e-ptt">Strumenti e PTT</h2>
+<ul>
+<li><strong>S</strong>, <strong>Po</strong> (potenza in uscita), <strong>ROS</strong>, <strong>ALC</strong> (in trasmissione), <strong>Gain</strong> (guadagno TX della radio). La barra del ROS lampeggia con la protezione ROS.</li>
+<li>Spia <strong>RX/TX</strong>.</li>
+<li><strong>PTT</strong> «premi e tieni», anche con la barra spaziatrice. Sotto il PTT una riga dice da quanto dura la trasmissione e il <strong>tempo massimo</strong>, oppure perché la trasmissione <strong>non è permessa</strong> (solo ascolto, operatore alla radio). Quando non è permessa il pulsante è sbiadito e scrive «PTT NON PERMESSO».</li>
+<li>Sul client: metodo PTT e ritardo impostati sul server.</li>
+</ul>
+<h2 id="laltro-pc">L'altro PC</h2>
+<ul>
+<li>Client: elenco dei <strong>server abbinati</strong> e <strong>Abbina…</strong>.</li>
+<li>Nominativo, IP, ora di collegamento, latenza, livello dell'audio ricevuto.</li>
+<li>Riquadri richiudibili: <strong>Reti dei due PC</strong> (IPv4/IPv6, percorso dell'audio, versione dell'altro PC), <strong>Metodo PTT e CW</strong> (solo server), <strong>Schede audio del server</strong>.</li>
+</ul>
+<h2 id="schede">Schede</h2>
+<ul>
+<li><strong>Keyer</strong>: F1…F8 (WAV in fonia, macro in CW). Vedi <em>Keyer, messaggi WAV e macro CW</em>.</li>
+<li><strong>CW</strong>: compare in modo CW e si apre da sola; audio RX su una riga, pitch, larghezza, velocità, soglia, filtro della radio, cascata e decodificatore. F1…F8 funzionano anche da qui. Vedi <em>Modo CW</em>.</li>
+<li><strong>Audio</strong>: microfono e altoparlante, volumi, boost e livelli.</li>
+<li><strong>Collegamento</strong>: stato, latenza, jitter, pacchetti persi, buffer, broker MQTT e, sul server, il codice di riserva.</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Finestra-principale">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Italiano.html">IP-TRX-CTRL</a></li><li><a href="IT-Video-corso.html">Video corso</a></li><li><a href="IT-Programmi-digitali-e-pedale.html">Programmi digitali, pedale PTT e tasto CW</a></li><li><a href="IT-Porte-e-collegamento.html">Porte e collegamento</a></li><li><a href="IT-Panadapter.html">Panadapter della radio</a></li><li><a href="IT-Radio-split-e-potenza.html">Radio, split e potenza</a></li><li><a href="IT-Finestra-principale.html" aria-current=page>Finestra principale</a></li><li><a href="IT-Accesso-dal-browser.html">Accesso dal browser</a></li><li><a href="IT-Registri-e-risoluzione-dei-problemi.html">Registri e risoluzione dei problemi</a></li><li><a href="IT-Funzioni-nuove-della-0.3.7.html">Funzioni nuove della 0.3.7</a></li><li><a href="IT-Funzioni-nuove-della-0.3.6.html">Funzioni nuove della 0.3.6</a></li><li><a href="IT-Temi-di-colore.html">Temi di colore</a></li><li><a href="IT-Versioni-compatibili.html">Versioni compatibili</a></li><li><a href="IT-Funzioni-nuove-della-0.4.0.html">Funzioni nuove della 0.4.0</a></li><li><a href="IT-Funzioni-nuove-della-0.3.9.html">Funzioni nuove della 0.3.9</a></li><li><a href="IT-Abbinamento-e-MQTT.html">Abbinamento e ritrovo tramite MQTT</a></li><li><a href="IT-Audio-e-schede-audio-del-server.html">Audio e schede audio del server</a></li><li><a href="IT-Keyer-messaggi-WAV-e-macro-CW.html">Keyer: messaggi WAV e macro CW</a></li><li><a href="IT-Modo-CW.html">Modo CW</a></li><li><a href="IT-Collegamento-TCI.html">Collegamento TCI</a></li><li><a href="IT-Piattaforme-e-compilazione.html">Piattaforme e compilazione</a></li><li><a href="IT-Licenze.html">Licenze dei componenti di terze parti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

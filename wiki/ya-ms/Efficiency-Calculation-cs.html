@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Výpočet účinnosti – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Výpočet účinnosti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<meta property="og:title" content="Výpočet účinnosti – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../cs/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../cs/#news">Novinky</a>
+    <a href="../../cs/#programmi">Programy</a>
+    <a href="../../cs/#download">Download</a>
+    <a href="../../cs/#video">Videa</a>
+    <a href="../../cs/#contatti">Kontakty</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Barvy" title="Barvy"><option value="notte">Noc</option><option value="nero">Černá</option><option value="blu">Modrá</option><option value="verde">Zelená</option><option value="viola">Fialová</option><option value="chiaro">Světlá</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html" selected>Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../cs/">Domů</a> › <a href="../../cs/#programmi">Programy</a> › <a href="../../cs/programs/ya-ms.html">YA-MS</a> › <a href="Home-cs.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="výpočet-účinnosti">Výpočet účinnosti</h1>
+<p><em>Karta: Předpovědní výpočet › Výpočet účinnosti.</em></p>
+<p><strong>Nastavení › Volby účinnosti</strong>: Tyto volby platí pro všechny výpočty účinnosti v programu: 24hodinovou tabulku a graf, souhrnná pole, předpovědi a ověření na spotech.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Výpočet účinnosti"></a></p>
+<p><strong>Účinnost</strong> roje udává v procentech, nakolik poloha jeho radiantu umožňuje odrazy na <strong>vaší</strong> trase. Koncept pochází od Ilkky <strong>OH5IY</strong> (MS-Soft) a přebírá ho článek Cerrotta–Sartori: maximum účinnosti se neshoduje s vizuálním maximem (ZHR), protože závisí na tom, kde je radiant vzhledem k oběma stanicím. MCG_MS od DL5MCG uplatňuje stejnou myšlenku na čtyři pevné směry; YA-MS ji počítá pro <strong>skutečnou trasu</strong> mezi oběma lokátory.</p>
+<p>Tato karta ji ukazuje hodinu po hodině pro den zvolený v <em>Datum výpočtu (UTC)</em> (hodnoty v půl každé hodiny).</p>
+<h2 id="přehledové-karty">Přehledové karty</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Karta</th>
+<th>Obsah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NEJLEPŠÍ DOBA DNE</strong></td>
+<td>Hodina s nejvyšším indexem trasy, index a převažující strana (A/B s jejím %)</td>
+</tr>
+<tr>
+<td><strong>NEJPŘÍZNIVĚJŠÍ ROJ</strong></td>
+<td>Roj s největším ZHR × účinnost za den, jeho účinnost, hodina a strana a <strong>nejlepší směr</strong> (azimut radiantu +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>NYNÍ · ZA 1, 3, 6, 12 A 24 HOD.</strong></td>
+<td>pro každý horizont průměr hodiny, která tam začíná (čtyři vzorky): index trasy, převládající strana, roj s největším příspěvkem a, jsou-li radarová data, odrazy za hodinu z experimentální předpovědi. V NYNÍ se bez radarových dat zobrazí doporučený Hot. Aktualizuje se každou minutu.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tyto rámečky jsou v pásu pod řádkem času, nad záložkami, vždy viditelné i se sbalenými řádky příkazů: vlevo dva rámečky zvoleného dne, pak šest horizontů předpovědi, které začínají teď.</p>
+<p>Pod kartami pruh vysvětluje písmena A a B (viz níže).</p>
+<h2 id="graf">Graf</h2>
+<p><em>Hodinová účinnost pro … dne … (UTC, hodnoty v půl hodiny).</em> Až pro pět rojů: účinnost v % jako plná čára a vzorec DH9GCD jako tečkovaná čára stejné barvy; <strong>index trasy</strong> jako modré sloupce na pravé stupnici.</p>
+<h2 id="hodinová-tabulka">Hodinová tabulka</h2>
+<p>Jeden řádek pro každý roj aktivní v daný den (seřazeno podle ZHR), 24 sloupců pro hodiny (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Buňka</th>
+<th>Význam</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>účinnost 63 %, většina odrazů ze strany <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>účinnost 41 %, strana <strong>B</strong></td>
+</tr>
+<tr>
+<td>prázdná</td>
+<td>účinnost pod 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>radiant je v tu hodinu z vaší stanice <strong>výše než 70°</strong> (příliš vysoko)</td>
+</tr>
+<tr>
+<td>žlutý text</td>
+<td>účinnost ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>vlevo</strong> při pohledu od vaší stanice k DX stanici (zóna Hot A); <strong>B</strong> = <strong>vpravo</strong> (zóna Hot B). Vyplatí se natočit anténu o <strong>10–30° k této straně</strong> (side-scatter, článek Cerrotta–Sartori).</li>
+<li><strong>Světle modré řádky</strong> (<em>DH9GCD %</em>, pod každým rojem): vzorec DH9GCD pro srovnání.</li>
+<li><strong>Řádek Σ</strong>: <em>Index trasy (ZHR×úč.)</em>.</li>
+<li><strong>Oranžový řádek</strong> (<em>Předpověď … MHz (odr./hod)</em>): experimentální předpověď pro hodiny, pro které existuje (dnes a část zítřka).</li>
+</ul>
+<h2 id="model">Model</h2>
+<p>Všechny kroky jsou v <a href="Efficiency-Explanation-cs.html">manuálu výpočtů</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, kapitola 5). Ve zkratce:</p>
+<p><strong>1. Zrcadlový odraz.</strong> Stopa pošle signál z A do B, jen pokud je tečnou k elipsoidu s ohnisky v A a B (McKinley 1961). Stopy roje jsou rovnoběžné se směrem radiantu ŝ (článek; McKinley). Pro každý bod P vrstvy E, s jednotkovými vektory směrem ke stanicím:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Stejný zákon je základem QTFGUI od DJ5HG a jeho textu <em>„Die Geometrie von Meteorscatterverbindungen“</em> (2004): stopa rozptyluje na kužel, jehož osou je stopa, a slyší ji jen přijímač ležící na kuželu. U ideální stopy je stěna kuželu velmi tenká (zářič dlouhý tisíce vlnových délek); program přijímá podmínku s gaussovskou tolerancí σ = 0,05 rad (asi 3°), která zastupuje to, co ideální kužel nevidí: rozptyl radiantů roje (0,3–1,4° naměřeno GMN), stopy ohnuté větrem a jejich konečnou délku – <em>volba programu</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Váha každého bodu.</strong> Výkon podhusté stopy (McKinley; ITU-R P.843, rov. 3), φ = polovina úhlu rozptylu (omezená na 85°, <em>volba</em>), β = úhel mezi stopou a rovinou šíření A-P-B, p̂ = jednotková normála této roviny:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>Volba „Úhel β mezi stopou a trasou (úplný McKinley)“</strong> (ve výchozím stavu zapnuto, opatrné nastavení). Zapnuto: stopy křížící rovinu šíření mají o 10–15 dB menší váhu než ty, které v ní leží, takže žádná stopa není přeceněna. Vypnuto: každá stopa se váží, jako by ležela v rovině (β = 0, váha s cos²φ), jako do verze 1.6. <em>Ověření:</em> na trase 1000 km je bez β nejlepší azimut radiantu 15°–90° od trasy v závislosti na elevaci radiantu (30° při radiantu ve 30°, kolmo při radiantu v 60°) a kolmý radiant má při elevaci 30° hodnotu 67 %; s β je nejlepší radiant vždy podél trasy a kolmý klesne na 15 %. S β se pravidlo nejlepšího směru SM6FHZ / DH9GCD ztrácí; β zůstává volbou, ve výchozím stavu zapnutou, protože dává nejopatrnější hodnoty, a jejím vypnutím se pravidlo vrátí.</p>
+<p>Počet meteorů dopadajících do bodu je úměrný sinu elevace radiantu v tomto bodě (ŝ·û_P), což je stejná korekce, jakou IMO používá pro ZHR.</p>
+<p><strong>Volba „Delší stopy při nízkém radiantu (DJ5HG)“</strong> (zaškrtávací políčko nad grafem, ve výchozím stavu vypnuto, s nápovědou): DJ5HG poznamenává, že při nízkém radiantu dopadá méně meteorů na km², ale stopy jsou delší (užitečných až 100 km) a častěji splňují zákon odrazu. Při zapnuté volbě se váha změní na min(sin El, 15/100): užitečná tloušťka vrstvy, 15 km, dělená sinem elevace dává délku stopy, omezenou na 100 km. Nad asi 9° se oba efekty vyruší. Při vypnuté volbě zůstává výpočet opatrný.</p>
+<p>Styl předpovědi, na stejném řádku: „Opatrný“ (výchozí: každá volba drží očekávání nízko), „Agresivní“ (každá volba míří k příznivému případu, vždy s publikovanými zdroji) a „Smíšený…“, který otevře okno pro volbu po skupinách jevů a upozorní na málo soudržné mixy. Procenta jsou vztažena k nejlepšímu směru trasy ve zvoleném stylu: mezi různými styly se porovnávají dB.</p>
+<p><strong>3. Součet a procenta.</strong> Body po 15 km ve výšce stop, viděné oběma stanicemi nad obzorem a vážené svislým diagramem obou antén (políčko <em>diagram antény</em>, ve výchozím stavu zapnuté; vypnuté jen body nad elevací laloku) (<em>volba</em>). 100 % je nejvýhodnější poloha radiantu pro tuto trasu:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F se počítá jednou pro každou trasu na mřížce směrů (azimut po 5°, elevace po 2,5°) a interpoluje se.</p>
+<p><strong>Účinnost v dB (reference DJ5HG).</strong> Procenta se vztahují jen k nejlepší poloze radiantu pro danou trasu. Pro porovnání různých tras program udává také účinnost v dB vzhledem k pevné referenci DJ5HG: 0 dB je maximum trasy sever–jih o délce 1000 km přes rovník s radiantem na nebeském rovníku v době rovnodennosti, vypočtené se stejnou výškou a vahami. DJ5HG uvádí přesnost svých hodnot lepší než 6 dB.</p>
+<p><strong>4. Strana a index.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>Písmeno v tabulce je strana s větším podílem. <em>Volby programu (manuál, rov. 32–33).</em></p>
+<h2 id="srovnání-s-dh9gcd">Srovnání s DH9GCD</h2>
+<p>Primárními zdroji pro nejlepší směr jsou Eshleman &amp; Mlodnosky a Meeks &amp; James (Proc. IRE, 1957), Hines (1955) a jeho experimentální ověření Forsythem, Hinesem a Voganem (1955): užitečné jsou jen radianty na polokružnici oblohy kolmé na osu úhlu rozptylu, počet stop roste se sin El a v blízkosti středu trasy padají užitečné stopy asi H·tan El stranou, na stranu opačnou k radiantu. DJ5HG přidává výhradu: při <strong>nízkém</strong> radiantu přesně podél trasy dává McKinleyho vzorec silné signály (Hamburk–Narvik, Kvadrantidy, asi 19 UTC), takže „radiant rovnoběžný s trasou = téměř nula“ platí jen pro vysoký radiant; program zůstává opatrný a zobrazuje varování <em>NÍZKÝ RADIANT PODÉL TRASY</em>.</p>
+<p>Nezávislé ověření: vzorec nejlepšího směru od <strong>DH9GCD</strong>, který uvádí <strong>DF5HC</strong> (konference DARC, leden 2018) – nemá publikovaný primární zdroj – kde El a Az jsou elevace a azimut radiantu viděné z vaší stanice a P azimut DX stanice:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Maxima dosahuje s radiantem ve 45° a kolmo na trasu. DF5HC považuje radiant pod 20° za příliš nízký a <strong>nad 70° za příliš vysoký</strong>: tyto hodiny dostanou v tabulce ↑ a na <a href="Sky-View-cs.html#varov%c3%a1n%c3%ad">Nebeské klenbě</a> se zobrazí varování. Vzorec ignoruje vzdálenost a výšky, ale je to dobrá reference.</p>
+<h2 id="ověření">Ověření</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ověření</th>
+<th>Výsledek</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pravidlo SM6FHZ (VUSHF 2025): nejlepší trasa kolmá na azimut radiantu, směr = az radiantu ±90°, tolerance ±40–50°</td>
+<td>Model ho reprodukuje; s radiantem rovnoběžným s trasou a vysoko na obloze je účinnost téměř nulová</td>
+</tr>
+<tr>
+<td>QTFGUI od DJ5HG, Hamburk JO53IM – Barcelona, Kvadrantidy, 4. ledna (příklad z jeho manuálu)</td>
+<td>QTFGUI: 07:00 směr 252°, −8 dB; 08:00 žádná zóna odrazu; 09:00 směr 168°, −4 dB. YA-MS (výška 102 km jako QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Všechny tři metody vidí díru v 08:00, s radiantem téměř v zenitu</td>
+</tr>
+<tr>
+<td>Křivky DJ5HG (<em>Die Geometrie…</em>, Bild 8–9: z Hamburku a Mnichova, Kvadrantidy, 4. ledna; odečteno z grafu, asi ±0,5 dB a ±15 min) oproti automatickému testu <code>--prova-dj5hg</code> (jedna hodnota za hodinu)</td>
+<td>Časování: díra s radiantem blízko zenitu připadá na stejné hodiny (Barcelona 07:30–08:30 vs 07–09; Sofie 06:36–07:48 vs 07–08; Narvik 07–08:30 vs 07–09); Moskva je v obou případech zavřená 03–10, otevřená z Hamburku do asi 02:30 a z Mnichova do asi 00:30, jak píše DJ5HG. Směry: rozdíl 2–10°. Úrovně a tvar při 102 km (průměrný a RMS rozdíl od křivek): bez β, bez delších stop −1,6 / 4,0 dB; delší stopy +1,1 / 4,6 dB; β −5,4 / 6,2 dB, ale s nejlepším tvarem (3,0 dB po odečtení průměru, vs 3,6): objeví se hluboká minima při nízkém radiantu (Barcelona −15,6 dB v 17 vs −16 dB v 19:36; Sofie −18,5 dB ve 20 vs −14 dB). β a delší stopy (<em>Jako DJ5HG</em>) −2,2 / 4,7 dB; opatrné nastavení (výška z radaru 89,5 km, β zapnuto, bez delších stop) −6,9 / 7,6 dB, tvar 3,3 dB. Bez β ukazuje YA-MS jen slabě minimum s radiantem nízko a téměř rovnoběžným s trasou (−8,6 a −10,4 dB): to je právě výhrada DJ5HG, odtud varování</td>
+</tr>
+<tr>
+<td>Vzorkování po 5 km místo 15 km</td>
+<td>procenta se změní o méně než 0,3 bodu</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Dokumentace MS-Soft 5.2 definuje účinnost OH5IY jako relativní index jen pro podhusté stopy, se dvěma faktory (elevace radiantu, nejlépe asi 45°, a úhel k trase, nejlépe 90°) a s minimem ručně zvýšeným na 20 % pro přehusté stopy; vzorec není publikován. MCG_MS ji počítá pro čtyři pevné směry a s lokátorem DX pro skutečnou trasu. Model uvažuje jen podhusté stopy s izotropními anténami; přehusté záblesky a sporadické pozadí nejsou v účinnosti zahrnuty (sporadické pozadí představuje tok z radaru). Od verze 1.8.1 se při zapnutém políčku «diagram antény» použije svislý diagram antén; v azimutu zůstávají antény izotropní.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-cs">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-cs.html">YA-MS – předpovědi pro meteor scatter a účinnost rojů v reálném čase</a></li><li><a href="Installation-cs.html">Instalace</a></li><li><a href="Getting-Started-cs.html">První kroky</a></li><li><a href="Video-cs.html">Prezentační video</a></li><li><a href="Live-Traffic-cs.html">Provoz živě</a></li><li><a href="Radar-Flux-cs.html">Tok z radaru</a></li><li><a href="GRAVES-Radar-cs.html">Radar GRAVES</a></li><li><a href="Data-Collection-cs.html">Sběr dat</a></li><li><a href="Sky-View-cs.html">Nebeská klenba</a></li><li><a href="Geometry-and-Path-Loss-cs.html">Geometrie a útlum</a></li><li><a href="Efficiency-Calculation-cs.html" aria-current=page>Výpočet účinnosti</a></li><li><a href="Experimental-Forecasts-cs.html">Experimentální předpovědi</a></li><li><a href="Live-Showers-cs.html">Roje živě</a></li><li><a href="Showers-cs.html">Roje</a></li><li><a href="Grid-Square-Map-cs.html">Mapa čtverců</a></li><li><a href="Sources-cs.html">Zdroje</a></li><li><a href="European-Radar-Map-cs.html">Mapa evropských radarů</a></li><li><a href="Efficiency-Explanation-cs.html">Vysvětlení výpočtu účinnosti</a></li><li><a href="Settings-and-Data-Folder-cs.html">Nastavení a datová složka</a></li><li><a href="Troubleshooting-FAQ-cs.html">Řešení problémů a FAQ</a></li><li><a href="Operating-Links-cs.html">Praktické odkazy</a></li><li><a href="Credits-and-Thanks-cs.html">Autorství a poděkování</a></li><li><a href="Contributing-and-Contacts-cs.html">Spolupráce a kontakty</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Skupina na Facebooku</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../cs/privacy.html">Soukromí a cookies</a><button type="button" class="cambia-consenso">Změnit volbu cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Mohu počítat návštěvy?</strong><p>Díky cookies Google Analytics vidím, ze kterých zemí návštěvy přicházejí a které programy se stahují. Zapnu je jen s vaším souhlasem. Pokud odmítnete, web i stahování fungují stejně. <a href="../../cs/privacy.html">Soukromí a cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Odmítnout</button><button type="button" id="consenso-si">Přijmout</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

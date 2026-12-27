@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Other programs: AirScout, FT8, loggers – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Other programs: AirScout, FT8, loggers">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-en.html">
+<meta property="og:title" content="Other programs: AirScout, FT8, loggers – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Altri-programmi-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Altri-programmi.html">Italiano</option><option value="Altri-programmi-en.html" selected>English</option><option value="Altri-programmi-fr.html">Français</option><option value="Altri-programmi-de.html">Deutsch</option><option value="Altri-programmi-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ya-rot.html">YA-ROT</a> › <a href="Home-en.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="other-programs-airscout-ft8-loggers">Other programs: AirScout, FT8, loggers</h1>
+<p><img loading="lazy" src="immagini/17-impostazioni-udp-ft8.png" alt="Impostazioni, UDP e FT8"></p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>Port</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>AirScout</strong></td>
+<td>UDP 9872</td>
+<td>follows aircraft for aircraft scatter, also <strong>without an elevation rotator</strong></td>
+</tr>
+<tr>
+<td><strong>Win-Test</strong> (also AirScout in Win-Test mode)</td>
+<td>UDP 9871</td>
+<td>SETAZIMUTH</td>
+</tr>
+<tr>
+<td><strong>PstRotator UDP</strong> (loggers, trackers, SatDump…)</td>
+<td>UDP 12000</td>
+<td><code>&lt;PST&gt;&lt;AZIMUTH&gt;…&lt;/AZIMUTH&gt;&lt;/PST&gt;</code>, ELEVATION, STOP, QRA; replies to AZ? and EL? on port 12001</td>
+</tr>
+<tr>
+<td><strong>N1MM Logger+</strong></td>
+<td>UDP 12040</td>
+<td>rotator messages (goazi, stop)</td>
+</tr>
+<tr>
+<td><strong>WSJT-X, JTDX, MSHV</strong></td>
+<td>UDP 2237 (off by default)</td>
+<td>DX Call, DX Grid and dial frequency from the Status message</td>
+</tr>
+<tr>
+<td><strong>WSJT-X, JTDX, NBMODES-IC8TEM, MSHV</strong></td>
+<td>status files</td>
+<td><code>wsjtx_status.txt</code> and <code>mshv_status.txt</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="airscout">AirScout</h2>
+<p>In AirScout open <strong>Options › Track</strong>:</p>
+<ol>
+<li>as UDP output choose <strong>"AirScout"</strong> (port 9872) or <strong>"Win-Test"</strong> (port 9871);</li>
+<li>enable tracking.</li>
+</ol>
+<p>AirScout also sends azimuth alone, so YA-ROT turns the antenna after the aircraft even without an elevation module.</p>
+<h2 id="ft8-programs">FT8 programs</h2>
+<p>When you double-click a decode in WSJT-X, JTDX, NBMODES-IC8TEM or MSHV, the program writes the DX callsign and locator to its status file.</p>
+<ul>
+<li>YA-ROT reads the file every second, shows the station in green on the map and, with <strong>"Turn towards the chosen station"</strong>, turns the antenna. Forbidden sectors and range are respected.</li>
+<li>If the locator is missing, it is looked up in CALL3.TXT.</li>
+<li>The frequency in the file selects the <strong>band relays</strong> (see Relay board).</li>
+<li>WSJT-X, JTDX and NBMODES files are found automatically in the temporary folder. For <strong>MSHV</strong> add the folder of its <code>mshv_status.txt</code> in the settings.</li>
+</ul>
+<p>UDP listening on port 2237 is off by default, so as not to take packets away from other programs. If you switch it on, you can use a multicast address such as 224.0.0.1 to share the port.</p>
+<p>With <strong>"Accept commands"</strong> off, YA-ROT shows what arrives but does not move the antenna.</p>
+<h2 id="external-control-via-rotctld-hamlib">External control via rotctld (Hamlib)</h2>
+<p>YA-ROT acts as a rotctld server on TCP port 4533 (Settings › UDP and FT8): Gpredict, rotctl -m 2, SatDump, Log4OM, CQRLOG and other Hamlib programs read the position and command the rotator, whatever it is. In Gpredict: Edit › Preferences › Interfaces › Rotators, host localhost, port 4533. Commands: p, P az el, S, K, M, _, \dump_state. By default it accepts only this PC; there is an option for the local network. If the rotator itself is a rotctld on port 4533 of this PC, YA-ROT uses 4534.</p>
+<p><a href="Home-en.html">Home</a> · 🇮🇹 <a href="Altri-programmi.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Altri-programmi-en">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-en.html">YA-ROT (English)</a></li><li><a href="Installazione-en.html">Installation</a></li><li><a href="Primo-avvio-en.html">First start</a></li><li><a href="Strisce-en.html">Strips and modules</a></li><li><a href="Mappa-en.html">The map</a></li><li><a href="Zone-en.html">Pointing zones</a></li><li><a href="Antenne-en.html">Antennas on the rotator</a></li><li><a href="Rotori-en.html">Rotators</a></li><li><a href="Limiti-e-overlap-en.html">Limits, overlap and horizon</a></li><li><a href="Inseguimento-en.html">Tracking: Moon, Sun, satellites, radio sources</a></li><li><a href="Propagazione-en.html">Propagation</a></li><li><a href="Altri-programmi-en.html" aria-current=page>Other programs: AirScout, FT8, loggers</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-en.html">Relay board</a></li><li><a href="Beacon-en.html">Beacons</a></li><li><a href="Memorie-en.html">Memories, parking, calibration, keys</a></li><li><a href="Aiuto-en.html">Help and PDF manual</a></li><li><a href="CALL3.TXT-en.html">CALL3.TXT</a></li><li><a href="Dati-e-file-en.html">Data and files</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

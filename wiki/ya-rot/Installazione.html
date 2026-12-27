@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installazione – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Installazione">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Installazione.html">
+<meta property="og:title" content="Installazione – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Installazione.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Installazione.html" selected>Italiano</option><option value="Installazione-en.html">English</option><option value="Installazione-fr.html">Français</option><option value="Installazione-de.html">Deutsch</option><option value="Installazione-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="installazione">Installazione</h1>
+<p>Scarica il pacchetto giusto dalla pagina <a href="https://github.com/ic8tem/YA-ROT/releases">Releases</a>.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Cosa scaricare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10/11</td>
+<td><code>YA-ROT-&lt;versione&gt;-windows-x64-setup.exe</code>, oppure lo zip <code>-portatile</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1</td>
+<td><code>-windows7-x64-setup.exe</code> o <code>-windows7-x86-setup.exe</code></td>
+</tr>
+<tr>
+<td>Mac Apple Silicon / Intel</td>
+<td><code>-mac-apple-silicon.dmg</code> / <code>-mac-intel.dmg</code></td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint</td>
+<td><code>ya-rot_&lt;versione&gt;_amd64.deb</code></td>
+</tr>
+<tr>
+<td>Fedora, openSUSE</td>
+<td><code>.x86_64.rpm</code></td>
+</tr>
+<tr>
+<td>Arch, Manjaro</td>
+<td><code>.pkg.tar.zst</code></td>
+</tr>
+<tr>
+<td>Qualsiasi Linux</td>
+<td><code>.AppImage</code> o <code>-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi</td>
+<td><code>_arm64.deb</code> (64 bit) o <code>_armhf.deb</code> (32 bit)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Windows</strong>: l'installatore mette il programma in <code>C:\YA-ROT</code> e non chiede diritti di amministratore.</li>
+<li><strong>Mac</strong>: trascina la cartella YA-ROT in Applicazioni. Al primo avvio fai tasto destro su YA-ROT.app › Apri, perché il programma non è firmato da Apple.</li>
+<li><strong>Linux</strong>: i pacchetti installano in <code>/opt/YA-ROT</code> con la voce nel menu. Per usare la porta seriale aggiungi il tuo utente al gruppo <code>dialout</code>:</li>
+</ul>
+<pre><code>sudo usermod -aG dialout $USER
+</code></pre>
+<h2 id="compilare-dai-sorgenti">Compilare dai sorgenti</h2>
+<p>Serve il .NET 8 SDK.</p>
+<ul>
+<li>Windows: <code>compila.bat</code>, oppure <code>avvia.bat</code> che compila al primo avvio. Per Windows 7: <code>compila_win7.bat</code>.</li>
+<li>Linux, Raspberry, Mac: <code>./compila.sh</code>.</li>
+</ul>
+<h2 id="aggiornamento-automatico">Aggiornamento automatico</h2>
+<p>YA-ROT controlla ogni 5 minuti se c'è una versione nuova. Dopo l'installazione si chiude e si riapre da solo (Windows, Linux e Mac), aspettando che la copia vecchia abbia finito, parcheggio compreso.</p>
+<h2 id="parametri-da-riga-di-comando">Parametri da riga di comando</h2>
+<p>Si avvia per esempio da terminale con <code>YA-ROT --help</code>.</p>
+<ul>
+<li><code>--help</code>, <code>-h</code>: elenco dei parametri</li>
+<li><code>--version</code>, <code>-v</code>: solo la versione</li>
+<li><code>--view-cfg</code>: dove stanno impostazioni, log e file di dati, rotore e porte seriali trovate</li>
+<li><code>--force-setup</code>: riapre la prima configurazione all'avvio (le impostazioni restano e sono già compilate)</li>
+<li><code>--istanza N</code>, <code>-i N</code>: istanza numero N, con impostazioni e porte UDP sue (se è già aperta, torna davanti)</li>
+<li><code>--nuova-istanza</code>: apre un'istanza nuova col primo numero libero, per un rotore indipendente</li>
+</ul>
+<p>Su Windows il testo compare nella finestra del prompt dei comandi da cui si lancia il programma. La prima configurazione si rifà anche da Impostazioni › Stazione › «Rifai la prima configurazione…».</p>
+<h2 id="avvio-automatico-con-il-sistema-operativo">Avvio automatico con il sistema operativo</h2>
+<p>Dalla 1.0, in <strong>Impostazioni › Viste e moduli</strong> c'è «Avvia YA-ROT con il sistema operativo». Non servono permessi di amministratore:</p>
+<ul>
+<li><strong>Windows</strong>: voce dell'utente in Esecuzione automatica (si vede anche in Gestione attività › App di avvio);</li>
+<li><strong>Linux</strong>: file <code>~/.config/autostart/ya-rot.desktop</code> (KDE, GNOME, XFCE, LXQt, Cinnamon, MATE), anche con l'AppImage;</li>
+<li><strong>Mac</strong>: <code>~/Library/LaunchAgents/com.ic8tem.ya-rot.plist</code>.</li>
+</ul>
+<p>Dalla 1.0.7 la voce è solo della prima istanza: all'avvio del sistema parte la prima, che poi avvia le altre istanze configurate (con un rotore proprio). Le voci <code>ya-rot-2</code>, <code>ya-rot-3</code>… scritte dalle versioni precedenti si cancellano da sole. Togliendo la spunta la voce si cancella.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html" aria-current=page>Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

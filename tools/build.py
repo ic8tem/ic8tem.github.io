@@ -138,13 +138,20 @@ I = {l: load(l) for l in LANGS}
 
 # ---------- scelta sui cookie e pagina privacy (aggiunta Claude 24/12/2026) ----------
 # testi in tools/consenso/<lingua>.txt, una voce per riga nell'ordine di CONS_KEYS; privacy.html esiste in ogni lingua
-PRIVACY_DATE = "24/12/2026"  # da aggiornare quando cambia il testo dell'informativa
+PRIVACY_DATE = "27/12/2026"  # da aggiornare quando cambia il testo dell'informativa
 CONS_KEYS = ["title", "text", "no", "yes", "link", "change", "intro", "upd", "who_h", "who", "what_h", "what", "li1", "li2", "li3", "li4",
              "what2", "ck_h", "ck_ga", "ck_choice", "ck_lang", "chg_h", "chg", "rec_h", "rec", "rec_l", "oth_h", "oth", "rig_h", "rig"]
 for l in LANGS:
     lines = open(f"tools/consenso/{l}.txt", encoding="utf-8").read().strip().split("\n")
     if len(lines) != len(CONS_KEYS) or not all(x.strip() for x in lines): raise ValueError(f"tools/consenso/{l}.txt: {len(lines)} righe, ne servono {len(CONS_KEYS)}")
     I[l].update({"c_" + k: v.strip() for k, v in zip(CONS_KEYS, lines)})
+# palette dei colori (aggiunta Claude 27/12/2026): nomi e voce dell'informativa in tools/palette.txt, scelta nel cookie «palette» (assets/tema.js)
+PAL = {x.split("|")[0]: x.strip().split("|")[1:] for x in open("tools/palette.txt", encoding="utf-8") if x.strip()}
+if set(PAL) != set(LANGS) or any(len(v) != 8 for v in PAL.values()): raise ValueError("tools/palette.txt incompleto")
+for l in LANGS: I[l]["pal_ck"] = PAL[l][7]
+def temasel(l):
+    return (f'<select class="langsel temasel" aria-label="{html.escape(PAL[l][0])}" title="{html.escape(PAL[l][0])}">'
+            + "".join(f'<option value="{v}">{html.escape(n)}</option>' for v, n in zip(("notte", "nero", "blu", "verde", "viola", "chiaro"), PAL[l][1:7])) + "</select>")
 def consenso(l, root):  # (link nel piè di pagina, banner con lo script)
     c = lambda k: html.escape(I[l]["c_" + k])
     priv = f'{root}{"" if l == "it" else l + "/"}privacy.html'
@@ -157,13 +164,19 @@ for l in LANGS:
     root = "" if l == "it" else "../"
     opts = "".join(f'<option value="{root}{"" if x == "it" else x + "/"}privacy.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
     alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}privacy.html">' for x in LANGS)
-    out = (PRIV.replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{ROOT}}", root).replace("{{DATE}}", PRIVACY_DATE)
+    out = (PRIV.replace("{{temasel}}", temasel(l)).replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{ROOT}}", root).replace("{{DATE}}", PRIVACY_DATE)
                .replace("{{LANGOPTS}}", opts).replace("{{ALTERNATES}}", alts).replace("{{CONSENSO}}", "\n".join(consenso(l, root))))
     out = re.sub(r"\{\{(\w+)\}\}", lambda m: html.escape(I[l][m.group(1)]), out)
     dest = "privacy.html" if l == "it" else f"{l}/privacy.html"
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     open(dest, "w", encoding="utf-8").write(out)
 print("privacy.html x", len(LANGS))
+
+# ---------- wiki dei programmi copiati da GitHub (aggiunta Claude 27/12/2026) ----------
+import sys
+sys.path.insert(0, "tools"); import wiki
+wiki.temasel = temasel
+WIKI = wiki.build(I, LANGS, RTL, consenso, {p[2] for p in PROGS})
 
 # ---------- program pages, one per language ----------
 # Body: src/readmes/<lang>/<file>.md (translation, first line "<!-- src: <sha1 of the English README> -->"),
@@ -194,11 +207,12 @@ for fname, repo, slug, title, tag in PROGS:
         path = "" if l == "it" else f"{l}/"
         opts = "".join(f'<option value="{"../../" if l != "it" else "../"}{"" if x == "it" else x + "/"}programs/{slug}.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
         alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}programs/{slug}.html">' for x in LANGS)
-        out = (PAGE.replace("{{TITLE}}", html.escape(title)).replace("{{TAG}}", html.escape(t.get(f"tag_{slug}", tag)))
+        wk = WIKI.url(repo, "Home", l, "../" if l == "it" else "../../")
+        out = (PAGE.replace("{{temasel}}", temasel(l)).replace("{{WIKI}}", f'<a class="btn" href="{wk}">📖 Wiki</a>' if wk else "").replace("{{TITLE}}", html.escape(title)).replace("{{TAG}}", html.escape(t.get(f"tag_{slug}", tag)))
                    .replace("{{REPO}}", repo).replace("{{SLUG}}", slug).replace("{{NOTE}}", f'<p class="note">{note}</p>')
                    .replace("{{LANG}}", l).replace("{{DIR}}", "rtl" if l in RTL else "ltr").replace("{{PATH}}", path)
                    .replace("{{ROOT}}", "../" if l == "it" else "../../").replace("{{CONSENSO}}", "\n".join(consenso(l, "../" if l == "it" else "../../")))
-                   .replace("{{LANGOPTS}}", opts).replace("{{ARTDIR}}", artdir).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", prep(md, repo)))
+                   .replace("{{LANGOPTS}}", opts).replace("{{ARTDIR}}", artdir).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", WIKI.rewrite(prep(md, repo), l, "../" if l == "it" else "../../")))
         out = re.sub(r"\{\{(\w+)\}\}", lambda m: e(m.group(1)), out)
         dest = f"{path}programs/{slug}.html"
         os.makedirs(os.path.dirname(dest), exist_ok=True)
@@ -213,7 +227,7 @@ for slug, tk, dk in ARTICLES:
         t = I[l]; path = "" if l == "it" else f"{l}/"; up = "../" if l == "it" else "../../"
         opts = "".join(f'<option value="{up}{"" if x == "it" else x + "/"}articoli/{slug}.html"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in ("it", "en"))
         alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}articoli/{slug}.html">' for x in ("it", "en"))
-        out = (ART.replace("{{TITLE}}", html.escape(t[tk])).replace("{{DESC}}", html.escape(t[dk])).replace("{{SLUG}}", slug)
+        out = (ART.replace("{{temasel}}", temasel(l)).replace("{{TITLE}}", html.escape(t[tk])).replace("{{DESC}}", html.escape(t[dk])).replace("{{SLUG}}", slug)
                   .replace("{{LANG}}", l).replace("{{DIR}}", "ltr").replace("{{PATH}}", path).replace("{{ROOT}}", up).replace("{{CONSENSO}}", "\n".join(consenso(l, up)))
                   .replace("{{LANGOPTS}}", opts).replace("{{ALTERNATES}}", alts).replace("{{BODY}}", open(f"src/articles/{slug}.{l}.html", encoding="utf-8").read()))
         out = re.sub(r"\{\{(\w+)\}\}", lambda m: html.escape(t[m.group(1)], quote=False), out)
@@ -233,7 +247,8 @@ _NBM = "ca da de en es et fr hr hu it ja lv pl pt pt_BR ru sv tr uk zh zh_TW".sp
 MANUALS = {
     "nbmodes-ic8tem": [("man_user", {m.replace("_", "-").lower(): f"NBMODES-manuale-{m}.pdf" for m in _NBM}),
                        ("man_wp", {"en": "NBMODES-manuale-wp-en.pdf", "it": "NBMODES-manuale-wp-it.pdf"}),
-                       ("man_dec", {"it": "DECODIFICA-MODI.pdf"})],
+                       ("man_dec", {"it": "DECODIFICA-MODI.pdf"}),
+                       ("nq65bes_h", {m: f"Q65-BESSEL-{m}.pdf" for m in ("it", "en", "de")})],
     "ya-nec": [("man_user", {"it": "Manuale_d_uso.pdf"}), ("man_calc", {"it": "Manuale_di_calcolo_e_delle_fonti.pdf"}),
                ("man_cit", {"it": "Citazioni.pdf"})],
     "ya-rot": [("nyarot100_r", {"it": "YA-ROT-Raspberry-server.pdf"}), ("nyarot100_a", {"it": "YA-ROT-Arduino-ESP32.pdf"})],
@@ -289,6 +304,7 @@ for l in LANGS:
         dl = "".join(f'<a href="https://github.com/ic8tem/{repo}/releases/download/{rtag}/{f}">⬇️ {lab}</a>' for lab, f in files)
         allsys = e("ela_bsd") if repo == "E-LAYER-ANALYZER" else e("all_sys")
         links = (f'<a href="programs/{slug}.html">{e("full_desc")}</a><a href="?p={repo}#download">{e("all_files")}</a><a href="https://github.com/ic8tem/{repo}">GitHub</a>'
+                 + (f'<a href="{WIKI.url(repo, "Home", l, root)}">📖 Wiki</a>' if WIKI.url(repo, "Home", l, root) else "")
                  + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + manual_links(slug, l, root, e) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
         img = f'<img loading="lazy" src="{root}assets/shots/{slug}.jpg" alt="{name}">'
         b0, b1, _, _, badge = BANDPLAN[repo]
@@ -308,7 +324,7 @@ for l in LANGS:
     out = TPL
     fontlink = f'<link rel="stylesheet" href="{root}assets/fonts/plex.css?v=1">'
     clink, cbox = consenso(l, root)
-    rep = {"fontlink": fontlink, "CONSENSO_LINK": clink, "CONSENSO_BOX": cbox, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT,
+    rep = {"temasel": temasel(l), "fontlink": fontlink, "CONSENSO_LINK": clink, "CONSENSO_BOX": cbox, "dir": "rtl" if l in RTL else "ltr", "lang": l, "root": root, "path": path, "cards": "\n".join(cards), "videos": vids, "langopts": opts, "bandbtns": bandbtns, "bandrows": "\n".join(rows), "alternates": alts, "jsT": jsT,
            "art_ott": "articoli/nbmodes-ottimizzazioni.html" if l == "it" else root + "en/articoli/nbmodes-ottimizzazioni.html"}
     for k, v in rep.items(): out = out.replace("{{" + k + "}}", v)
     def sub(m):
@@ -316,6 +332,7 @@ for l in LANGS:
         if k not in t: raise KeyError(f"{l}: {k}")
         return e(k)
     out = re.sub(r"\{\{(\w+)\}\}", sub, out)
+    out = WIKI.rewrite(out, l, root)
     dest = "index.html" if l == "it" else f"{l}/index.html"
     os.makedirs(os.path.dirname(dest) or ".", exist_ok=True)
     open(dest, "w", encoding="utf-8").write(out)

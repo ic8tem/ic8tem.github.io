@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conexión TCI – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Conexión TCI">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Conexion-TCI.html">
+<meta property="og:title" content="Conexión TCI – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Collegamento-TCI.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-TCI-connection.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Connexion-TCI.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-TCI-Verbindung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Conexion-TCI.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../es/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../es/#news">Novedades</a>
+    <a href="../../es/#programmi">Programas</a>
+    <a href="../../es/#download">Download</a>
+    <a href="../../es/#video">Vídeos</a>
+    <a href="../../es/#contatti">Contacto</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colores" title="Colores"><option value="notte">Noche</option><option value="nero">Negro</option><option value="blu">Azul</option><option value="verde">Verde</option><option value="viola">Violeta</option><option value="chiaro">Claro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Collegamento-TCI.html">Italiano</option><option value="EN-TCI-connection.html">English</option><option value="FR-Connexion-TCI.html">Français</option><option value="DE-TCI-Verbindung.html">Deutsch</option><option value="ES-Conexion-TCI.html" selected>Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../es/">Inicio</a> › <a href="../../es/#programmi">Programas</a> › <a href="../../es/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="conexión-tci">Conexión TCI</h1>
+<p>Desde la 0.2.5 el servidor puede manejar la radio con <strong>TCI</strong> (Transceiver Control Interface) en lugar de Hamlib. TCI es el protocolo de Expert Electronics (ExpertSDR2, ExpertSDR3), usado también por Thetis y otros programas SDR: el programa de la radio hace de servidor WebSocket, normalmente en el mismo PC, puerto <strong>40001</strong>.</p>
+<h2 id="configuración">Configuración</h2>
+<p><strong>Impostazioni › Radio (server) › Collegamento CAT</strong> (ajustes › radio › conexión CAT) → <strong>TCI (ExpertSDR, Thetis e altri SDR)</strong>:</p>
+<ul>
+<li><strong>Indirizzo</strong> (dirección) del programma de la radio (de serie <code>127.0.0.1</code>) y <strong>porta TCI</strong> (puerto TCI, de serie <code>40001</code>);</li>
+<li><strong>Audio della radio via TCI</strong> (audio de la radio por TCI): el audio de recepción y transmisión pasa por TCI, sin tarjetas de sonido ni cables virtuales en el servidor.</li>
+</ul>
+<p>En el programa de la radio hay que activar el servidor TCI (ExpertSDR: Options › TCI; Thetis: Setup › Network › TCI).</p>
+<h2 id="qué-pasa-por-tci">Qué pasa por TCI</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Función</th>
+<th>Comandos TCI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>frecuencia VFO A y VFO B</td>
+<td><code>vfo</code></td>
+</tr>
+<tr>
+<td>modo (USB, LSB, CW, CW-R, AM, FM, DIGU, DIGL…)</td>
+<td><code>modulation</code></td>
+</tr>
+<tr>
+<td>ancho del filtro (filtro ancho en CW)</td>
+<td><code>rx_filter_band</code></td>
+</tr>
+<tr>
+<td>split</td>
+<td><code>split_enable</code></td>
+</tr>
+<tr>
+<td>potencia TX en %</td>
+<td><code>drive</code></td>
+</tr>
+<tr>
+<td>PTT («CAT» o «TCI»)</td>
+<td><code>trx</code> (con audio TCI: <code>trx:0,true,tci</code>)</td>
+</tr>
+<tr>
+<td>S-meter</td>
+<td><code>rx_smeter</code> / <code>rx_channel_sensors</code></td>
+</tr>
+<tr>
+<td>potencia de salida y <strong>ROE</strong> (también para la protección ROE)</td>
+<td><code>tx_sensors</code></td>
+</tr>
+<tr>
+<td>texto CW y velocidad</td>
+<td><code>cw_macros</code>, <code>cw_macros_stop</code>, <code>cw_macros_speed</code></td>
+</tr>
+<tr>
+<td>audio</td>
+<td>flujos binarios: recepción, transmisión bajo petición (<code>TX_CHRONO</code>), a 8 kHz mono cuando el programa lo acepta, si no convertido</td>
+</tr>
+</tbody>
+</table></div>
+<p>El servidor crea un pequeño «rigctld» interno que traduce los comandos Hamlib a TCI: por eso el resto del programa funciona como con Hamlib, incluidos los <strong>programas digitales</strong> del cliente (WSJT-X, JTDX, fldigi…). Para los comandos que no afectan a la radio (<code>\dump_state</code>, <code>\chk_vfo</code>) el servidor inicia un <code>rigctld</code> de prueba (modelo 1, «Dummy»); si Hamlib no está instalado, TCI funciona igual, pero los programas digitales podrían no conectarse.</p>
+<h2 id="límites">Límites</h2>
+<ul>
+<li>El <strong>pitch CW</strong> no llega por TCI: hay que ajustarlo igual en el programa y en la radio.</li>
+<li>La potencia se ajusta en <strong>porcentaje</strong> (TCI no da la potencia máxima en vatios).</li>
+<li>La ROE y la potencia de salida solo llegan si el programa de la radio envía <code>tx_sensors</code> (ExpertSDR con TCI 1.9 o posterior); sin ellos, la protección ROE no puede actuar.</li>
+<li>Con audio TCI las tarjetas del servidor son ambas «TCI · audio della radio»: no se puede tener una dirección por TCI y la otra por una tarjeta.</li>
+<li>En el registro <code>sessioni.log</code>, las líneas <code>TCI</code> indican cuándo la conexión se abre, está lista o se cae.</li>
+</ul>
+<h2 id="fuentes">Fuentes</h2>
+<p>No existe una especificación pública única consultable desde aquí: el programa sigue tres fuentes, comparadas entre sí. Donde no coinciden, lee formato, canales y frecuencia de la cabecera de cada bloque de audio en lugar de suponerlos.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Fuente</th>
+<th>Qué confirma</th>
+<th>Dónde coincide</th>
+<th>Dónde difiere</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://raw.githubusercontent.com/jfrancis42/hamlib-tci-sidecar/HEAD/PROTOCOL.md">Hamlib TCI Audio Sidechannel Protocol</a></td>
+<td>cabecera de audio de 64 bytes (16 enteros de 32 bits: receptor, frecuencia, formato, códec, crc, longitud, tipo, canales), formatos 0–3, «longitud» en muestras por canal, respuesta a <code>TX_CHRONO</code> con exactamente esas muestras</td>
+<td>tipos de flujo 1–3 iguales a JTDX</td>
+<td>es el protocolo de un programa auxiliar para Hamlib modelado sobre TCI, no TCI en sí; añade un tipo 4 (estado del PTT) que TCI no tiene</td>
+</tr>
+<tr>
+<td><a href="https://deepwiki.com/jtdx-project/jtdx/4.1-tci-transceiver-interface">JTDX, interfaz TCI</a></td>
+<td>tipos de flujo 0–3 (IQ, audio recibido, audio a transmitir, <code>TX_CHRONO</code>), comandos <code>vfo</code>, <code>modulation</code>, <code>trx</code>, <code>split_enable</code>, <code>drive</code>, <code>audio_start</code>, <code>audio_samplerate</code></td>
+<td>tipos de flujo iguales a la primera fuente; comandos iguales a la tercera</td>
+<td>resumen generado del código de JTDX, sin el orden de los campos de la cabecera; indica audio típico a 48 kHz estéreo float32</td>
+</tr>
+<tr>
+<td><a href="https://github.com/pe5jw/tci-protocol-overview">PE5JW, panorámica del protocolo TCI</a></td>
+<td>sintaxis de los comandos de audio (<code>audio_stream_sample_type</code>, <code>audio_stream_channels</code>), <code>trx</code> con fuente <code>tci</code>, sensores <code>rx_smeter</code>, <code>tx_sensors</code>, alias usados por Thetis y otros</td>
+<td>comandos y modos iguales a JTDX; ROE como 5.º campo de <code>tx_sensors</code></td>
+<td>describe una cabecera distinta (avisa de que varía entre programas); para <code>tx_sensors</code> indica potencia directa y reflejada donde otras descripciones indican potencia eficaz y de pico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Consecuencias en el programa: de la línea <code>tx_sensors</code> usa solo el <a href="http://3.er">3.er</a> campo (potencia de salida) y el 5.º (ROE), en los que las fuentes coinciden; formato, canales y frecuencia del audio se leen de cada bloque.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/ES-Conexi%C3%B3n-TCI">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Espanol.html">IP-TRX-CTRL</a></li><li><a href="ES-Videocurso.html">Videocurso</a></li><li><a href="ES-Modos-digitales-y-pedal.html">Modos digitales, pedal PTT y manipulador CW</a></li><li><a href="ES-Puertos-y-conexion.html">Puertos y conexión</a></li><li><a href="ES-Panadaptador.html">Panadaptador de la radio</a></li><li><a href="ES-Radio-split-y-potencia.html">Radio, split y potencia</a></li><li><a href="ES-Ventana-principal.html">Ventana principal</a></li><li><a href="ES-Acceso-desde-el-navegador.html">Acceso desde el navegador</a></li><li><a href="ES-Registros-y-solucion-de-problemas.html">Registros y solución de problemas</a></li><li><a href="ES-Novedades-de-la-0.3.7.html">Novedades de la 0.3.7</a></li><li><a href="ES-Novedades-de-la-0.3.6.html">Novedades de la 0.3.6</a></li><li><a href="ES-Temas-de-color.html">Temas de color</a></li><li><a href="ES-Versiones-compatibles.html">Versiones compatibles</a></li><li><a href="ES-Novedades-de-la-0.4.0.html">Novedades de la 0.4.0</a></li><li><a href="ES-Novedades-de-la-0.3.9.html">Novedades de la 0.3.9</a></li><li><a href="ES-Emparejamiento-y-MQTT.html">Emparejamiento y encuentro mediante MQTT</a></li><li><a href="ES-Audio-y-tarjetas-de-sonido-del-servidor.html">Audio y tarjetas de sonido del servidor</a></li><li><a href="ES-Keyer-mensajes-WAV-y-macros-CW.html">Keyer: mensajes WAV y macros CW</a></li><li><a href="ES-Modo-CW.html">Modo CW</a></li><li><a href="ES-Conexion-TCI.html" aria-current=page>Conexión TCI</a></li><li><a href="ES-Plataformas-y-compilacion.html">Plataformas y compilación</a></li><li><a href="ES-Licencias.html">Licencias de los componentes de terceros</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../es/privacy.html">Privacidad y cookies</a><button type="button" class="cambia-consenso">Cambiar la elección sobre cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">¿Puedo contar las visitas?</strong><p>Con las cookies de Google Analytics veo de qué países llegan las visitas y qué programas se descargan. Solo las activo si aceptas. Si las rechazas, el sitio y las descargas funcionan igual. <a href="../../es/privacy.html">Privacidad y cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rechazar</button><button type="button" id="consenso-si">Aceptar</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

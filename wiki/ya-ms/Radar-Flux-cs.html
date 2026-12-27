@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tok z radaru – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Tok z radaru">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-cs.html">
+<meta property="og:title" content="Tok z radaru – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Radar-Flux-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../cs/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../cs/#news">Novinky</a>
+    <a href="../../cs/#programmi">Programy</a>
+    <a href="../../cs/#download">Download</a>
+    <a href="../../cs/#video">Videa</a>
+    <a href="../../cs/#contatti">Kontakty</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Barvy" title="Barvy"><option value="notte">Noc</option><option value="nero">Černá</option><option value="blu">Modrá</option><option value="verde">Zelená</option><option value="viola">Fialová</option><option value="chiaro">Světlá</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Radar-Flux-it.html">Italiano</option><option value="Radar-Flux.html">English</option><option value="Radar-Flux-fr.html">Français</option><option value="Radar-Flux-de.html">Deutsch</option><option value="Radar-Flux-es.html">Español</option><option value="Radar-Flux-pt.html">Português</option><option value="Radar-Flux-pt-br.html">Português (Brasil)</option><option value="Radar-Flux-hi.html">हिन्दी</option><option value="Radar-Flux-ja.html">日本語</option><option value="Radar-Flux-zh.html">中文</option><option value="Radar-Flux-zh-tw.html">繁體中文</option><option value="Radar-Flux-id.html">Bahasa Indonesia</option><option value="Radar-Flux-ru.html">Русский</option><option value="Radar-Flux-uk.html">Українська</option><option value="Radar-Flux-pl.html">Polski</option><option value="Radar-Flux-cs.html" selected>Čeština</option><option value="Radar-Flux-hu.html">Magyar</option><option value="Radar-Flux-ro.html">Română</option><option value="Radar-Flux-el.html">Ελληνικά</option><option value="Radar-Flux-nl.html">Nederlands</option><option value="Radar-Flux-sv.html">Svenska</option><option value="Radar-Flux-da.html">Dansk</option><option value="Radar-Flux-nb.html">Norsk bokmål</option><option value="Radar-Flux-is.html">Íslenska</option><option value="Radar-Flux-et.html">Eesti</option><option value="Radar-Flux-lv.html">Latviešu</option><option value="Radar-Flux-lt.html">Lietuvių</option><option value="Radar-Flux-tr.html">Türkçe</option><option value="Radar-Flux-ar.html">العربية</option><option value="Radar-Flux-he.html">עברית</option><option value="Radar-Flux-ur.html">اردو</option><option value="Radar-Flux-bn.html">বাংলা</option><option value="Radar-Flux-th.html">ไทย</option><option value="Radar-Flux-ko.html">한국어</option><option value="Radar-Flux-tl.html">Tagalog</option><option value="Radar-Flux-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../cs/">Domů</a> › <a href="../../cs/#programmi">Programy</a> › <a href="../../cs/programs/ya-ms.html">YA-MS</a> › <a href="Home-cs.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="tok-z-radaru">Tok z radaru</h1>
+<p><em>Karta: Živě a data v reálném čase › Tok z radaru.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-1_2.png" alt="Tok z radaru"></a></p>
+<p>Tato karta ukazuje, co profesionální meteorické radary počítají <strong>právě teď</strong>: hodinové počty meteorů a výšky stop z radaru SKiYMET v <strong>Collmu</strong> (Lipská univerzita / IAP Kühlungsborn, Německo, 36,2 MHz) a nejnovější obrázek z radaru <strong>Sodankylä</strong> (SGO, Finsko). Počty z Collmu napájejí odhad pro vaše pásmo a <a href="Experimental-Forecasts-cs.html">Experimentální předpovědi</a>; naměřená výška stop napájí celou geometrii.</p>
+<h2 id="ovládací-prvky">Ovládací prvky</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ovládací prvek</th>
+<th>Co dělá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Stáhnout nyní</strong></td>
+<td>Zkontroluje najednou všechny externí zdroje.</td>
+</tr>
+<tr>
+<td><strong>Automatická aktualizace všech zdrojů každých 5 minut</strong></td>
+<td>Ve výchozím stavu zapnuto. Každých 5 minut se zkontrolují všechny zdroje a znovu se stáhnou <strong>jen ty, které se změnily</strong> (<em>beze změny (kontrolováno v … UTC)</em> / <em>nový údaj v … UTC</em>).</td>
+</tr>
+<tr>
+<td><strong>Exponent λ (SM6FHZ)</strong></td>
+<td>Exponent k frekvenčního pravidla, výchozí 3 (1–4).</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="co-se-zobrazuje">Co se zobrazuje</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Panel</th>
+<th>Obsah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Meteory/hod - včera a dnes (UTC)</strong></td>
+<td>Azurové sloupce = počty z Collmu (platné), červené sloupce = vyřazené, silná oranžová čára = <em>odhad na … MHz</em> na pravé stupnici</td>
+</tr>
+<tr>
+<td><strong>Výšky stop (Collm)</strong></td>
+<td>Meteory na km výšky mezi 70 a 110 km, s nejčastější výškou (modus), průměrem, mediánem a směrodatnou odchylkou</td>
+</tr>
+<tr>
+<td>Obrázek z Collmu</td>
+<td>Původní graf SKiYMET tak, jak byl stažen</td>
+</tr>
+<tr>
+<td>Obrázek ze Sodankylä</td>
+<td>Nejnovější obrázek s počty meteorů z radaru Sodankylä (jen se zobrazuje; jeho formát se nečte)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Řádek nad grafy říká, kdy byl graf z Collmu přečten a jaká svislá stupnice byla nalezena (<em>měřítko přečtené z grafu: 0-… meteorů/hod</em>).</p>
+<h2 id="jak-se-čte-graf-z-collmu">Jak se čte graf z Collmu</h2>
+<p>Graf z Collmu (720 × 720 pixelů, čisté barvy) má pevné polohy os, ale radar <strong>každý den přizpůsobuje svislou stupnici</strong> naměřeným hodnotám (např. 0–1,2·10³ dne 5. 11. 2026 a 0–1,0·10³ dne 6. 11. 2026, s posunutými dílky). YA-MS proto:</p>
+<ol>
+<li>najde dlouhé dílky osy;</li>
+<li><strong>přečte popisky</strong> nejvyššího dílku a nuly porovnáním každého znaku s maticovým písmem grafu;</li>
+<li>pro každou hodinu i (0–47, včera a dnes) vezme prostřední sloupec a první azurový pixel shora, y:</li>
+</ol>
+<pre><code>x_i = 101 + (i+0{.}5)\,\frac{676-101}{48},\qquad N = (y_0-y)\,\frac{N_{top}}{y_0-y_{top}}
+</code></pre>
+<p>y_top a y0 jsou řádky nejvyššího dílku a nuly, N_top hodnota přečtená na nejvyšším popisku (×1000). Rozlišení: asi 7–8 meteorů/hodinu na pixel. <em>Volba programu (manuál, rov. 42).</em></p>
+<p>Pokud popisek nelze přečíst, program se vrátí ke kalibraci z 5. 11. 2026 (<strong>kalibrované měřítko 0-1200 meteorů/hod</strong>) a oznámí to oranžově: <em>Nelze přečíst svislé měřítko toku (popisek nahoře: …): hodnoty je třeba ověřit.</em> Pokud se změní samotný formát grafu (<em>Formát grafu se změnil (…x…): nelze přečíst</em> nebo <em>Osy toku nebyly nalezeny v očekávané poloze</em>), je třeba čtení znovu zkalibrovat: prosím nahlaste to (viz <a href="Contributing-and-Contacts-cs.html">Spolupráce</a>).</p>
+<h3 id="výšky-stop">Výšky stop</h3>
+<p>Z histogramu výšek (n_k meteorů v km k, střední výška h_k):</p>
+<pre><code>\hat{h} = h_{k^*},\ k^* = \arg\max_k n_k,\qquad \bar{h} = \frac{\sum_k n_k h_k}{\sum_k n_k},\qquad s = \sqrt{\frac{\sum_k n_k (h_k-\bar{h})^2}{\sum_k n_k}}
+</code></pre>
+<p><em>Manuál, rov. 43.</em> Při zaškrtnutí <strong>z radaru</strong> (řada 2 ovládacích prvků) se <strong>modus</strong> stane výškou stop pro všechny výpočty. Ověření: graf z 5. 11. 2026 – modus 89,5 km, průměr 88,6 km, směrodatná odchylka 6,8 km, což potvrzuje ~90 km z článku Cerrotta–Sartori (průměr SKiYMET).</p>
+<p>Pokud se změní stupnice grafu výšek, program upozorní: <em>statistiky výšek (modus, průměr, medián) zůstávají platné, absolutní počty ne.</em></p>
+<h2 id="odhad-pro-vaše-pásmo">Odhad pro vaše pásmo</h2>
+<pre><code>N(f) = N_{Collm}(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{k},\quad k = 3,\qquad \tau(f) = \tau(36{.}2\ \mathrm{MHz})\left(\frac{36{.}2}{f}\right)^{2}
+</code></pre>
+<p>Experimentální pravidla od <strong>SM6FHZ</strong> (VUSHF 2025): počet a intenzita odrazů se mění s λ³, délka s λ² (u McKinleyho je λ³ výkon jedné stopy; počet stop se mění přibližně s λ^1,5 a při dopředném rozptylu délky rostou také se sec²φ: viz <a href="Experimental-Forecasts-cs.html">Experimentální předpovědi</a>). Zobrazuje se také maximální délka pingu podle IARU Region 1 (1000 ms na 50 MHz, 500 ms na 70 MHz, 100 ms na 144 MHz, 13 ms na 432 MHz). Hodnoty jsou orientační, k porovnání se zkušeností z pásma. Faktor stanice K a srovnání s RMOB jsou na stránce <a href="Experimental-Forecasts-cs.html">Experimentální předpovědi</a>.</p>
+<h2 id="bez-připojení">Bez připojení</h2>
+<p>Pokud není dostupný žádný zdroj, objeví se <strong>jednou</strong> zpráva: <em>Chybí připojení k internetu. Data radarů a RMOB nelze aktualizovat: program používá naposledy uložená data a sám to zkouší znovu každých 5 minut.</em> Stavový řádek dole zčervená (<em>ŽÁDNÉ PŘIPOJENÍ K INTERNETU …</em>), dokud se připojení neobnoví (<em>Připojení obnoveno.</em>).</p>
+<h2 id="archivy-a-zdroje">Archivy a zdroje</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Soubor (v <code>data/</code>)</th>
+<th>Obsah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>flusso_collm.csv</code></td>
+<td>Hodinový archiv toku načteného z Collmu (již přítomné hodiny se aktualizují)</td>
+</tr>
+<tr>
+<td><code>quote_collm.csv</code></td>
+<td>Archiv výšek stop</td>
+</tr>
+<tr>
+<td><code>radar/</code></td>
+<td>Naposledy stažené obrázky (a soubory RMOB)</td>
+</tr>
+<tr>
+<td><code>fonti_radar.csv</code></td>
+<td>Adresy radarových zdrojů, <code>attivo=1/0</code> pro zapnutí/vypnutí každého z nich</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Zdroj</th>
+<th>Frekvence</th>
+<th>Poznámky</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Meteorický radar Collm, Lipská univerzita (LIM) a IAP Kühlungsborn – <a href="http://wetterdaten.meteo.uni-leipzig.de/radar_flux.php">wetterdaten.meteo.uni-leipzig.de/radar_flux.php</a></td>
+<td>36,2 MHz</td>
+<td>aktualizace každou hodinu v 10. minutě UTC; tok včera + dnes, rozložení výšek</td>
+</tr>
+<tr>
+<td>Geofyzikální observatoř Sodankylä – <a href="http://sgo.fi/Data/RealTime/meteorRadar.php">sgo.fi/Data/RealTime/meteorRadar.php</a></td>
+<td>36,9 MHz</td>
+<td>jen obrázek (radar se modernizuje, projekt DECC)</td>
+</tr>
+<tr>
+<td><a href="http://swan.ms">swan.ms</a> (kopie dat z Collmu)</td>
+<td>36,2 MHz</td>
+<td>ve výchozím stavu vypnuto; používejte jen se svolením DL1DBC</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Radarová data patří svým institucím (Lipská univerzita / IAP Kühlungsborn, Geofyzikální observatoř Sodankylä).</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Radar-Flux-cs">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-cs.html">YA-MS – předpovědi pro meteor scatter a účinnost rojů v reálném čase</a></li><li><a href="Installation-cs.html">Instalace</a></li><li><a href="Getting-Started-cs.html">První kroky</a></li><li><a href="Video-cs.html">Prezentační video</a></li><li><a href="Live-Traffic-cs.html">Provoz živě</a></li><li><a href="Radar-Flux-cs.html" aria-current=page>Tok z radaru</a></li><li><a href="GRAVES-Radar-cs.html">Radar GRAVES</a></li><li><a href="Data-Collection-cs.html">Sběr dat</a></li><li><a href="Sky-View-cs.html">Nebeská klenba</a></li><li><a href="Geometry-and-Path-Loss-cs.html">Geometrie a útlum</a></li><li><a href="Efficiency-Calculation-cs.html">Výpočet účinnosti</a></li><li><a href="Experimental-Forecasts-cs.html">Experimentální předpovědi</a></li><li><a href="Live-Showers-cs.html">Roje živě</a></li><li><a href="Showers-cs.html">Roje</a></li><li><a href="Grid-Square-Map-cs.html">Mapa čtverců</a></li><li><a href="Sources-cs.html">Zdroje</a></li><li><a href="European-Radar-Map-cs.html">Mapa evropských radarů</a></li><li><a href="Efficiency-Explanation-cs.html">Vysvětlení výpočtu účinnosti</a></li><li><a href="Settings-and-Data-Folder-cs.html">Nastavení a datová složka</a></li><li><a href="Troubleshooting-FAQ-cs.html">Řešení problémů a FAQ</a></li><li><a href="Operating-Links-cs.html">Praktické odkazy</a></li><li><a href="Credits-and-Thanks-cs.html">Autorství a poděkování</a></li><li><a href="Contributing-and-Contacts-cs.html">Spolupráce a kontakty</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Skupina na Facebooku</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../cs/privacy.html">Soukromí a cookies</a><button type="button" class="cambia-consenso">Změnit volbu cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Mohu počítat návštěvy?</strong><p>Díky cookies Google Analytics vidím, ze kterých zemí návštěvy přicházejí a které programy se stahují. Zapnu je jen s vaším souhlasem. Pokud odmítnete, web i stahování fungují stejně. <a href="../../cs/privacy.html">Soukromí a cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Odmítnout</button><button type="button" id="consenso-si">Přijmout</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

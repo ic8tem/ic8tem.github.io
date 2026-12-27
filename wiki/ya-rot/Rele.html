@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scheda relè – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Scheda relè">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Rele.html">
+<meta property="og:title" content="Scheda relè – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Rele.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Rele-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Rele-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Rele-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Rele-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rele.html" selected>Italiano</option><option value="Rele-en.html">English</option><option value="Rele-fr.html">Français</option><option value="Rele-de.html">Deutsch</option><option value="Rele-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="scheda-relè">Scheda relè</h1>
+<p>YA-ROT comanda una scheda relè di rete o USB, come fa PstRotator con le schede KMTronic: si sceglie l'antenna, si commutano le antenne fisse a settori, si seleziona la banda letta dai programmi FT8 e si blocca la trasmissione mentre il rotore gira.</p>
+<p><img loading="lazy" src="immagini/07-rele-mappa.png" alt="Relè nella finestra con la mappa"></p>
+<h2 id="schede-supportate">Schede supportate</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Tipo</th>
+<th>Collegamento</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMTronic WEB</td>
+<td>rete, HTTP porta 80</td>
+<td>W8CR (8 relè) e W16CR (16 relè); indirizzo di fabbrica 192.168.1.199, utente e password admin / admin</td>
+</tr>
+<tr>
+<td>KMTronic UDP</td>
+<td>rete, porta 12345</td>
+<td>stessi comandi della pagina web, più veloce</td>
+</tr>
+<tr>
+<td>KMTronic USB</td>
+<td>seriale 9600 baud</td>
+<td>schede USB a 1, 2, 4, 8 relè</td>
+</tr>
+<tr>
+<td>Modbus RTU</td>
+<td>seriale RS-485</td>
+<td>schede generiche: funzione 05 per scrivere, 01 per leggere le bobine</td>
+</tr>
+<tr>
+<td>Modbus TCP</td>
+<td>rete, porta 502</td>
+<td>come sopra, via rete</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il modulo si accende in <strong>Impostazioni › Viste e moduli › Scheda relè</strong>. Quando è spento non si vede e non apre nessun collegamento.</p>
+<h2 id="impostazioni--relè">Impostazioni › Relè</h2>
+<p><img loading="lazy" src="immagini/18-impostazioni-rele.png" alt="Impostazioni dei relè"></p>
+<ul>
+<li><strong>Tipo e canali</strong>: 8 o 16 relè.</li>
+<li><strong>Indirizzo IP e porta</strong>, <strong>utente e password</strong>: quelli della pagina web della scheda.</li>
+<li><strong>Porta seriale e baud</strong>: per le schede USB e Modbus RTU.</li>
+<li><strong>Prova la scheda</strong>: legge lo stato dei relè e dice se la scheda risponde.</li>
+</ul>
+<p>Per ogni relè si scrive un <strong>nome</strong> e una o più regole:</p>
+<ul>
+<li><strong>Antenna</strong>: il relè si accende quando punti con quell'antenna (scelta «Punta con»). Con più antenne sullo stesso rotore, YA-ROT commuta da solo il cavo giusto.</li>
+<li><strong>Settore (°)</strong>: per esempio <code>300-60</code>. Il relè si accende quando l'azimut scelto cade nel settore. Serve per le antenne fisse: verticali, yagi puntate a nord e a sud, ecc.</li>
+<li><strong>Bande (MHz)</strong>: per esempio <code>144</code> o <code>14 21 28</code>. Il relè si accende quando WSJT-X, JTDX, MSHV o NBMODES-IC8TEM passano su quella banda (si usa la parte intera della frequenza).</li>
+<li><strong>TX</strong>: blocco della trasmissione. Il relè resta acceso mentre il rotore gira: collegalo all'ingresso PTT-inhibit dell'amplificatore o del ricetrasmettitore.</li>
+</ul>
+<p>Altre opzioni:</p>
+<ul>
+<li><strong>Interblocco</strong>: un solo relè d'antenna o di settore acceso alla volta. YA-ROT prima spegne, poi accende, così due antenne non restano mai collegate insieme.</li>
+<li><strong>Antenne fisse a settori anche senza rotore</strong>: se il rotore non è collegato, puntare (clic sulla mappa, zona, stazione FT8) sceglie solo il relè del settore.</li>
+<li><strong>Spegni tutti i relè all'avvio</strong>.</li>
+</ul>
+<h2 id="nelle-strisce">Nelle strisce</h2>
+<p><img loading="lazy" src="immagini/06-striscia-orizzontale.png" alt="Striscia orizzontale con i relè"></p>
+<p>I pulsanti numerati accendono e spengono i relè a mano (verde = acceso). Sotto compare lo stato della scheda: pallino pieno se risponde, vuoto se non risponde. Quando il rotore gira e un relè TX è acceso compare in rosso <strong>TX bloccata: il rotore gira</strong>.</p>
+<h2 id="comandi-usati">Comandi usati</h2>
+<p>KMTronic WEB: <code>http://IP/FF0101</code> accende il relè 1, <code>FF0100</code> lo spegne, <code>FF0000</code> legge lo stato. KMTronic UDP usa le stesse stringhe sulla porta 12345. KMTronic USB usa i byte <code>FF 01 01</code> / <code>FF 01 00</code>. Modbus: funzione 05 (scrivi bobina) e 01 (leggi bobine), CRC16 per RTU.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rele">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html" aria-current=page>Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

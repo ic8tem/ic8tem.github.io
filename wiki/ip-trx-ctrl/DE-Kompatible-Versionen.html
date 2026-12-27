@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kompatible Versionen – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Kompatible Versionen">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Kompatible-Versionen.html">
+<meta property="og:title" content="Kompatible Versionen – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Versioni-compatibili.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Compatible-versions.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Versions-compatibles.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Kompatible-Versionen.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Versiones-compatibles.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Versioni-compatibili.html">Italiano</option><option value="EN-Compatible-versions.html">English</option><option value="FR-Versions-compatibles.html">Français</option><option value="DE-Kompatible-Versionen.html" selected>Deutsch</option><option value="ES-Versiones-compatibles.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="kompatible-versionen">Kompatible Versionen</h1>
+<p>Server und Client müssen Versionen desselben <strong>Protokolls</strong> haben. Das Protokoll ändert sich nur, wenn beide PCs zusammen aktualisiert werden müssen; innerhalb desselben Protokolls verstehen sich die Versionen.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Versionen</th>
+<th>Protokoll</th>
+<th>Kompatibel mit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.1.0 – 0.1.3</td>
+<td>1</td>
+<td>nur 0.1.x</td>
+</tr>
+<tr>
+<td>0.2.0 – 0.2.8</td>
+<td>2</td>
+<td>allen 0.2.x</td>
+</tr>
+<tr>
+<td>0.3.0 – 0.4.0</td>
+<td>3</td>
+<td>nur 0.3.x (10-stellige Zahl, fester Code des Servers, mehrere Clients am Server, Sicherheit beim Senden, Panadapter; seit 0.3.1 Zugriff über den Browser; seit 0.3.2 automatische Updates)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Eine 0.1.x und eine 0.2.x dürfen <strong>nicht</strong> zusammen verwendet werden, ebenso wenig eine 0.2.x und eine 0.3.x: beide PCs aktualisieren. 0.3.0 ändert auch das Telemetrieformat und fügt neue Nachrichten hinzu, deshalb versteht sie sich nicht mit früheren Versionen. 0.3.0 ändert die Kopplung (10-stellige Zahl statt des langen Codes); bereits ausgetauschte Schlüssel bleiben gültig und wandern von selbst in die Server-Liste des Clients und die Client-Liste des Servers.</p>
+<h2 id="funktionen-mit-mindestversion-auf-beiden-pcs">Funktionen mit Mindestversion auf beiden PCs</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Funktion</th>
+<th>Server und Client mindestens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Digitalprogramme, CW-Pedal/-Taste, Port-Zyklus, UDP-Audio</td>
+<td>0.2.0</td>
+</tr>
+<tr>
+<td>Wahl der Soundkarten des Servers vom Client aus</td>
+<td>0.2.1</td>
+</tr>
+<tr>
+<td>Server ohne UPnP, Verbindung im lokalen Netz</td>
+<td>0.2.2</td>
+</tr>
+<tr>
+<td>Versionsaustausch und automatische Kompatibilitätsprüfung</td>
+<td>0.2.3</td>
+</tr>
+<tr>
+<td>Der Client teilt dem Server mit, welche Ports aus seinem Netz hinausgehen (gefilterte Netze)</td>
+<td>0.2.4</td>
+</tr>
+<tr>
+<td>SWR-Schutz: blinkender Balken, Sendesperre und Fenster am Client</td>
+<td>0.2.4</td>
+</tr>
+<tr>
+<td>CAT und Audio des Servers über TCI (ExpertSDR, Thetis und andere SDR)</td>
+<td>0.2.5 (am Server genügt)</td>
+</tr>
+<tr>
+<td>Port-Zyklus auch bei der Kopplung (20 Runden, immer neue Ports, umgekehrte Verbindung)</td>
+<td>0.2.7 auf beiden PCs</td>
+</tr>
+<tr>
+<td>10-stellige Kopplungszahl, Server-Liste am Client</td>
+<td>0.3.0 auf beiden PCs</td>
+</tr>
+<tr>
+<td>Mehrere Clients am Server (jeweils einer verbunden, «Server belegt»), fester Code des Servers</td>
+<td>0.3.0 auf beiden PCs</td>
+</tr>
+<tr>
+<td>Sicherheit beim Senden (Maximalzeit, kein QSY beim Senden, Vorrang für den Operator am Gerät, nur Empfang), Gerätebedienung, Server-Speicher, Panadapter</td>
+<td>0.3.0 auf beiden PCs</td>
+</tr>
+<tr>
+<td>Zugriff über den Browser (HTTPS-Webseite, Seite «Trova il server»)</td>
+<td>0.3.1 am Server; ein Client 0.3.0 funktioniert weiter</td>
+</tr>
+<tr>
+<td>Automatische Updates</td>
+<td>0.3.2 auf jedem PC: jeder aktualisiert sich selbst (nicht mit den Paketen .deb, .rpm, Arch und Slackware)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="automatische-updates-seit-032">Automatische Updates (seit 0.3.2)</h2>
+<p>Seit 0.3.2 aktualisiert sich jeder PC selbst auf die neueste Version, beim Start oder innerhalb von 6 Stunden, und nur wenn keine Sitzung läuft: erscheint eines Tages eine Version mit neuem Protokoll, gleichen sich Server und Client von selbst an, ohne lange auf verschiedenen Protokollen zu bleiben. Ausgenommen sind die Systempakete (.deb, .rpm, Arch, Slackware), die auf beiden PCs von Hand aktualisiert werden müssen. Details im <a href="https://github.com/ic8tem/IP-TRX-CTRL#aggiornamenti-automatici">README</a>.</p>
+<h2 id="automatische-prüfung-seit-023">Automatische Prüfung (seit 0.2.3)</h2>
+<p>Die beiden PCs tauschen ihre Version zu drei Zeitpunkten aus:</p>
+<ul>
+<li><strong>Kopplung</strong>: der Server schickt sie verschlüsselt über den MQTT-Broker zusammen mit Adresse und Ports; der Client vergleicht sie vor dem Verbinden. Ist das Protokoll verschieden, bricht die Kopplung ab und sagt es im Protokoll des Fensters;</li>
+<li><strong>Adresse auf dem MQTT-Broker</strong>: der Server veröffentlicht sie bei jeder Aktualisierung zusammen mit seiner Adresse;</li>
+<li><strong>Beginn jeder Verbindung</strong>: im Gruß auf dem verschlüsselten Kanal.</li>
+</ul>
+<p>Hat der andere PC ein anderes Protokoll, erscheint das Fenster <strong>«Versioni non compatibili»</strong> (inkompatible Versionen); hat er eine ältere Version desselben Protokolls, sagt ein Hinweis, welche Funktionen fehlen. Versionen bis 0.2.2 schicken ihre Version nicht: sie erscheinen als «0.2.2 o precedente» (0.2.2 oder älter).</p>
+<p>Die Version des anderen PCs steht in seiner Netzzeile im Hauptfenster; jeder Vergleich steht in <code>sessioni.log</code> mit dem Präfix <code>VERSIONE</code>. Die Version dieses PCs steht im Fenster «Informazioni e licenze» (Info und Lizenzen).</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/DE-Kompatible-Versionen">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Deutsch.html">IP-TRX-CTRL</a></li><li><a href="DE-Videokurs.html">Videokurs</a></li><li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a></li><li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li><li><a href="DE-Panadapter.html">Panadapter des Funkgeräts</a></li><li><a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a></li><li><a href="DE-Hauptfenster.html">Hauptfenster</a></li><li><a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a></li><li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li><li><a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a></li><li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li><li><a href="DE-Farbthemen.html">Farbthemen</a></li><li><a href="DE-Kompatible-Versionen.html" aria-current=page>Kompatible Versionen</a></li><li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li><li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li><li><a href="DE-Kopplung-und-MQTT.html">Kopplung und Treffpunkt über MQTT</a></li><li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li><li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer: WAV-Meldungen und CW-Makros</a></li><li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li><li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li><li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li><li><a href="DE-Lizenzen.html">Lizenzen der Fremdkomponenten</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

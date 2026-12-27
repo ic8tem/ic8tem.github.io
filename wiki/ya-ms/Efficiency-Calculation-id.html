@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perhitungan efisiensi – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Perhitungan efisiensi">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<meta property="og:title" content="Perhitungan efisiensi – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../id/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../id/#news">Berita</a>
+    <a href="../../id/#programmi">Program</a>
+    <a href="../../id/#download">Download</a>
+    <a href="../../id/#video">Video</a>
+    <a href="../../id/#contatti">Kontak</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Warna" title="Warna"><option value="notte">Malam</option><option value="nero">Hitam</option><option value="blu">Biru</option><option value="verde">Hijau</option><option value="viola">Ungu</option><option value="chiaro">Terang</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html" selected>Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../id/">Beranda</a> › <a href="../../id/#programmi">Program</a> › <a href="../../id/programs/ya-ms.html">YA-MS</a> › <a href="Home-id.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="perhitungan-efisiensi">Perhitungan efisiensi</h1>
+<p><em>Tab: Perhitungan prakiraan › Perhitungan efisiensi.</em></p>
+<p><strong>Pengaturan › Opsi efisiensi</strong>: Pilihan ini berlaku untuk semua perhitungan efisiensi program: tabel dan grafik 24 jam, kotak ringkasan, prakiraan, dan verifikasi dengan spot.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Perhitungan efisiensi"></a></p>
+<p><strong>Efisiensi</strong> sebuah hujan meteor menyatakan, dalam persen, seberapa besar posisi radiannya memungkinkan pantulan pada lintasan <strong>Anda</strong>. Konsep ini berasal dari Ilkka <strong>OH5IY</strong> (MS-Soft) dan diangkat dalam artikel Cerrotta–Sartori: puncak efisiensi tidak bertepatan dengan puncak visual (ZHR), karena bergantung pada letak radian relatif terhadap kedua stasiun. MCG_MS karya DL5MCG menerapkan gagasan yang sama pada empat arah tetap; YA-MS menghitungnya untuk <strong>lintasan nyata</strong> antara kedua locator.</p>
+<p>Tab ini menampilkannya jam demi jam untuk hari yang dipilih di <em>Tanggal perhitungan (UTC)</em> (nilai pada setengah jam setiap jam).</p>
+<h2 id="kartu-ringkas">Kartu ringkas</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kartu</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>JAM TERBAIK HARI INI</strong></td>
+<td>Jam dengan indeks lintasan tertinggi, indeksnya dan sisi dominan (A/B dengan %-nya)</td>
+</tr>
+<tr>
+<td><strong>HUJAN METEOR PALING MENGUNTUNGKAN</strong></td>
+<td>Hujan meteor dengan ZHR × efisiensi terbesar hari itu, efisiensinya, jam dan sisinya, serta <strong>arah terbaik</strong> (azimut radian +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>SEKARANG · 1, 3, 6, 12 DAN 24 JAM LAGI</strong></td>
+<td>untuk tiap cakrawala, rata-rata jam yang dimulai di sana (empat sampel): indeks lintasan, sisi dominan, hujan meteor yang paling berkontribusi dan, bila ada data radar, pantulan per jam dari prakiraan eksperimental. Di SEKARANG, tanpa data radar, muncul Hot yang disarankan. Diperbarui tiap menit.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Kotak-kotak ini ada di pita di bawah baris waktu, di atas tab, selalu terlihat meski baris perintah dilipat: di kiri dua kotak hari yang dipilih, lalu enam cakrawala prakiraan yang dimulai dari sekarang.</p>
+<p>Di bawah kartu, sebuah pita menjelaskan huruf A dan B (lihat di bawah).</p>
+<h2 id="grafik">Grafik</h2>
+<p><em>Efisiensi per jam untuk … pada … (UTC, nilai pada setengah jam).</em> Untuk paling banyak lima hujan meteor: efisiensi % sebagai garis utuh dan rumus DH9GCD sebagai garis titik-titik dengan warna yang sama; <strong>indeks lintasan</strong> sebagai batang biru pada skala kanan.</p>
+<h2 id="tabel-per-jam">Tabel per jam</h2>
+<p>Satu baris untuk setiap hujan meteor yang aktif pada hari itu (diurutkan menurut ZHR), 24 kolom untuk jam (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sel</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>efisiensi 63 %, sebagian besar pantulan dari sisi <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>efisiensi 41 %, sisi <strong>B</strong></td>
+</tr>
+<tr>
+<td>kosong</td>
+<td>efisiensi di bawah 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>radian berada <strong>di atas 70°</strong> dari stasiun Anda pada jam itu (terlalu tinggi)</td>
+</tr>
+<tr>
+<td>teks kuning</td>
+<td>efisiensi ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>kiri</strong> jika melihat dari stasiun Anda ke arah stasiun DX (zona Hot A); <strong>B</strong> = <strong>kanan</strong> (zona Hot B). Sebaiknya antena diputar <strong>10–30° ke sisi tersebut</strong> (side scatter, artikel Cerrotta–Sartori).</li>
+<li><strong>Baris biru muda</strong> (<em>DH9GCD %</em>, di bawah setiap hujan meteor): rumus DH9GCD, sebagai pembanding.</li>
+<li><strong>Baris Σ</strong>: <em>Indeks lintasan (ZHR×efis.)</em>.</li>
+<li><strong>Baris oranye</strong> (<em>Prakiraan … MHz (pantulan/jam)</em>): prakiraan eksperimental, untuk jam-jam yang tersedia (hari ini dan sebagian besok).</li>
+</ul>
+<h2 id="model">Model</h2>
+<p>Semua langkah ada di <a href="Efficiency-Explanation-id.html">manual perhitungan</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, bab 5). Singkatnya:</p>
+<p><strong>1. Pantulan spekular.</strong> Sebuah jejak meneruskan sinyal dari A ke B hanya jika jejak itu menyinggung elipsoid dengan A dan B sebagai titik fokusnya (McKinley 1961). Jejak-jejak sebuah hujan meteor sejajar dengan arah radian ŝ (artikel; McKinley). Untuk setiap titik P lapisan E, dengan vektor satuan ke arah stasiun:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Hukum yang sama mendasari QTFGUI karya DJ5HG dan tulisannya <em>"Die Geometrie von Meteorscatterverbindungen"</em> (2004): jejak menghamburkan pada sebuah kerucut yang porosnya adalah jejak itu sendiri, dan hanya penerima yang berada pada kerucut yang mendengarnya. Untuk jejak ideal, dinding kerucut sangat tipis (radiator sepanjang ribuan panjang gelombang); program menerima syarat ini dengan toleransi Gauss σ = 0,05 rad (sekitar 3°), yang mewakili hal-hal yang tidak dilihat kerucut ideal: sebaran radian hujan meteor (0,3–1,4° menurut pengukuran GMN), jejak yang dibengkokkan angin, dan panjang jejak yang terbatas – <em>pilihan program</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Bobot setiap titik.</strong> Daya jejak underdense (McKinley; ITU-R P.843, pers. 3), φ = setengah sudut hambur (dibatasi 85°, <em>pilihan</em>), β = sudut antara jejak dan bidang propagasi A-P-B, p̂ = normal satuan bidang tersebut:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>Opsi "Sudut β antara jejak dan lintasan (McKinley lengkap)"</strong> (aktif secara bawaan, pengaturan hati-hati). Aktif: jejak yang memotong bidang propagasi bernilai 10–15 dB lebih rendah daripada yang terletak di dalamnya, sehingga tidak ada jejak yang ditaksir terlalu tinggi. Nonaktif: setiap jejak diberi bobot seolah-olah terletak di bidang tersebut (β = 0, bobot dengan cos²φ), seperti hingga versi 1.6. <em>Verifikasi:</em> pada lintasan 1000 km, tanpa β azimut radian terbaik berada 15°–90° dari lintasan tergantung elevasi radian (30° dengan radian pada 30°, tegak lurus lintasan dengan radian pada 60°), dan radian yang tegak lurus bernilai 67 % pada elevasi 30°; dengan β radian terbaik selalu searah lintasan dan yang tegak lurus turun ke 15 %. Dengan β aturan arah terbaik SM6FHZ / DH9GCD hilang; β tetap menjadi opsi, aktif secara bawaan karena memberikan nilai paling hati-hati, dan menonaktifkannya mengembalikan aturan tersebut.</p>
+<p>Jumlah meteor yang mencapai sebuah titik sebanding dengan sinus elevasi radian di titik itu (ŝ·û_P), koreksi yang sama yang dipakai IMO untuk ZHR.</p>
+<p><strong>Opsi "Jejak lebih panjang dengan radian rendah (DJ5HG)"</strong> (kotak centang di atas grafik, nonaktif secara bawaan, dengan tooltip): DJ5HG mencatat bahwa dengan radian rendah lebih sedikit meteor jatuh per km², tetapi jejaknya lebih panjang (hingga 100 km berguna) dan lebih sering memenuhi hukum pantulan. Dengan opsi aktif, bobot menjadi min(sin El, 15/100): tebal lapisan yang berguna, 15 km, dibagi sinus elevasi memberikan panjang jejak, dibatasi 100 km. Di atas sekitar 9° kedua efek saling meniadakan. Jika nonaktif, perhitungan tetap hati-hati.</p>
+<p>Gaya prakiraan, di baris yang sama: "Hati-hati" (bawaan: setiap pilihan menjaga harapan tetap rendah), "Agresif" (setiap pilihan mengarah ke kasus yang menguntungkan, selalu dengan sumber terbitan) dan "Campuran…", yang membuka jendela untuk memilih per kelompok fenomena dan menandai campuran yang kurang koheren. Persentase relatif terhadap arah terbaik lintasan dengan gaya terpilih: antar gaya yang berbeda bandingkan dB.</p>
+<p><strong>3. Jumlah dan persentase.</strong> Titik setiap 15 km pada ketinggian jejak, dilihat kedua stasiun di atas cakrawala dan diberi bobot dengan pola vertikal kedua antena (kotak <em>pola antena</em>, aktif secara bawaan; nonaktif, hanya titik di atas elevasi lobus) (<em>pilihan</em>). 100 % adalah posisi radian paling menguntungkan untuk lintasan itu:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F dihitung sekali per lintasan pada kisi arah (azimut setiap 5°, elevasi setiap 2,5°) lalu diinterpolasi.</p>
+<p><strong>Efisiensi dalam dB (acuan DJ5HG).</strong> Persentase hanya relatif terhadap posisi radian terbaik untuk lintasan itu. Untuk membandingkan lintasan yang berbeda, program juga memberikan efisiensi dalam dB relatif terhadap acuan tetap DJ5HG: 0 dB adalah maksimum lintasan utara–selatan 1000 km yang melintasi khatulistiwa dengan radian di ekuator langit saat ekuinoks, dihitung dengan ketinggian dan bobot yang sama. DJ5HG menyatakan nilainya lebih baik dari 6 dB.</p>
+<p><strong>4. Sisi dan indeks.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>Huruf di tabel adalah sisi dengan fraksi lebih besar. <em>Pilihan program (manual pers. 32–33).</em></p>
+<h2 id="perbandingan-dh9gcd">Perbandingan DH9GCD</h2>
+<p>Sumber primer untuk arah terbaik adalah Eshleman &amp; Mlodnosky dan Meeks &amp; James (Proc. IRE, 1957), Hines (1955) serta pemeriksaan eksperimentalnya oleh Forsyth, Hines &amp; Vogan (1955): hanya radian pada setengah lingkaran langit yang tegak lurus terhadap garis bagi sudut hamburan yang berguna, jumlah jejak bertambah dengan sin El, dan di dekat titik tengah jejak yang berguna jatuh sekitar H·tan El ke samping, di sisi yang berlawanan dengan radian. DJ5HG menambahkan catatan: dengan radian <strong>rendah</strong> tepat sepanjang lintasan, rumus McKinley memberikan sinyal kuat (Hamburg–Narvik, Quadrantid, sekitar 19 UTC), sehingga "radian searah lintasan = hampir nol" hanya berlaku untuk radian tinggi; program tetap hati-hati dan menampilkan peringatan <em>RADIAN RENDAH SEPANJANG LINTASAN</em>.</p>
+<p>Pemeriksaan independen: rumus arah terbaik dari <strong>DH9GCD</strong>, dilaporkan oleh <strong>DF5HC</strong> (konferensi DARC, Januari 2018) – tidak memiliki sumber primer yang diterbitkan – dengan El dan Az elevasi dan azimut radian dilihat dari stasiun Anda dan P azimut stasiun DX:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Nilainya maksimum saat radian berada di 45° dan menyamping terhadap lintasan. DF5HC menganggap radian terlalu rendah di bawah 20° dan <strong>terlalu tinggi di atas 70°</strong>: jam-jam ini diberi ↑ di tabel dan peringatan di <a href="Sky-View-id.html#peringatan">Kubah langit</a>. Rumus ini mengabaikan jarak dan ketinggian, tetapi merupakan acuan yang baik.</p>
+<h2 id="verifikasi">Verifikasi</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Verifikasi</th>
+<th>Hasil</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aturan SM6FHZ (VUSHF 2025): lintasan terbaik tegak lurus azimut radian, arah = az radian ±90°, toleransi ±40–50°</td>
+<td>Direproduksi oleh model; dengan radian sejajar lintasan dan tinggi di langit, efisiensinya hampir nol</td>
+</tr>
+<tr>
+<td>QTFGUI karya DJ5HG, Hamburg JO53IM – Barcelona, Quadrantid, 4 Januari (contoh dalam manualnya)</td>
+<td>QTFGUI: 07:00 arah 252°, −8 dB; 08:00 tidak ada zona pantul; 09:00 arah 168°, −4 dB. YA-MS (ketinggian 102 km seperti QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Ketiga metode melihat lubang pukul 08:00, dengan radian hampir di zenit</td>
+</tr>
+<tr>
+<td>Kurva DJ5HG (<em>Die Geometrie…</em>, Bild 8–9: dari Hamburg dan München, Quadrantid, 4 Januari; dibaca dari grafik, sekitar ±0,5 dB dan ±15 menit) dibandingkan dengan uji otomatis <code>--prova-dj5hg</code> (satu nilai per jam)</td>
+<td>Waktu: celah saat radian dekat zenit jatuh pada jam yang sama (Barcelona 07:30–08:30 vs 07–09; Sofia 06:36–07:48 vs 07–08; Narvik 07–08:30 vs 07–09); Moskow tertutup 03–10 pada keduanya, terbuka dari Hamburg hingga sekitar 02:30 dan dari München hingga sekitar 00:30, seperti ditulis DJ5HG. Arah: selisih 2–10°. Level dan bentuk pada 102 km (selisih rata-rata dan RMS terhadap kurva): tanpa β, tanpa jejak lebih panjang −1,6 / 4,0 dB; jejak lebih panjang +1,1 / 4,6 dB; β −5,4 / 6,2 dB tetapi dengan bentuk terbaik (3,0 dB setelah rata-rata dihilangkan, vs 3,6): minimum dalam dengan radian rendah muncul (Barcelona −15,6 dB pukul 17 vs −16 dB pukul 19:36; Sofia −18,5 dB pukul 20 vs −14 dB). β dan jejak lebih panjang (<em>Seperti DJ5HG</em>) −2,2 / 4,7 dB; pengaturan hati-hati (ketinggian radar 89,5 km, β aktif, tanpa jejak lebih panjang) −6,9 / 7,6 dB, bentuk 3,3 dB. Tanpa β, YA-MS hampir tidak menampilkan minimum saat radian rendah dan hampir searah lintasan (−8,6 dan −10,4 dB): inilah keberatan DJ5HG sendiri, karena itu ada peringatan</td>
+</tr>
+<tr>
+<td>Pengambilan sampel setiap 5 km, bukan 15 km</td>
+<td>persentase berubah kurang dari 0,3 poin</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Dokumentasi MS-Soft 5.2 mendefinisikan efisiensi OH5IY sebagai indeks relatif hanya untuk jejak underdense, dengan dua faktor (elevasi radian, terbaik sekitar 45°, dan sudut terhadap lintasan, terbaik 90°) serta nilai minimum yang dinaikkan secara manual ke 20 % untuk jejak overdense; rumusnya tidak diterbitkan. MCG_MS menghitungnya untuk empat arah tetap dan, dengan lokator DX, untuk lintasan sebenarnya. Model hanya mempertimbangkan jejak underdense, dengan antena isotropik; ledakan overdense dan latar sporadis tidak termasuk dalam efisiensi (latar sporadis diwakili oleh fluks radar). Sejak 1.8.1, dengan kotak «pola antena» aktif, pola vertikal antena diterapkan; pada azimut antena tetap isotropik.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-id">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-id.html">YA-MS – prakiraan meteor scatter dan efisiensi hujan meteor secara langsung</a></li><li><a href="Installation-id.html">Instalasi</a></li><li><a href="Getting-Started-id.html">Memulai</a></li><li><a href="Video-id.html">Video presentasi</a></li><li><a href="Live-Traffic-id.html">Lalu lintas langsung</a></li><li><a href="Radar-Flux-id.html">Fluks radar</a></li><li><a href="GRAVES-Radar-id.html">Radar GRAVES</a></li><li><a href="Data-Collection-id.html">Pengumpulan data</a></li><li><a href="Sky-View-id.html">Kubah langit</a></li><li><a href="Geometry-and-Path-Loss-id.html">Geometri dan redaman</a></li><li><a href="Efficiency-Calculation-id.html" aria-current=page>Perhitungan efisiensi</a></li><li><a href="Experimental-Forecasts-id.html">Prakiraan eksperimental</a></li><li><a href="Live-Showers-id.html">Hujan meteor langsung</a></li><li><a href="Showers-id.html">Hujan meteor</a></li><li><a href="Grid-Square-Map-id.html">Peta kotak</a></li><li><a href="Sources-id.html">Sumber</a></li><li><a href="European-Radar-Map-id.html">Peta radar Eropa</a></li><li><a href="Efficiency-Explanation-id.html">Penjelasan perhitungan efisiensi</a></li><li><a href="Settings-and-Data-Folder-id.html">Pengaturan dan folder data</a></li><li><a href="Troubleshooting-FAQ-id.html">Pemecahan masalah dan FAQ</a></li><li><a href="Operating-Links-id.html">Tautan praktis</a></li><li><a href="Credits-and-Thanks-id.html">Kredit dan ucapan terima kasih</a></li><li><a href="Contributing-and-Contacts-id.html">Berkontribusi dan kontak</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grup Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../id/privacy.html">Privasi dan cookie</a><button type="button" class="cambia-consenso">Ubah pilihan cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Bolehkah saya menghitung kunjungan?</strong><p>Dengan cookie Google Analytics saya melihat dari negara mana kunjungan berasal dan program apa yang diunduh. Saya hanya mengaktifkannya jika Anda menerima. Jika Anda menolak, situs dan unduhan tetap berfungsi sama. <a href="../../id/privacy.html">Privasi dan cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Tolak</button><button type="button" id="consenso-si">Terima</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

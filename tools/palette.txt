@@ -1,0 +1,38 @@
+it|Colori|Notte|Nero|Blu|Verde|Viola|Chiaro|I colori che hai scelto: cookie tecnico, dura 12 mesi.
+en|Colours|Night|Black|Blue|Green|Purple|Light|The colours you chose: technical cookie, lasts 12 months.
+fr|Couleurs|Nuit|Noir|Bleu|Vert|Violet|Clair|Les couleurs que vous avez choisies : cookie technique, dure 12 mois.
+de|Farben|Nacht|Schwarz|Blau|Grün|Violett|Hell|Die gewählten Farben: technisches Cookie, gilt 12 Monate.
+es|Colores|Noche|Negro|Azul|Verde|Violeta|Claro|Los colores que has elegido: cookie técnica, dura 12 meses.
+pt|Cores|Noite|Preto|Azul|Verde|Violeta|Claro|As cores que escolheu: cookie técnico, dura 12 meses.
+pt-br|Cores|Noite|Preto|Azul|Verde|Roxo|Claro|As cores que você escolheu: cookie técnico, dura 12 meses.
+hi|रंग|रात|काला|नीला|हरा|बैंगनी|हल्का|आपके चुने हुए रंग: तकनीकी कुकी, 12 महीने तक रहती है।
+ja|配色|ナイト|ブラック|ブルー|グリーン|パープル|ライト|選んだ配色：技術的な Cookie で、12 か月間有効です。
+zh|配色|夜间|黑色|蓝色|绿色|紫色|浅色|您选择的配色：技术性 Cookie，有效期 12 个月。
+zh-tw|配色|夜間|黑色|藍色|綠色|紫色|淺色|您選擇的配色：技術性 Cookie，有效期 12 個月。
+id|Warna|Malam|Hitam|Biru|Hijau|Ungu|Terang|Warna yang Anda pilih: cookie teknis, berlaku 12 bulan.
+ru|Цвета|Ночь|Чёрный|Синий|Зелёный|Фиолетовый|Светлый|Выбранные вами цвета: технический cookie, хранится 12 месяцев.
+uk|Кольори|Ніч|Чорний|Синій|Зелений|Фіолетовий|Світлий|Вибрані вами кольори: технічний cookie, зберігається 12 місяців.
+pl|Kolory|Noc|Czarny|Niebieski|Zielony|Fioletowy|Jasny|Wybrane przez Ciebie kolory: techniczny plik cookie, ważny 12 miesięcy.
+cs|Barvy|Noc|Černá|Modrá|Zelená|Fialová|Světlá|Barvy, které jste si zvolili: technický soubor cookie, platí 12 měsíců.
+sk|Farby|Noc|Čierna|Modrá|Zelená|Fialová|Svetlá|Farby, ktoré ste si zvolili: technický súbor cookie, platí 12 mesiacov.
+sl|Barve|Noč|Črna|Modra|Zelena|Vijolična|Svetla|Barve, ki ste jih izbrali: tehnični piškotek, velja 12 mesecev.
+hu|Színek|Éjszaka|Fekete|Kék|Zöld|Lila|Világos|A választott színek: technikai süti, 12 hónapig érvényes.
+ro|Culori|Noapte|Negru|Albastru|Verde|Violet|Deschis|Culorile alese: cookie tehnic, valabil 12 luni.
+el|Χρώματα|Νύχτα|Μαύρο|Μπλε|Πράσινο|Μωβ|Φωτεινό|Τα χρώματα που επιλέξατε: τεχνικό cookie, διαρκεί 12 μήνες.
+nl|Kleuren|Nacht|Zwart|Blauw|Groen|Paars|Licht|De kleuren die je hebt gekozen: technische cookie, 12 maanden geldig.
+sv|Färger|Natt|Svart|Blå|Grön|Lila|Ljus|Färgerna du har valt: teknisk kaka, gäller i 12 månader.
+da|Farver|Nat|Sort|Blå|Grøn|Lilla|Lys|De farver, du har valgt: teknisk cookie, gælder i 12 måneder.
+nb|Farger|Natt|Svart|Blå|Grønn|Lilla|Lys|Fargene du har valgt: teknisk informasjonskapsel, varer i 12 måneder.
+is|Litir|Nótt|Svart|Blátt|Grænt|Fjólublátt|Ljóst|Litirnir sem þú valdir: tæknileg vafrakaka, gildir í 12 mánuði.
+et|Värvid|Öö|Must|Sinine|Roheline|Lilla|Hele|Sinu valitud värvid: tehniline küpsis, kehtib 12 kuud.
+lv|Krāsas|Nakts|Melna|Zila|Zaļa|Violeta|Gaiša|Jūsu izvēlētās krāsas: tehniska sīkdatne, derīga 12 mēnešus.
+lt|Spalvos|Naktis|Juoda|Mėlyna|Žalia|Violetinė|Šviesi|Jūsų pasirinktos spalvos: techninis slapukas, galioja 12 mėnesių.
+tr|Renkler|Gece|Siyah|Mavi|Yeşil|Mor|Açık|Seçtiğiniz renkler: teknik çerez, 12 ay geçerlidir.
+ar|الألوان|ليلي|أسود|أزرق|أخضر|بنفسجي|فاتح|الألوان التي اخترتها: ملف تعريف ارتباط تقني، مدته 12 شهرًا.
+he|צבעים|לילה|שחור|כחול|ירוק|סגול|בהיר|הצבעים שבחרת: עוגייה טכנית, בתוקף ל-12 חודשים.
+ur|رنگ|رات|سیاہ|نیلا|سبز|جامنی|ہلکا|آپ کے منتخب کردہ رنگ: تکنیکی کوکی، 12 ماہ تک رہتی ہے۔
+bn|রং|রাত|কালো|নীল|সবুজ|বেগুনি|হালকা|আপনার বেছে নেওয়া রং: প্রযুক্তিগত কুকি, ১২ মাস থাকে।
+th|สี|กลางคืน|ดำ|น้ำเงิน|เขียว|ม่วง|สว่าง|สีที่คุณเลือก: คุกกี้ทางเทคนิค มีอายุ 12 เดือน
+ko|색상|야간|검정|파랑|초록|보라|밝게|선택한 색상: 기술적 쿠키, 12개월간 유지됩니다.
+tl|Mga kulay|Gabi|Itim|Asul|Berde|Lila|Maliwanag|Ang mga kulay na pinili mo: teknikal na cookie, tumatagal ng 12 buwan.
+af|Kleure|Nag|Swart|Blou|Groen|Pers|Lig|Die kleure wat jy gekies het: tegniese koekie, geldig vir 12 maande.

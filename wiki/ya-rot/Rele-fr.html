@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carte relais – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Carte relais">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Rele-fr.html">
+<meta property="og:title" content="Carte relais – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Rele.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Rele-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Rele-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Rele-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Rele-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rele.html">Italiano</option><option value="Rele-en.html">English</option><option value="Rele-fr.html" selected>Français</option><option value="Rele-de.html">Deutsch</option><option value="Rele-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ya-rot.html">YA-ROT</a> › <a href="Home-fr.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="carte-relais">Carte relais</h1>
+<p><img loading="lazy" src="immagini/07-rele-mappa.png" alt="Relè nella finestra con la mappa"></p>
+<p>YA-ROT pilote une carte relais réseau ou USB, comme PstRotator avec les cartes KMTronic : choix de l'antenne, antennes fixes par secteur, bande lue dans les programmes FT8 et blocage de l'émission pendant que le rotor tourne.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Liaison</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMTronic WEB</td>
+<td>réseau, HTTP port 80</td>
+<td>W8CR (8 relais) et W16CR (16 relais) ; adresse d'usine 192.168.1.199, admin / admin</td>
+</tr>
+<tr>
+<td>KMTronic UDP</td>
+<td>réseau, port 12345</td>
+<td>mêmes commandes que la page web, plus rapide</td>
+</tr>
+<tr>
+<td>KMTronic USB</td>
+<td>série 9600 bauds</td>
+<td>cartes USB à 1, 2, 4, 8 relais</td>
+</tr>
+<tr>
+<td>Modbus RTU</td>
+<td>série RS-485</td>
+<td>cartes génériques : fonction 05 pour écrire, 01 pour lire</td>
+</tr>
+<tr>
+<td>Modbus TCP</td>
+<td>réseau, port 502</td>
+<td>idem, par le réseau</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le module s'active dans <strong>Paramètres › Vues et modules › Carte relais</strong>.</p>
+<h2 id="paramètres--relais">Paramètres › Relais</h2>
+<p>Type et canaux (8 ou 16), adresse IP et port, utilisateur et mot de passe, port série et bauds ; <strong>Tester la carte</strong> vérifie qu'elle répond. Pour chaque relais un <strong>nom</strong> et des règles :</p>
+<ul>
+<li><strong>Antenne</strong> : actif quand vous pointez avec cette antenne ;</li>
+<li><strong>Secteur (°)</strong>, par ex. <code>300-60</code> : actif quand l'azimut tombe dans le secteur (antennes fixes) ;</li>
+<li><strong>Bandes (MHz)</strong>, par ex. <code>144</code> ou <code>14 21 28</code> : actif quand les programmes FT8 passent sur cette bande ;</li>
+<li><strong>TX</strong> : blocage d'émission, actif pendant que le rotor tourne (à relier au PTT-inhibit de l'ampli ou du transceiver).</li>
+</ul>
+<p><strong>Verrouillage</strong> : un seul relais d'antenne ou de secteur actif (coupe d'abord, puis active). <strong>Antennes fixes par secteur même sans rotor</strong>. <strong>Couper tous les relais au démarrage</strong>.</p>
+<h2 id="dans-les-bandeaux">Dans les bandeaux</h2>
+<p>Les boutons numérotés commandent les relais à la main (vert = actif). Dessous, l'état de la carte ; si le rotor tourne avec un relais TX actif, <strong>TX bloquée : le rotor tourne</strong> apparaît en rouge.</p>
+<p><img loading="lazy" src="immagini/18-impostazioni-rele.png" alt="Impostazioni dei relè">
+<img loading="lazy" src="immagini/06-striscia-orizzontale.png" alt="Striscia orizzontale con i relè"></p>
+<p><a href="Home-fr.html">Home</a> · 🇮🇹 <a href="Rele.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rele-fr">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-fr.html">YA-ROT (Français)</a></li><li><a href="Installazione-fr.html">Installation</a></li><li><a href="Primo-avvio-fr.html">Premier démarrage</a></li><li><a href="Strisce-fr.html">Bandeaux et modules</a></li><li><a href="Mappa-fr.html">La carte</a></li><li><a href="Zone-fr.html">Zones de pointage</a></li><li><a href="Antenne-fr.html">Antennes sur le rotor</a></li><li><a href="Rotori-fr.html">Rotors</a></li><li><a href="Limiti-e-overlap-fr.html">Limites, overlap et horizon</a></li><li><a href="Inseguimento-fr.html">Poursuite : Lune, Soleil, satellites, radiosources</a></li><li><a href="Propagazione-fr.html">Propagation</a></li><li><a href="Altri-programmi-fr.html">Autres programmes : AirScout, FT8, logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-fr.html" aria-current=page>Carte relais</a></li><li><a href="Beacon-fr.html">Balises</a></li><li><a href="Memorie-fr.html">Mémoires, parking, étalonnage, touches</a></li><li><a href="Aiuto-fr.html">Aide et manuel PDF</a></li><li><a href="CALL3.TXT-fr.html">CALL3.TXT</a></li><li><a href="Dati-e-file-fr.html">Données et fichiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

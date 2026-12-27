@@ -51,7 +51,8 @@
 <link rel="alternate" hreflang="af" href="https://ic8tem.github.io/af/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../assets/site.css?v=16">
+<script src="../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../assets/site.css?v=17">
 </head>
 <body>
 
@@ -65,6 +66,7 @@
     <a href="#video">Vaizdo įrašai</a>
     <a href="#contatti">Kontaktai</a>
   </nav>
+  <select class="langsel temasel" aria-label="Spalvos" title="Spalvos"><option value="notte">Naktis</option><option value="nero">Juoda</option><option value="blu">Mėlyna</option><option value="verde">Žalia</option><option value="viola">Violetinė</option><option value="chiaro">Šviesi</option></select>
   <select class="langsel" aria-label="Language" onchange="pickLang(this.value)"><option value="it">Italiano</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="pt-br">Português (Brasil)</option><option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="zh">中文</option><option value="zh-tw">繁體中文</option><option value="id">Bahasa Indonesia</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="pl">Polski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="hu">Magyar</option><option value="ro">Română</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="nb">Norsk bokmål</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt" selected>Lietuvių</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="he">עברית</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="th">ไทย</option><option value="ko">한국어</option><option value="tl">Tagalog</option><option value="af">Afrikaans</option></select>
 </div></header>
 
@@ -152,7 +154,7 @@
         <div class="tag">Yet Another NEC <span class="ver">1.12.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>NEC-2 antenų simuliatorius radijo mėgėjams: vielinės antenos, dipoliai ir spąstai, KB kryptinės antenos, priėmimo antenos, UTB Yagi, antenų grupės ir G/T, optimizatorius, tikras reljefas. Atidaro NEC2, MMANA, AutoEZ/MultiNEC ir EZNEC failus. 32 pamokų vaizdo kursas.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/ya-nec.html">Išsamus aprašymas</a><a href="?p=YA-NEC#download">Visi failai</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">Vaizdo kursas (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">Vaizdo kursas (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Naudotojo vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Skaičiavimų ir šaltinių vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Citatos (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-nec.html">Išsamus aprašymas</a><a href="?p=YA-NEC#download">Visi failai</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-lt.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">Vaizdo kursas (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">Vaizdo kursas (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Naudotojo vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Skaičiavimų ir šaltinių vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Citatos (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
@@ -162,7 +164,7 @@
         <div class="tag">Siaurajuosčiai skaitmeniniai režimai (FT8, FT4, MSK144, FSK441) <span class="ver">1.16.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
         <p>Siaurajuosčiai skaitmeniniai režimai, pakeista WSJT-X 3.3 versija (tai ne oficialus WSJT-X): FT8/FT4 su vėlyvu dekodavimo etapu ir lengvais neuroniniais tinklais, dviejų variklių MSK144, FSK441 su silpnų pingų sumavimu, JT6M, ISCAT ir JTMS; priėmimas iš SDR (SDRplay, IC-7610 I/Q, TCI, ExtIO). Veikia ir senuose kompiuteriuose: Windows 7, 4 GB RAM, 2 branduoliai. GPLv3 licencija.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/nbmodes-ic8tem.html">Išsamus aprašymas</a><a href="?p=NBMODES-IC8TEM#download">Visi failai</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 Naudotojo vadovas (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce vadovas (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Kaip dekoduojami režimai (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/nbmodes-ic8tem.html">Išsamus aprašymas</a><a href="?p=NBMODES-IC8TEM#download">Visi failai</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 Naudotojo vadovas (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce vadovas (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Kaip dekoduojami režimai (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Kas yra Beselio metrika Q65 režime (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
@@ -172,7 +174,7 @@
         <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
         <p>Meteor scatter 50–432 MHz: prognozės ir dabartinis meteorų srautų efektyvumas tavo trasoje, kuris srautas veikia dabar, geriausios kryptys (Hot A / Hot B), trasos geometrija ir nuostoliai, meteorų radarų duomenys realiu laiku, MS spotai iš PSKReporter, kvadratų žemėlapis, techniniai dokumentai.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/ya-ms.html">Išsamus aprašymas</a><a href="?p=YA-MS#download">Visi failai</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-ms.html">Išsamus aprašymas</a><a href="?p=YA-MS#download">Visi failai</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-lt.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ping" data-b0="1" data-b1="7">
@@ -192,7 +194,7 @@
         <div class="tag">Yet Another EME Calc <span class="ver">1.9.23</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
         <p>Planuok EME ryšius: Mėnulio padėtis iš tavo lokatoriaus ir bendri langai su DX stotimi, Doplerio efektas ir dažnio korekcija, degradacija (DGRD), ryšio balansas Yagi ir parabolinėms antenoms, dangaus ir Saulės triukšmas. „Mano horizontas“: tikras tavo reljefo profilis iš aukščio duomenų, su Mėnulio keliu ir tiksliu laiku, kada jis teka ir leidžiasi už kliūčių. 38 kalbos.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/yaec.html">Išsamus aprašymas</a><a href="?p=YAEC#download">Visi failai</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">Vadovai ir patarimai</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/yaec.html">Išsamus aprašymas</a><a href="?p=YAEC#download">Visi failai</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="../wiki/yaec/index.html">📖 Wiki</a><a href="../wiki/yaec/Manuals.html">Vadovai ir patarimai</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-e-layer-analyzer" data-b0="1" data-b1="5">
@@ -202,7 +204,7 @@
         <div class="tag">UTB sklidimas per E sluoksnį <span class="ver">0.9.5</span> <span class="bbadge">28 → 144 MHz</span></div>
         <p>Sporadinis E (taip pat kelių šuolių ir tarpkontinentinis), FAI, meteor scatter (su integruotu YA-MS) ir radijo pašvaistė; GIRO jonozondai realiu laiku ir Es debesys laike. 38 kalbos, atsinaujina pati.</p>
         <div class="dl"><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=E-LAYER-ANALYZER#download">Visos sistemos (taip pat eksperimentinė FreeBSD)</a></div>
-        <div class="links"><a href="programs/e-layer-analyzer.html">Išsamus aprašymas</a><a href="?p=E-LAYER-ANALYZER#download">Visi failai</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/e-layer-analyzer.html">Išsamus aprašymas</a><a href="?p=E-LAYER-ANALYZER#download">Visi failai</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-lt.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
@@ -212,7 +214,7 @@
         <div class="tag">Nuotolinis KB radijo stoties valdymas <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
         <p>Nuotolinis KB radijo stoties valdymas internetu: dvikryptis garsas, šifruotas AES-256, CAT per Hamlib arba TCI, PTT, CW raktas ir dekoderis, skaitmeninės darbo rūšys kliente, prieiga ir iš telefono naršyklės. Viena programa abiem kompiuteriams: serveris (prie stoties) ir klientas (pas operatorių).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/ip-trx-ctrl.html">Išsamus aprašymas</a><a href="?p=IP-TRX-CTRL#download">Visi failai</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ip-trx-ctrl.html">Išsamus aprašymas</a><a href="?p=IP-TRX-CTRL#download">Visi failai</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-livetropovhf" data-b0="5" data-b1="11">
@@ -222,7 +224,7 @@
         <div class="tag">Live VHF/UHF tropo <span class="ver">1.8.3</span> <span class="bbadge">144 MHz → 10 GHz</span></div>
         <p>Troposferinis UTB sklidimas realiu laiku nuo 144 MHz: Hepburn ir F5LEN prognozių žemėlapiai, tiesioginiai spotai iš DX klasterių, RBN, PSKReporter ir tavo WSJT-X/JTDX/MSHV dekodavimų, sava prognozė su ryšio balansu tarp dviejų stočių (reljefas, difrakcija, troposcatter, kanalai, triukšmas, skaitmeninės rūšys). Taip pat Windows 7.</p>
         <div class="dl"><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=LIVETROPOVHF#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/livetropovhf.html">Išsamus aprašymas</a><a href="?p=LIVETROPOVHF#download">Visi failai</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Vaizdo pamokos</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/livetropovhf.html">Išsamus aprašymas</a><a href="?p=LIVETROPOVHF#download">Visi failai</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Vaizdo pamokos</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
@@ -242,7 +244,7 @@
         <div class="tag">Antenos rotatorius su azimutiniu žemėlapiu <span class="ver">1.1.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>Antenos rotatoriaus valdymas iš azimutinio žemėlapio, kurio centre tavo lokatorius (žemyno ar pasaulio), su prieblandos linija, Saule, Mėnuliu ir antenos lapeliu: spustelėjus – lokatorius, atstumas ir azimutas, dvigubai spustelėjus antena pasisuka. Prosistel, Yaesu GS-232, SPID, EasyComm, Hy-Gain ir Hamlib rotctld; persidengimas iki 540° ir draudžiami sektoriai; Mėnulio, Saulės, palydovų ir radijo šaltinių sekimas; komandos iš PstRotator, N1MM, Win-Test, AirScout ir FT8 programų. Eksperimentinė, taip pat Windows 7 ir Raspberry Pi.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-ROT#download">Visos sistemos</a></div>
-        <div class="links"><a href="programs/ya-rot.html">Išsamus aprašymas</a><a href="?p=YA-ROT#download">Visi failai</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Raspberry vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32 vadovas (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-rot.html">Išsamus aprašymas</a><a href="?p=YA-ROT#download">Visi failai</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Raspberry vadovas (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32 vadovas (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-prop" data-b0="0" data-b1="3">
@@ -266,7 +268,7 @@
       <time>26/12/2026</time>
       <h3>📄 Kas yra Beselio metrika Q65 režime</h3>
       <p>Dokumentas su paveikslais paaiškina, kaip NBMODES-IC8TEM skaito silpnus ir siaurus Q65 signalus, kiek laimima ir kiek tai kainuoja. PDF italų, anglų ir vokiečių kalbomis. Skaičiai gauti iš imituotų signalų: bandymai eteryje dar laukia.</p>
-      <div class="links"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+      <div class="links"><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -284,7 +286,7 @@
       <time>26/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.4</h3>
       <p>IP-DESK-CTRL 0.7.4: mygtuku „Iškarpinė“ nusprendžiate, ar nukopijuotas tekstas, vaizdai ir failai perduodami tarp dviejų kompiuterių; tas, kuris tik žiūri, nebeatjungiamas dėl neveiklumo; pašalinti du neatsakantys MQTT serveriai.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -314,7 +316,7 @@
       <time>24/12/2026</time>
       <h3>🧭 YA-ROT 1.1</h3>
       <p>YA-ROT 1.1: Mėnulio langas (dangus iš QTH su šiandienos keliu ir reljefu, laikai, aido Dopleris, stovėjimas nusileidus, nuoroda į YAEC dėl EME detalių); žingsniai 1, 2, 5 ir 10 laipsnių (ačiū IW5DHN); pakopinė rampa su laiku ir procentais pajudant ir atvykstant; sekimas gerai matomas žemėlapyje ir juostose (ačiū IZ7NLJ); FT8 programos po rankinės komandos tęsia be spustelėjimo.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Inseguimento">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">Kas naujo</a><a href="../wiki/ya-rot/Inseguimento-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
     </article>
     <article class="item">
       <time>24/12/2026</time>
@@ -411,25 +413,25 @@
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.1</h3>
       <p>IP-DESK-CTRL 0.7.1: kompiuteriuose su Windows paslauga pelė ir klaviatūra veikia iš karto (0.7.0 jos galėjo nereaguoti), nebėra klaidingų «Nuotolinis kompiuteris užrakintas», o pelės kontrolę dabar atlieka valdomas kompiuteris, be tinklo vėlavimo ir nutrūkusio vilkimo.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🧭 YA-ROT 1.0.7</h3>
       <p>YA-ROT 1.0.7: įjungus kompiuterį nebeatsidaro 5 ar 6 YA-ROT. Su sistema paleidžiamas tik pirmasis egzempliorius, kuris paskui paleidžia kitus sukonfigūruotus; seni kopijų automatinio paleidimo įrašai išsitrina patys, o egzempliorius, kuris tėra pirmojo kopija, nebeatsidaro.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">Kas naujo</a><a href="../wiki/ya-rot/Installazione-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.0</h3>
       <p>IP-DESK-CTRL 0.7.0, mano nuotolinis darbalaukis: jei pelė nevaldo nuotolinio kompiuterio, programa pati bando iš naujo, o jei to neužtenka, pasako priežastį (kompiuteris užrakintas, UAC langas, tik peržiūra); Ctrl+C nuotoliniame kompiuteryje ir Ctrl+V čia veikia ir su failais; „Mac“ ir „Linux“ sistemose iš lango ištempti failai atsiduria darbalaukyje; kas valdo kompiuterį kartu su kitais, mato, kas prisijungęs; pamiršti atviri ryšiai užsidaro praėjus paleidžiant pasirinktam laikui (arba niekada); „Debian“, „Ubuntu“, „Mint“ ir „Raspberry Pi OS“ naujos versijos ateina ir per apt upgrade; mygtukas „Pašalinti ffmpeg“, pranešimas 4K ekranams ir dar du šifruoti MQTT serveriai.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
       <h3>🧭 YA-ROT 1.0.6</h3>
       <p>YA-ROT 1.0.6: paleidžiamas tik vienas egzempliorius (vėl atidarius YA-ROT, atidarytas langas iškeliamas į priekį), o pirmasis pats paleidžia kitus sukonfigūruotus egzempliorius – nepriklausomus rotorius su savais nustatymais; naujas mygtukas «Nepriklausomas rotorius kitame lange». Nustatymų atsarginė kopija: jei failas sugadinamas dėl strigties ar elektros dingimo, YA-ROT pradeda nuo kopijos ir įspėja.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Dati-e-file">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">Kas naujo</a><a href="../wiki/ya-rot/Dati-e-file-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
@@ -465,7 +467,7 @@
       <time>18/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
       <p>IP-DESK-CTRL 0.6.7 (nuo 0.6.1), mano nuotolinis darbalaukis: automatinės kokybės režimu vaizdo pralaida seka tikrąsias linijos galimybes (4G ir mišriuose ryšiuose nebesikaupia vėlavimas iki užstrigimo), nenukrisdama žemiau su raiška susietos ribos, todėl vaizdas lieka ryškus; trumpesnės eilės ir garsas be vėlavimo, kai nėra UDP; žymeklis juda ir mobiliajame tinkle; Windows x64 programą galima perkelti į naują virtualų monitorių, atsidarantį peržiūros lange, su tiksliu žymekliu net esant skirtingam masteliui; jungtis iš telefono ir už operatorių CGNAT; ant aplanko nutempti failai patenka į jį, abiem kryptimis; rėmelį „Šį kompiuterį valdo…“ galima perkelti ir suskleisti; ištaisytas staigus Android programėlės užsidarymas.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Kas naujo</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>18/12/2026</time>
@@ -477,44 +479,44 @@
       <time>17/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.5.4</h3>
       <p>IP-TRX-CTRL 0.5.4 (nuo 0.4.0): naujas tiesioginis klientas tinklo radijo stotims, be tarpinio serverio kompiuterio: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 ir Kenwood TS-890S (KNS), su garsu, CAT, PTT, CW, panadapteriu iš stoties skopo ir LAN profiliu kiekvienai stočiai; tinklo Icom atpažįstami automatiškai (modelis ir CI-V adresas, išbandyta su IC-7300MK2). TCI serveris kliente: JTDX, WSJT-X improved ir MSHV jungiasi be virtualių garso kabelių. Nuo 0.4.0: .NET 10, automatiniai atnaujinimai tik su galiojančiu parašu, Flatpak, Homebrew ir winget paketai. Grįžo macOS paketai.</p>
-      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Kas naujo 0.5.4 (pastabos)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 Kas naujo 0.4.0 (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Kas naujo 0.5.4 (pastabos)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.4.0.html">📖 Kas naujo 0.4.0 (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>
       <h3>🧭 YA-ROT 1.0.5</h3>
       <p>YA-ROT 1.0.5: viso pasaulio miestai kaip nukreipimo mygtukai — kiekvienos šalies sostinė (HF kriterijus, «JA Tokyo») arba svarbūs miestai 1000–2500 km spinduliu (VHF kriterijus); pilki, jei draudžiami ar uždengti reljefo. Po rankinės komandos programos laukia 60 s, tada YA-ROT pasiūlo paskutinę stotį; įspėjimas, jei ryšys nutrūksta sukant; klausimas uždarant su judančiu rotoriumi; persidengimo lankas pasirinktinai.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Zone">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">Kas naujo</a><a href="../wiki/ya-rot/Zone-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.4</h3>
       <p>YA-ROT 1.0.4, naudotojų siūlymu: vienu spustelėjimu tarp «seka FT8» ir «rankiniu būdu» (FT8 mygtukas juostoje, langelis žemėlapyje arba klavišas F) ir WSJT-X, JTDX, MSHV bei NBMODES sekimas tik pasirinktuose diapazonuose; kituose antena stovi.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Altri-programmi">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">Kas naujo</a><a href="../wiki/ya-rot/Altri-programmi-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.3</h3>
       <p>YA-ROT 1.0.3: jei meteor scatter režime pasirinktas HOT (A ar B iš MSHV ir NBMODES arba YA-ROT apskaičiuotas karštasis taškas) patenka į draudžiamą sektorių, o kitas ne, YA-ROT apie tai praneša ir pasisuka į kitą HOT.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Meteor-scatter">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">Kas naujo</a><a href="../wiki/ya-rot/Meteor-scatter.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.2</h3>
       <p>YA-ROT 1.0.2, iš bandymų IC8TEM stotyje: Prijungti/Atjungti ir juostoje; išjungus rotorių geltona juosta ir automatinis prisijungimas įjungus; su Prosistel visada sprendžia valdiklis, o jo parametrai perskaitomi įjungus; STOP prieš naują komandą, pataisos mažesnės nei 3° nepaisomos; rodiniai tik su juosta; pagrindiniai nustatymai, išplėstiniai pagal poreikį.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.1</h3>
       <p>YA-ROT 1.0.1: persidengimas pataisytas pagal instrukcijas (Prosistel su ribotuvu pietuose ir persidengimu pietuose, nuskaitoma iš valdiklio; Yaesu 450° arba 360°), sąrašas HOT A / HOT B karštajam taškui meteor scatter sekti kaip MSHV ir NBMODES, reljefo horizontas (Copernicus) uždengtoms kryptims suprasti: spalvota juosta su ribotuvu ir persidengimu, įspėjimai, reljefo uždengtas HOT ir siūlomi sektoriai, privalomi tik juos įrašius.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Limiti-e-overlap">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">Kas naujo</a><a href="../wiki/ya-rot/Limiti-e-overlap-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
     </article>
     <article class="item">
       <time>14/12/2026</time>
       <h3>🧭 YA-ROT 1.0</h3>
       <p>YA-ROT 1.0: iki 4 rotorių kartu arba po vieną, serveris tinklui ir Raspberry Pi (rotctld kiekvienam rotoriui, tinklalapis su slaptažodžiu telefonui), TCP tinklas visiems protokolams, Hamlib biblioteka, Prosistel pagal oficialų dokumentą su valdiklio parametrais, meteor scatter nukreipimas į karštąjį tašką, sukimosi saugumas, maršrutai su sustojimais, didelė rožė ir naktinė tema. Du PDF vadovai paaiškina Raspberry Pi kaip rotorių serverį ir Arduino/ESP32 sąsajų kūrimą.</p>
       <img loading="lazy" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" alt="YA-ROT 1.0" style="max-width:100%;height:auto;border-radius:8px;margin:10px 0;display:block">
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 Raspberry vadovas (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32 vadovas (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 Raspberry vadovas (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32 vadovas (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
     </article>
     <article class="item">
       <time>13/12/2026</time>
@@ -551,55 +553,55 @@
       <time>12/12/2026</time>
       <h3>🧭 YA-ROT 0.7.5</h3>
       <p>YA-ROT 0.7.5: juosta turi mygtuką «–» sumažinti; su žemėlapiu ir šonine juosta abu langai sumažinami ir grąžinami kartu.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.4</h3>
       <p>YA-ROT 0.7.4: Linux sistemoje nereagavo viršutiniai žemėlapio lango mygtukai (žemėlapis pasiimdavo paspaudimus) – pataisyta, rasta IU5HIU Simona bandymų dėka; būsenos juosta rodo, kiek palydovų įkelta, o jei nustatymų nepavyksta išsaugoti, rodomas įspėjimas.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.3</h3>
       <p>YA-ROT 0.7.3: komandinės eilutės parametrai pagal IU5HIU Simona pasiūlymą: --help, --version, --view-cfg (kur yra nustatymai, žurnalai ir duomenys bei rasti nuoseklieji prievadai) ir --force-setup (vėl atidaro pradinę sąranką).</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.7.2</h3>
       <p>YA-ROT 0.7.2: piktograma su azimutu pranešimų srityje (Windows, Linux, Mac); žemėlapis pirmą kartą paleidus su pasirenkamu, ir kilnojamu šoniniu langu; 6 pasirenkami nukreipimo mygtukai ir atmintys iš lango; savo šalies miestai kaip mygtukai; išorinis valdymas per rotctld Gpredict ir Hamlib programoms; Prosistel su persidengimu; atnaujinimų tikrinimas kas 5 minutes su automatiniu paleidimu iš naujo; visos 37 kalbos baigtos. 0.7.1 versijoje: savaime atsinaujinantis nuosekliųjų prievadų sąrašas (Linux ir ttyUSB/ttyACM) bei rotctld adresas ir prievadas jau pirmą kartą paleidus. 0.7.2 versijoje: ištaisytas žemėlapio užstrigimas po pradinės sąrankos Linux KDE ir pridėta «Iš naujo atlikti pradinę sąranką».</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.6.0</h3>
       <p>YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.5.0</h3>
       <p>YA-ROT 0.5.0: automatic update with a prompt. The program checks GitHub for new versions by itself; on Windows it downloads the setup, verifies it with SHA-256 hash and digital signature and asks «Install now / Later», then reopens updated with settings and data intact. Also fixed: clicking «Map» from the strip closed the program. Users of 0.4.0 install 0.5.0 by hand one last time.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.4.0</h3>
       <p>YA-ROT 0.4.0: the horizontal strip can be resized in height and width by dragging its edges and moved anywhere (it snaps near the top and bottom edges); the buttons always stay visible, also on 4K screens, and a right click offers «Close YA-ROT»; switching from the strip to the map no longer closes the program; settings saving fixed; translations completed in all 37 languages; help and wiki in Italian, English, German, French and Spanish.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.3.0</h3>
       <p>YA-ROT 0.3.0: relay board as in PstRotator (KMTronic 8/16 relays over network or USB, Modbus) to select the antenna, switch fixed sector antennas, select the band read from FT8 programs and block TX while the rotator turns; built-in help (F1) exportable to PDF; interface in 37 languages; several instances on the same PC, each with its own settings.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.2.0</h3>
       <p>YA-ROT 0.2.0, nauja programa: antenos rotatoriaus valdymas (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 ir bet kuris Hamlib rotatorius per rotctld). Kompaktiška visada viršuje esanti juosta, užimanti mažiau nei 15% 1366×768 ekrano, su spustelimu azimuto skalės disku ir stilizuotu žemėlapiu; pasirenkamas žemyno arba pasaulio azimutinis žemėlapis; iki 4 antenų ant vieno rotatoriaus su poslinkiais; nukreipimo zonos pagal žemynus; persidengimo (overlap) įspėjimas ir draudžiami sektoriai; Mėnulis, Saulė, palydovai ir radijo šaltiniai net be elevacijos; AirScout, WSJT-X, JTDX, MSHV ir NBMODES; KC2G MUF ir auroros ovalas; 10 simbolių lokatorius ir žemės aukštis iš Copernicus DEM.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">Kas naujo</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">Kas naujo</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
@@ -659,13 +661,13 @@
       <time>02/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.9</h3>
       <p>IP-TRX-CTRL 0.3.9 dekoduoja CW su DeepCW neuroniniu tinklu (e04 modelis deepcw-engine, perrašytas C#): priima signalus net žemiau triukšmo lygio, su automatiniu tiksliuoju derinimu; klasikinis dekoderis vis dar prieinamas. CW krioklys perima VE3NEA SkyRoof stilių: tolygus fonas net su AGC, kontrastas, SkyRoof paletės (taip pat panadapteriui) ir siauri signalai, kurie neišnyksta. Be to, 26-40 MB mažiau RAM ir jokio CPU švaistymo ieškant maršrutizatoriaus (UPnP).</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">Kas naujo 0.3.9 (pastabos)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">Kas naujo 0.3.9 (pastabos)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.9.html">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
       <h3>🍎 YAEC 1.9.18</h3>
       <p>YAEC 1.9.18 macOS: diegimas viena terminalo komanda (curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash), kuri taip pat įdiegia Mono, XQuartz ir, jei reikia, Rosetta. Nuo tada paleidimo programa pati atnaujina YAEC, net jei kuri nors versija nepasileidžia, o jei YAEC sustoja paleidžiant, vienu paspaudimu autoriui išsiunčiama klaidos ataskaita (per GitHub arba el. paštu), kurią perskaitote prieš siųsdami ir kurioje nėra jūsų naudotojo vardo. Išbandyta GitHub Intel ir Apple Silicon Mac kompiuteriuose.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">Kas naujo</a><a href="https://github.com/ic8tem/YAEC/wiki/Installation">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">Kas naujo</a><a href="../wiki/yaec/Installation.html">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
@@ -779,7 +781,7 @@
       <time>23/11/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.7</h3>
       <p>Išleista IP-TRX-CTRL 0.3.7 – jūsų radijo stoties nuotolinis valdymas internetu. Naujiena: HamNoise neuroninis triukšmo mažinimas balsui ir CW; VOX su mygtuku šalia PTT; pastabos tarp operatoriaus ir klausytojų, taip pat iš naršyklės; klausytojai girdi ir tą, kuris siunčia (patogu tinklams); balso squelch; QSO įrašymas į WAV; tiesioginis IPv6 ryšys su per PCP atidaromais prievadais, kuris apeina ir CGNAT; serveris be lango Raspberry Pi be ekrano; WinKeyer emuliacija N1MM, DXLog ir QLog. Nuo 0.3.6: Opus garsas, keli klausytojai viename serveryje, USB ir MIDI CW raktas (VBand, Vail), QSO žurnalas į GridTracker, JTAlert ir Log4OM su ADIF eksportu LoTW, tinklu prijungtos Icom stotys be šalia esančio PC. GNU AGPL 3.0 licencija.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7">Kas naujo 0.3.7 (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.7.html">Kas naujo 0.3.7 (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>23/11/2026</time>
@@ -834,7 +836,7 @@
       <time>21/11/2026</time>
       <h3>🎬 YA-NEC 30-31</h3>
       <p>YA-NEC vaizdo kursas: dvi naujos pamokos. 30 pamoka, «Kabeliai ir VNA matavimai», apskaičiuoja kabelių nuostolius ir ketvirčio bangos suderinimą bei palygina NEC skaičiavimą su .s1p matavimu; 31 pamoka, «Daugiau skaičiuoklių», rodo Loop Skywire, stačiakampę kilpą, HEN, Big Wheel, biquad ir PCB antenas. Kursas dabar turi 32 pamokas, italų ir anglų kalbomis.</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Kursas italų kalba</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Kursas anglų kalba</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Kursas italų kalba</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Kursas anglų kalba</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>
@@ -846,7 +848,7 @@
       <time>21/11/2026</time>
       <h3>🎬 YA-NEC vaizdo kursas perdarytas su 1.5.3</h3>
       <p>Visos 30 YA-NEC vaizdo kurso pamokų įrašytos iš naujo su 1.5.3 versija, italų ir anglų kalbomis, su dabartinės versijos paveikslais. Nauja 29 pamoka „Mastelio keitimas ir perkentravimas“: I4GBZ 11 elementų Yagi, paimta iš MMANA, vienu paspaudimu pereina nuo SWR 7.4 iki 1.07.</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Kursas italų kalba</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Kursas anglų kalba</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Kursas italų kalba</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Kursas anglų kalba</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>

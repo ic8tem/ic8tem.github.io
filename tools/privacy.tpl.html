@@ -8,7 +8,8 @@
 {{ALTERNATES}}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{{ROOT}}assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="{{ROOT}}assets/site.css?v=16">
+<script src="{{ROOT}}assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="{{ROOT}}assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -20,6 +21,7 @@
     <a href="./#video">{{nav_video}}</a>
     <a href="./#contatti">{{nav_contacts}}</a>
   </nav>
+  {{temasel}}
   <select class="langsel" aria-label="Language" onchange="location.href=this.value">{{LANGOPTS}}</select>
 </div></header>
 <main class="wrap priv">
@@ -34,7 +36,7 @@
   <ul><li>{{c_li1}}</li><li>{{c_li2}}</li><li>{{c_li3}}</li><li>{{c_li4}}</li></ul>
   <p>{{c_what2}}</p>
   <h2>{{c_ck_h}}</h2>
-  <ul><li><b dir="ltr">_ga</b>, <b dir="ltr">_ga_3HBQE147PH</b>: {{c_ck_ga}}</li><li>{{c_ck_choice}}</li><li>{{c_ck_lang}}</li></ul>
+  <ul><li><b dir="ltr">_ga</b>, <b dir="ltr">_ga_3HBQE147PH</b>: {{c_ck_ga}}</li><li>{{c_ck_choice}}</li><li>{{c_ck_lang}}</li><li><b dir="ltr">palette</b>: {{pal_ck}}</li></ul>
   <h2>{{c_chg_h}}</h2>
   <p>{{c_chg}}</p>
   <p><button type="button" class="btn cambia-consenso">{{c_change}}</button></p>

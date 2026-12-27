@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primo avvio – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Primo avvio">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio.html">
+<meta property="og:title" content="Primo avvio – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Primo-avvio-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Primo-avvio.html" selected>Italiano</option><option value="Primo-avvio-en.html">English</option><option value="Primo-avvio-fr.html">Français</option><option value="Primo-avvio-de.html">Deutsch</option><option value="Primo-avvio-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="primo-avvio">Primo avvio</h1>
+<p>Alla prima apertura YA-ROT chiede i dati della stazione:</p>
+<p><img loading="lazy" src="immagini/05-primo-avvio.png" alt="Primo avvio"></p>
+<ol>
+<li>Scrivi il tuo <strong>locatore</strong>: bastano 6 caratteri, ma ne puoi scrivere fino a 10 (per esempio <code>JN70CN83CL</code>, precisione di circa 20 m). Con 10 caratteri le direzioni sono abbastanza precise anche per puntare un disco; azimut e distanze si leggono al decimo.</li>
+<li>Il programma legge subito la <strong>quota del suolo</strong> al tuo QTH dal <strong>Copernicus DEM GLO-90</strong> e te la mostra, per esempio «23 m sul livello del mare».</li>
+<li>Scrivi a che <strong>altezza sul suolo</strong> sta l'antenna. La quota dell'antenna sul mare, cioè suolo più antenna, serve per Luna e satelliti; l'altezza sul suolo serve per l'orizzonte dal terreno.</li>
+<li>Premi <strong>Fatto</strong>. Puoi cambiare tutto in seguito da <strong>Impostazioni › Stazione</strong>, dove trovi anche il tema dei colori.</li>
+</ol>
+<p>Poi, in <strong>Impostazioni › Rotore</strong>, scegli il protocollo e la porta COM (vedi <a href="Rotori.html">Rotori</a>) e premi <strong>Collega</strong> nella fascia in alto.</p>
+<p><img loading="lazy" src="immagini/10-impostazioni-stazione.png" alt="Impostazioni, stazione"></p>
+<p>Al primo avvio il programma scarica anche alcuni dati da internet: le coste e i confini (Natural Earth), gli elementi kepleriani e le frequenze dei satelliti. Poi lavora anche senza rete. Il CALL3.TXT invece si scarica solo quando premi <strong>Aggiorna</strong> (vedi <a href="CALL3.TXT.html">CALL3.TXT</a>).</p>
+<h2 id="la-finestra">La finestra</h2>
+<ul>
+<li><strong>In alto</strong>: il nome del rotore collegato, la scelta tra mappa continentale e mondiale, Collega/Scollega e Impostazioni.</li>
+<li><strong>A sinistra</strong>: la mappa.</li>
+<li><strong>A destra</strong>, dall'alto in basso:
+<ul>
+<li><strong>Antenna</strong>: azimut ed elevazione letti, il campo per scrivere un azimut, STOP, ±10° e Park;</li>
+<li><strong>Lobo dell'antenna</strong>: l'apertura a −3 dB;</li>
+<li><strong>Cerca una stazione</strong>: per nominativo o locatore;</li>
+<li><strong>Inseguimento</strong>;</li>
+<li><strong>Da altri programmi</strong>;</li>
+<li><strong>Preset</strong>;</li>
+<li><strong>Sole e Luna</strong>.</li>
+</ul>
+</li>
+<li><strong>In basso</strong>: l'ora UTC, gli ascolti UDP attivi e l'ultimo messaggio.</li>
+</ul>
+<h2 id="mappa-e-finestra-a-lato">Mappa e finestra a lato</h2>
+<p>Dopo le prime impostazioni si apre la finestra con la mappa; YA-ROT chiede poi se aggiungere la finestra ancorata a lato dello schermo (verticale o orizzontale) e se deve potersi spostare liberamente. Si cambia in ogni momento in Impostazioni › Viste e moduli.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Primo-avvio">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html" aria-current=page>Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

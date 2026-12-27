@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="lv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ģeometrija un vājinājums – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Ģeometrija un vājinājums">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<meta property="og:title" content="Ģeometrija un vājinājums – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../lv/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../lv/#news">Jaunumi</a>
+    <a href="../../lv/#programmi">Programmas</a>
+    <a href="../../lv/#download">Download</a>
+    <a href="../../lv/#video">Video</a>
+    <a href="../../lv/#contatti">Kontakti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Krāsas" title="Krāsas"><option value="notte">Nakts</option><option value="nero">Melna</option><option value="blu">Zila</option><option value="verde">Zaļa</option><option value="viola">Violeta</option><option value="chiaro">Gaiša</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html">Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html">Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html" selected>Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html">العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html">বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html">한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../lv/">Sākums</a> › <a href="../../lv/#programmi">Programmas</a> › <a href="../../lv/programs/ya-ms.html">YA-MS</a> › <a href="Home-lv.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="ģeometrija-un-vājinājums">Ģeometrija un vājinājums</h1>
+<p><em>Cilne: Prognozes aprēķins › Ģeometrija un vājinājums.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="Ģeometrija un vājinājums"></a></p>
+<p>Trases teksta atskaite (iezīmējama, tāpēc to var nokopēt) un labajā pusē grafiks <strong>Antenas elevācija atkarībā no attāluma līdz scatter point</strong>. Skaitļi kvadrātiekavās attiecas uz aprēķinu rokasgrāmatas vienādojumiem (<code>doc/YA-MS_manuale_calcoli.docx</code>).</p>
+<h2 id="šīs-cilnes-ievaddati">Šīs cilnes ievaddati</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Lauks</th>
+<th>Noklusējums</th>
+<th>Lietojums</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Jauda W</strong></td>
+<td>400</td>
+<td>Raidītāja jauda sakaru budžetam</td>
+</tr>
+<tr>
+<td><strong>Antenas pastiprinājums dBi (tx = rx)</strong></td>
+<td>14</td>
+<td>Tā pati antena abos galos</td>
+</tr>
+<tr>
+<td><strong>Minimālais signāls dBm</strong></td>
+<td>−130</td>
+<td>Minimālais uztveramais signāls (raksts: 8 elementu Yagi + priekšpastiprinātājs)</td>
+</tr>
+<tr>
+<td><strong>Sliedes blīvums q = 10^ … elektroni/m</strong></td>
+<td>14</td>
+<td>Zema blīvuma sliedes elektronu lineārais blīvums</td>
+</tr>
+</tbody>
+</table></div>
+<p>Stacijas, josla, sliežu augstums, ziedlapiņas elevācija, traverse un hot spot attālums nāk no <a href="Getting-Started-lv.html#1-tr%c4%abs-vad%c4%abbas-rindas">vadības rindām</a>.</p>
+<h2 id="atskaites-sadaļas">Atskaites sadaļas</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sadaļa</th>
+<th>Saturs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>TRASES ĢEOMETRIJA (WGS84 elipsoīds)</strong></td>
+<td>Stacija un DX ar augstumiem; attālums, azimuts un pretējais azimuts; viduspunkts (lokators un koordinātas); sliežu augstums (<em>&lt;- Collm radara izmērītā moda</em>, ja ņemts no radara); antenas elevācija uz viduspunktu</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (klasiskie hot spot, antenas tēmēšanai)</strong></td>
+<td>Katram: lokators, azimuts no tevis un nobīde no tiešās trases, azimuts no DX, attālums, elevācija</td>
+</tr>
+<tr>
+<td><strong>KOPĒJĀS ZONAS ROBEŽAS</strong></td>
+<td>Sniedzamība sliežu augstumā ar ziedlapiņas elevāciju; Robeža A / Robeža B ar azimutiem</td>
+</tr>
+<tr>
+<td>Antena</td>
+<td>Traverse λ, pastiprinājums, horizontālā / vertikālā ziedlapiņa; vai Hot A un Hot B ir ziedlapiņā vai ārpus tās</td>
+</tr>
+<tr>
+<td><strong>TRASES VĀJINĀJUMS (zema blīvuma sliede, McKinley 1961; bez antenu pastiprinājuma)</strong></td>
+<td>Tabula viduspunktam (forward), Hot A un Hot B pie 28, 50, 70, 144, 222 un 432 MHz</td>
+</tr>
+<tr>
+<td><strong>SAKARU BUDŽETS PIE … MHz (viduspunkts)</strong></td>
+<td>Jauda un EIRP, trases vājinājums, signāls pie antenas, minimālais uztveramais, <strong>rezerve</strong>; tā pati rezerve ar OH5IY vidējo vājinājumu</td>
+</tr>
+<tr>
+<td><strong>EKSPERIMENTĀLIE LIKUMI STARP JOSLĀM (SM6FHZ, VUSHF 2025)</strong></td>
+<td>Skaits/intensitāte un ilgums salīdzinājumā ar 144 MHz; IARU maksimālais pings</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lokators-un-trase">Lokators un trase</h2>
+<p>Lokators (4, 6 vai 8 rakstzīmes; kvadrāta centrs, IARU Maidenhead sistēma) [14]. Attālums, azimuts un viduspunkts uz <strong>WGS84</strong> elipsoīda ģeodēziskās līnijas ar Karneja metodi (no versijas 1.8.24; agrāk sfēra ar rādiusu r = 6372,7955 km no Cerrotta–Sartori raksta [15–16]). No laika atkarīgie aprēķini attiecas uz <strong>viduspunktu</strong>, jo labākais laiks abos galos var atšķirties līdz pat 1,5 stundām (SM6FHZ).</p>
+<h2 id="antenas-elevācija">Antenas elevācija</h2>
+<p><strong>Avots:</strong> Cerrotta–Sartori raksta formula (7. attēls), kur x = d/r, d – attālums pa zemi līdz atstarošanas punktam, H – sliežu augstums un h – stacijas augstums [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>Pārbaude:</strong> tā sakrīt ar precīzo sfērisko ģeometriju 0,03° robežās. Programma izmanto divargumentu arktangensu, kas aiz horizonta dod negatīvas vērtības un novērš rakstā minēto periodiskuma problēmu. Negatīva elevācija uz viduspunktu nozīmē <em>trase ir ārpus viena lēciena ģeometriskās sniedzamības</em>.</p>
+<h2 id="horizonta-sniedzamība">Horizonta sniedzamība</h2>
+<p>Attālums pa zemi, kurā stars ar elevāciju e sasniedz augstumu H (iepriekšējās formulas ģeometriskā inversija) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>Pārbaude:</strong> H = 89,5 km, e = 0° → <strong>1062 km</strong>. Raksta piemērā (JN44BB–IO53RT) zīmējumā horizonta krustpunkti ir ap 870 km no stacijām, kas atbilst ziedlapiņai, kas pacelta par apmēram 2° (865 km).</p>
+<h2 id="troposfēras-refrakcija-gfs">Troposfēras refrakcija (GFS)</h2>
+<p>Troposfēras refrakcija (rūtiņa "Troposfēras refrakcija (GFS)", palaižot izslēgta). Ar ieslēgtu rūtiņu programma no Open-Meteo lejupielādē GFS modeļa profilu virs abām stacijām (spiedienu, temperatūru un mitrumu pie zemes un līmeņos no 1000 līdz 500 hPa, tuvākajai stundai 6 stundu robežās), līmeņu augstumus aprēķina ar hipsometrisko vienādojumu (virtuālā temperatūra), bet refraktivitāti – ar Ieteikuma ITU-R P.453 formulu:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>kur P un e (tvaika spiediens, pēc Magnusa formulas) ir hPa, bet T – kelvinos. Virs augšējā līmeņa N samazinās eksponenciāli ar mēroga augstumu 7,35 km. Ja GFS neatbild, izmanto P.453 atsauces atmosfēru N = 315·exp(−h/7,35), un pārskats to norāda.</p>
+<p>Staru izseko caur plāniem sfēriskiem slāņiem pēc Snella likuma sfēriskā formā (n·r·cos e konstants) līdz pēdu augstumam; no tā iegūst sniedzamību augstumā H un pacēluma leņķa labojumu:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>Piemērs ar atsauces atmosfēru un pēdām 89,5 km augstumā: pie 0° sniedzamība pieaug no 1061,5 līdz aptuveni 1133 km (+72 km), un punkts šķiet par 0,62° augstāk; pie 4° sniedzamība pieaug par 14 km, labojums ir 0,20°; virs 10° ietekme ir niecīga. Labojumu piemēro pacēluma leņķim uz viduspunktu, kopīgās zonas rādiusam, karstajiem punktiem un efektivitātes kartes punktiem; punktus zem lauztā horizonta atmet. Pārskats to sniedz rindā "Refrakcija".</p>
+<p>Ekvivalentais Zemes rādiuss k = 4/3 attiecas uz stariem, kas paliek troposfēras pirmajos kilometros, kur N samazinās par aptuveni 40 vienībām uz km. Stars uz pēdu 90 km augstumā šķērso visu troposfēru un virs 10-15 km, kur N ir gandrīz nulle, turpinās gandrīz taisni: ar k = 4/3 visā kāpumā sniedzamība pie 0° būtu aptuveni 1230 km, gandrīz par 100 km vairāk nekā izsekotajam staram. Tāpēc programma izseko staru GFS profilā, kā to dara autora LIVETROPOVHF troposfēras izplatībai, nevis izmanto k = 4/3.</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="kopējās-zonas-robežas">Kopējās zonas robežas</h2>
+<p><strong>Avots:</strong> raksts nosaka līkņu krustpunktus, kur katras stacijas horizonts satiekas ar E slāni: divu apļu ar leņķisko rādiusu ρ = d_H/r un centriem A un B krustpunkti [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>Ja 1 − |p0|² &lt; 0, trase ir garāka par 2·d_H, un stacijas neredz <strong>nevienu kopēju E slāņa zonu</strong>.</p>
+<p><strong>Pārbaude:</strong> tās ir abu staciju redzamo debesu <strong>tālākās malas</strong>, <strong>nevis punkti, uz kuriem tēmēt</strong>. Trasē JN70CN–IN78UO (1710 km, azimuts 308°) tās ir 1062 km no stacijas, 37° pa kreisi un pa labi no tiešās trases, kamēr MSHV iesaka 10°. Tāpēc tās sauc par <em>Robeža A</em> / <em>Robeža B</em> un kartē zīmē blāvi.</p>
+<h2 id="hot-a-un-hot-b">Hot A un Hot B</h2>
+<p><strong>Avots:</strong> sporādisko meteoru atstarojumi koncentrējas divās zonās ("hot spot") abpus viduspunktam. J. Richardson (AMS) tabulā, ko citē DJ5HG (<em>Die Geometrie von Meteorscatterverbindungen</em>, 2004), dod antenas nobīdi no tiešā virziena: <strong>13° pie 1000 km, 11° pie 1250 km, 10° pie 1500 un 2000 km</strong>. AMS Bulletin Nr. 203, ko pārņēmis W8WN, dod 10° pie 1500 un 1800 km.</p>
+<p><strong>Izvēle:</strong> Hot A un Hot B ir punkti attālumā s no viduspunkta M, perpendikulāri trasei. Ja atzīmēts <em>auto (AMS)</em> (noklusējums), s iegūst no Richardson tabulas nobīdes, lineāri interpolējot (13° zem 1000 km, 10° virs 2000 km): s = (D/2)·tan(nobīde). Ja nav atzīmēts, s ievada ar roku, 30–400 km (MSHV izmanto 150 km); A pa kreisi, skatoties no tavas stacijas uz DX, B pa labi [21]. Nobīde, kā to redz stacija, ir aptuveni [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>Pārbaude:</strong> ar AMS tabulu 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, tāpat kā iepriekš un MSHV izmantotie 150 km; īsās trasēs tabula pietuvina hot spot viduspunktam.</p>
+<h2 id="zema-blīvuma-trases-vājinājums">Zema blīvuma trases vājinājums</h2>
+<p><strong>Avots:</strong> McKinley vienādojums un ITU-R ieteikums P.843 zema blīvuma sliedēm (sin α = 1), bez antenu pastiprinājuma; q = elektronu lineārais blīvums, r_e = klasiskais elektrona rādiuss = 2,818·10⁻¹⁵ m, R1, R2 – attālumi no sliedes, φ – puse no izkliedes leņķa, β – leņķis starp sliedi un trases plakni, a₁ – sākotnējā rādiusa koeficients, r₀ metros un h kilometros (P.843, 4. un 7. vien.) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>Izvēle:</strong> sakaru budžetā un vājinājumu tabulā izmanto β = 90° (sliede šķērso trases plakni, nelabvēlīgākais gadījums: piesardzīga vērtība), un budžetā parāda arī labāko gadījumu, β = 0. r₀ ņem frekvences vidējā atbalss augstumā, h = 124 − 17 log f (P.843, 15. vien.): 0,76 m pie 95 km 50 MHz frekvencei, 0,40 m pie 87 km 144 MHz, 0,21 m pie 79 km 432 MHz. 1000 km trasē a₁ ir 0,2 dB pie 50 MHz, 0,6 dB pie 144 MHz un 1,4 dB pie 432 MHz (2,9 dB pie 600 km); pie DJ5HG fiksētajiem 102 km tas būtu ap 70 dB pie 432 MHz, t. i., nekādas atbalss.</p>
+<p><strong>Pārbaude:</strong> ar q = 10¹⁴ elektroni/m, sliedēm 89,5 km augstumā un β = 0, pie 144 MHz: <strong>182–192 dB</strong> starp 600 un 2100 km (185 dB pie 1000 km), <strong>172–190 dB</strong> diapazonā, ko savā doktora disertācijā aprēķinājis John Worsnop <strong>G4BAO</strong>, kā norāda GM8JBJ. Ar β = 90° vājinājums pieaug par 10 dB pie 600 km, 13 dB pie 1000 km un 16 dB pie 2100 km; OH5IY <strong>200 dB vidēji</strong> atrodas starp abiem gadījumiem. 182 dB GM8JBJ tabulā nav apstiprinājums: tabulā nav norādīta frekvence, tās 86,4 dB katram posmam ir brīvās telpas vājinājums 500 km attālumā pie 1 MHz (trūkst locekļa 20 log f: 129,6 dB pie 144 MHz), un tās pozīciju summa ir 163,8 dB, nevis 182; lapā nav rakstīts ne “minimums”, ne “144 MHz”.</p>
+<h2 id="sakaru-budžets">Sakaru budžets</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]. Pastiprinājumus ievada un izmanto dBi: McKinley vājinājums attiecas uz izotropām antenām, tāpēc 2,15 dB dipola korekcija netiek atņemta (EIRP = jauda + pastiprinājums). Atskaitē dota arī rezerve ar <strong>OH5IY vidējo trases vājinājumu</strong> (200 dB pie 144 MHz, pārrēķināts ar λ³ uz izvēlēto joslu). Raksta atsauce: vajadzīgi ap <strong>70 dBm EIRP</strong> (−130 dBm + 200 dB, piem. ap 400 W uz 14 dBi).</p>
+<h2 id="antenas-pastiprinājums-un-ziedlapiņa">Antenas pastiprinājums un ziedlapiņa</h2>
+<p><strong>VE7BQH</strong> – Yagi pastiprinājums atkarībā no traverses garuma L: VE7BQH tabulu vidējā taisne katrai joslai (ap 60 Yagi antenu joslā, NEC pastiprinājumi). Iekavās izlases diapazons un standartnovirze:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0,3–5 λ, 0,25 dB · 144 MHz: 0,75–8,9 λ, 0,15 dB · 432 MHz: 1,8–16 λ, 0,17 dB)</p>
+<p>Izmanto tuvākās joslas taisni: zem 100 MHz – 50 MHz, no 100 līdz 300 MHz – 144 MHz, virs 300 MHz – 432 MHz (1296 MHz tā ir ekstrapolācija). Ārpus izlases diapazona galvenais logs brīdina, ka novērtējums ir neprecīzs.</p>
+<p>DL6WU vēsturiskā līkne (VHF Communications 3/1982, 1. att.): 1981. gada mērījumi pie 432 un 1296 MHz, 2,35 dB uz traverses oktāvu, norādītā precizitāte 0,5 dB; G ≈ 9,2 + 7,81 log10(L/λ) dBd. W8IO to dod kā 7,773 log10(L/λ) + 11,43 dBi (atšķirība mazāka par 0,1 dB). Programma to salīdzinājumam ieraksta atskaitē:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>Pārbaude pret L.B. Cebik W4RNL NEC modeļiem pie 432 MHz</strong> (<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>; <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Yagi</th>
+<th>Elementi</th>
+<th>Traverse (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>Formula (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3,23 / 6,82 / 10,42</td>
+<td>15,28 / 17,82 / 19,35</td>
+<td>15,38 / 17,91 / 19,34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3,12 / 6,88 / 10,79</td>
+<td>15,17 / 17,91 / 19,46</td>
+<td>15,27 / 17,94 / 19,45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Starpība nekad nepārsniedz <strong>0,1 dB</strong>: pastiprinājums vairāk atkarīgs no traverses garuma nekā no konstrukcijas (VK3AUU Yagi antenām tam pašam elementu skaitam ir īsāka traverse). VK5DJ Yagi Calculator dod novērtējumus arī VK3AUU, WA2PHW un DJ9BV variantiem, kuru formulas nav publicētas.</p>
+<p>VE7BQH vidējais mīnus DL6WU līkne: pie 50 MHz 0,25 dB robežās no 2 līdz 16 λ; pie 144 MHz no −0,04 dB (1 λ) līdz +0,42 dB (10 λ); pie 432 MHz no −0,06 dB (2 λ) līdz +0,55 dB (10 λ). W4RNL pie 432 MHz modelētajām DL6WU un VK3AUU antenām VE7BQH vidējais ir 0,15–0,55 dB virs NEC: uz gariem traversēm tabulu datorā optimizētās antenas dod vairāk nekā sākotnējās konstrukcijas.</p>
+<p><strong>Ziedlapiņa – avots:</strong> Kraus likums ar apaļu ziedlapiņu θE = θH = θK [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>Pārbaude:</strong> W4RNL NEC modeļi DL6WU Yagi antenām dod <strong>horizontālo ziedlapiņu par 5–10 % šaurāku</strong> nekā Kraus: 33,8° / 26,4° / 22,6° 12, 19 un 26 elementiem pret 37,3° / 28,0° / 23,9°. Vienkāršās formulas neņem vērā priekšējās sānu ziedlapiņas (W4RNL, <em>Long-Boom Yagi Rules of Thumb</em>). Garām traversēm vertikālā ziedlapiņa ir nedaudz platāka par horizontālo (14 λ: 18,4° / 18,8°).</p>
+<p><strong>Izvēle</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>Piemērs: 14 λ Yagi pie 432 MHz → 20,3 dBi, ziedlapiņa 18,1° horizontāli un 19,5° vertikāli; W4RNL modeļi dod 20,4 dBi un 18,4° / 18,8°. Tie ir aptuveni likumi, kas iegūti no dažām DL6WU antenām.</p>
+<p>Ar VE7BQH vidējo tā pati 14 λ Yagi dod 21,0 dBi un ziedlapiņu 16,9° horizontāli un 18,1° vertikāli; augstāk minētie 20,3 dBi ir no DL6WU līknes. Ziedlapiņas korekcijas (0,93 · θK un θK) paliek tās, kas iegūtas no DL6WU antenām.</p>
+<p>Antena vienmēr tiek uzskatīta par pavērstu uz DX. Hot spot ir <strong>daivas iekšpusē</strong>, ja |Az(Hot) − Az(antena)| ≤ θ_horizontal/2: tad to zīmē pelēku <a href="Sky-View-lv.html">debess velvē</a> un parādās brīdinājums. Vertikālā daiva iekļaujas arī efektivitātes aprēķinā: ja rūtiņa <em>antenas diagramma</em> ir ieslēgta, atstarošanas punktus sver ar abu antenu vertikālo pastiprinājumu (platums θ_vertical, maksimums daivas elevācijā, zemes koeficients līdz nullei pie horizonta).</p>
+<h2 id="eksperimentālie-likumi-starp-joslām">Eksperimentālie likumi starp joslām</h2>
+<p>Salīdzinājumā ar 144 MHz: skaits/intensitāte × (144/f)³ (dB), ilgums × (144/f)² (SM6FHZ, VUSHF 2025). IARU 1. reģiona maksimālais pinga ilgums: 1000 ms 50 MHz, 500 ms 70 MHz, 100 ms 144 MHz, 13 ms 432 MHz (VHF Handbook, citēts rakstā). Sk. arī <a href="Experimental-Forecasts-lv.html">Eksperimentālas prognozes</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-lv">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-lv.html">YA-MS – meteor scatter prognozes un plūsmu efektivitāte tiešsaistē</a></li><li><a href="Installation-lv.html">Instalēšana</a></li><li><a href="Getting-Started-lv.html">Darba sākšana</a></li><li><a href="Video-lv.html">Prezentācijas video</a></li><li><a href="Live-Traffic-lv.html">Satiksme tiešsaistē</a></li><li><a href="Radar-Flux-lv.html">Radara meteoru skaits</a></li><li><a href="GRAVES-Radar-lv.html">GRAVES radars</a></li><li><a href="Data-Collection-lv.html">Datu vākšana</a></li><li><a href="Sky-View-lv.html">Debess velve</a></li><li><a href="Geometry-and-Path-Loss-lv.html" aria-current=page>Ģeometrija un vājinājums</a></li><li><a href="Efficiency-Calculation-lv.html">Efektivitātes aprēķins</a></li><li><a href="Experimental-Forecasts-lv.html">Eksperimentālas prognozes</a></li><li><a href="Live-Showers-lv.html">Plūsmas tiešsaistē</a></li><li><a href="Showers-lv.html">Plūsmas</a></li><li><a href="Grid-Square-Map-lv.html">Kvadrātu karte</a></li><li><a href="Sources-lv.html">Avoti</a></li><li><a href="European-Radar-Map-lv.html">Eiropas radaru karte</a></li><li><a href="Efficiency-Explanation-lv.html">Efektivitātes aprēķina skaidrojums</a></li><li><a href="Settings-and-Data-Folder-lv.html">Iestatījumi un datu mape</a></li><li><a href="Troubleshooting-FAQ-lv.html">Problēmu risināšana un BUJ</a></li><li><a href="Operating-Links-lv.html">Praktiskas saites</a></li><li><a href="Credits-and-Thanks-lv.html">Autori un pateicības</a></li><li><a href="Contributing-and-Contacts-lv.html">Līdzdalība un kontakti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook grupa</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../lv/privacy.html">Privātums un sīkdatnes</a><button type="button" class="cambia-consenso">Mainīt sīkdatņu izvēli</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Vai drīkstu skaitīt apmeklējumus?</strong><p>Ar Google Analytics sīkdatnēm es redzu, no kurām valstīm nāk apmeklējumi un kuras programmas tiek lejupielādētas. Es tās ieslēdzu tikai tad, ja piekrīti. Ja atsakies, vietne un lejupielādes darbojas tāpat. <a href="../../lv/privacy.html">Privātums un sīkdatnes</a></p></div><div class="scelte"><button type="button" id="consenso-no">Noraidīt</button><button type="button" id="consenso-si">Pieņemt</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

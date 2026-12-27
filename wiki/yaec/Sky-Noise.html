@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky noise (Skynoise) – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Sky noise (Skynoise)">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Sky-Noise.html">
+<meta property="og:title" content="Sky noise (Skynoise) – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Sky-Noise.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Sky-Noise.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="sky-noise-skynoise">Sky noise (Skynoise)</h1>
+<p><em>Group: Planning. New in 1.9.2.</em></p>
+<p>The antenna temperature computed with the <strong>Skynoise</strong> method by John Sager G8ONH, developed with John Regnault G4SWX (MIT licence, see <a href="Credits-and-Thanks.html">Credits and thanks</a>). Instead of the single sky point behind the Moon, the <strong>whole antenna pattern</strong> is pointed at the Moon: every direction (1° steps) reads the sky map, and the directions below the horizon count as ground at 290 K.</p>
+<p>T = Σ T·G·sinθ / Σ G·sinθ · average gain = Σ G / Σ sinθ (a check, like the NEC efficiency)</p>
+<h2 id="choices-on-the-left">Choices on the left</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Antenna pattern</strong></td>
+<td>NEC file (.out, 1° step in theta and phi, beam towards theta 90°, phi 0°) · from YA-NEC (.yanec: the NEC .out file with the same name next to it is read) · Gaussian beam with the −3 dB width of the EME budget</td>
+</tr>
+<tr>
+<td><strong>Sky map</strong></td>
+<td>Remazeilles 2014 (the Skynoise map) · original Haslam 1982 · GSM 2008 (the multi-survey model of the Sky view) · LFmap (curved spectrum, best for 50 MHz)</td>
+</tr>
+<tr>
+<td><strong>Band</strong></td>
+<td>50, 144, 432 MHz and 23 cm (cosmic background + atmosphere)</td>
+</tr>
+<tr>
+<td><strong>Below the horizon</strong></td>
+<td>290 K as Skynoise, or the terrain profile of <em>My horizon</em> (DEM)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The maps (HEALPix nside 128, about 0.7 MB each) are downloaded once from this repository into <code>data\cielo</code>. They are scaled from 408 MHz with T_f = (408/f)^β · T_408 + C, β = 2.56 (50, 144 MHz) or 2.617 (432 MHz, 23 cm), C = 2.73 + 50·(150/f)^2.75 K (Lawson et al. 1987). β and C can be changed with <strong>IN-DEPTH CALCULATIONS</strong> and are shown in <strong>Calculation check</strong>.</p>
+<h2 id="what-is-shown">What is shown</h2>
+<ul>
+<li><strong>Sky map</strong> at the band (RA increasing to the left, Dec −40…+90°) with the <strong>Moon path over the month</strong> (one dot per day, click a day for its pass) and the <strong>−3 dB beam</strong> around the Moon.</li>
+<li><strong>Antenna temperature during the pass</strong> (UTC): your Ta (sky + ground), the sky behind the Moon only (dashed) and the DX Ta, with the common window shaded.</li>
+<li><strong>Now</strong>: your Ta, the sky behind the Moon (beam only) with RA/Dec, the average gain and the <strong>effect on the EME budget Yagi</strong> compared with the reference cold sky.</li>
+<li><strong>Comparison of methods</strong>: Skynoise (reference), Gaussian beam from HPBW and DJ9BV (uniform sky above the horizon, ground at 290 K).</li>
+</ul>
+<p>Not yet included: ground reflection, the Moon and the Sun.</p>
+<h2 id="automatic-test">Automatic test</h2>
+<p><code>compila.bat</code> and the GitHub build run <code>YAEC.exe --collaudo-cielo dati</code>: with the Skynoise example (Parham 52.2 N 1.4 E, az 269.036°, el 40.0°, 14/05/2025 21:59:33 UTC) the beam must point at RA 142.0°, Dec 30.0°, the temperature must match Skynoise within 0.5 K on the same NEC pattern, and an isotropic antenna must give average gain 1.000.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Sky-Noise">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html" aria-current=page>Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

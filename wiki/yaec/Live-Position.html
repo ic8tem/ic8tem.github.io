@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live position and +- 24h – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Live position and +- 24h">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Live-Position.html">
+<meta property="og:title" content="Live position and +- 24h – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Live-Position.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Live-Position.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="live-position-and---24h">Live position and +- 24h</h1>
+<p><em>Group: Live.</em> The main screen, updated every second. It shows where the Moon is now (or at any moment within the chosen day), whether <strong>your</strong> antenna can reach it and whether the DX can see it too.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg" alt="Live position and +- 24h"></a></p>
+<h2 id="layout-from-top-to-bottom">Layout from top to bottom</h2>
+<h3 id="settings-bar">Settings bar</h3>
+<p>Callsign, Language, Colours, Font size, Font, the <strong>BAND SELECTION</strong> button and the <strong>SHOW COMPLEX DATA ON THE MAIN SCREEN</strong> box. See <a href="Settings-and-Data-Folder.html">Settings and data folder</a>.</p>
+<h3 id="station-cards-and-clocks">Station cards and clocks</h3>
+<ul>
+<li><strong>QTH - My WWL locator</strong> – your locator (4 to 14 characters) with the accuracy of the position; the card says whether it is <em>suitable for obstacles</em> (8 or 10 characters recommended).</li>
+<li><strong>DX station — callsign and WWL locator</strong> – the DX callsign and locator. With the callsign, the locator comes from <a href="CALL3-TXT.html">CALL3.TXT</a> (press Enter to use it). The callsign box gets an <strong>orange border</strong> if the station has written in the N0UK EME chat in the last 90 days; the tooltip gives the date of the last message (see <a href="CALL3-TXT.html#active-stations">CALL3.TXT – active stations</a>). Two buttons in this card:
+<ul>
+<li><strong>CALL3</strong> – update CALL3.TXT or copy it into the WSJT-X folder;</li>
+<li><strong>GRAVES</strong> – set the French GRAVES radar (JN27SI) as the DX (<a href="GRAVES-Radar.html">GRAVES radar</a>).</li>
+</ul>
+</li>
+<li><strong>DATE</strong>, <strong>UTC TIME</strong>, <strong>LOCAL TIME</strong> and <strong>DX LOCAL TIME</strong> (the DX time zone is derived from its locator).</li>
+</ul>
+<h3 id="status-band">Status band</h3>
+<p>A full-width coloured band with a countdown:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Colour</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Green</td>
+<td><strong>MOON POINTABLE</strong> – inside your antenna limits</td>
+</tr>
+<tr>
+<td>Blue</td>
+<td><strong>COMMON WINDOW WITH THE DX</strong> – pointable by you and above the DX horizon / inside the DX limits</td>
+</tr>
+<tr>
+<td>Orange</td>
+<td><strong>MOON OUTSIDE THE LIMITS</strong> – above the horizon but outside your azimuth or elevation limits</td>
+</tr>
+<tr>
+<td>Grey</td>
+<td><strong>MOON BELOW THE HORIZON</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>The text says how long the current window lasts or when the next one starts (looking up to 3 days ahead).</p>
+<h3 id="compass-and-elevation-arc">Compass and elevation arc</h3>
+<p>Azimuth compass and elevation arc with your antenna limits in <strong>yellow</strong>; <strong>LOCAL AZIMUTH</strong>, <strong>LOCAL ELEVATION</strong>, <strong>DX AZIMUTH</strong>, <strong>DX ELEVATION</strong>. The Moon azimuth and elevation seen by the DX at the time of the red cursor of the 24-hour bar are drawn as <strong>dashed red lines</strong> labelled <strong>DX</strong>, in the same red as the cursor (up to 1.5 they were orange).</p>
+<h3 id="four-data-cards">Four data cards</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Card</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MOON</strong></td>
+<td>Phase and illuminated %, rise and set (local time).</td>
+</tr>
+<tr>
+<td><strong>ECHO AND FREQUENCIES (CFOM)</strong></td>
+<td>The working frequency (MHz + kHz; the MHz list always contains all the bands, 50, 70, 144, 222, 432, 902 MHz and, for the 23 cm band, 1296 or 1298 MHz), own echo Doppler, Doppler DX → me, and the CFOM frequencies: <em>CFOM · transmit on</em> and <em>CFOM · receive on</em>.</td>
+</tr>
+<tr>
+<td><strong>SKY AND GEOMETRY</strong></td>
+<td>Tsky behind the Moon, distance, declination, hour angle, the <strong>DGRD</strong> bar (from the minimum to the maximum of the Distance and Dgrd chart, with the current value) and <strong>GO TO SKY VIEW</strong>.</td>
+</tr>
+<tr>
+<td><strong>ESTIMATED S/N NOW</strong></td>
+<td>With <em>SHOW COMPLEX DATA ON THE MAIN SCREEN</em> ticked: S/N me → DX and DX → me in the chosen bandwidth and in 2500 Hz, with the typical threshold of the mode as a reference, the DX data (Dpol, MNR, Dgrd), the <strong>IN-DEPTH CALCULATIONS</strong> box and <strong>GO TO CALCULATIONS</strong>. Needs a valid locator and an active DX.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="next-24-hours">Next 24 hours</h3>
+<p>At the bottom, the bar of the 24 hours of the UTC day with the useful windows and the common windows with the DX.</p>
+<h2 id="past-and-future---24h">Past and future (+- 24h)</h2>
+<ul>
+<li>Open the <strong>calendar</strong> to choose another day (past or future).</li>
+<li><strong>Drag the red line</strong> in the 24-hour bar to choose the time. Until you drag it the first time, a balloon next to the red line says <em>Try moving me left or right</em>.</li>
+<li><strong>▶ Now</strong> returns to live tracking with the current time.</li>
+</ul>
+<h2 id="warnings-shown-here">Warnings shown here</h2>
+<ul>
+<li><strong>Possible ionospheric absorption</strong> – when you or the DX are in the polar cap or the auroral zone; the warning stays on the main screen.</li>
+<li><strong>Polarization between the two stations</strong> – when Dpol reaches 60° or more within 24 hours.</li>
+</ul>
+<p>See <a href="Warnings.html">Warnings</a>.</p>
+<h2 id="key-values-explained">Key values explained</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Doppler / echo</strong></td>
+<td>One-way Doppler between you and the Moon is positive when the Moon approaches (rising). Your own echo is shifted by twice that.</td>
+</tr>
+<tr>
+<td><strong>CFOM</strong></td>
+<td>Constant Frequency On the Moon: transmit on f0 − my Doppler and receive on f0 + my Doppler. If both stations do it they always meet on f0 "on the Moon", without knowing each other's Doppler. WSJT-X uses the same scheme ("Constant frequency on Moon" Doppler tracking).</td>
+</tr>
+<tr>
+<td><strong>Tsky</strong></td>
+<td>Sky temperature behind the Moon at your frequency (K). High values = Moon in front of the Milky Way.</td>
+</tr>
+<tr>
+<td><strong>Dgrd</strong></td>
+<td>Degradation relative to ideal conditions: Moon distance + sky noise. 0 dB = ideal; more negative = worse. See <a href="Distance-and-Dgrd.html">Distance and Dgrd</a>. The noise model (receiver and sky) is chosen in the <a href="DGRD-by-Frequency.html">DGRD by frequency</a> tab (<em>fixed 80 K, like WSJT-X</em> and <em>Moon center only</em> give the WSJT-X formula).</td>
+</tr>
+<tr>
+<td><strong>Dpol</strong></td>
+<td>Spatial polarization offset between the two stations, −90° to +90° (linear antennas).</td>
+</tr>
+<tr>
+<td><strong>MNR</strong></td>
+<td>Maximum non-reciprocity, −20·log|cos 2·Dpol|: how much worse one direction can be than the other with unfavourable Faraday rotation.</td>
+</tr>
+<tr>
+<td><strong>Hour angle</strong></td>
+<td>Negative = east and rising, 0 = culmination, positive = descending; 15° = 1 hour.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Approximate Doppler of the own echo by band (Theory manual § 1.10, from Bob Atkins KA1GT):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Band</th>
+<th>Maximum echo Doppler</th>
+<th>Compensation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>50 MHz</td>
+<td>≈ ±120 Hz</td>
+<td>not needed</td>
+</tr>
+<tr>
+<td>70 MHz</td>
+<td>≈ ±165 Hz</td>
+<td>not needed</td>
+</tr>
+<tr>
+<td>144 MHz</td>
+<td>up to ≈ 340 Hz</td>
+<td>recommended</td>
+</tr>
+<tr>
+<td>222 MHz</td>
+<td>≈ ±525 Hz</td>
+<td>needed</td>
+</tr>
+<tr>
+<td>432 MHz</td>
+<td>up to ≈ 1000 Hz</td>
+<td>needed</td>
+</tr>
+<tr>
+<td>902 MHz</td>
+<td>≈ ±2100 Hz</td>
+<td>needed</td>
+</tr>
+<tr>
+<td>1296 MHz</td>
+<td>≈ ±3000 Hz</td>
+<td>needed</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>For CFOM the radio must accept frequency changes via CAT also during transmission; some rigs do not. With a transverter, set the transverter offset in your digital program so that the frequency shown is the real one. References: <a href="https://bobatkins.com/radio/EME_doppler_101.html">Doppler 101</a>, <a href="https://bobatkins.com/radio/CFOM.html">CFOM</a> (KA1GT).</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Live-Position">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html" aria-current=page>Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

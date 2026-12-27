@@ -113,6 +113,37 @@ for repo, pc in cfg["programs"].items():
             print(f"{repo}: README {lang} non letto ({e})")
 open("src/releases.json", "w", encoding="utf-8").write(json.dumps(rel, ensure_ascii=False))  # stesso formato di prima
 
+# ---------- wiki dei programmi: copia dei testi in src/wiki (aggiunta Claude 27/12/2026) ----------
+import filecmp, shutil, subprocess, tempfile
+sys.path.insert(0, "tools"); from wiki import WIKIS
+def same(a, b):
+    c = filecmp.dircmp(a, b, ignore=[".git"])
+    return not (c.left_only or c.right_only or c.funny_files or filecmp.cmpfiles(a, b, c.common_files, shallow=False)[1]) and all(same(f"{a}/{d}", f"{b}/{d}") for d in c.common_dirs)
+for repo, *_ in WIKIS:
+    with tempfile.TemporaryDirectory() as tmp:
+        try:
+            subprocess.run(["git", "clone", "-q", "--depth", "1", f"https://github.com/{OWNER}/{repo}.wiki.git", tmp + "/w"], check=True, timeout=300,
+                           env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+        except Exception as e:
+            print(f"{repo}: wiki non letto ({e})"); continue
+        shutil.rmtree(tmp + "/w/.git"); dest = f"src/wiki/{repo}"
+        if not any(f.endswith(".md") for f in os.listdir(tmp + "/w")): continue  # wiki vuoto: si tiene la copia
+        if os.path.isdir(dest) and same(tmp + "/w", dest): continue
+        shutil.rmtree(dest, ignore_errors=True); shutil.copytree(tmp + "/w", dest); changes.append(f"{repo}: wiki aggiornato")
+
+# ---------- manuali PDF: copia dai repository in assets/manuali (aggiunta Claude 27/12/2026) ----------
+PDF_DIRS = {"nbmodes-ic8tem": ("NBMODES-IC8TEM", {"NBMODES-manuale-": "manual", "": "docs"}), "ya-nec": ("YA-NEC", {"": "doc"}), "ya-rot": ("YA-ROT", {"": "docs"})}
+for slug, (repo, dirs) in PDF_DIRS.items():
+    new = 0
+    for f in sorted(os.listdir(f"assets/manuali/{slug}")):
+        d = next(v for k, v in dirs.items() if f.startswith(k)); dest = f"assets/manuali/{slug}/{f}"
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f"https://raw.githubusercontent.com/{OWNER}/{repo}/HEAD/{d}/{f}", headers={"User-Agent": "ic8tem.github.io-updater"}), timeout=60) as r: data = r.read()
+        except Exception as e:
+            print(f"{repo}: {f} non letto ({e})"); continue
+        if data.startswith(b"%PDF") and data != open(dest, "rb").read(): open(dest, "wb").write(data); new += 1
+    if new: changes.append(f"{repo}: manuali PDF aggiornati ({new})")
+
 # ---------- 2. lezioni dei videocorsi ----------
 for c in cfg.get("courses", []):
     try:

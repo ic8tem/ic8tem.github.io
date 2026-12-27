@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Εξήγηση του υπολογισμού της απόδοσης – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Εξήγηση του υπολογισμού της απόδοσης">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-el.html">
+<meta property="og:title" content="Εξήγηση του υπολογισμού της απόδοσης – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../el/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../el/#news">Νέα</a>
+    <a href="../../el/#programmi">Προγράμματα</a>
+    <a href="../../el/#download">Download</a>
+    <a href="../../el/#video">Βίντεο</a>
+    <a href="../../el/#contatti">Επικοινωνία</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Χρώματα" title="Χρώματα"><option value="notte">Νύχτα</option><option value="nero">Μαύρο</option><option value="blu">Μπλε</option><option value="verde">Πράσινο</option><option value="viola">Μωβ</option><option value="chiaro">Φωτεινό</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Explanation-it.html">Italiano</option><option value="Efficiency-Explanation.html">English</option><option value="Efficiency-Explanation-fr.html">Français</option><option value="Efficiency-Explanation-de.html">Deutsch</option><option value="Efficiency-Explanation-es.html">Español</option><option value="Efficiency-Explanation-pt.html">Português</option><option value="Efficiency-Explanation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Explanation-hi.html">हिन्दी</option><option value="Efficiency-Explanation-ja.html">日本語</option><option value="Efficiency-Explanation-zh.html">中文</option><option value="Efficiency-Explanation-zh-tw.html">繁體中文</option><option value="Efficiency-Explanation-id.html">Bahasa Indonesia</option><option value="Efficiency-Explanation-ru.html">Русский</option><option value="Efficiency-Explanation-uk.html">Українська</option><option value="Efficiency-Explanation-pl.html">Polski</option><option value="Efficiency-Explanation-cs.html">Čeština</option><option value="Efficiency-Explanation-hu.html">Magyar</option><option value="Efficiency-Explanation-ro.html">Română</option><option value="Efficiency-Explanation-el.html" selected>Ελληνικά</option><option value="Efficiency-Explanation-nl.html">Nederlands</option><option value="Efficiency-Explanation-sv.html">Svenska</option><option value="Efficiency-Explanation-da.html">Dansk</option><option value="Efficiency-Explanation-nb.html">Norsk bokmål</option><option value="Efficiency-Explanation-is.html">Íslenska</option><option value="Efficiency-Explanation-et.html">Eesti</option><option value="Efficiency-Explanation-lv.html">Latviešu</option><option value="Efficiency-Explanation-lt.html">Lietuvių</option><option value="Efficiency-Explanation-tr.html">Türkçe</option><option value="Efficiency-Explanation-ar.html">العربية</option><option value="Efficiency-Explanation-he.html">עברית</option><option value="Efficiency-Explanation-ur.html">اردو</option><option value="Efficiency-Explanation-bn.html">বাংলা</option><option value="Efficiency-Explanation-th.html">ไทย</option><option value="Efficiency-Explanation-ko.html">한국어</option><option value="Efficiency-Explanation-tl.html">Tagalog</option><option value="Efficiency-Explanation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../el/">Αρχική</a> › <a href="../../el/#programmi">Προγράμματα</a> › <a href="../../el/programs/ya-ms.html">YA-MS</a> › <a href="Home-el.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="εξήγηση-του-υπολογισμού-της-απόδοσης">Εξήγηση του υπολογισμού της απόδοσης</h1>
+<p><em>Καρτέλα: Τεχνικά έγγραφα › Εξήγηση του υπολογισμού της απόδοσης.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png" alt="Εξήγηση του υπολογισμού της απόδοσης"></a></p>
+<p>Ένα τεχνικό έγγραφο, <em>"Come YA-MS calcola l'efficienza di uno sciame"</em> (Πώς υπολογίζει το YA-MS την απόδοση μιας βροχής μετεώρων), που εμφανίζεται μέσα στο πρόγραμμα ως ανοιχτόχρωμη σελίδα. Εξηγεί <strong>βήμα προς βήμα</strong> πώς προκύπτει η απόδοση και αναφέρει για κάθε βήμα <strong>από πού προέρχεται</strong>. Το πρόγραμμα το εμφανίζει <strong>στη γλώσσα της διεπαφής</strong> (και στις 36 γλώσσες), όπως και το εγχειρίδιο υπολογισμών· αυτό το wiki δίνει επίσης το περιεχόμενό του στις σελίδες <a href="Efficiency-Calculation-el.html#%cf%84%ce%bf-%ce%bc%ce%bf%ce%bd%cf%84%ce%ad%ce%bb%ce%bf">Υπολογισμός απόδοσης</a> και <a href="Geometry-and-Path-Loss-el.html">Γεωμετρία και απώλεια διαδρομής</a>.</p>
+<h2 id="ετικέτες">Ετικέτες</h2>
+<p>Κάθε βήμα φέρει μια χρωματιστή ετικέτα:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ετικέτα</th>
+<th>Χρώμα</th>
+<th>Σημασία</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FONTE</strong> (πηγή)</td>
+<td>μπλε</td>
+<td>το βήμα στηρίζεται σε μια πηγή που παρατίθεται· ο αριθμός σε αγκύλες παραπέμπει στη λίστα στο τέλος</td>
+</tr>
+<tr>
+<td><strong>RILIEVO</strong> (έλεγχος)</td>
+<td>πράσινο</td>
+<td>σύγκριση ανάμεσα στο πρόγραμμα και τις πηγές, με το αποτέλεσμα</td>
+</tr>
+<tr>
+<td><strong>SCELTA</strong> (επιλογή)</td>
+<td>πορτοκαλί</td>
+<td>μια επιλογή του προγράμματος, που δεν προέρχεται από πηγή: πρέπει να ελεγχθεί με την εμπειρία στον αέρα</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="κεφάλαια">Κεφάλαια</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Κεφάλαιο</th>
+<th>Περιεχόμενο</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Εισαγωγή</td>
+<td>Σκοπός, ετικέτες, τι σημαίνει απόδοση (OH5IY, MCG_MS· το YA-MS χρησιμοποιεί την πραγματική διαδρομή)</td>
+</tr>
+<tr>
+<td>2. Πού συμβαίνουν οι ανακλάσεις: το στρώμα E</td>
+<td>Ίχνη στα 80–120 km· ύψος ιχνών = επικρατούσα τιμή του ιστογράμματος του Collm (έλεγχος: 89,5 km στις 5/11/2026)</td>
+</tr>
+<tr>
+<td>3. Γεωμετρία της διαδρομής</td>
+<td>Γη και μέσο· ανύψωση κεραίας (τύπος του άρθρου)· κοινή ζώνη και τα όριά της· Hot A / Hot B· λοβός κεραίας (VE7BQH, DL6WU, Kraus, W4RNL)</td>
+</tr>
+<tr>
+<td>4. Το ακτινοβόλο σημείο της βροχής</td>
+<td>Θέση του ακτινοβόλου (IMO 2026/2027), ημερομηνία κορύφωσης (IMO ή ηλιακό μήκος), προφίλ δραστηριότητας</td>
+</tr>
+<tr>
+<td>5. Συνθήκη ανάκλασης</td>
+<td>Κατοπτρική ανάκλαση (McKinley), γκαουσιανή ανοχή 0,05 rad, καλύτερη κατεύθυνση (SM6FHZ), τύπος DH9GCD</td>
+</tr>
+<tr>
+<td>6. Από ένα σημείο στην απόδοση</td>
+<td>Σημεία ανάκλασης κάθε 15 km, βάρος κάθε σημείου, ποσοστό· σύγκριση με το QTFGUI (DJ5HG)</td>
+</tr>
+<tr>
+<td>7. Ανάγνωση των αποτελεσμάτων</td>
+<td>Πλευρά A / B, δείκτης διαδρομής, χρώματα ακτινοβόλων, ζώνες PREV, τομή όπως φαίνεται από την κεραία</td>
+</tr>
+<tr>
+<td>8. Συχνότητα εργασίας και απώλεια διαδρομής</td>
+<td>Κανόνες λ³ / λ², από το ραντάρ στη ραδιοερασιτεχνική μπάντα, αναφορές για την απώλεια διαδρομής</td>
+</tr>
+<tr>
+<td>9. Γνωστοί περιορισμοί</td>
+<td>Μόνο υποπυκνά ίχνη, ισοτροπικές κεραίες (στο αζιμούθιο· κατακόρυφο διάγραμμα προαιρετικό), τιμές εργασίας</td>
+</tr>
+<tr>
+<td>10. Πηγές</td>
+<td>17 αριθμημένες πηγές</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="κουμπιά">Κουμπιά</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Κουμπί</th>
+<th>Τι κάνει</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Εξαγωγή σε Word (.docx)...</strong></td>
+<td>Αποθηκεύει ένα αντίγραφο του <code>data/efficienza_spiegazione.docx</code> όπου επιλέξετε (προτεινόμενο όνομα <em>YA-MS - calcolo dell'efficienza.docx</em>)</td>
+</tr>
+<tr>
+<td><strong>Άνοιγμα σε Word</strong></td>
+<td>Ανοίγει το ίδιο <code>.docx</code> με το προεπιλεγμένο πρόγραμμα για έγγραφα Word (Word, LibreOffice, …)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="αρχεία">Αρχεία</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Αρχείο</th>
+<th>Περιεχόμενο</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/efficienza_spiegazione.txt</code></td>
+<td>Το κείμενο που εμφανίζεται στην καρτέλα, ένα μπλοκ ανά γραμμή (<code>TITLE</code>, <code>SUB</code>, <code>H1</code>, <code>H2</code>, <code>P</code>, `TAG</td>
+</tr>
+<tr>
+<td><code>data/efficienza_spiegazione.docx</code></td>
+<td>Η έκδοση Word</td>
+</tr>
+<tr>
+<td><code>data/spiegazione/efficienza_spiegazione_&lt;code&gt;.txt</code> / <code>.docx</code></td>
+<td>Το ίδιο έγγραφο στις άλλες 35 γλώσσες (π.χ. <code>_en</code>, <code>_de</code>, <code>_pt-br</code>)</td>
+</tr>
+<tr>
+<td><code>doc/YA-MS_manuale_calcoli.docx</code></td>
+<td>Το <strong>εγχειρίδιο υπολογισμών</strong> (ιταλικά): όλες οι εξισώσεις (επεξεργαστής εξισώσεων του Word), αριθμημένες, με τις πηγές τους</td>
+</tr>
+<tr>
+<td><code>doc/manuali/YA-MS_manuale_calcoli_&lt;code&gt;.docx</code></td>
+<td>Το εγχειρίδιο υπολογισμών στις άλλες 35 γλώσσες</td>
+</tr>
+</tbody>
+</table></div>
+<p>Τα δύο έγγραφα αναπαράγονται από τον πηγαίο κώδικα με <code>tools/build_spiegazione.py data [code]</code> και <code>node tools/build_manuale.js &lt;file.docx&gt; [code]</code>· οι μεταφράσεις βρίσκονται στο <code>tools/traduzioni_doc/</code> (το <code>tools/build_documenti.sh</code> ξαναχτίζει όλες τις γλώσσες).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Explanation-el">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-el.html">YA-MS – προγνώσεις meteor scatter και απόδοση βροχών μετεώρων σε πραγματικό χρόνο</a></li><li><a href="Installation-el.html">Εγκατάσταση</a></li><li><a href="Getting-Started-el.html">Πρώτα βήματα</a></li><li><a href="Video-el.html">Βίντεο παρουσίασης</a></li><li><a href="Live-Traffic-el.html">Ζωντανή κίνηση</a></li><li><a href="Radar-Flux-el.html">Ροή ραντάρ</a></li><li><a href="GRAVES-Radar-el.html">Ραντάρ GRAVES</a></li><li><a href="Data-Collection-el.html">Συλλογή δεδομένων</a></li><li><a href="Sky-View-el.html">Θόλος του ουρανού</a></li><li><a href="Geometry-and-Path-Loss-el.html">Γεωμετρία και απώλεια διαδρομής</a></li><li><a href="Efficiency-Calculation-el.html">Υπολογισμός απόδοσης</a></li><li><a href="Experimental-Forecasts-el.html">Πειραματικές προγνώσεις</a></li><li><a href="Live-Showers-el.html">Ζωντανές βροχές</a></li><li><a href="Showers-el.html">Βροχές μετεώρων</a></li><li><a href="Grid-Square-Map-el.html">Χάρτης τετραγώνων</a></li><li><a href="Sources-el.html">Πηγές</a></li><li><a href="European-Radar-Map-el.html">Χάρτης ευρωπαϊκών ραντάρ</a></li><li><a href="Efficiency-Explanation-el.html" aria-current=page>Εξήγηση του υπολογισμού της απόδοσης</a></li><li><a href="Settings-and-Data-Folder-el.html">Ρυθμίσεις και φάκελος δεδομένων</a></li><li><a href="Troubleshooting-FAQ-el.html">Επίλυση προβλημάτων και συχνές ερωτήσεις</a></li><li><a href="Operating-Links-el.html">Πρακτικοί σύνδεσμοι</a></li><li><a href="Credits-and-Thanks-el.html">Αναφορές και ευχαριστίες</a></li><li><a href="Contributing-and-Contacts-el.html">Συνεισφορά και επικοινωνία</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Ομάδα στο Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../el/privacy.html">Απόρρητο και cookies</a><button type="button" class="cambia-consenso">Αλλαγή επιλογής για τα cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Μπορώ να μετράω τις επισκέψεις;</strong><p>Με τα cookies του Google Analytics βλέπω από ποιες χώρες έρχονται οι επισκέψεις και ποια προγράμματα κατεβαίνουν. Τα ενεργοποιώ μόνο αν αποδεχτείς. Αν αρνηθείς, ο ιστότοπος και οι λήψεις λειτουργούν το ίδιο. <a href="../../el/privacy.html">Απόρρητο και cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Απόρριψη</button><button type="button" id="consenso-si">Αποδοχή</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pairing and meeting through MQTT – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Pairing and meeting through MQTT">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Pairing-and-MQTT.html">
+<meta property="og:title" content="Pairing and meeting through MQTT – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Abbinamento-e-MQTT.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Pairing-and-MQTT.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Appairage-et-MQTT.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Kopplung-und-MQTT.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Emparejamiento-y-MQTT.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Abbinamento-e-MQTT.html">Italiano</option><option value="EN-Pairing-and-MQTT.html" selected>English</option><option value="FR-Appairage-et-MQTT.html">Français</option><option value="DE-Kopplung-und-MQTT.html">Deutsch</option><option value="ES-Emparejamiento-y-MQTT.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="pairing-and-meeting-through-mqtt">Pairing and meeting through MQTT</h1>
+<p>Pairing is done once for each server: after that, keys, ports and reconnections are automatic.</p>
+<h2 id="how-to-pair">How to pair</h2>
+<ol>
+<li>On the <strong>server</strong> open the <em>Abbinamento</em> (pairing) window: a 10-digit number appears (e.g. <code>482 913 0571</code>, since 0.3.0; before that it was a long code such as <code>R4VGZ-TRGSF-…</code>). Alternatively the client can use the server's 12-digit fixed code, if it is enabled (see below).</li>
+<li>On the <strong>client</strong> type that number and press <strong>Abbina</strong> (pair). It is valid for 10 minutes.</li>
+<li>The two programs exchange a secret key (ECDH P-256) and from then on all traffic is encrypted with AES-256-GCM.</li>
+</ol>
+<h2 id="the-role-of-the-mqtt-broker">The role of the MQTT broker</h2>
+<p>The server has no fixed address. To be found, it leaves its IP address and ports, <strong>encrypted</strong>, on a channel of a public MQTT broker. The channel name is derived from the secret key: only whoever paired the two PCs knows where to look and can read the content. If a broker does not answer, the program moves on to the next one.</p>
+<p>Pairing also goes through the broker: the client announces itself on the channel derived from the number, the server replies with its current address (encrypted), then the client opens the direct connection. Since 0.3.0 the number does not contain the address: it only arrives this way.</p>
+<h2 id="the-dialogue-log">The dialogue log</h2>
+<p>The pairing window shows, line by line, the dialogue with the broker and with the server:</p>
+<pre><code>20:01:02.104  ▶  test.mosquitto.org:1883  CONNECT  id=aal-3f9a21
+20:01:10.106  ✗  nessuna risposta in 8 s → broker successivo
+20:01:10.110  ▶  broker.hivemq.com:1883  CONNECT  id=aal-3f9a21
+20:01:10.296  ◀  CONNACK  accettato
+20:01:10.298  ▶  SUBSCRIBE  aal/pair/7c1e…d4/srv  QoS 1
+20:01:10.417  ◀  SUBACK  QoS 1
+20:01:10.419  ▶  PUBLISH  aal/pair/7c1e…d4/cli  HELLO cifrato 88 B
+20:01:11.020  ◀  PUBLISH  …/srv  server presente · IP 93.41.127.18
+                    porte 51234 / 51235 · UPnP ok · versione 3.1
+20:01:11.022  ▶  TCP 93.41.127.18:51234  apertura canale di controllo
+20:01:11.140  ◀  handshake ECDH P-256 ok · chiave AES-256 derivata
+20:01:11.143  ✓  Abbinamento completato
+</code></pre>
+<p><code>▶</code> = sent, <code>◀</code> = received, <code>✗</code> = error, <code>✓</code> = completed. <strong>Copia registro</strong> (copy log) puts the text on the clipboard, useful to see where a failed pairing stops. The log can also be saved in the session log.</p>
+<h2 id="typical-problems">Typical problems</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>What the log shows</th>
+<th>Probable cause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>No broker answers</td>
+<td>No internet connection, or port 1883 blocked by the network</td>
+</tr>
+<tr>
+<td>The broker answers but the server does not</td>
+<td>The server program is closed, or not yet waiting for pairing</td>
+</tr>
+<tr>
+<td>The server answers but TCP does not open</td>
+<td>Port not open on the router (UPnP off, or a provider network with a shared IP): since 0.2.7 the port cycle starts</td>
+</tr>
+<tr>
+<td>«nessuna risposta» (no answer) on the local network with the same public IP</td>
+<td>The server's Windows firewall drops the connections: on the server, Impostazioni › Rete e audio › «Consenti nel firewall di Windows» (allow in Windows firewall)</td>
+</tr>
+<tr>
+<td>«connessione rifiutata» (connection refused)</td>
+<td>The server program is closed or listens on another port</td>
+</tr>
+<tr>
+<td>«le porte del server NON sono raggiungibili» and «CGNAT»</td>
+<td>The server cannot receive connections from the internet: an open port is needed on the client's router (UPnP, DMZ or forwarding), which the port cycle uses for the reverse connection</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="port-cycle-during-pairing-since-027">Port cycle during pairing (since 0.2.7)</h2>
+<p>If the direct connection fails, pairing does not stop: up to <strong>20 rounds</strong> of port exchange start, always through the MQTT broker and encrypted with the key derived from the pairing number.</p>
+<ol>
+<li>The client opens a <strong>new</strong> port on its router (in alternate rounds a common port that often gets through filters, such as 443, 80, 8080, 8443, or a random one), checks it from the internet and offers it to the server.</li>
+<li>The server tries to connect to that port: this is the <strong>reverse connection</strong>, the only one possible when the server is behind CGNAT.</li>
+<li>If that fails, the server also opens a <strong>new</strong> port, checks it from the internet and tells the client its number and the result.</li>
+<li>The client immediately tries the server's new port (on the local network too).</li>
+</ol>
+<p>No port is tried twice, neither on the client nor on the server. If the client's network only lets some ports out, the server tries those first. A server port found reachable becomes its control port. In the end, if nothing worked, the last line of the log says why (for example: server behind CGNAT and client router without UPnP).</p>
+<h2 id="10-digit-pairing-number-since-030">10-digit pairing number (since 0.3.0)</h2>
+<p>The server shows a <strong>10-digit number</strong> (for example <code>482 913 0571</code>) instead of the old long code.</p>
+<ul>
+<li>It is valid for <strong>10 minutes</strong> and <strong>once only</strong>; when it expires, press «Riprova» (retry) on the server for a new one.</li>
+<li>It <strong>does not contain the server's address</strong>: the client receives it <strong>encrypted</strong> (AES-256-GCM) from the MQTT broker. Without at least one reachable broker, pairing is not possible.</li>
+<li>The key is derived from the number with a slow <strong>PBKDF2-SHA256</strong> (200,000 iterations), using as salt the 10-minute window in which the number was born. Trying all 10 billion numbers would take too long, and a precomputed table is useless because each window has its own salt. The client tries the current window, the two previous ones and the next one, to allow for waiting and slightly different clocks (a few seconds of computation).</li>
+<li>The rest of the pairing is as before: an ECDH P-256 exchange authenticated with the key derived from the number, and a 256-bit key for the sessions.</li>
+</ul>
+<h2 id="paired-servers-client-since-030">Paired servers (client, since 0.3.0)</h2>
+<p>The client keeps a <strong>list of servers</strong>, each with its own 256-bit key stored as before (DPAPI on Windows, Keychain on macOS, an encrypted file on Linux).</p>
+<ul>
+<li>In the server panel of the main window you choose the server: the client is connected to <strong>only one at a time</strong>, and choosing another closes the current connection.</li>
+<li><strong>Abbina nuovo…</strong> (pair new) adds a server with its number; the previous ones stay.</li>
+<li>In <strong>Impostazioni › Abbinamento e registri</strong> (settings › pairing and logs) you rename a server or remove it from the list (its key is deleted).</li>
+<li>The initial name is the server's callsign, as soon as the server sends it.</li>
+<li>A pairing made with a 0.2.x becomes the first server in the list by itself: no need to pair again.</li>
+</ul>
+<h2 id="paired-clients-server-since-030">Paired clients (server, since 0.3.0)</h2>
+<p>The server also keeps a <strong>list of clients</strong>, each with its own key: a new pairing does <strong>not</strong> remove access from the others.</p>
+<ul>
+<li><strong>One client at a time</strong> can connect (there is one radio). If a second client tries to enter while another is operating, it receives «Il server è occupato: è collegato …» (the server is busy: … is connected) with the callsign of whoever is operating, and retries by itself every 30 seconds.</li>
+<li>The same client reconnecting (for example after a network change) takes its place back without waiting.</li>
+<li>In <strong>Impostazioni › Abbinamento e registri</strong> you see the list, with the callsign, how it was paired (temporary number, fixed code, role swap, earlier pairing) and its last use. You can rename a client or <strong>revoke its access</strong> («Togli accesso»): its key is deleted and, if it is connected, it is disconnected immediately.</li>
+<li><strong>Abbina un nuovo client</strong> (pair a new client) opens the window with a temporary number; clients already paired stay.</li>
+<li>A pairing made with a 0.2.x becomes the first client in the list by itself.</li>
+<li>«Esporta chiavi per le autorità» (export keys for the authorities) exports the keys of all clients.</li>
+</ul>
+<h2 id="the-servers-fixed-code-since-030">The server's fixed code (since 0.3.0)</h2>
+<p>Besides the temporary number, the server can have a <strong>12-digit fixed code</strong> (for example <code>4829 1305 7712</code>), as some remote-control programs do. Enable it in <strong>Impostazioni › Abbinamento e registri</strong> with «Accetta nuovi client con il codice fisso del server» (accept new clients with the server's fixed code); it is <strong>off</strong> after installation.</p>
+<ul>
+<li>The code is <strong>always</strong> valid, until you change it («Cambia codice») or switch the option off. Whoever receives it can pair whenever they like, even days later, by typing it in the same box as the number; they then join the list of clients and no longer need it.</li>
+<li>It works only with the server program running and at least one MQTT broker reachable, like the temporary number; here too the address reaches the client only encrypted.</li>
+<li>The key is derived from the code with 600,000 iterations of PBKDF2-SHA256 (three times the temporary number) and the code has two more digits: trying all codes would take years of computation.</li>
+<li><strong>Security:</strong> it is convenient but less safe than the temporary number, because whoever finds out the code can pair at any time. Give it only to people you trust, change it if it has spread too far, and remove from the list the clients that should no longer get in. Changing the code does not remove access from clients already paired.</li>
+<li>The code's digits are stored like the keys (DPAPI, macOS Keychain, an encrypted file on Linux), not in the settings file.</li>
+</ul>
+<h2 id="encrypted-addresses">Encrypted addresses</h2>
+<p>The server's IP address never travels in clear: on the MQTT brokers (pairing, finding the server after an IP change) it is encrypted with AES-256-GCM, and the MQTT channel names are fingerprints derived from the key, which reveal neither the address nor the callsign. The backup code for when the brokers do not answer also contains the address encrypted.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-Pairing-and-MQTT">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html">IP-TRX-CTRL</a></li><li><a href="English.html">IP-TRX-CTRL</a></li><li><a href="EN-Video-course.html">Video course</a></li><li><a href="EN-Digital-modes-and-pedal.html">Digital modes, PTT pedal and CW key</a></li><li><a href="EN-Ports-and-connection.html">Ports and connection</a></li><li><a href="EN-Panadapter.html">Radio panadapter</a></li><li><a href="EN-Radio-split-and-power.html">Radio, split and power</a></li><li><a href="EN-Main-window.html">Main window</a></li><li><a href="EN-Browser-access.html">Browser access</a></li><li><a href="EN-Logs-and-troubleshooting.html">Logs and troubleshooting</a></li><li><a href="EN-New-in-0.3.7.html">New in 0.3.7</a></li><li><a href="EN-New-in-0.3.6.html">New in 0.3.6</a></li><li><a href="EN-Colour-themes.html">Colour themes</a></li><li><a href="EN-Compatible-versions.html">Compatible versions</a></li><li><a href="EN-New-in-0.4.0.html">New in 0.4.0</a></li><li><a href="EN-New-in-0.3.9.html">New in 0.3.9</a></li><li><a href="EN-Pairing-and-MQTT.html" aria-current=page>Pairing and meeting through MQTT</a></li><li><a href="EN-Audio-and-server-sound-cards.html">Audio and the server&#x27;s sound cards</a></li><li><a href="EN-Keyer-WAV-messages-and-CW-macros.html">Keyer: WAV messages and CW macros</a></li><li><a href="EN-CW-mode.html">CW mode</a></li><li><a href="EN-TCI-connection.html">TCI connection</a></li><li><a href="EN-Platforms-and-building.html">Platforms and building</a></li><li><a href="EN-Licenses.html">Third-party component licenses</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

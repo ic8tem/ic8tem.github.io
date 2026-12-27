@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CALL3.TXT – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: CALL3.TXT">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/CALL3-TXT.html">
+<meta property="og:title" content="CALL3.TXT – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/CALL3-TXT.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="CALL3-TXT.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="call3txt">CALL3.TXT</h1>
+<p><strong>CALL3.TXT</strong> is the list of EME station callsigns with their locators. WSJT-X uses it too (JT65 Deep Search, for example, only works for callsigns in the database), so keeping it up to date helps decoding.</p>
+<h2 id="where-yaec-gets-it">Where YAEC gets it</h2>
+<p>YAEC downloads <strong>both</strong> lists:</p>
+<ul>
+<li>the one maintained by <strong>W7GJ</strong> (Lance Collister);</li>
+<li>the one distributed with <strong>WSJT-X Improved</strong>.</li>
+</ul>
+<p>If both respond, they are <strong>merged by callsign</strong>; for the same callsign <strong>the W7GJ locator wins</strong>. If one source does not respond, the other is used; if neither responds, the saved file is kept.</p>
+<p>The file is in the <code>data</code> folder and <strong>updates itself at start-up when it is more than 7 days old</strong> (or missing).</p>
+<h2 id="using-it-in-yaec">Using it in YAEC</h2>
+<ul>
+<li>On the main screen, type a callsign in the <strong>DX callsign</strong> box: if it is in CALL3.TXT the locator fills in by itself (press <strong>Enter</strong> to use it).</li>
+<li>If you typed the locator yourself and CALL3.TXT gives a different one, press Enter on the callsign to use the CALL3.TXT one.</li>
+<li>If the callsign is not in the list, enter the locator by hand.</li>
+</ul>
+<h2 id="the-call3-window">The CALL3 window</h2>
+<p>Click the <strong>CALL3</strong> button in the DX card of <a href="Live-Position.html">Live position and +- 24h</a>. It shows the number of callsigns and the file date, and offers:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Update now</strong></td>
+<td>Downloads from W7GJ and WSJT-X Improved and merges them. The message tells how many callsigns came only from the second source and how many had a different locator.</td>
+</tr>
+<tr>
+<td><strong>Copy to WSJT-X</strong></td>
+<td>Copies the file into the WSJT-X folder. The previous file is kept as <code>CALL3.TXT.bak</code>. <strong>Restart WSJT-X</strong> to use it.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the WSJT-X folder is not found, YAEC asks where to copy the file. In WSJT-X you can find the folder with <strong>File → Open log directory</strong>.</p>
+<h2 id="active-stations">Active stations</h2>
+<p>On the main screen the <strong>DX callsign</strong> box gets an <strong>orange border</strong> when the station has written in the <strong>N0UK EME chat</strong> in the last 90 days; the tooltip says <em>Station active in the last 90 days (N0UK EME chat), last message on …</em>. It is only a hint: a station without the border is still computed normally.</p>
+<p>The list of active stations (callsign and date of the last message only) is prepared once a day on GitHub from the N0UK chat. YAEC downloads it into the data folder as <code>attivi.gz</code> at start-up when it is missing or more than 20 hours old; if the download fails, the saved list is used.</p>
+<blockquote>
+<p>NJ9R: an up-to-date CALL3.TXT helps decoding by many dB, because WSJT-X and MSHV use it to recognize callsigns – but it is up to the operator to discard the wrong decodes.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/CALL3-TXT">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html" aria-current=page>CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

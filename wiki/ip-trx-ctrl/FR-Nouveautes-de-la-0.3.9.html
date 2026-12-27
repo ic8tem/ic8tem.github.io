@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveautés de la 0.3.9 – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Nouveautés de la 0.3.9">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.3.9.html">
+<meta property="og:title" content="Nouveautés de la 0.3.9 – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Funzioni-nuove-della-0.3.9.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-New-in-0.3.9.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.3.9.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.3.9.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Novedades-de-la-0.3.9.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Funzioni-nuove-della-0.3.9.html">Italiano</option><option value="EN-New-in-0.3.9.html">English</option><option value="FR-Nouveautes-de-la-0.3.9.html" selected>Français</option><option value="DE-Neu-in-0.3.9.html">Deutsch</option><option value="ES-Novedades-de-la-0.3.9.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="nouveautés-de-la-039">Nouveautés de la 0.3.9</h1>
+<h2 id="décodage-cw-avec-le-réseau-neuronal-deepcw">Décodage CW avec le réseau neuronal DeepCW</h2>
+<p>Dans l'onglet <strong>CW</strong>, le menu <strong>Décodage</strong> choisit entre <strong>DeepCW (réseau neuronal)</strong>, par défaut, et <strong>Classique</strong>, le décodeur des versions précédentes.</p>
+<p>DeepCW est le modèle « étroit » de <a href="https://github.com/e04/deepcw-engine">deepcw-engine</a> d'e04 (licence MIT), réécrit en C# sans bibliothèques externes : il fonctionne de la même façon sous Windows (7 compris), Mac, Linux et Raspberry Pi. Le réseau écoute trois lignes de 12,5 Hz centrées sur le signal et lit la CW même sous le bruit : lors des essais, il décode sans erreur une CW à 28 WPM avec un rapport signal/bruit de −8 dB sur 2500 Hz.</p>
+<ul>
+<li>Le texte apparaît avec 2 à 3 secondes de retard, quand le réseau est sûr : chaque seconde il réécoute les dernières secondes et assemble les fenêtres.</li>
+<li>L'<strong>accord fin automatique</strong> garde le réseau centré sur le signal. La <strong>Largeur</strong> (50–200 Hz) devient la plage de recherche : ±25–100 Hz autour du pitch ou du point cliqué.</li>
+<li>Cela vaut aussi pour les fenêtres de décodage supplémentaires (clic hors de la bande du pitch).</li>
+<li>Chaque canal utilise 1 à 2 % d'un cœur. Le décodeur classique continue d'estimer la vitesse en WPM.</li>
+<li>Avec <strong>Classique</strong>, le seuil et la vitesse RX fonctionnent comme avant.</li>
+</ul>
+<h2 id="cascade-cw-façon-skyroof">Cascade CW façon SkyRoof</h2>
+<p>La cascade reprend la méthode de <a href="https://github.com/VE3NEA/SkyRoof">SkyRoof</a> d'Alex Shovkoplyas VE3NEA (AGPL 3.0, la même licence qu'IP-TRX-CTRL) :</p>
+<ul>
+<li>fenêtre de <strong>Blackman</strong> : les signaux forts n'ont plus d'« ailes » ;</li>
+<li>chaque ligne est rapportée à <strong>son propre bruit</strong> (la médiane) : le fond reste uniforme même quand l'AGC de la radio monte et descend ;</li>
+<li><strong>Intensité</strong> (luminosité) et <strong>Contraste</strong> séparés ;</li>
+<li><strong>Couleurs</strong> : les six palettes de SkyRoof plus la bleue des versions précédentes ; le choix vaut aussi pour le panadapter ;</li>
+<li>quand la cascade est moins haute que les 256 lignes du spectre, chaque pixel prend le <strong>maximum</strong> des lignes qu'il couvre : les signaux faibles et étroits ne disparaissent pas.</li>
+</ul>
+<h2 id="moins-de-ram-et-moins-de-cpu">Moins de RAM et moins de CPU</h2>
+<ul>
+<li>L'exécutable n'est plus compressé à l'intérieur : le programme utilise 26 à 40 Mo de RAM en moins. Les fichiers à télécharger sont déjà compressés et ne grossissent pas.</li>
+<li><strong>Recherche du routeur (UPnP)</strong> : pendant la recherche, la bibliothèque Open.NAT pouvait occuper jusqu'à trois cœurs pendant 30 secondes toutes les minutes et demie (aussi dans les 0.3.6–0.3.8). Désormais le programme demande d'abord au routeur s'il répond (SSDP et NAT-PMP) et n'utilise Open.NAT qu'ensuite. Serveur sans fenêtre : 0,2 à 1 % d'un cœur.</li>
+<li>Linux : plus de boucle à vide quand la carte son USB est débranchée.</li>
+</ul>
+<p>Compatible avec toutes les 0.3.x.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Nouveaut%C3%A9s-de-la-0.3.9">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html" aria-current=page>Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

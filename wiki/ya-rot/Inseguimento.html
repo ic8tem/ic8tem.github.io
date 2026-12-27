@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inseguimento: Luna, Sole, satelliti, radiosorgenti – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Inseguimento: Luna, Sole, satelliti, radiosorgenti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Inseguimento.html">
+<meta property="og:title" content="Inseguimento: Luna, Sole, satelliti, radiosorgenti – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Inseguimento.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Inseguimento-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Inseguimento-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Inseguimento-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Inseguimento-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Inseguimento.html" selected>Italiano</option><option value="Inseguimento-en.html">English</option><option value="Inseguimento-fr.html">Français</option><option value="Inseguimento-de.html">Deutsch</option><option value="Inseguimento-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="inseguimento-luna-sole-satelliti-radiosorgenti">Inseguimento: Luna, Sole, satelliti, radiosorgenti</h1>
+<p>Nel riquadro <strong>Inseguimento</strong> scegli cosa seguire, poi spunta <strong>«Insegui con il rotore»</strong>.</p>
+<ul>
+<li><strong>Luna</strong>: le effemeridi sono quelle di YAEC (Meeus cap. 47, precisione circa 0,01°), con la correzione topocentrica e la rifrazione.</li>
+<li><strong>Sole</strong>: Meeus cap. 25.</li>
+<li><strong>Radiosorgenti</strong>: Cas A, Cyg A, Tau A, Vir A, centro galattico e le altre della tabella di YAEC. Il flusso è indicativo e calcolato alla frequenza di lavoro.</li>
+<li><strong>Satelliti</strong>:
+<ul>
+<li><strong>Calcolo</strong>: SGP4, con la libreria <a href="http://SGP.NET">SGP.NET</a>.</li>
+<li><strong>Elementi kepleriani</strong>: dal gruppo «amateur» di <strong>CelesTrak</strong>, riscaricati da soli ogni 12 ore. Il pulsante <strong>TLE</strong> li riscarica subito.</li>
+<li><strong>Frequenze</strong>: dal database <strong>SatNOGS</strong>, con il downlink e l'uplink corretti per il Doppler in tempo reale.</li>
+<li><strong>Passaggio</strong>: prossimo passaggio (inizio, elevazione massima, fine) e traccia al suolo sulla mappa.</li>
+</ul>
+</li>
+</ul>
+<p><img loading="lazy" src="immagini/03-satellite.png" alt="Satellite"></p>
+<h2 id="senza-rotore-di-elevazione">Senza rotore di elevazione</h2>
+<p>Se il rotore ha solo l'azimut, YA-ROT insegue lo stesso: segue l'azimut e ignora l'elevazione. Vale anche per gli aerei di AirScout.</p>
+<p>Quando l'oggetto è sotto l'orizzonte, il rotore aspetta.</p>
+<h2 id="si-vede-quando-ya-rot-insegue-dalla-109">Si vede quando YA-ROT insegue (dalla 1.0.9)</h2>
+<p>Quando l'inseguimento è acceso:</p>
+<ul>
+<li>sulla <strong>mappa</strong> c'è una linea blu dal centro verso l'oggetto, con la targa <strong>«☾ INSEGUO LUNA · az … · el …»</strong> (☀ per il Sole, ▲ per un satellite, ✦ per una radiosorgente);</li>
+<li>nella <strong>finestra principale</strong>, nel riquadro Antenna, una fascia blu con la stessa scritta e il pulsante <strong>Ferma</strong>;</li>
+<li>nelle <strong>strisce</strong> e nella <strong>rosa grande</strong> il quadrante ha la linea blu con il simbolo sul bordo, e il pulsante blu dell'inseguimento mostra azimut ed elevazione.</li>
+</ul>
+<p>Nelle strisce, a inseguimento spento, lo stesso pulsante si chiama <strong>«☾ Insegui la Luna»</strong>: un clic sceglie la Luna (se non c'è già un altro oggetto scelto) e accende l'inseguimento, un altro clic lo ferma. Quando la Luna è sotto l'orizzonte la scritta lo dice e la linea non c'è.</p>
+<h2 id="finestrina-luna-dalla-11">Finestrina Luna (dalla 1.1)</h2>
+<p>Si apre con <strong>☾ Finestra Luna</strong> nel riquadro Inseguimento, dal menu dell'icona o col tasto destro sul pulsante Luna delle strisce; resta aperta tra un avvio e l'altro. Contiene:</p>
+<ul>
+<li>la fascia <strong>«☾ INSEGUO LA LUNA»</strong> con <strong>Ferma</strong> (a inseguimento spento: <strong>Insegui la Luna</strong>);</li>
+<li>azimut ed elevazione della Luna in grande, la direzione dell'antenna e lo <strong>scarto</strong> (verde se l'antenna è dentro metà del lobo);</li>
+<li>il <strong>cielo visto dal QTH</strong>: cerchi di 30° e 60°, traccia di oggi da quando sorge a quando tramonta (passato grigio, futuro tratteggiato blu) con le ore UTC pari, la Luna, la direzione dell'antenna e in marrone l'<strong>orizzonte dal terreno</strong> (Copernicus, se il modulo è acceso);</li>
+<li><strong>sorge, culmina, tramonta</strong> (UTC), <strong>distanza</strong> stazione-Luna e <strong>fase</strong>, <strong>Doppler dell'eco</strong> a 144 e 432 MHz, <strong>perdita EME</strong> sulla frequenza della radio; per tutti i dettagli EME (Tsky, degrado, finestre in comune) il pulsante <strong>Apri YAEC</strong> apre YAEC se è installato sul PC (Documenti\YAEC, Programmi, accanto a YA-ROT; su Linux /usr/bin/yaec; su Mac YAEC.app), altrimenti <strong>YAEC su GitHub</strong> apre la sua pagina;</li>
+<li><strong>passo</strong> (di quanto si deve spostare la Luna prima che il rotore si muova), <strong>ogni</strong> (intervallo dei comandi), <strong>park al tramonto</strong>, <strong>sempre davanti</strong>.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Inseguimento">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html" aria-current=page>Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

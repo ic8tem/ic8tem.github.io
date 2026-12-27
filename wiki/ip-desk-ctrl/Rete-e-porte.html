@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rete e porte – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Rete e porte">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Rete-e-porte.html">
+<meta property="og:title" content="Rete e porte – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Rete-e-porte.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Rete-e-porte.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="rete-e-porte">Rete e porte</h1>
+<p>IP-DESK-CTRL usa lo stesso sistema di <strong>IP-TRX-CTRL</strong>: di norma non devi aprire porte a mano.</p>
+<h2 id="come-i-pc-si-trovano">Come i PC si trovano</h2>
+<ol>
+<li>All'avvio il programma apre una porta casuale (TCP e UDP con lo stesso numero) sul router con <strong>UPnP/NAT-PMP</strong> e la <strong>verifica dall'esterno</strong>. Se non è raggiungibile ne prova un'altra.</li>
+<li>Lascia indirizzo pubblico, porta e indirizzo locale, <strong>firmati e cifrati</strong>, sui <strong>broker MQTT</strong> (di serie hivemq, mosquitto ed emqx, <strong>cifrati con TLS</strong> dalla 0.5.37: hivemq ed emqx sulla 8883, mosquitto sulla 8886; se la porta cifrata non passa si ripiega da soli sulla 1883 in chiaro per 30 minuti. Si cambiano in Impostazioni › «Broker MQTT») e li aggiorna ogni 3 minuti.</li>
+<li>Il visore li legge e si collega <strong>diretto</strong> (prima in rete locale, se i due PC sono nella stessa casa).</li>
+<li>Se non ci riesce chiede il <strong>collegamento inverso</strong>: è l'host a collegarsi alla porta del visore. Se la rete del visore lascia uscire solo poche porte (443, 80…) l'host usa proprio quelle. I giri sono <strong>2</strong>: nel primo chiede all'altro PC di collegarsi; nel secondo le porte si <strong>invertono</strong>: è il PC che chiama ad aprirne una nuova tra 443, 8443, 80 e 8080 prima di richiedere di nuovo il collegamento.</li>
+<li>Fin dal <strong>primo giro</strong>, in parallelo, i due PC si scambiano anche i <strong>candidati UDP</strong>, forano i NAT e fanno <strong>tutto su UDP</strong>, con un trasporto affidabile e ordinato sotto lo stesso canale cifrato. Vince la prima strada che riesce, TCP inverso o solo UDP.</li>
+<li>Se non passa niente, ultima strada: il <strong>relè sul broker MQTT</strong>. I dati del collegamento (sempre cifrati da un capo all'altro: il broker non li può leggere) passano dal broker su due argomenti usa e getta. È lento e l'immagine si alleggerisce, ma ci si collega anche con l'IP condiviso dell'operatore su entrambi i lati. Serve la 0.5.22 su tutti e due i PC.</li>
+<li>Con un collegamento TCP riuscito i due PC provano comunque <strong>UDP</strong>: audio e mouse passano lì, lo schermo resta su TCP.</li>
+</ol>
+<h3 id="ipv6-e-pcp-dalla-0538">IPv6 e PCP (dalla 0.5.38)</h3>
+<ul>
+<li>Se il PC ha un indirizzo <strong>IPv6</strong> globale (molti operatori lo danno insieme a quello IPv4), il programma ascolta anche in IPv6 sulla stessa porta e lo annuncia sui broker. In IPv6 non c'è NAT: ogni PC ha un indirizzo pubblico suo e il router ha solo un firewall.</li>
+<li>Il visore prova <strong>per primo l'IPv6</strong> (3 secondi), poi le strade IPv4 di sempre.</li>
+<li>La <strong>perforazione UDP</strong> scambia anche i candidati IPv6: il firewall IPv6 di solito lascia passare i pacchetti che partono contemporaneamente dai due lati, anche quando in IPv4 si è dietro l'IP condiviso dell'operatore (CGNAT). Così molti collegamenti che prima finivano sul relè lento passano in diretta.</li>
+<li>Con <strong>PCP</strong> (Port Control Protocol, il successore di NAT-PMP) il programma chiede al router di aprire un varco nel firewall IPv6 per la sua porta (rinnovato ogni 50 minuti), e in IPv4 di aprire la porta quando UPnP e NAT-PMP non rispondono. Se il router non conosce PCP non succede niente.</li>
+<li>Serve la 0.5.38 su tutti e due i PC; con le versioni vecchie tutto funziona come prima, solo in IPv4.</li>
+</ul>
+<p>La plancia mostra la strada usata: <strong>TCP</strong>, <strong>UDP + TCP</strong>, <strong>solo UDP</strong> o <strong>relè MQTT</strong>.</p>
+<h2 id="casi-tipici">Casi tipici</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Situazione</th>
+<th>Risultato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Almeno un router con UPnP attivo</td>
+<td>TCP diretto o inverso</td>
+</tr>
+<tr>
+<td>Nessun router con UPnP</td>
+<td>di solito <strong>solo UDP</strong>, funziona</td>
+</tr>
+<tr>
+<td>NAT simmetrico (es. CGNAT dell'operatore) su <strong>entrambi</strong> i lati</td>
+<td>anche UDP può non passare: <strong>relè MQTT</strong>, lento ma funziona</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se hai un router con UPnP disattivato, attivarlo migliora la velocità ma non è indispensabile.</p>
+<h2 id="aprire-una-porta-a-mano">Aprire una porta a mano</h2>
+<p>Non serve quasi mai. Se vuoi farlo, guarda nel <code>sessioni.log</code> la porta scelta dal programma e inoltrala (TCP e UDP) verso il PC nel router.</p>
+<h3 id="lupnp-risponde-ma-le-porte-restano-chiuse">L'UPnP risponde ma le porte restano chiuse</h3>
+<p>Se nel registro compare «l'UPnP l'ha aperta un altro apparecchio della rete», il «router» trovato non è quello che porta a internet: il suo IP esterno sta nella stessa rete del PC (per esempio 192.168.1.157 con il PC a 192.168.1.186). Di solito è un ripetitore o un nodo mesh in modalità router, un decoder o un secondo router collegato in cascata. Rimedi: attivare l'UPnP sul router principale (di solito <code>http://192.168.1.1</code> o <code>http://192.168.0.1</code>), oppure mettere quell'apparecchio in modalità «access point» o «bridge».</p>
+<h3 id="porte-aperte-a-mano">Porte aperte a mano</h3>
+<p>Se l'UPnP non c'è o non funziona, apri sul router una o due porte (inoltro TCP e UDP verso l'indirizzo locale del PC, stesso numero dentro e fuori, per esempio 47000) e scrivile in Impostazioni › «Porte aperte sul router». Il programma le prova per prime e controlla da internet che portino davvero a lui; il risultato è nel registro («uso la porta scelta…» oppure «non è raggiungibile: controlla l'inoltro»).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Rete-e-porte">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html" aria-current=page>Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

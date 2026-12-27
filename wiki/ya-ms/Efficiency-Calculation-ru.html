@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расчёт эффективности – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Расчёт эффективности">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<meta property="og:title" content="Расчёт эффективности – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../ru/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../ru/#news">Новости</a>
+    <a href="../../ru/#programmi">Программы</a>
+    <a href="../../ru/#download">Download</a>
+    <a href="../../ru/#video">Видео</a>
+    <a href="../../ru/#contatti">Контакты</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Цвета" title="Цвета"><option value="notte">Ночь</option><option value="nero">Чёрный</option><option value="blu">Синий</option><option value="verde">Зелёный</option><option value="viola">Фиолетовый</option><option value="chiaro">Светлый</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html" selected>Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../ru/">Главная</a> › <a href="../../ru/#programmi">Программы</a> › <a href="../../ru/programs/ya-ms.html">YA-MS</a> › <a href="Home-ru.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="расчёт-эффективности">Расчёт эффективности</h1>
+<p><em>Вкладка: Расчёт прогноза › Расчёт эффективности.</em></p>
+<p><strong>Настройки › Параметры эффективности</strong>: Эти настройки действуют для всех расчётов эффективности в программе: таблицы и графика за 24 часа, сводных окон, прогнозов и проверки по спотам.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-2_3.png" alt="Расчёт эффективности"></a></p>
+<p><strong>Эффективность</strong> потока показывает в процентах, насколько положение его радианта позволяет получать отражения на <strong>вашей</strong> трассе. Понятие введено Ilkka <strong>OH5IY</strong> (MS-Soft) и использовано в статье Cerrotta–Sartori: максимум эффективности не совпадает с визуальным максимумом (ZHR), потому что зависит от положения радианта относительно двух станций. MCG_MS от DL5MCG применяет ту же идею к четырём фиксированным направлениям; YA-MS рассчитывает её для <strong>реальной трассы</strong> между двумя локаторами.</p>
+<p>Вкладка показывает эффективность по часам для дня, выбранного в <em>Дата расчёта (UTC)</em> (значения на середину каждого часа).</p>
+<h2 id="сводные-карточки">Сводные карточки</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Карточка</th>
+<th>Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ЛУЧШЕЕ ВРЕМЯ СУТОК</strong></td>
+<td>Час с наибольшим индексом трассы, индекс и преобладающая сторона (A/B с процентом)</td>
+</tr>
+<tr>
+<td><strong>САМЫЙ БЛАГОПРИЯТНЫЙ ПОТОК</strong></td>
+<td>Поток с наибольшим ZHR × эффективность за день, его эффективность, час и сторона, а также <strong>лучшее направление</strong> (азимут радианта +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>СЕЙЧАС · ЧЕРЕЗ 1, 3, 6, 12 И 24 Ч</strong></td>
+<td>для каждого горизонта — среднее за час, начинающийся там (четыре выборки): индекс трассы, преобладающая сторона, поток с наибольшим вкладом и, если есть данные радара, отражения в час из экспериментального прогноза. В СЕЙЧАС без данных радара показывается рекомендуемый Hot. Обновляется каждую минуту.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Эти карточки находятся в полосе под строкой времени, над вкладками, и видны всегда, даже со свёрнутыми строками команд: слева две карточки выбранного дня, затем шесть горизонтов прогноза, начиная с текущего момента.</p>
+<p>Под карточками полоса с пояснением букв A и B (см. ниже).</p>
+<h2 id="график">График</h2>
+<p><em>Почасовая эффективность для … на … (UTC, значения на середину часа).</em> Для не более чем пяти потоков: эффективность в % сплошной линией и формула DH9GCD пунктиром того же цвета; <strong>индекс трассы</strong> – синими столбцами по правой шкале.</p>
+<h2 id="почасовая-таблица">Почасовая таблица</h2>
+<p>Одна строка на каждый поток, активный в этот день (по убыванию ZHR), 24 столбца по часам (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ячейка</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>эффективность 63 %, большинство отражений со стороны <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>эффективность 41 %, сторона <strong>B</strong></td>
+</tr>
+<tr>
+<td>пусто</td>
+<td>эффективность ниже 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>радиант в этот час находится <strong>выше 70°</strong> над вашей станцией (слишком высоко)</td>
+</tr>
+<tr>
+<td>жёлтый текст</td>
+<td>эффективность ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>слева</strong>, если смотреть от вашей станции на корреспондента (зона Hot A); <strong>B</strong> = <strong>справа</strong> (зона Hot B). Антенну стоит отвернуть <strong>на 10–30° в эту сторону</strong> (боковое рассеяние, статья Cerrotta–Sartori).</li>
+<li><strong>Голубые строки</strong> (<em>DH9GCD %</em>, под каждым потоком): формула DH9GCD для сравнения.</li>
+<li><strong>Строка Σ</strong>: <em>Индекс трассы (ZHR×эфф.)</em>.</li>
+<li><strong>Оранжевая строка</strong> (<em>Прогноз … MHz (отр./час)</em>): экспериментальный прогноз для часов, где он есть (сегодня и часть завтрашнего дня).</li>
+</ul>
+<h2 id="модель">Модель</h2>
+<p>Все шаги приведены в <a href="Efficiency-Explanation-ru.html">руководстве по расчётам</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, глава 5). Коротко:</p>
+<p><strong>1. Зеркальное отражение.</strong> След передаёт сигнал от A к B только если он касается эллипсоида с фокусами в A и B (McKinley 1961). Следы потока параллельны направлению на радиант ŝ (статья; McKinley). Для каждой точки P слоя E, с единичными векторами на станции:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Тот же закон лежит в основе QTFGUI от DJ5HG и его текста <em>«Die Geometrie von Meteorscatterverbindungen»</em> (2004): след рассеивает на конус, осью которого служит сам след, и слышит его только приёмник, находящийся на конусе. Для идеального следа стенка конуса очень тонкая (излучатель длиной в тысячи длин волн); программа принимает условие с гауссовым допуском σ = 0,05 rad (около 3°), который представляет то, чего не видит идеальный конус: разброс радиантов потоков (0,3–1,4° по измерениям GMN), следы, изогнутые ветром, и их конечную длину – <em>выбор программы</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Вес каждой точки.</strong> Мощность ненасыщенного следа (McKinley; ITU-R P.843, ур. 3), φ = половина угла рассеяния (ограничена 85°, <em>выбор</em>), β = угол между следом и плоскостью распространения A-P-B, p̂ = единичная нормаль к этой плоскости:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>Опция «Угол β между следом и трассой (полная формула McKinley)»</strong> (включена по умолчанию, осторожная настройка). Включена: следы, пересекающие плоскость распространения, стоят на 10–15 dB меньше, чем лежащие в ней, так что ни один след не переоценивается. Выключена: каждый след взвешивается так, как если бы он лежал в плоскости (β = 0, вес с cos²φ), как до версии 1.6. <em>Проверка:</em> на трассе 1000 km без β лучший азимут радианта отстоит от трассы на 15°–90° в зависимости от угла места радианта (30° при радианте на 30°, поперёк трассы при радианте на 60°), а поперечный радиант стоит 67 % при угле места 30°; с β лучший радиант всегда вдоль трассы, а поперечный падает до 15 %. С β теряется правило лучшего направления SM6FHZ / DH9GCD; β остаётся опцией, включённой по умолчанию, поскольку даёт самые осторожные значения, а её выключение возвращает правило.</p>
+<p>Число метеоров, достигающих точки, пропорционально синусу угла места радианта в ней (ŝ·û_P) – та же поправка, что IMO использует для ZHR.</p>
+<p><strong>Опция «Более длинные следы при низком радианте (DJ5HG)»</strong> (флажок над графиком, по умолчанию выключен, со всплывающей подсказкой): DJ5HG отмечает, что при низком радианте на km² падает меньше метеоров, но следы длиннее (до 100 km полезной длины) и чаще удовлетворяют закону отражения. При включённой опции вес становится min(sin El, 15/100): полезная толщина слоя, 15 km, делённая на синус угла места, даёт длину следа, ограниченную 100 km. Выше примерно 9° два эффекта компенсируют друг друга. При выключенной опции расчёт остаётся осторожным.</p>
+<p>Стиль прогноза, в той же строке: «Осторожный» (по умолчанию: каждый выбор держит ожидание низким), «Смелая» (каждый выбор идёт к благоприятному случаю, всегда с опубликованными источниками) и «Смешанный…», который открывает окно для выбора по группам явлений и отмечает малосогласованные смеси. Проценты отсчитываются от лучшего направления трассы в выбранном стиле: между разными стилями сравнивают дБ.</p>
+<p><strong>3. Сумма и проценты.</strong> Точки через каждые 15 км на высоте следов, видимые обеими станциями выше горизонта и взвешенные вертикальной диаграммой обеих антенн (флажок <em>диаграмма антенны</em>, по умолчанию включён; при выключенном только точки выше угла места лепестка) (<em>выбор</em>). 100 % — самое благоприятное положение радианта для этой трассы:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F рассчитывается один раз для трассы на сетке направлений (азимут через 5°, угол места через 2,5°) и интерполируется.</p>
+<p><strong>Эффективность в dB (опорный уровень DJ5HG).</strong> Процент отсчитывается только от наилучшего положения радианта для данной трассы. Чтобы сравнивать разные трассы, программа даёт также эффективность в dB относительно фиксированного опорного уровня DJ5HG: 0 dB – это максимум для трассы север–юг длиной 1000 km, пересекающей экватор, с радиантом на небесном экваторе в равноденствие, рассчитанный с той же высотой и теми же весами. DJ5HG указывает точность своих значений лучше 6 dB.</p>
+<p><strong>4. Сторона и индекс.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>Буква в таблице – сторона с бо́льшей долей. <em>Выбор программы (руководство, ур. 32–33).</em></p>
+<h2 id="сравнение-с-dh9gcd">Сравнение с DH9GCD</h2>
+<p>Первоисточники по лучшему направлению – Eshleman &amp; Mlodnosky и Meeks &amp; James (Proc. IRE, 1957), Hines (1955) и его экспериментальная проверка Forsyth, Hines &amp; Vogan (1955): полезны только радианты на полуокружности неба, перпендикулярной биссектрисе угла рассеяния, число следов растёт с sin El, а вблизи средней точки полезные следы ложатся примерно на H·tan El в сторону, на стороне, противоположной радианту. DJ5HG делает оговорку: при <strong>низком</strong> радианте точно вдоль трассы формула McKinley даёт сильные сигналы (Гамбург–Нарвик, Квадрантиды, около 19 UTC), поэтому «радиант вдоль трассы = почти ноль» верно только для высокого радианта; программа остаётся осторожной и показывает предупреждение <em>НИЗКИЙ РАДИАНТ ВДОЛЬ ТРАССЫ</em>.</p>
+<p>Независимая проверка: формула лучшего направления <strong>DH9GCD</strong>, приведённая <strong>DF5HC</strong> (конференция DARC, январь 2018) – опубликованного первоисточника у неё нет, – где El и Az – угол места и азимут радианта, видимые с вашей станции, а P – азимут корреспондента:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Она максимальна при радианте на высоте 45° и сбоку от трассы. DF5HC считает радиант слишком низким ниже 20° и <strong>слишком высоким выше 70°</strong>: эти часы получают ↑ в таблице и предупреждение на вкладке <a href="Sky-View-ru.html#%d0%bf%d1%80%d0%b5%d0%b4%d1%83%d0%bf%d1%80%d0%b5%d0%b6%d0%b4%d0%b5%d0%bd%d0%b8%d1%8f">Небесная сфера</a>. Формула не учитывает расстояние и высоты, но является хорошим ориентиром.</p>
+<h2 id="проверки">Проверки</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Проверка</th>
+<th>Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Правило SM6FHZ (VUSHF 2025): лучшая трасса ортогональна азимуту радианта, направление = азимут радианта ±90°, допуск ±40–50°</td>
+<td>Воспроизводится моделью; при радианте, совпадающем по направлению с трассой и стоящем высоко, эффективность почти нулевая</td>
+</tr>
+<tr>
+<td>QTFGUI от DJ5HG, Гамбург JO53IM – Барселона, Квадрантиды, 4 января (пример из его руководства)</td>
+<td>QTFGUI: 07:00 направление 252°, −8 dB; 08:00 зоны отражения нет; 09:00 направление 168°, −4 dB. YA-MS (высота 102 km, как в QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Все три метода видят провал в 08:00, когда радиант почти в зените</td>
+</tr>
+<tr>
+<td>Кривые DJ5HG (<em>Die Geometrie…</em>, Bild 8–9: из Гамбурга и Мюнхена, Квадрантиды, 4 января; сняты с графика, примерно ±0,5 dB и ±15 мин) в сравнении с автоматическим тестом <code>--prova-dj5hg</code> (одно значение в час)</td>
+<td>Время: провал при радианте вблизи зенита приходится на те же часы (Барселона 07:30–08:30 против 07–09; София 06:36–07:48 против 07–08; Нарвик 07–08:30 против 07–09); Москва закрыта 03–10 в обоих случаях, открыта из Гамбурга примерно до 02:30 и из Мюнхена примерно до 00:30, как пишет DJ5HG. Направления: расхождение 2–10°. Уровни и форма на 102 km (среднее и RMS-отклонение от кривых): без β и без более длинных следов −1,6 / 4,0 dB; более длинные следы +1,1 / 4,6 dB; β −5,4 / 6,2 dB, но с лучшей формой (3,0 dB после вычитания среднего против 3,6): появляются глубокие минимумы при низком радианте (Барселона −15,6 dB в 17 против −16 dB в 19:36; София −18,5 dB в 20 против −14 dB). β и более длинные следы (<em>Как у DJ5HG</em>) −2,2 / 4,7 dB; осторожная настройка (высота по радару 89,5 km, β включён, без более длинных следов) −6,9 / 7,6 dB, форма 3,3 dB. Без β YA-MS едва показывает минимум при низком радианте, почти совпадающем с направлением трассы (−8,6 и −10,4 dB): это оговорка самого DJ5HG, отсюда и предупреждение</td>
+</tr>
+<tr>
+<td>Выборка через 5 km вместо 15 km</td>
+<td>проценты меняются менее чем на 0,3 пункта</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Документация MS-Soft 5.2 определяет эффективность OH5IY как относительный индекс только для ненасыщенных следов, с двумя множителями (угол места радианта, лучше всего около 45°, и угол с трассой, лучше всего 90°) и минимумом, поднятым вручную до 20 % для переуплотнённых следов; формула не опубликована. MCG_MS рассчитывает её для четырёх фиксированных направлений и, при указанном локаторе DX, для реальной трассы. Модель учитывает только ненасыщенные следы при изотропных антеннах; всплески от переуплотнённых следов и спорадический фон в эффективность не входят (спорадический фон представлен потоком по радару). Начиная с 1.8.1 при включённом флажке «диаграмма антенны» применяется вертикальная диаграмма антенн; по азимуту антенны остаются изотропными.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-ru">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-ru.html">YA-MS – прогнозы метеорного рассеяния и эффективность потоков в реальном времени</a></li><li><a href="Installation-ru.html">Установка</a></li><li><a href="Getting-Started-ru.html">Начало работы</a></li><li><a href="Video-ru.html">Видеопрезентация</a></li><li><a href="Live-Traffic-ru.html">Трафик онлайн</a></li><li><a href="Radar-Flux-ru.html">Поток по радару</a></li><li><a href="GRAVES-Radar-ru.html">Радар GRAVES</a></li><li><a href="Data-Collection-ru.html">Сбор данных</a></li><li><a href="Sky-View-ru.html">Небесная сфера</a></li><li><a href="Geometry-and-Path-Loss-ru.html">Геометрия и затухание</a></li><li><a href="Efficiency-Calculation-ru.html" aria-current=page>Расчёт эффективности</a></li><li><a href="Experimental-Forecasts-ru.html">Экспериментальный прогноз</a></li><li><a href="Live-Showers-ru.html">Потоки онлайн</a></li><li><a href="Showers-ru.html">Потоки</a></li><li><a href="Grid-Square-Map-ru.html">Карта квадратов</a></li><li><a href="Sources-ru.html">Источники</a></li><li><a href="European-Radar-Map-ru.html">Карта европейских радаров</a></li><li><a href="Efficiency-Explanation-ru.html">Объяснение расчёта эффективности</a></li><li><a href="Settings-and-Data-Folder-ru.html">Настройки и папка данных</a></li><li><a href="Troubleshooting-FAQ-ru.html">Неполадки и FAQ</a></li><li><a href="Operating-Links-ru.html">Полезные ссылки</a></li><li><a href="Credits-and-Thanks-ru.html">Благодарности</a></li><li><a href="Contributing-and-Contacts-ru.html">Участие и контакты</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Группа в Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../ru/privacy.html">Конфиденциальность и cookie</a><button type="button" class="cambia-consenso">Изменить выбор по cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Можно мне считать посещения?</strong><p>С файлами cookie Google Analytics я вижу, из каких стран приходят посетители и какие программы скачивают. Я включаю их, только если вы согласны. Если вы откажетесь, сайт и загрузки будут работать точно так же. <a href="../../ru/privacy.html">Конфиденциальность и cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Отклонить</button><button type="button" id="consenso-si">Принять</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

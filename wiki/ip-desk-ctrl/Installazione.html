@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installazione – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Installazione">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Installazione.html">
+<meta property="og:title" content="Installazione – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Installazione.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Installazione.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="installazione">Installazione</h1>
+<p>Tutti i file sono nella pagina <strong><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">Releases</a></strong>. Al posto di <code>…</code> c'è il numero di versione.</p>
+<blockquote>
+<p>Tutti i dispositivi che si collegano tra loro devono avere la <strong>stessa versione principale</strong> (per esempio tutti 0.4.x). Vedi <a href="Storia-delle-versioni.html">Storia delle versioni</a>.</p>
+</blockquote>
+<h2 id="windows">Windows</h2>
+<p>Per <strong>Windows 10 e 11</strong> ci sono i pacchetti <code>win</code>. Per <strong>Windows 7 SP1, 8 e 8.1</strong> ci sono i pacchetti <code>win7</code>: sono compilati con .NET 6, perché .NET 8 su quei sistemi non parte (manca GetSystemTimePreciseAsFileTime). Funzionano allo stesso modo, servizio compreso; su Windows 7 il video compresso dipende dai codificatori presenti, altrimenti si usano i riquadri. Ognuno si aggiorna da solo con il pacchetto del suo tipo.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64 bit</td>
+<td><code>IP-DESK-CTRL-…-win-x64-setup.exe</code></td>
+</tr>
+<tr>
+<td>Windows 32 bit</td>
+<td><code>IP-DESK-CTRL-…-win-x86-setup.exe</code></td>
+</tr>
+<tr>
+<td>Windows ARM64 (PC con Snapdragon)</td>
+<td><code>IP-DESK-CTRL-…-win-arm64-setup.exe</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1 - 64 bit</td>
+<td><code>IP-DESK-CTRL-…-win7-x64-setup.exe</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1 - 32 bit</td>
+<td><code>IP-DESK-CTRL-…-win7-x86-setup.exe</code></td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Avvia l'installatore e accetta la richiesta di Windows (serve l'amministratore).</li>
+<li>Lascia attiva l'opzione <strong>Accesso completo</strong>: installa il <a href="Servizio-di-Windows.html">servizio di Windows</a>, che permette di vedere e comandare le finestre UAC, la schermata di blocco e i programmi da amministratore, e rende il PC raggiungibile appena acceso.</li>
+<li>Se vuoi, scegli anche <strong>l'avvio automatico all'accesso</strong>: il programma parte nascosto, con la sola icona vicino all'orologio, e il PC è subito raggiungibile.</li>
+</ol>
+<p>Esiste anche la versione <strong>portatile</strong> (<code>…-portatile.zip</code>), che non si installa: in quel caso il servizio non c'è, quindi UAC e schermata di blocco restano nere e il PC è raggiungibile solo con il programma aperto.</p>
+<h3 id="con-scoop-chocolatey-o-winget">Con Scoop, Chocolatey o winget</h3>
+<ul>
+<li><strong>Scoop</strong> (senza amministratore, versione portatile): <code>scoop bucket add ip-desk-ctrl https://github.com/ic8tem/IP-DESK-CTRL</code> e poi <code>scoop install ip-desk-ctrl</code>. Il programma si aggiorna da solo con <code>scoop update</code>.</li>
+<li><strong>Chocolatey</strong>: il pacchetto <code>ip-desk-ctrl.&lt;versione&gt;.nupkg</code> è allegato a ogni release; scaricalo e, dalla stessa cartella, <code>choco install ip-desk-ctrl -s .</code> (installa il setup ufficiale, con il servizio).</li>
+<li><strong>winget</strong>: i manifesti sono nel repository (<code>packaging/winget</code>); il pacchetto <code>ic8tem.IP-DESK-CTRL</code> sarà nel catalogo di winget quando verrà accettato.</li>
+</ul>
+<p>Windows SmartScreen può avvisare che il programma non è riconosciuto: clic su <strong>Ulteriori informazioni › Esegui comunque</strong>.</p>
+<h2 id="linux-e-raspberry-pi">Linux e Raspberry Pi</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Distribuzione</td>
+<td>File</td>
+</tr>
+<tr>
+<td>---</td>
+<td>---</td>
+</tr>
+<tr>
+<td>Debian / Ubuntu / Mint (PC)</td>
+<td><code>ip-desk-ctrl_…_amd64.deb</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi OS 64 bit (arm64)</td>
+<td><code>ip-desk-ctrl_…_arm64.deb</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi OS 32 bit (armhf)</td>
+<td><code>ip-desk-ctrl_…_armhf.deb</code></td>
+</tr>
+<tr>
+<td>Fedora (x86_64, aarch64, armv7hl)</td>
+<td><code>ip-desk-ctrl-…-1.x86_64.rpm</code> · <code>…aarch64.rpm</code> · <code>…armv7hl.rpm</code></td>
+</tr>
+<tr>
+<td>openSUSE</td>
+<td>gli stessi <code>.rpm</code></td>
+</tr>
+<tr>
+<td>Slackware ARM64 (anche Raspberry Pi)</td>
+<td><code>ip-desk-ctrl-…-aarch64-1_ic8tem.txz</code></td>
+</tr>
+<tr>
+<td>Slackware64</td>
+<td><code>ip-desk-ctrl-…-x86_64-1_ic8tem.txz</code></td>
+</tr>
+<tr>
+<td>Linux x86_64, qualsiasi distribuzione</td>
+<td><code>IP-DESK-CTRL-…-linux-x64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Linux aarch64 (PC e mini-PC non Raspberry)</td>
+<td><code>IP-DESK-CTRL-…-linux-arm64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Linux armv7l</td>
+<td><code>IP-DESK-CTRL-…-linux-arm-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Arch / Manjaro / EndeavourOS / Arch Linux ARM</td>
+<td><code>ip-desk-ctrl-…-1-x86_64.pkg.tar.zst</code> · <code>…-aarch64.pkg.tar.zst</code></td>
+</tr>
+<tr>
+<td>Qualsiasi Linux (AppImage)</td>
+<td><code>IP-DESK-CTRL-…-x86_64.AppImage</code> · <code>…-aarch64.AppImage</code></td>
+</tr>
+<tr>
+<td>Snap</td>
+<td><code>ip-desk-ctrl_…_amd64.snap</code> · <code>…_arm64.snap</code></td>
+</tr>
+<tr>
+<td>Flatpak (sessioni X11)</td>
+<td><code>IP-DESK-CTRL-…-x86_64.flatpak</code> · <code>…-aarch64.flatpak</code></td>
+</tr>
+<tr>
+<td>Alpine Linux (musl), x64 e arm64</td>
+<td><code>IP-DESK-CTRL-…-linux-musl-x64-portatile.tar.gz</code> · <code>…-linux-musl-arm64-portatile.tar.gz</code></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="chromebook">Chromebook</h3>
+<p>Sui Chromebook con Google Play installa l'<strong>APK Android</strong> (per comandare altri PC dal Chromebook). Se hai attivato l'ambiente Linux del Chromebook, puoi usare anche il <strong><code>.deb</code></strong> (<code>amd64</code> o <code>arm64</code> secondo il processore): <code>sudo apt install ./ip-desk-ctrl_…deb</code>.</p>
+<p>apt installa da solo anche ffmpeg (video compresso), xrandr (risoluzione adatta) e gio (cartella condivisa); dnf e zypper li propongono come consigliati (su Fedora ffmpeg si chiama <code>ffmpeg-free</code>). Su Slackware e con le versioni portatili installali tu, se mancano.</p>
+<ul>
+<li>Con <strong>X11</strong> funziona tutto.</li>
+<li>Con <strong>Wayland</strong> (Raspberry Pi OS Bookworm, Sway…) lo schermo si cattura con <code>grim</code> (pochi fotogrammi al secondo) e mouse e tastiera passano da <code>/dev/uinput</code>: il pacchetto installa la regola necessaria, ma <strong>devi riavviare</strong> dopo l'installazione.</li>
+<li>GNOME e KDE su Wayland non permettono la cattura: al login scegli la sessione <strong>Xorg</strong>. Sul Raspberry puoi passare a X11 con <code>sudo raspi-config</code> › Advanced Options › Wayland › X11.</li>
+<li>L'audio passa da PulseAudio o PipeWire (<code>parec</code>/<code>pacat</code>).</li>
+</ul>
+<p>Per ogni architettura c'è anche la versione portatile <code>…-portatile.tar.gz</code>.</p>
+<h2 id="macos">macOS</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Mac</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apple Silicon (M1, M2…)</td>
+<td><code>IP-DESK-CTRL-…-osx-arm64.dmg</code></td>
+</tr>
+<tr>
+<td>Intel</td>
+<td><code>IP-DESK-CTRL-…-osx-x64.dmg</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Con <strong>Homebrew</strong> (sceglie da solo la versione giusta per il tuo Mac):</p>
+<pre><code>brew tap ic8tem/ip-desk-ctrl https://github.com/ic8tem/IP-DESK-CTRL
+brew install --cask ip-desk-ctrl
+</code></pre>
+<ol>
+<li>Apri il <code>.dmg</code> e trascina IP-DESK-CTRL in Applicazioni.</li>
+<li>Al primo avvio: <strong>clic destro › Apri</strong> (il programma non è firmato da Apple).</li>
+<li>Al primo collegamento in arrivo concedi <strong>Registrazione schermo</strong> e <strong>Accessibilità</strong> in Impostazioni di Sistema › Privacy e sicurezza, poi riavvia il programma.</li>
+<li>Per mandare l'audio del Mac installa <strong>BlackHole 2ch</strong> e crea in Configurazione MIDI Audio un <em>dispositivo a uscita multipla</em> (casse + BlackHole).</li>
+</ol>
+<h2 id="android">Android</h2>
+<p>File <code>IP-DESK-CTRL-…-android.apk</code>, per Android 8.0 o successivo. Consenti l'installazione da origini sconosciute. Dettagli nella pagina <a href="Android.html">Android</a>.</p>
+<h2 id="aggiornamenti">Aggiornamenti</h2>
+<p>Il programma controlla all'avvio e poi <strong>ogni 5 minuti</strong> se c'è una versione nuova. Se c'è, in alto a destra, accanto a «In linea», compare il pulsante <strong>Nuova versione x.y.z</strong>, che apre il riquadro con <strong>Aggiorna ora</strong>.</p>
+<p>Con <strong>Aggiornamenti automatici</strong> (Impostazioni, attivo di serie) il riquadro si apre da solo e l'aggiornamento parte dopo 60 secondi; se ci sono collegamenti aperti aspetta che si chiudano, così non interrompe nessuno; <strong>Più tardi</strong> lo ferma per quella versione, e resta il pulsante in alto a destra. Su Android si apre solo l'avviso: l'APK va installato a mano.</p>
+<p><strong>Debian, Ubuntu, Mint e Raspberry Pi OS</strong> (dalla 0.7.0): il <code>.deb</code> aggiunge anche l'archivio APT firmato di IP-DESK-CTRL, quindi le versioni nuove arrivano pure con <code>sudo apt update &amp;&amp; sudo apt upgrade</code> e con gli aggiornamenti software della distribuzione. Togliendo il pacchetto se ne va anche l'archivio.</p>
+<p>L'aggiornamento:</p>
+<ol>
+<li>scarica il file giusto per il tuo sistema e controlla che sia identico a quello pubblicato (impronta SHA-256 di GitHub);</li>
+<li>avvisa gli altri PC collegati;</li>
+<li>lo installa, si chiude e <strong>si riapre da solo</strong>;</li>
+<li>i <strong>collegamenti aperti riprendono</strong>: il PC comandato lascia rientrare senza conferma, per 5 minuti, chi era collegato; il visore si ricollega appena l'altro torna.</li>
+</ol>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema / pacchetto</th>
+<th>Aggiornamento automatico</th>
+<th>Cosa succede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows con il servizio (installatore)</td>
+<td><strong>Sì, senza domande</strong></td>
+<td>Installa anche se il PC è comandato da remoto e nessuno è davanti</td>
+</tr>
+<tr>
+<td>Windows senza servizio (installatore)</td>
+<td>Sì, con conferma</td>
+<td>Windows chiede il permesso di amministratore (UAC): risponde chi è al PC, anche da remoto</td>
+</tr>
+<tr>
+<td>Windows portatile (.zip)</td>
+<td><strong>Sì, senza domande</strong></td>
+<td>Sostituisce l'eseguibile nella sua cartella</td>
+</tr>
+<tr>
+<td>Windows con Scoop</td>
+<td><strong>Sì, senza domande</strong></td>
+<td>Lancia <code>scoop update ip-desk-ctrl</code>; se il bucket non ha ancora la versione nuova, sostituisce l'eseguibile</td>
+</tr>
+<tr>
+<td>Windows con Chocolatey o winget</td>
+<td>come l'installatore</td>
+<td>Usano il setup ufficiale, quindi si aggiorna come sopra</td>
+</tr>
+<tr>
+<td>macOS (.dmg, app.zip, Homebrew)</td>
+<td><strong>Sì</strong></td>
+<td>Sostituisce l'app; se è in Applicazioni e serve, chiede la password</td>
+</tr>
+<tr>
+<td>AppImage</td>
+<td><strong>Sì, senza domande</strong></td>
+<td>Sostituisce il file .AppImage</td>
+</tr>
+<tr>
+<td>Linux portatile e Alpine (.tar.gz)</td>
+<td><strong>Sì, senza domande</strong></td>
+<td>Sostituisce i file nella cartella, se è una cartella tua (non di sistema)</td>
+</tr>
+<tr>
+<td>Debian/Ubuntu/Mint/Raspberry (.deb), Fedora/openSUSE (.rpm), Arch (.pkg.tar.zst), Slackware (.txz)</td>
+<td><strong>Sì, senza password</strong></td>
+<td>Il pacchetto installa una regola polkit che permette solo allo script di aggiornamento di girare senza password: lo script scarica il pacchetto dalla release su GitHub, ne controlla l'impronta SHA-256 e accetta solo versioni più nuove</td>
+</tr>
+<tr>
+<td>Flatpak</td>
+<td><strong>Sì</strong></td>
+<td>Installa il nuovo .flatpak con <code>flatpak install</code>; senza domande se è installato per l'utente (<code>--user</code>), con la password se è per tutti</td>
+</tr>
+<tr>
+<td>Snap</td>
+<td>Sì, con la password</td>
+<td>snap chiede la password di amministratore: se nessuno la scrive, l'aggiornamento resta in attesa</td>
+</tr>
+<tr>
+<td>Android e Chromebook (APK)</td>
+<td><strong>No, solo avviso</strong></td>
+<td>Android non permette a un'app di installarsi da sola: si apre lo scaricamento dell'APK, da toccare per installarlo sopra</td>
+</tr>
+</tbody>
+</table></div>
+<p>Si può sempre aggiornare anche a mano installando sopra la versione precedente: numero, storico e impostazioni restano.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Installazione">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html" aria-current=page>Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html">Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

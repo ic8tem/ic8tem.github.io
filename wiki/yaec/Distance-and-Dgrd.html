@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distance and Dgrd – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Distance and Dgrd">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Distance-and-Dgrd.html">
+<meta property="og:title" content="Distance and Dgrd – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Distance-and-Dgrd.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Distance-and-Dgrd.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="distance-and-dgrd">Distance and Dgrd</h1>
+<p><em>Group: Planning.</em> Use this tab to <strong>choose the day</strong> before switching on: the same equipment performs very differently from one day to the next.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg" alt="Distance and Dgrd"></a></p>
+<h2 id="what-it-shows">What it shows</h2>
+<ul>
+<li><strong>The three best days</strong> (★), in date order, in large cards, plus a possible <strong>fourth useful day</strong> in a grey card without the star.</li>
+<li>A <strong>calendar of the days</strong>: colour = Dgrd, grey = no window, Moon phase, useful hours.</li>
+<li>A <strong>chart</strong> of 7 to 61 days with the <strong>Dgrd</strong> (0 dB = ideal, at the bottom) and the <strong>daily mean Moon distance</strong> (right scale), with perigee, apogee, new Moon and full Moon.</li>
+<li>The <strong>Moon declination</strong> curve (blue, scale inside the left edge) with the northern and southern maxima and their dates; green area = Moon on the side of your hemisphere (higher and up for more hours), orange = opposite hemisphere.</li>
+<li>A <strong>table of the days</strong>, coloured like the chart bands (green = three best days, red and orange = Sun close to the Moon).</li>
+<li>The <strong>☀ symbol</strong> on days when the Moon is near the Sun: red = within 3 beamwidths of your antenna, orange = within 6.</li>
+</ul>
+<p><strong>Only the hours in which the Moon is really pointable with your limits are counted.</strong> With the DX active, only the common windows count and the worse Dgrd of the two stations is used.</p>
+<h2 id="controls">Controls</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Days from today (up to 61)</strong></td>
+<td>How many days to show in the chart and in the table (7 to 61).</td>
+</tr>
+<tr>
+<td><strong>Only days with a useful window</strong></td>
+<td>Hides the days in which the Moon never enters your limits (and the DX's, if enabled).</td>
+</tr>
+<tr>
+<td><strong>Declination curve</strong></td>
+<td>Shows or hides the declination curve.</td>
+</tr>
+<tr>
+<td><strong>Usable hours in green on the Dgrd</strong></td>
+<td>Colours green the parts of the Dgrd curve in the hours with the Moon inside your limits (or in the common window).</td>
+</tr>
+<tr>
+<td>Colour and thickness of the <strong>Dgrd curve</strong> and <strong>Distance curve</strong></td>
+<td>Bar above the chart.</td>
+</tr>
+<tr>
+<td><strong>Click a day</strong></td>
+<td>Highlights its 24 hours (UTC) on the chart; click again to remove it.</td>
+</tr>
+<tr>
+<td><strong>Click a day in the chart</strong></td>
+<td>Highlights it in the strip of days at the top too; click again to remove it.</td>
+</tr>
+<tr>
+<td><strong>Update now</strong> · <strong>Automatic update (every 10 minutes)</strong></td>
+<td>Recompute now, or every 10 minutes.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The frequency and the limits are those of the <a href="Moon-Position.html">Moon position</a> tab (shared with the whole program).</p>
+<h2 id="what-dgrd-means">What Dgrd means</h2>
+<p><strong>Dgrd</strong> (<em>degradation</em>) tells how many dB the Moon echo is worse, at that moment, than in the best possible conditions: Moon at perigee and cold sky behind it. It does not depend on your station, only on the Moon and the sky – which is why it is used to choose days and hours, while the <a href="EME-Budget.html">EME budget</a> calculates the link.</p>
+<p>Defined like the Dgrd of WSJT-X (values comparable within about 0.2 dB on average), with the reference at the minimum perigee and at the coldest sky on the ecliptic:</p>
+<p>$$Dgrd = -40\log_{10}\frac{d}{356,400\ \text{km}} - 10\log_{10}\frac{T_{sky}+80\ \text{K}}{T_{sky,min}+80\ \text{K}}, \qquad T_{sky}(f)=T_{gal,144}\left(\frac{144}{f}\right)^{2.6}+C(f)$$</p>
+<p>$T_{gal,144}$ comes from the 408 MHz map of Haslam et al. (1982) along the ecliptic, averaged over a 15° beam (since 1.9.15); $C(f) = 2.73 + 50,(150/f)^{2.75}$ K is the extragalactic and cosmic background (Lawson et al. 1987); $T_{sky,min}$ is the coldest sky on the ecliptic at the same frequency.</p>
+<ul>
+<li><strong>0 dB</strong> is ideal; values are always negative. −3 dB = half the S/N of the ideal case, −6 dB = a quarter.</li>
+<li><strong>Distance:</strong> between perigee (≈ 356 900 km) and apogee (≈ 406 700 km) the echo changes by about 2.3 dB. It looks small, but doubling the antennas gains only 3 dB in theory.</li>
+<li><strong>Sky noise:</strong> when the Moon is in front of the Milky Way, Dgrd can drop by several dB, more than distance does.</li>
+<li>Typical values are −1 to −2 dB. With the Moon on the galactic centre I2FAK saw −11 dB.</li>
+<li>For a small station every dB counts: a day at −1 dB and one at −5 dB can make the difference between a QSO and no decode.</li>
+</ul>
+<blockquote>
+<p><strong>Since 1.6.</strong> The noise model of the Dgrd (receiver and sky) is chosen in the <a href="DGRD-by-Frequency.html">DGRD by frequency</a> tab, and the choice applies throughout the program, including the best days (★) of this tab. By default the Dgrd uses your station's real noise (Tant and Te from the EME budget) and the sky averaged over the antenna beam; choose <em>fixed 80 K, like WSJT-X</em> and <em>Moon center only</em> there to get the WSJT-X formula above.</p>
+</blockquote>
+<h2 id="the-moons-declination">The Moon's declination</h2>
+<ul>
+<li>In about 27.3 days the declination goes from its northern to its southern maximum and back. With the Moon on the side of your hemisphere it rises higher and stays up longer.</li>
+<li>Approximate maximum elevation and hours above the horizon (no obstacles, no refraction): $El_{max} \approx 90° - |\varphi - \delta|$, $\cos H_0 = -\tan\varphi\tan\delta$, hours $= 2H_0/15°$. Example at 41° N: with δ = +28° the Moon reaches about 77° and stays up about 15.7 h; with δ = −28° it stops at about 21° and stays up about 8.3 h.</li>
+<li>In north–south QSOs the two stations prefer opposite declinations: the longest common windows often come with the Moon near declination 0°.</li>
+<li><strong>18.6-year cycle:</strong> the monthly swing changes from about ±18.3° to about ±28.6°. The maximum (major lunar standstill) was in 2024 – 2025; towards 2034 the swing will be at its minimum.</li>
+<li>The lowest declination coincides with Sagittarius (noisiest sky): for northern stations that week combines a low Moon, few useful hours and high Tsky.</li>
+</ul>
+<h2 id="the-sun-near-the-moon">The Sun near the Moon</h2>
+<p>Around new Moon the Sun gets close to the Moon in the sky. When it enters the main lobe or the first side lobes, the system noise rises by many dB and the echo can disappear even with an excellent Dgrd. YAEC computes for each day the minimum Sun–Moon distance in the useful hours and compares it with your beamwidth: θ ≈ 0.93·√(41253/G) for Yagis and Yagi arrays (from the gain set in the EME budget), θ ≈ 70·λ/D for dishes. Large antennas suffer less: with a 2 – 3° beam you can work a few degrees from the Sun, while a single 144 MHz Yagi (beam about 20°) needs tens of degrees. See <a href="Solar-Noise.html">Solar noise</a>.</p>
+<p>Sources: Haslam et al., A&amp;AS 47, 1 (1982), 408 MHz all-sky survey; Lawson et al. (1987); J. Meeus, <em>Astronomical Algorithms</em>; Franco I2FAK, video interviews (<a href="https://www.youtube.com/watch?v=aNsnSweIvPY">part 1</a>, <a href="https://www.youtube.com/watch?v=GPVNLiUiD_s">part 2</a>); Bob Atkins KA1GT, "New Moon EME operation" (Icarus offset).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Distance-and-Dgrd">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html" aria-current=page>Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

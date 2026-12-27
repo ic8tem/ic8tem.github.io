@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fenêtre principale – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Fenêtre principale">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Fenetre-principale.html">
+<meta property="og:title" content="Fenêtre principale – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Finestra-principale.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Main-window.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Fenetre-principale.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Hauptfenster.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Ventana-principal.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Finestra-principale.html">Italiano</option><option value="EN-Main-window.html">English</option><option value="FR-Fenetre-principale.html" selected>Français</option><option value="DE-Hauptfenster.html">Deutsch</option><option value="ES-Ventana-principal.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="fenêtre-principale">Fenêtre principale</h1>
+<p>Depuis la 0.3.0 la fenêtre est plus petite : elle s'ouvre à <strong>1080 × 760</strong> points (avant 1240 × 816) et peut être réduite jusqu'à 900 × 520 ; si le contenu ne tient pas, une barre de défilement apparaît. Elle est organisée ainsi :</p>
+<ol>
+<li><strong>En-tête</strong> sur une ligne : nom du programme, état de la liaison, LED UPnP, rôle (CLIENT ou SERVER), couleurs, <strong>Impostazioni</strong> (réglages), <strong>Inverti ruoli</strong> (inverser les rôles), <strong>Help</strong>. En dessous, quand il y en a une, la ligne de la <strong>nouvelle version</strong> avec <strong>Aggiorna adesso</strong> (mettre à jour maintenant) (voir <em>Journaux et résolution des problèmes</em>).</li>
+<li><strong>Trois colonnes</strong> : radio · instruments et PTT · l'autre PC.</li>
+<li><strong>Panadapter de la radio</strong>, s'il est activé (voir <em>Panadapter</em>).</li>
+<li><strong>Onglets</strong> en bas : <strong>Keyer</strong>, <strong>CW</strong> (seulement en mode CW), <strong>Audio</strong>, <strong>Collegamento</strong> (liaison).</li>
+<li>Ligne des <strong>avis</strong> (serveur occupé, émission non autorisée, durée maximale…).</li>
+</ol>
+<p>Les nouvelles parties se masquent depuis <strong>Impostazioni › Finestra principale</strong> (réglages › fenêtre principale) : boutons des bandes et pas, commandes de la radio, mémoires, instrument ALC, panadapter, contrôle de nouvelle version et mises à jour automatiques. La fenêtre reste ainsi encore plus basse.</p>
+<h2 id="radio">Radio</h2>
+<ul>
+<li><strong>VFO A</strong> en grands chiffres, avec le mode. <strong>Molette sur les chiffres</strong> : avec la souris sur un chiffre, la molette le fait monter ou descendre, avec retenue (VFO B aussi).</li>
+<li>Case <strong>Nuova QRG</strong> (nouvelle fréquence) en Hz, mode, <strong>Imposta</strong> (appliquer).</li>
+<li><strong>Pas d'accord</strong> (de 1 Hz à 25 kHz) avec les boutons ◀ ▶ (la molette sur les boutons marche aussi).</li>
+<li><strong>Bandes</strong> de 160 m à 70 cm : un clic mène à la dernière fréquence et au dernier mode utilisés sur cette bande (la première fois, à une fréquence typique). La bande utilisée est mise en évidence.</li>
+<li><strong>VFO B</strong> sur une ligne avec <strong>A/B</strong>, <strong>A=B</strong>, <strong>SPLIT</strong> et le décalage (−, valeur, +). L'explication du split est dans l'infobulle du bouton.</li>
+<li><strong>Potenza</strong> (puissance) TX.</li>
+<li><strong>Commandes de la radio</strong> (voir <em>Radio, split et puissance</em>) : NR, NB, NOTCH, COMP, ATT, PRE, AGC, SQL.</li>
+<li><strong>Memorie</strong> (mémoires) (voir <em>Radio, split et puissance</em>).</li>
+</ul>
+<h2 id="instruments-et-ptt">Instruments et PTT</h2>
+<ul>
+<li><strong>S</strong>, <strong>Po</strong> (puissance de sortie), <strong>ROS</strong>, <strong>ALC</strong> (en émission), <strong>Gain</strong> (gain TX de la radio). La barre du ROS clignote avec la protection ROS.</li>
+<li>Voyant <strong>RX/TX</strong>.</li>
+<li><strong>PTT</strong> «appuyer et maintenir», aussi avec la barre d'espace. Sous le PTT, une ligne indique depuis combien de temps dure l'émission et la <strong>durée maximale</strong>, ou pourquoi l'émission <strong>n'est pas autorisée</strong> (écoute seule, opérateur à la radio). Quand elle ne l'est pas, le bouton est estompé et affiche «PTT NON PERMESSO».</li>
+<li>Sur le client : méthode PTT et délai réglés sur le serveur.</li>
+</ul>
+<h2 id="lautre-pc">L'autre PC</h2>
+<ul>
+<li>Client : liste des <strong>serveurs appairés</strong> et <strong>Abbina…</strong> (appairer).</li>
+<li>Indicatif, IP, heure de connexion, latence, niveau de l'audio reçu.</li>
+<li>Cadres repliables : <strong>Reti dei due PC</strong> (réseaux des deux PC : IPv4/IPv6, chemin de l'audio, version de l'autre PC), <strong>Metodo PTT e CW</strong> (méthode PTT et CW, serveur seulement), <strong>Schede audio del server</strong> (cartes son du serveur).</li>
+</ul>
+<h2 id="onglets">Onglets</h2>
+<ul>
+<li><strong>Keyer</strong> : F1…F8 (WAV en phonie, macros en CW). Voir <em>Keyer, messages WAV et macros CW</em>.</li>
+<li><strong>CW</strong> : apparaît en mode CW et s'ouvre seul ; audio RX sur une ligne, pitch, largeur, vitesse, seuil, filtre de la radio, cascade et décodeur. F1…F8 marchent aussi d'ici. Voir <em>Mode CW</em>.</li>
+<li><strong>Audio</strong> : micro et haut-parleur, volumes, renfort et niveaux.</li>
+<li><strong>Collegamento</strong> (liaison) : état, latence, gigue, paquets perdus, tampon, broker MQTT et, sur le serveur, le code de secours.</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Fen%C3%AAtre-principale">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html" aria-current=page>Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

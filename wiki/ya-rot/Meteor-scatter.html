@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meteor scatter: puntamento sul punto caldo – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Meteor scatter: puntamento sul punto caldo">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Meteor-scatter.html">
+<meta property="og:title" content="Meteor scatter: puntamento sul punto caldo – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Meteor-scatter.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Meteor-scatter.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="meteor-scatter-puntamento-sul-punto-caldo">Meteor scatter: puntamento sul punto caldo</h1>
+<p><img loading="lazy" src="immagini/31-meteor-scatter.png" alt="Punto caldo meteor scatter e percorso lungo"></p>
+<p>In meteor scatter le riflessioni delle meteore sporadiche non arrivano dal centro del percorso ma da due zone <strong>a lato del punto di mezzo</strong>. Con <strong>Impostazioni › Rotore › Meteor scatter</strong> YA-ROT gira l'antenna sul punto caldo invece che sulla direzione diretta, ogni volta che conosce la distanza del corrispondente:</p>
+<ul>
+<li>locatore preso da <strong>NBMODES, WSJT-X, MSHV, JTDX</strong> (stazione scelta nel programma, file di stato o UDP);</li>
+<li>clic sulla mappa, ricerca di un nominativo o locatore, memorie con un locatore, città e zone.</li>
+</ul>
+<p>Vale tra 300 e 2400 km (si cambia): più vicino non c'è geometria utile, più lontano il punto caldo è uno solo, a metà percorso. Sulla mappa la direzione del punto caldo è tratteggiata in arancio con la scritta «MS HOT»; nel registro c'è la direzione diretta tra parentesi.</p>
+<h2 id="hot-geometrico">HOT geometrico</h2>
+<p>Lo scostamento si calcola dalla geometria: il punto caldo è a <strong>150 km dalla linea che unisce le due stazioni</strong> (W8WN), a metà percorso: scostamento = atan(150 km / metà distanza). A 500 km sono 31°, a 1000 km 17°, a 2000 km 9°.</p>
+<p>L'<strong>elevazione</strong> (se il rotore ha l'elevazione) viene dalla quota del punto di riflessione: 90 km tipici, oppure <strong>letta ogni ora dal radar meteorico di Collm</strong> (SKiYMET, Università di Lipsia), come in YA-MS: si usa la quota più frequente dell'ultima ora.</p>
+<h2 id="hot-dalla-tabella-ams">HOT dalla tabella AMS</h2>
+<p>La tabella dell'<strong>AMS Bulletin n. 203</strong> (American Meteor Society, Radiometeor Project): 500 km → 21° di scostamento e 18° di elevazione, 1000 km → 13° e 8°, 2000 km → 10° e 1°; i valori intermedi sono interpolati.</p>
+<h2 id="il-lato">Il lato</h2>
+<ul>
+<li><strong>Automatico</strong>, secondo l'ora solare locale e la direzione del percorso: percorsi Nord-Sud lato <strong>Ovest</strong> dalle 18 alle 06 e lato <strong>Est</strong> dalle 06 alle 18; percorsi Est-Ovest lato <strong>Nord</strong> dalle 00 alle 12 e lato <strong>Sud</strong> dalle 12 alle 24 (nell'emisfero australe Nord e Sud si scambiano).</li>
+<li><strong>Sempre a destra</strong> o <strong>sempre a sinistra</strong>.</li>
+</ul>
+<p>Le due stazioni devono usare <strong>lo stesso lato</strong> del percorso.</p>
+<h2 id="con-mshv-e-nbmodes-hot-a-o-hot-b">Con MSHV e NBMODES: HOT A o HOT B</h2>
+<p>MSHV e NBMODES mostrano, sulle righe dei modi meteor scatter, due angoli: <strong>HOT A</strong> (azimut diretto − δ, a sinistra) e <strong>HOT B</strong> (azimut diretto + δ, a destra), con δ dalla tabella AMS (13° fino a 1000 km, 11° a 1250 km, 10° da 1500 km). In <strong>Impostazioni › Rotore › Meteor scatter › Con MSHV e NBMODES</strong> scegli quale seguire: quando uno di questi programmi è in MSK144, FSK441, JTMS, JT6M o ISCAT e scegli una stazione, YA-ROT gira l'antenna sull'HOT scelto, con lo stesso calcolo, e scrive nel registro l'HOT, δ e l'azimut diretto. Con «Calcolo di YA-ROT» vale invece l'HOT geometrico o AMS impostato più sopra. Negli altri modi (FT8, Q65…) l'antenna va sulla direzione diretta.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Meteor-scatter">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" aria-current=page>Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

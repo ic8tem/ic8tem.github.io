@@ -1,0 +1,14 @@
+**YA-NEC**
+- [[Home]]
+- [Novità della 1.7](Novita-1.7) · [What's new](Novita-1.7-en)
+- [Novità della 1.3](Novita-1.3) · [What's new](Novita-1.3-en)
+- [Novità della 1.2](Novita-1.2) · [What's new](Novita-1.2-en)
+- [Novità della 1.1](Novita-1.1) · [What's new](Novita-1.1-en)
+- [[Videocorso]] · [Video course](Videocorso-en)
+- [[Installazione]]
+- [[Primi passi]]
+- [[Calcolatori]]
+- [[Formati di file]]
+- [[Scelte di calcolo]]
+- [[Aggiornamento automatico]]
+- [[Crediti e contatti]]

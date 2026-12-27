@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveautés de la 0.4.0 – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Nouveautés de la 0.4.0">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.4.0.html">
+<meta property="og:title" content="Nouveautés de la 0.4.0 – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Funzioni-nuove-della-0.4.0.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-New-in-0.4.0.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.4.0.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.4.0.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Novedades-de-la-0.4.0.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Funzioni-nuove-della-0.4.0.html">Italiano</option><option value="EN-New-in-0.4.0.html">English</option><option value="FR-Nouveautes-de-la-0.4.0.html" selected>Français</option><option value="DE-Neu-in-0.4.0.html">Deutsch</option><option value="ES-Novedades-de-la-0.4.0.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="nouveautés-de-la-040">Nouveautés de la 0.4.0</h1>
+<h2 id="net-10">.NET 10</h2>
+<p>Le programme passe de .NET 8 à <strong>.NET 10</strong>, corrigé jusqu'en novembre 2028 : .NET 8 ne reçoit plus de corrections depuis le 10 novembre 2026. Les paquets pour Windows 7, 8 et 8.1 restent sur .NET 6 et fonctionnent comme avant.</p>
+<h2 id="mises-à-jour-signées">Mises à jour signées</h2>
+<p>Chaque version contient le fichier <strong>SHA256SUMS</strong>, avec l'empreinte de tous les paquets, signé avec la clé privée de l'auteur (<strong>SHA256SUMS.sig</strong>). Depuis la 0.4.0, la mise à jour automatique n'installe un paquet que si la signature est valide et que l'empreinte figure dans la liste. Si quelqu'un remplaçait un fichier sur GitHub, ou si une version n'était pas signée, le programme ne l'installerait pas tout seul : on peut toujours la télécharger à la main depuis la page des versions.</p>
+<p>Pour vérifier à la main un paquet téléchargé, utilisez la clé publique <code>packaging/firma-aggiornamenti.pub.pem</code> du dépôt :</p>
+<pre><code>openssl dgst -sha256 -verify firma-aggiornamenti.pub.pem -signature SHA256SUMS.sig SHA256SUMS
+sha256sum -c SHA256SUMS --ignore-missing
+</code></pre>
+<h2 id="nouvelles-façons-de-linstaller">Nouvelles façons de l'installer</h2>
+<ul>
+<li><strong>Flatpak</strong> pour Linux x86_64 et ARM64 (<code>…-linux-x86_64.flatpak</code>, <code>…-linux-aarch64.flatpak</code>) : s'ouvre d'un double clic ou avec <code>flatpak install --user ./IP-TRX-CTRL-…flatpak</code>. Il contient aussi rigctld (Hamlib) et les outils pour les câbles audio virtuels. On le met à jour en téléchargeant le nouveau fichier.</li>
+<li><strong>Homebrew</strong> sur Mac (Apple Silicon et Intel) :<pre><code>brew tap ic8tem/tap
+brew trust --cask ic8tem/tap/ip-trx-ctrl
+brew install --cask ic8tem/tap/ip-trx-ctrl
+</code></pre>
+</li>
+<li><strong>winget</strong> sous Windows (x64, x86, ARM64) : <code>winget install ic8tem.IP-TRX-CTRL</code>, dès que Microsoft approuve le paquet. Les versions suivantes sont proposées à winget automatiquement.</li>
+</ul>
+<h2 id="moins-de-mémoire-pour-laudio">Moins de mémoire pour l'audio</h2>
+<p>L'encodage Opus utilise Concentus 2.2 : environ un sixième de mémoire temporaire en moins pour chaque bloc de 40 ms.</p>
+<p>Compatible avec toutes les 0.3.x.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Nouveaut%C3%A9s-de-la-0.4.0">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html" aria-current=page>Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

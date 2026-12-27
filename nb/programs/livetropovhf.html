@@ -49,7 +49,8 @@
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../../assets/site.css?v=16">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,6 +62,7 @@
     <a href="../#video">Videoer</a>
     <a href="../#contatti">Kontakt</a>
   </nav>
+  <select class="langsel temasel" aria-label="Farger" title="Farger"><option value="notte">Natt</option><option value="nero">Svart</option><option value="blu">Blå</option><option value="verde">Grønn</option><option value="viola">Lilla</option><option value="chiaro">Lys</option></select>
   <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../../programs/livetropovhf.html">Italiano</option><option value="../../en/programs/livetropovhf.html">English</option><option value="../../fr/programs/livetropovhf.html">Français</option><option value="../../de/programs/livetropovhf.html">Deutsch</option><option value="../../es/programs/livetropovhf.html">Español</option><option value="../../pt/programs/livetropovhf.html">Português</option><option value="../../pt-br/programs/livetropovhf.html">Português (Brasil)</option><option value="../../hi/programs/livetropovhf.html">हिन्दी</option><option value="../../ja/programs/livetropovhf.html">日本語</option><option value="../../zh/programs/livetropovhf.html">中文</option><option value="../../zh-tw/programs/livetropovhf.html">繁體中文</option><option value="../../id/programs/livetropovhf.html">Bahasa Indonesia</option><option value="../../ru/programs/livetropovhf.html">Русский</option><option value="../../uk/programs/livetropovhf.html">Українська</option><option value="../../pl/programs/livetropovhf.html">Polski</option><option value="../../cs/programs/livetropovhf.html">Čeština</option><option value="../../sk/programs/livetropovhf.html">Slovenčina</option><option value="../../sl/programs/livetropovhf.html">Slovenščina</option><option value="../../hu/programs/livetropovhf.html">Magyar</option><option value="../../ro/programs/livetropovhf.html">Română</option><option value="../../el/programs/livetropovhf.html">Ελληνικά</option><option value="../../nl/programs/livetropovhf.html">Nederlands</option><option value="../../sv/programs/livetropovhf.html">Svenska</option><option value="../../da/programs/livetropovhf.html">Dansk</option><option value="../../nb/programs/livetropovhf.html" selected>Norsk bokmål</option><option value="../../is/programs/livetropovhf.html">Íslenska</option><option value="../../et/programs/livetropovhf.html">Eesti</option><option value="../../lv/programs/livetropovhf.html">Latviešu</option><option value="../../lt/programs/livetropovhf.html">Lietuvių</option><option value="../../tr/programs/livetropovhf.html">Türkçe</option><option value="../../ar/programs/livetropovhf.html">العربية</option><option value="../../he/programs/livetropovhf.html">עברית</option><option value="../../ur/programs/livetropovhf.html">اردو</option><option value="../../bn/programs/livetropovhf.html">বাংলা</option><option value="../../th/programs/livetropovhf.html">ไทย</option><option value="../../ko/programs/livetropovhf.html">한국어</option><option value="../../tl/programs/livetropovhf.html">Tagalog</option><option value="../../af/programs/livetropovhf.html">Afrikaans</option></select>
 </div></header>
 <main class="wrap">
@@ -69,6 +71,7 @@
     <a class="btn pri" href="../?p=LIVETROPOVHF#download">⬇️ Last ned for systemet ditt</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Alle filer (GitHub Releases)</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
+    <a class="btn" href="../../wiki/livetropovhf/index.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
   <p class="note">Denne siden er en oversettelse av programmets README på GitHub. README på GitHub er endret siden denne oversettelsen: den engelske siden er oppdatert.</p>
@@ -101,12 +104,12 @@
 - Fra <strong>1.0.2</strong> er pakkene <strong><code>-windows7-x64</code></strong> og <strong><code>-windows7-x86</code></strong> (installasjon eller portabel zip) et eget program skrevet for <strong>.NET Framework 4.8</strong> med et WinForms-vindu (mappen <code>Win7</code> i kildekoden). Motor, kart og GRAVES-visning er samme kode som standardbygget; vinduet og tegningen (GDI+) er skrevet på nytt. Samme faner, samme 36 språk.
 - Det krever <strong>Microsoft .NET Framework 4.8</strong> (inkludert i Windows 10/11, gratis nedlasting for Windows 7 SP1 og 8.1): installasjonen sjekker og åpner Microsofts nedlastingsside hvis det mangler.
 - Mangler på Windows 7: OCR-lesing av kartaksene og den manuelle kalibreringsbenken (Hepburn- og F5LEN-områdene har fabrikkinnstilte utstrekninger, så i praksis endres ingenting).
-- Har du installert 1.0.0 eller 1.0.1 på Windows 7, last ned <code>windows7</code>-installasjonen manuelt og installer den over den gamle. Innstillinger og data beholdes; deretter er oppdateringene automatiske. Detaljer: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 og 8.1</a>.</p>
+- Har du installert 1.0.0 eller 1.0.1 på Windows 7, last ned <code>windows7</code>-installasjonen manuelt og installer den over den gamle. Innstillinger og data beholdes; deretter er oppdateringene automatiske. Detaljer: <a href="../../wiki/livetropovhf/Windows-7-e-8.1.html">Wiki – Windows 7 og 8.1</a>.</p>
 <h2>Automatiske oppdateringer</h2>
 <p>Hvert 30. minutt sjekker programmet siste Release og, hvis den er nyere, laster ned den portable pakken for sin plattform og erstatter sine egne filer i stillhet; den nye versjonen starter ved neste oppstart. Innstillinger, arkiv, <code>Dati\</code> og <code>CALL3.TXT</code> røres aldri.</p>
 <h2>Dokumentasjon</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – hurtigstart, forkastingskriterier, kartfarger.</li>
+<li><a href="../../wiki/livetropovhf/index.html">Wiki</a> – hurtigstart, forkastingskriterier, kartfarger.</li>
 <li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – versjonshistorikk.</li>
 <li>I programmet: fanene <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (italiensk, kan eksporteres til Word).</li>
 </ul>

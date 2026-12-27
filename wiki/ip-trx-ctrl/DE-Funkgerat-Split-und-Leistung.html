@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Funkgerät, Split und Leistung – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Funkgerät, Split und Leistung">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Funkgerat-Split-und-Leistung.html">
+<meta property="og:title" content="Funkgerät, Split und Leistung – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Radio-split-e-potenza.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Radio-split-and-power.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Radio-split-et-puissance.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Funkgerat-Split-und-Leistung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Radio-split-y-potencia.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Radio-split-e-potenza.html">Italiano</option><option value="EN-Radio-split-and-power.html">English</option><option value="FR-Radio-split-et-puissance.html">Français</option><option value="DE-Funkgerat-Split-und-Leistung.html" selected>Deutsch</option><option value="ES-Radio-split-y-potencia.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="funkgerät-split-und-leistung">Funkgerät, Split und Leistung</h1>
+<p>Alle Befehle an das Funkgerät laufen über den Server, der <strong>Hamlib</strong> (<code>rigctld</code>) verwendet oder, seit 0.2.5, das <strong>TCI</strong> der SDR-Programme (siehe <em>TCI-Verbindung</em>). Beim Verbindungsaufbau erkennt der Server immer das Gerätemodell und welche Befehle es unterstützt.</p>
+<h2 id="vfo-a-vfo-b-und-split">VFO A, VFO B und Split</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Befehl</th>
+<th>Wirkung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A/B</strong></td>
+<td>tauscht die beiden VFOs</td>
+</tr>
+<tr>
+<td><strong>A=B</strong></td>
+<td>kopiert VFO A in VFO B</td>
+</tr>
+<tr>
+<td><strong>SPLIT</strong></td>
+<td>Empfang auf A, Senden auf B</td>
+</tr>
+</tbody>
+</table></div>
+<p>Split wird als <strong>Ablage</strong> von VFO B gegenüber VFO A eingestellt:</p>
+<ul>
+<li>Bereich: von <strong>−50 kHz</strong> bis <strong>+50 kHz</strong>;</li>
+<li>Schritt <strong>1 kHz</strong> in Fonie (SSB);</li>
+<li>Schritt <strong>0,1 kHz</strong> in CW;</li>
+<li>Tasten − und +, Wertfeld; das Mausrad verschiebt um einen Schritt (seit 0.3.0 gibt es keinen Schieberegler mehr, für ein kleineres Fenster).</li>
+</ul>
+<h2 id="sendeleistung">Sendeleistung</h2>
+<ul>
+<li>Regler von <strong>1 bis 100 W</strong>.</li>
+<li>Unterstützt das Gerät, oder Hamlib für dieses Modell, die Umrechnung in Watt nicht, wechselt der Regler automatisch auf <strong>1–100 %</strong>.</li>
+<li>Der Befehl (Level <code>RFPOWER</code>) geht beim Loslassen des Reglers hinaus; nach jeder Änderung wird der Wert vom Gerät zurückgelesen und daneben angezeigt, zusammen mit Modell und Einheit (z. B. «IC-7300 · watt»).</li>
+</ul>
+<h2 id="swr-schutz">SWR-Schutz</h2>
+<p>Seit 0.2.4 überwacht der Server beim Senden das vom Gerät gelesene <strong>SWR</strong>. Der Schutz ist <strong>ab Installation aktiv</strong>.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>SWR</th>
+<th>Was passiert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ab <strong>1,9</strong></td>
+<td>Warnung: der SWR-Balken blinkt rot, am Server und am Client</td>
+</tr>
+<tr>
+<td>ab <strong>2,5</strong> bei zwei Messungen hintereinander (etwa eine Sekunde)</td>
+<td>Sperre: der Server nimmt die PTT weg, stoppt WAV-Meldungen, CW-Text und -Taste sowie das Audio zum Gerät (auch bei VOX-PTT); am Client erscheint ein Fenster</td>
+</tr>
+</tbody>
+</table></div>
+<p>Das Senden bleibt gesperrt, bis der Operator im Fenster <strong>«Sblocca la trasmissione»</strong> (Senden freigeben) drückt. Hat er es mit «Lascia bloccata» (gesperrt lassen) geschlossen, öffnet ein Klick auf den SWR-Balken es wieder. Nach der Freigabe muss die PTT erneut gedrückt werden: auch wenn Pedal oder Taste noch gedrückt waren, geht das Gerät nicht von selbst wieder auf Senden.</p>
+<p>Vor der Freigabe: Antenne, Kabel und Stecker, Tuner prüfen und ob die Frequenz im Band der Antenne liegt.</p>
+<p><strong>Impostazioni › Radio (server)</strong>:</p>
+<ul>
+<li>Feld <strong>Protezione ROS</strong> (SWR-Schutz) zum Ein- oder Ausschalten (beim Ausschalten fragt das Programm nach Bestätigung);</li>
+<li><strong>Avviso da ROS</strong> (Warnung ab SWR, Standard 1,9) und <strong>Blocco da ROS</strong> (Sperre ab SWR, Standard 2,5); die Sperre reicht von 1,2 bis 10, die Warnung bleibt unter der Sperre.</li>
+</ul>
+<p>Die Einstellungen gelten am Server, der das SWR misst. Vom Client aus lassen sie sich ändern, wenn er mit einem Server 0.2.4 oder neuer verbunden ist: sie werden beim Speichern an den Server geschickt. Jede Sperre, Freigabe und Einstellungsänderung steht in <code>sessioni.log</code> mit dem Präfix <code>ROS</code>.</p>
+<p>Der Schutz funktioniert nur, wenn das Gerät Hamlib das SWR liefert (Level <code>SWR</code>); andernfalls bleibt der Balken auf «—» und <code>sessioni.log</code> meldet es einmal. Er ersetzt nicht die internen Schutzschaltungen von Gerät und Endstufe.</p>
+<h2 id="sicherheit-beim-senden-seit-030">Sicherheit beim Senden (seit 0.3.0)</h2>
+<p>Der Server entscheidet, für alle Clients. <strong>Impostazioni › Sicurezza in trasmissione (server)</strong> (Sicherheit beim Senden):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Standard</th>
+<th>Was sie tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tempo massimo di una trasmissione</strong> (maximale Sendezeit)</td>
+<td>an, 180 s</td>
+<td>zählt die vom Programm gesteuerten Sendungen (PTT, WAV-Meldungen, CW-Taste auf serieller Leitung, Digitalprogramme). 15 Sekunden vor dem Ende wird die Zeile unter der PTT rot; bei Ablauf wird die PTT weggenommen und <strong>bleibt weg, bis der Operator sie loslässt</strong>. 30 bis 600 s</td>
+</tr>
+<tr>
+<td><strong>Niente cambi di frequenza in trasmissione</strong> (keine Frequenzwechsel beim Senden)</td>
+<td>an</td>
+<td>während das Gerät sendet, lehnt der Server Wechsel von Frequenz, Betriebsart, Filter, VFO B, Split und A/B ab; am Client erscheint der Hinweis</td>
+</tr>
+<tr>
+<td><strong>Precedenza a chi è alla radio</strong> (Vorrang für den Operator am Gerät)</td>
+<td>an, 3 Minuten</td>
+<td>sendet das Gerät, ohne dass das Programm es befohlen hat (Mikrofon oder PTT am Gerät), oder wird die PTT des Programms am Server gedrückt, kann der Client für die gewählten Minuten (1 bis 30) nicht senden. Die Sperre verlängert sich, solange die lokale Sendung dauert; am Server hebt ein Klick auf die Zeile unter der PTT sie früher auf</td>
+</tr>
+<tr>
+<td><strong>Codice fisso in solo ascolto</strong> (fester Code nur Empfang)</td>
+<td>an</td>
+<td>wer sich mit dem festen Code des Servers koppelt, kommt <strong>nur mit Empfang</strong> herein; der Server gibt ihn frei</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Nur Empfang</strong>: in <strong>Impostazioni › Abbinamento e registri</strong> wählt der Server für jeden Client <strong>«Può trasmettere»</strong> (darf senden) oder nicht. Ein Client nur mit Empfang hört das Gerät, wechselt die Frequenz und nutzt den Panadapter, sendet aber nicht (PTT, Meldungen, CW, Digitalprogramme), gibt den SWR-Schutz nicht frei, ändert die Speicher des Servers nicht und fordert keinen Rollentausch an.</p>
+<p>Hinweise:</p>
+<ul>
+<li>Der Vorrang funktioniert mit Geräten, die per CAT melden, wann sie senden (Hamlib-Befehl <code>t</code>). An den Keyer des Geräts geschicktes CW zählt für die geschätzte Dauer des Textes als Sendung des Programms.</li>
+<li>Mit VOX-PTT nimmt die Maximalzeit die PTT des Programms weg, aber das Gerät entscheidet, wann es aufhört zu senden.</li>
+<li>Die Maximalzeit betrifft keine Sendungen, die das Gerät selbst macht (Operator am Gerät).</li>
+<li>Jedes Ereignis steht in <code>sessioni.log</code> (Zeilen <code>TEMPO MASSIMO</code>, <code>QSY rifiutato</code>, <code>PRECEDENZA</code>, <code>TRASMISSIONE remota rifiutata</code>).</li>
+</ul>
+<h2 id="gerätebedienung-seit-030">Gerätebedienung (seit 0.3.0)</h2>
+<p>Tastenreihe unter der Leistung (ausblendbar unter <em>Impostazioni › Finestra principale</em>). Es sind Standardbefehle von Hamlib, sie funktionieren also mit den Geräten, für die Hamlib sie unterstützt:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Taste</th>
+<th>Hamlib-Befehl</th>
+<th>Funktion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NR</strong></td>
+<td>Funktion <code>NR</code></td>
+<td>Rauschminderung</td>
+</tr>
+<tr>
+<td><strong>NB</strong></td>
+<td>Funktion <code>NB</code></td>
+<td>Störaustaster</td>
+</tr>
+<tr>
+<td><strong>NOTCH</strong></td>
+<td>Funktion <code>ANF</code></td>
+<td>automatisches Notch</td>
+</tr>
+<tr>
+<td><strong>COMP</strong></td>
+<td>Funktion <code>COMP</code></td>
+<td>Mikrofonkompressor des Geräts</td>
+</tr>
+<tr>
+<td><strong>ATT</strong></td>
+<td>Level <code>ATT</code></td>
+<td>Abschwächer: jeder Klick geht zum nächsten Wert, den das Gerät annimmt, dann aus</td>
+</tr>
+<tr>
+<td><strong>PRE</strong></td>
+<td>Level <code>PREAMP</code></td>
+<td>Vorverstärker, wie der Abschwächer</td>
+</tr>
+<tr>
+<td><strong>AGC</strong></td>
+<td>Level <code>AGC</code></td>
+<td>schnell, mittel, langsam</td>
+</tr>
+<tr>
+<td><strong>SQL</strong></td>
+<td>Level <code>SQL</code></td>
+<td>Squelch, 0–100 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Eine graue Taste bedeutet, dass das Gerät (oder Hamlib für dieses Modell) den Befehl nicht anbietet. Der Server liest diese Werte alle 4 Sekunden und gleich nach jedem Befehl. Mit <strong>CAT über TCI</strong> funktionieren NR, NB, NOTCH und SQL (TCI-Befehle <code>rx_nr_enable</code>, <code>rx_nb_enable</code>, <code>rx_anf_enable</code>, <code>sql_enable</code> und <code>sql_level</code>).</p>
+<h2 id="bänder-schritt-und-speicher-seit-030">Bänder, Schritt und Speicher (seit 0.3.0)</h2>
+<ul>
+<li><strong>Bänder</strong> von 160 m bis 70 cm: ein Klick führt zur zuletzt auf diesem Band benutzten Frequenz und Betriebsart, beim ersten Mal zu einer typischen Frequenz (z. B. 14,200 MHz USB). Die letzten Frequenzen werden auf diesem PC gespeichert.</li>
+<li><strong>Abstimmschritt</strong> von 1 Hz bis 25 kHz mit den Tasten ◀ ▶ und dem Mausrad über den Tasten; gilt auch für das Mausrad auf dem Panadapter.</li>
+<li><strong>Memorie</strong> (Speicher): «Salva…» (speichern) fragt nach dem Namen und wo gespeichert wird: <strong>in questo PC</strong> (auf diesem PC, nur für dich) oder <strong>sul server</strong> (auf dem Server), für alle Clients gemeinsam. In der Liste sind die Speicher mit «PC» oder «Server» markiert; <strong>Vai</strong> (los, oder Doppelklick) ruft sie ab, <strong>Elimina</strong> (löschen) entfernt sie. Am Server werden die Server-Speicher direkt verwaltet. Nur ein Client, der senden darf, ändert die Speicher des Servers.</li>
+</ul>
+<p>Quelle der Hamlib-Befehlsnamen: Handbuch von <code>rigctl</code>/<code>rigctld</code> (Funktionen <code>NR</code>, <code>NB</code>, <code>ANF</code>, <code>COMP</code>; Level <code>ATT</code>, <code>PREAMP</code>, <code>AGC</code>, <code>SQL</code>, <code>ALC</code>), <a href="https://hamlib.sourceforge.net/html/rigctl.1.html">https://hamlib.sourceforge.net/html/rigctl.1.html</a></p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/DE-Funkger%C3%A4t-Split-und-Leistung">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Deutsch.html">IP-TRX-CTRL</a></li><li><a href="DE-Videokurs.html">Videokurs</a></li><li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a></li><li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li><li><a href="DE-Panadapter.html">Panadapter des Funkgeräts</a></li><li><a href="DE-Funkgerat-Split-und-Leistung.html" aria-current=page>Funkgerät, Split und Leistung</a></li><li><a href="DE-Hauptfenster.html">Hauptfenster</a></li><li><a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a></li><li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li><li><a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a></li><li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li><li><a href="DE-Farbthemen.html">Farbthemen</a></li><li><a href="DE-Kompatible-Versionen.html">Kompatible Versionen</a></li><li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li><li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li><li><a href="DE-Kopplung-und-MQTT.html">Kopplung und Treffpunkt über MQTT</a></li><li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li><li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer: WAV-Meldungen und CW-Makros</a></li><li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li><li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li><li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li><li><a href="DE-Lizenzen.html">Lizenzen der Fremdkomponenten</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

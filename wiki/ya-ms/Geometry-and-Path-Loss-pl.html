@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometria i tłumienie trasy – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Geometria i tłumienie trasy">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<meta property="og:title" content="Geometria i tłumienie trasy – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../pl/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../pl/#news">Aktualności</a>
+    <a href="../../pl/#programmi">Programy</a>
+    <a href="../../pl/#download">Download</a>
+    <a href="../../pl/#video">Wideo</a>
+    <a href="../../pl/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Kolory" title="Kolory"><option value="notte">Noc</option><option value="nero">Czarny</option><option value="blu">Niebieski</option><option value="verde">Zielony</option><option value="viola">Fioletowy</option><option value="chiaro">Jasny</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html" selected>Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html">Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html">Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html">العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html">বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html">한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../pl/">Strona główna</a> › <a href="../../pl/#programmi">Programy</a> › <a href="../../pl/programs/ya-ms.html">YA-MS</a> › <a href="Home-pl.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="geometria-i-tłumienie-trasy">Geometria i tłumienie trasy</h1>
+<p><em>Zakładka: Obliczanie prognozy › Geometria i tłumienie trasy.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="Geometria i tłumienie trasy"></a></p>
+<p>Tekstowy raport trasy (z możliwością zaznaczania, więc możesz go skopiować), a po prawej wykres <strong>Elewacja anteny w funkcji odległości od punktu rozpraszania</strong>. Liczby w nawiasach kwadratowych odsyłają do równań podręcznika obliczeń (<code>doc/YA-MS_manuale_calcoli.docx</code>).</p>
+<h2 id="dane-wejściowe-tej-zakładki">Dane wejściowe tej zakładki</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Pole</th>
+<th>Domyślnie</th>
+<th>Zastosowanie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Moc W</strong></td>
+<td>400</td>
+<td>Moc nadajnika do bilansu łącza</td>
+</tr>
+<tr>
+<td><strong>Zysk anteny dBi (tx = rx)</strong></td>
+<td>14</td>
+<td>Ta sama antena po obu stronach</td>
+</tr>
+<tr>
+<td><strong>Minimalny sygnał dBm</strong></td>
+<td>−130</td>
+<td>Minimalny wykrywalny sygnał (artykuł: Yagi 8-elementowa + przedwzmacniacz)</td>
+</tr>
+<tr>
+<td><strong>Gęstość śladu q = 10^ … elektronów/m</strong></td>
+<td>14</td>
+<td>Liniowa gęstość elektronów śladu podgęstego</td>
+</tr>
+</tbody>
+</table></div>
+<p>Stacje, pasmo, wysokość śladu, elewacja listka, boom i odległość hot spotu pochodzą z <a href="Getting-Started-pl.html#1-trzy-wiersze-element%c3%b3w-steruj%c4%85cych">wierszy elementów sterujących</a>.</p>
+<h2 id="sekcje-raportu">Sekcje raportu</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sekcja</th>
+<th>Zawartość</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GEOMETRIA TRASY (elipsoida WGS84)</strong></td>
+<td>Stacja i DX z wysokościami; odległość, azymut i azymut odwrotny; punkt środkowy (lokator i współrzędne); wysokość śladu (<em>← dominanta zmierzona przez radar w Collm</em>, gdy pobrana z radaru); elewacja anteny w stronę punktu środkowego</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (klasyczne hot spoty, do kierowania anteny)</strong></td>
+<td>Dla każdego: lokator, azymut od ciebie i odchylenie od trasy bezpośredniej, azymut od DX, odległość, elewacja</td>
+</tr>
+<tr>
+<td><strong>GRANICE STREFY WSPÓLNEJ</strong></td>
+<td>Zasięg na wysokości śladu przy danej elewacji listka; Granica A / Granica B z azymutami</td>
+</tr>
+<tr>
+<td>Antena</td>
+<td>Boom w λ, zysk, listek poziomy / pionowy; czy Hot A i Hot B są wewnątrz, czy na zewnątrz listka</td>
+</tr>
+<tr>
+<td><strong>TŁUMIENIE TRASY (ślad podgęsty, McKinley 1961; bez zysków anten)</strong></td>
+<td>Tabela dla punktu środkowego (do przodu), Hot A i Hot B na 28, 50, 70, 144, 222 i 432 MHz</td>
+</tr>
+<tr>
+<td><strong>BILANS ŁĄCZA NA … MHz (punkt środkowy)</strong></td>
+<td>Moc i EIRP, tłumienie trasy, sygnał na antenie, minimalny wykrywalny, <strong>zapas</strong>; ten sam zapas przy średnim tłumieniu wg OH5IY</td>
+</tr>
+<tr>
+<td><strong>REGUŁY EKSPERYMENTALNE MIĘDZY PASMAMI (SM6FHZ, VUSHF 2025)</strong></td>
+<td>Liczba/natężenie i czas trwania w porównaniu ze 144 MHz; maksymalny ping wg IARU</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="lokator-i-trasa">Lokator i trasa</h2>
+<p>Lokator (4, 6 lub 8 znaków; środek kwadratu, system IARU Maidenhead) [14]. Odległość, azymut i punkt środkowy na linii geodezyjnej elipsoidy <strong>WGS84</strong> metodą Karneya (od wersji 1.8.24; wcześniej sfera o promieniu r = 6372,7955 km z artykułu Cerrotta–Sartori [15–16]). Obliczenia zależne od czasu odnoszą się do <strong>punktu środkowego</strong>, ponieważ najlepsza pora może różnić się nawet o 1,5 godziny między oboma końcami trasy (SM6FHZ).</p>
+<h2 id="elewacja-anteny">Elewacja anteny</h2>
+<p><strong>Źródło:</strong> wzór z artykułu Cerrotta–Sartori (rysunek 7), gdzie x = d/r, d to odległość po powierzchni do punktu odbicia, H wysokość śladu, a h wysokość stacji [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>Sprawdzenie:</strong> zgadza się z dokładną geometrią sferyczną z dokładnością do 0,03°. Program używa dwuargumentowego arcus tangensa, który daje wartości ujemne poza horyzontem i unika problemu okresowości wspomnianego w artykule. Ujemna elewacja w stronę punktu środkowego oznacza <em>trasę poza geometrycznym zasięgiem pojedynczego skoku</em>.</p>
+<h2 id="zasięg-horyzontu">Zasięg horyzontu</h2>
+<p>Odległość po powierzchni, na której promień o elewacji e osiąga wysokość H (geometryczna odwrotność powyższego wzoru) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>Sprawdzenie:</strong> H = 89,5 km, e = 0° → <strong>1062 km</strong>. W przykładzie z artykułu (JN44BB–IO53RT) rysunek umieszcza przecięcia z horyzontem około 870 km od stacji, co odpowiada listkowi podniesionemu o około 2° (865 km).</p>
+<h2 id="refrakcja-troposferyczna-gfs">Refrakcja troposferyczna (GFS)</h2>
+<p>Refrakcja troposferyczna (pole "Refrakcja troposferyczna (GFS)", wyłączone przy starcie). Przy zaznaczonym polu program pobiera z Open-Meteo profil modelu GFS nad obiema stacjami (ciśnienie, temperatura i wilgotność przy ziemi oraz na poziomach od 1000 do 500 hPa, dla najbliższej godziny w ciągu 6 godzin), wyznacza wysokości poziomów równaniem hipsometrycznym (temperatura wirtualna) i refraktywność wzorem z Zalecenia ITU-R P.453:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>gdzie P i e (ciśnienie pary, ze wzoru Magnusa) w hPa, T w kelwinach. Powyżej najwyższego poziomu N maleje wykładniczo z wysokością skali 7,35 km. Gdy GFS nie odpowiada, używana jest atmosfera odniesienia P.453, N = 315·exp(−h/7,35), a raport to podaje.</p>
+<p>Promień jest śledzony przez cienkie powłoki sferyczne prawem Snella w postaci sferycznej (n·r·cos e = const) aż do wysokości śladów; wynikają z tego zasięg na wysokości H i poprawka elewacji:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>Przykład z atmosferą odniesienia i śladami na 89,5 km: przy 0° zasięg rośnie z 1061,5 do około 1133 km (+72 km), a punkt wydaje się 0,62° wyżej; przy 4° zasięg rośnie o 14 km, a poprawka wynosi 0,20°; powyżej 10° efekt jest pomijalny. Poprawka dotyczy elewacji w stronę punktu środkowego, promienia strefy wspólnej, hot spotów i punktów mapy efektywności; punkty poniżej załamanego horyzontu są odrzucane. Raport podaje ją w wierszu "Refrakcja".</p>
+<p>Zastępczy promień Ziemi k = 4/3 obowiązuje dla promieni pozostających w pierwszych kilometrach troposfery, gdzie N maleje o około 40 jednostek na km. Promień w stronę śladu na 90 km przechodzi przez całą troposferę, a powyżej 10-15 km, gdzie N jest prawie zerowe, biegnie niemal prosto: przy k = 4/3 na całym wznoszeniu zasięg przy 0° wyniósłby około 1230 km, prawie 100 km więcej niż śledzony promień. Dlatego program śledzi promień w profilu GFS, tak jak robi to LIVETROPOVHF autora dla propagacji troposferycznej, zamiast używać k = 4/3.</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="granice-strefy-wspólnej">Granice strefy wspólnej</h2>
+<p><strong>Źródło:</strong> artykuł lokalizuje przecięcia krzywych, w których horyzont każdej ze stacji spotyka warstwę E: przecięcia dwóch okręgów o promieniu kątowym ρ = d_H/r o środkach w A i B [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>Jeśli 1 − |p0|² &lt; 0, trasa jest dłuższa niż 2·d_H i stacje <strong>nie widzą wspólnej strefy warstwy E</strong>.</p>
+<p><strong>Sprawdzenie:</strong> są to <strong>najdalsze krawędzie</strong> nieba widzianego przez obie stacje, <strong>a nie punkty, w które należy celować</strong>. Na trasie JN70CN–IN78UO (1710 km, azymut 308°) wypadają 1062 km od stacji, 37° w lewo i w prawo od trasy bezpośredniej, podczas gdy MSHV sugeruje 10°. Dlatego nazywają się <em>Granica A</em> / <em>Granica B</em> i są rysowane na mapie blado.</p>
+<h2 id="hot-a-i-hot-b">Hot A i Hot B</h2>
+<p><strong>Źródło:</strong> odbicia od meteorów sporadycznych koncentrują się w dwóch strefach („hot spotach”) po obu stronach punktu środkowego. J. Richardson (AMS), w tabeli przytoczonej przez DJ5HG (<em>Die Geometrie von Meteorscatterverbindungen</em>, 2004), podaje odchylenie anteny od kierunku bezpośredniego: <strong>13° przy 1000 km, 11° przy 1250 km, 10° przy 1500 i 2000 km</strong>. AMS Bulletin nr 203, przejęty przez W8WN, podaje 10° przy 1500 i 1800 km.</p>
+<p><strong>Wybór:</strong> Hot A i Hot B to punkty w odległości s od punktu środkowego M, prostopadle do trasy. Przy zaznaczonym <em>auto (AMS)</em> (domyślnie) s wynika z odchylenia z tabeli Richardsona, interpolowanego liniowo (13° poniżej 1000 km, 10° powyżej 2000 km): s = (D/2)·tan(odchylenie). Bez zaznaczenia s wpisuje się ręcznie, 30–400 km (MSHV używa 150 km); A po lewej, patrząc od twojej stacji w stronę DX, B po prawej [21]. Odchylenie widziane ze stacji wynosi około [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>Sprawdzenie:</strong> z tabelą AMS: 1000 km → 13°, s ≈ 115 km; 1250 km → 11°, s ≈ 121 km; 1500 km → 10°, s ≈ 132 km; 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, tyle samo co 150 km używane wcześniej i przez MSHV; na krótkich trasach tabela przybliża hot spoty do punktu środkowego.</p>
+<h2 id="tłumienie-trasy-dla-śladu-podgęstego">Tłumienie trasy dla śladu podgęstego</h2>
+<p><strong>Źródło:</strong> równanie McKinleya i zalecenie ITU-R P.843 dla śladów podgęstych (sin α = 1), bez zysków anten; q = liniowa gęstość elektronów, r_e = klasyczny promień elektronu = 2,818·10⁻¹⁵ m, R1, R2 odległości od śladu, φ połowa kąta rozpraszania, β kąt między śladem a płaszczyzną trasy, a₁ współczynnik promienia początkowego, z r₀ w m i h w km (P.843, wz. 4 i 7) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>Wybór:</strong> bilans i tabela tłumienia używają β = 90° (ślad przecinający płaszczyznę trasy, przypadek najmniej korzystny: wartość ostrożna), a bilans pokazuje też przypadek najlepszy, β = 0. r₀ jest brane na średniej wysokości ech dla danej częstotliwości, h = 124 − 17 log f (P.843, wz. 15): 0,76 m na 95 km dla 50 MHz, 0,40 m na 87 km dla 144 MHz, 0,21 m na 79 km dla 432 MHz. Na 1000 km a₁ wynosi 0,2 dB na 50 MHz, 0,6 dB na 144 MHz i 1,4 dB na 432 MHz (2,9 dB na 600 km); przy stałych 102 km DJ5HG wynosiłby około 70 dB na 432 MHz, czyli żadnego echa.</p>
+<p><strong>Sprawdzenie:</strong> przy q = 10¹⁴ elektronów/m, śladach na 89,5 km i β = 0, na 144 MHz: <strong>182–192 dB</strong> między 600 a 2100 km (185 dB przy 1000 km), w zakresie <strong>172–190 dB</strong> obliczonym przez Johna Worsnopa <strong>G4BAO</strong> w jego pracy doktorskiej, jak podaje GM8JBJ. Przy β = 90° tłumienie rośnie o 10 dB przy 600 km, 13 dB przy 1000 km i 16 dB przy 2100 km; <strong>średnie 200 dB</strong> wg OH5IY leży między oboma przypadkami. 182 dB w tabeli GM8JBJ nie są potwierdzeniem: tabela nie podaje częstotliwości, jej 86,4 dB na odcinek to tłumienie wolnej przestrzeni na 500 km przy 1 MHz (brakuje członu 20 log f: 129,6 dB na 144 MHz), a jej pozycje sumują się do 163,8 dB, nie do 182; strona nie mówi ani o „minimum”, ani o „144 MHz”.</p>
+<h2 id="bilans-łącza">Bilans łącza</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]. Zyski są wpisywane i używane w dBi: tłumienie McKinleya odnosi się do anten izotropowych, więc nie odejmuje się poprawki dipola 2,15 dB (EIRP = moc + zysk). Raport podaje też zapas przy <strong>średnim tłumieniu trasy wg OH5IY</strong> (200 dB na 144 MHz, przeskalowane z λ³ do wybranego pasma). Odniesienie z artykułu: potrzeba około <strong>70 dBm EIRP</strong> (−130 dBm + 200 dB, np. około 400 W do anteny 14 dBi).</p>
+<h2 id="zysk-i-listek-anteny">Zysk i listek anteny</h2>
+<p><strong>VE7BQH</strong> – Zysk anteny Yagi w funkcji długości bomu L: prosta średnia tabel VE7BQH dla każdego pasma (około 60 anten na pasmo, zyski z NEC). W nawiasach zakres próby i odchylenie standardowe:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0,3–5 λ, 0,25 dB · 144 MHz: 0,75–8,9 λ, 0,15 dB · 432 MHz: 1,8–16 λ, 0,17 dB)</p>
+<p>Używa się prostej najbliższego pasma: poniżej 100 MHz tej dla 50 MHz, od 100 do 300 MHz tej dla 144 MHz, powyżej 300 MHz tej dla 432 MHz (dla 1296 MHz to ekstrapolacja). Poza zakresem próby okno główne ostrzega, że oszacowanie jest przybliżone.</p>
+<p>Historyczna krzywa DL6WU (VHF Communications 3/1982, rys. 1): pomiary na 432 i 1296 MHz z 1981 roku, 2,35 dB na oktawę długości bomu, deklarowana dokładność 0,5 dB; G ≈ 9,2 + 7,81 log10(L/λ) dBd. W8IO podaje ją jako 7,773 log10(L/λ) + 11,43 dBi (różnica poniżej 0,1 dB). Program wypisuje ją w raporcie do porównania:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>Sprawdzenie względem modeli NEC L.B. Cebika W4RNL na 432 MHz</strong> (<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>; <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Yagi</th>
+<th>Elementy</th>
+<th>Boom (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>Wzór (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3,23 / 6,82 / 10,42</td>
+<td>15,28 / 17,82 / 19,35</td>
+<td>15,38 / 17,91 / 19,34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3,12 / 6,88 / 10,79</td>
+<td>15,17 / 17,91 / 19,46</td>
+<td>15,27 / 17,94 / 19,45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Różnica nigdy nie przekracza <strong>0,1 dB</strong>: zysk zależy bardziej od długości boomu niż od konstrukcji (anteny Yagi VK3AUU mają krótszy boom przy tej samej liczbie elementów). Yagi Calculator autorstwa VK5DJ podaje także szacunki dla wariantów VK3AUU, WA2PHW i DJ9BV, których wzory nie zostały opublikowane.</p>
+<p>Średnia VE7BQH minus krzywa DL6WU: na 50 MHz w granicach 0,25 dB od 2 do 16 λ; na 144 MHz od −0,04 dB przy 1 λ do +0,42 dB przy 10 λ; na 432 MHz od −0,06 dB przy 2 λ do +0,55 dB przy 10 λ. Dla anten DL6WU i VK3AUU symulowanych przez W4RNL na 432 MHz średnia VE7BQH jest o 0,15–0,55 dB powyżej NEC: na długich bomach optymalizowane komputerowo anteny z tabel dają więcej niż oryginalne konstrukcje.</p>
+<p><strong>Listek – źródło:</strong> reguła Krausa, z listkiem kołowym θE = θH = θK [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>Sprawdzenie:</strong> modele NEC W4RNL anten Yagi DL6WU dają <strong>listek poziomy o 5–10 % węższy</strong> niż według Krausa: 33,8° / 26,4° / 22,6° dla 12, 19 i 26 elementów, wobec 37,3° / 28,0° / 23,9°. Proste wzory pomijają przednie listki boczne (W4RNL, <em>Long-Boom Yagi Rules of Thumb</em>). Przy długich boomach listek pionowy jest nieco szerszy niż poziomy (14 λ: 18,4° / 18,8°).</p>
+<p><strong>Wybór</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>Przykład: Yagi 14 λ na 432 MHz → 20,3 dBi, listek 18,1° w poziomie i 19,5° w pionie; modele W4RNL dają 20,4 dBi oraz 18,4° / 18,8°. Są to reguły przybliżone, wyprowadzone z kilku anten DL6WU.</p>
+<p>Według średniej VE7BQH ta sama antena 14 λ daje 21,0 dBi i wiązkę 16,9° w poziomie i 18,1° w pionie; 20,3 dBi powyżej pochodzi z krzywej DL6WU. Poprawki wiązki (0,93 · θK i θK) pozostają te wyprowadzone z anten DL6WU.</p>
+<p>Antenę zawsze uważa się za skierowaną na DX. Hot spot jest <strong>wewnątrz listka</strong>, jeśli |Az(Hot) − Az(antena)| ≤ θ_horizontal/2: jest wtedy rysowany na szaro w <a href="Sky-View-pl.html">kopule nieba</a> i pojawia się ostrzeżenie. Pionowy listek wchodzi też do obliczeń wydajności: przy włączonym polu <em>charakterystyka anteny</em> punkty odbicia są ważone pionowym zyskiem obu anten (szerokość θ_vertical, maksimum przy elewacji listka, współczynnik ziemi do zera na horyzoncie).</p>
+<h2 id="reguły-eksperymentalne-między-pasmami">Reguły eksperymentalne między pasmami</h2>
+<p>W porównaniu ze 144 MHz: liczba/natężenie × (144/f)³ (w dB), czas trwania × (144/f)² (SM6FHZ, VUSHF 2025). Maksymalny czas trwania pingu wg IARU Region 1: 1000 ms na 50 MHz, 500 ms na 70 MHz, 100 ms na 144 MHz, 13 ms na 432 MHz (VHF Handbook, cytowany w artykule). Zob. też <a href="Experimental-Forecasts-pl.html">Prognozy eksperymentalne</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-pl">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-pl.html">YA-MS – prognozy meteor scatter i efektywność rojów na żywo</a></li><li><a href="Installation-pl.html">Instalacja</a></li><li><a href="Getting-Started-pl.html">Pierwsze kroki</a></li><li><a href="Video-pl.html">Film prezentacyjny</a></li><li><a href="Live-Traffic-pl.html">Ruch na żywo</a></li><li><a href="Radar-Flux-pl.html">Strumień radarowy</a></li><li><a href="GRAVES-Radar-pl.html">Radar GRAVES</a></li><li><a href="Data-Collection-pl.html">Zbieranie danych</a></li><li><a href="Sky-View-pl.html">Kopuła nieba</a></li><li><a href="Geometry-and-Path-Loss-pl.html" aria-current=page>Geometria i tłumienie trasy</a></li><li><a href="Efficiency-Calculation-pl.html">Obliczanie efektywności</a></li><li><a href="Experimental-Forecasts-pl.html">Prognozy eksperymentalne</a></li><li><a href="Live-Showers-pl.html">Roje na żywo</a></li><li><a href="Showers-pl.html">Roje</a></li><li><a href="Grid-Square-Map-pl.html">Mapa kwadratów lokatora</a></li><li><a href="Sources-pl.html">Źródła</a></li><li><a href="European-Radar-Map-pl.html">Mapa radarów europejskich</a></li><li><a href="Efficiency-Explanation-pl.html">Wyjaśnienie obliczania wydajności</a></li><li><a href="Settings-and-Data-Folder-pl.html">Ustawienia i folder danych</a></li><li><a href="Troubleshooting-FAQ-pl.html">Rozwiązywanie problemów i FAQ</a></li><li><a href="Operating-Links-pl.html">Praktyczne linki</a></li><li><a href="Credits-and-Thanks-pl.html">Podziękowania</a></li><li><a href="Contributing-and-Contacts-pl.html">Współpraca i kontakt</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupa na Facebooku</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../pl/privacy.html">Prywatność i pliki cookie</a><button type="button" class="cambia-consenso">Zmień wybór dotyczący cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Czy mogę liczyć odwiedziny?</strong><p>Dzięki plikom cookie Google Analytics widzę, z jakich krajów pochodzą odwiedziny i które programy są pobierane. Włączam je tylko za Twoją zgodą. Jeśli odmówisz, strona i pobieranie działają tak samo. <a href="../../pl/privacy.html">Prywatność i pliki cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Odrzuć</button><button type="button" id="consenso-si">Akceptuj</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

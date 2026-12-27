@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guida rapida – LIVETROPOVHF Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="LIVETROPOVHF Wiki: Guida rapida">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/livetropovhf/Guida-rapida.html">
+<meta property="og:title" content="Guida rapida – LIVETROPOVHF Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/livetropovhf/Guida-rapida.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Guida-rapida.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/livetropovhf.html">LIVETROPOVHF</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="guida-rapida">Guida rapida</h1>
+<h2 id="compilare-windows-64-bit">Compilare (Windows 64 bit)</h2>
+<ol>
+<li>Scarica i sorgenti ed estraili in una cartella scrivibile (non in C:\Programmi).</li>
+<li>Doppio clic su <code>build-win64.bat</code>. Se manca il .NET 10 SDK lo installa da solo nella cartella <code>dotnet-sdk</code> (senza amministratore).</li>
+<li>Il programma è in <code>pubblicato\win-x64\LIVETROPOVHF.exe</code>. Se qualcosa va storto, il dettaglio è in <code>compilazione.log</code>.</li>
+</ol>
+<h2 id="primo-avvio">Primo avvio</h2>
+<ol>
+<li>Inserisci nominativo e locatore (meglio a 6 caratteri): il nominativo viene copiato come login dei cluster.</li>
+<li>Accendi le fonti in <em>Raccolta dati</em>: DX cluster, RBN, DM4X, MQTT PSKReporter, UDP (porta 2237 di WSJT-X/JTDX/MSHV).</li>
+<li>Scegli banda, finestra temporale e strati della mappa.</li>
+</ol>
+<h2 id="file-accanto-al-programma">File accanto al programma</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LIVETROPOVHF.ini</td>
+<td>impostazioni</td>
+</tr>
+<tr>
+<td>LIVETROPOVHF.db</td>
+<td>archivio di spot, ascolti e decodifiche</td>
+</tr>
+<tr>
+<td>CALL3.TXT</td>
+<td>unico database nominativo → locatore, con in cima voci a mano e correzioni automatiche dal cluster</td>
+</tr>
+<tr>
+<td>Dati\APPRENDIMENTO.TXT</td>
+<td>regole imparate</td>
+</tr>
+</tbody>
+</table></div>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Guida-rapida">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="LIVETROPOVHF Wiki"><strong>LIVETROPOVHF Wiki</strong><ul><li><a href="index.html">LIVETROPOVHF</a></li><li><a href="Guida-rapida.html" aria-current=page>Guida rapida</a></li><li><a href="Criteri-di-scarto.html">Criteri di scarto dei contatti</a></li><li><a href="Colori-e-simboli.html">Colori e simboli</a></li><li><a href="Previsioni-sperimentale.html">Previsioni</a></li><li><a href="Windows-7-e-8.1.html">Windows 7 e 8.1</a></li><li><a href="Storia-delle-versioni.html">LIVETROPOVHF – storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

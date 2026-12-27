@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Wiki">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/Deutsch.html">
+<meta property="og:title" content="Wiki – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Italiano.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/English.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Francais.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Deutsch.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Espanol.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Italiano.html">Italiano</option><option value="English.html">English</option><option value="Francais.html">Français</option><option value="Deutsch.html" selected>Deutsch</option><option value="Espanol.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="ip-trx-ctrl">IP-TRX-CTRL</h1>
+<p>Mit IP-TRX-CTRL bedient man ein KW-Funkgerät aus der Ferne über das Internet, als stünde es auf dem eigenen Tisch. Ein einziges Programm läuft auf zwei PCs:</p>
+<ul>
+<li><strong>Server</strong>: der PC am Funkgerät (Audio, CAT über Hamlib/rigctld, PTT);</li>
+<li><strong>Client</strong>: der PC des Operators, der das Audio des Geräts empfängt, mit dem eigenen Mikrofon sendet und das Gerät steuert.</li>
+</ul>
+<p>Die Rollen werden beim ersten Start gewählt und lassen sich jederzeit tauschen.</p>
+<blockquote>
+<p><strong>Aktuelle Version: 0.4.0.</strong> Die Bilder sind echte Aufnahmen des Programms (ein Client verbunden mit einem Server, Funkgerät von Hamlib simuliert). Die Oberfläche des Programms ist italienisch: diese Seiten nennen die Bedeutung jeder Beschriftung.</p>
+</blockquote>
+<h2 id="kurz-gesagt">Kurz gesagt</h2>
+<ul>
+<li>Audio in beide Richtungen mit 8 kHz, verschlüsselt mit AES-256: <strong>Opus</strong> zwischen Programmen ab 0.3.6, 16-Bit-Mono-PCM mit älteren Versionen und dem Browser.</li>
+<li>Ports, Schlüssel und Wiederverbindungen automatisch; der Server wird auch nach einem IP-Wechsel über einen öffentlichen MQTT-Broker wiedergefunden.</li>
+<li>CAT-Steuerung des Geräts: Frequenz, Betriebsart, VFO A/B mit Split, Sendeleistung, Anzeige von S-Meter, Leistung und SWR, SWR-Schutz mit Sendesperre.</li>
+<li><strong>Keyer</strong> im Client (abgeleitet vom Programm WavPTT): in SSB acht WAV-Meldungen auf F1…F8, in CW acht Textmakros, die das Gerät sendet.</li>
+<li>Im CW-Betrieb: Wasserfall 0–2000 Hz mit der echten Frequenz der Signale, Decoder auf dem Pitch und zusätzliche Decoderfenster für andere Signale.</li>
+<li>Digitalprogramme am Client (WSJT-X, JTDX, fldigi…) über einen lokalen rigctld und virtuelle Audiokabel: siehe <a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a>.</li>
+<li>PTT-Pedal und mechanische CW-Taste an einer seriellen Schnittstelle des Clients.</li>
+<li>Port-Zyklus zwischen Server und Client (UPnP von außen geprüft, umgekehrte Verbindung, 20 Runden) und Audio über UDP, wenn möglich: siehe <a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a>.</li>
+<li>Seit 0.3.0: Sicherheit beim Senden (Maximalzeit, keine Frequenzwechsel beim Senden, Vorrang für den Operator am Gerät, Clients nur mit Empfang), Gerätebedienung (NR, NB, Notch, ATT, Vorverstärker, AGC, Kompressor, Squelch, ALC), Bänder, Schritt und Speicher, der <a href="DE-Panadapter.html">Panadapter des Funkgeräts</a>, Problembericht und Hinweis auf neue Versionen. Siehe <a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a> und <a href="DE-Hauptfenster.html">Hauptfenster</a>.</li>
+<li>Seit 0.3.1: <a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a> von Telefon, Tablet und PC, mit der Seite «Trova il server» (Server finden).</li>
+<li>Seit 0.3.2: automatische Updates (nicht für die Pakete .deb, .rpm, Arch und Slackware) und Pakete für Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage und Alpine: siehe <a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a>.</li>
+<li>Seit 0.4.0: .NET 10, vom Autor signierte Updates, Flatpak für Linux, Homebrew (Mac) und winget (Windows).</li>
+<li>Seit 0.3.9: CW-Dekodierung mit dem neuronalen Netz DeepCW, CW-Wasserfall im SkyRoof-Stil (VE3NEA) mit Kontrast und Paletten, weniger RAM und keine verschwendete CPU bei der Routersuche.</li>
+<li>Seit 0.3.8: verschlüsselte (TLS) Verbindung zu den MQTT-Brokern mit automatischem Rückfall auf Port 1883, kurzlebige Schlüssel für jede Sitzung (Forward Secrecy) und eine Grenze für alle Code-Versuche.</li>
+<li>Seit 0.3.7: neuronale Rauschunterdrückung HamNoise, VOX mit der Schaltfläche neben dem PTT, Sprach-Squelch, Notizen zwischen Operator und Zuhörern, QSO-Aufnahme, direktes IPv6 mit PCP, Server ohne Fenster und WinKeyer-Emulation: siehe <a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a>.</li>
+<li>Seit 0.3.6: Opus-Audio, mehrere Zuhörer am selben Server, CW-Taste über USB und MIDI, QSO-Logbuch mit UDP-Versand an Logprogramme und ADIF-Export, Icom-Funkgeräte im Netzwerk ohne PC daneben: siehe <a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a>. Lizenz GNU AGPL 3.0 oder später, mit Link zum Quellcode auf der Webseite.</li>
+<li>Seit 0.3.5: Pakete für Windows 7 SP1, 8 und 8.1 (<code>-win7-x64-</code>, <code>-win7-x86-</code>, mit .NET 6); oben in jeder Release die Tabelle mit dem Link zu jedem Paket.</li>
+<li>Seit 0.3.4: selbst gewählte Ports in den Einstellungen (mit der Liste der beiden zu öffnenden Ports); doppeltes NAT und UPnP von einem Gerät, das nicht der Router ist, werden erkannt.</li>
+<li>Seit 0.3.3: unter Linux, Raspberry Pi und Mac hängen Ersteinrichtung, Einstellungen und Lizenzen nicht mehr; Beschriftungen SWR und Gain sichtbar.</li>
+<li>Sechs Farbthemen: Chiaro, Notte, Nero, Blu, Viola, Verde (hell, Nacht, schwarz, blau, violett, grün): siehe <a href="DE-Farbthemen.html">Farbthemen</a>.</li>
+<li>Ein einziger Quellcode für <strong>Windows 64 Bit, 32 Bit und ARM, macOS, Linux (auch Alpine) und Raspberry Pi</strong>.</li>
+</ul>
+<p>Vor dem Aktualisieren eines der beiden PCs die <a href="DE-Kompatible-Versionen.html">kompatiblen Versionen</a> ansehen.</p>
+<p><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/IP-TRX-CTRL/video-corso/wiki-images/main.png" alt="Client verbunden, Thema Chiaro"></p>
+<h2 id="seiten">Seiten</h2>
+<ul>
+<li><a href="DE-Videokurs.html">Videokurs</a></li>
+<li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li>
+<li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li>
+<li><a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a></li>
+<li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li>
+<li><a href="DE-Hauptfenster.html">Hauptfenster</a></li>
+<li><a href="DE-Kopplung-und-MQTT.html">Kopplung und MQTT</a></li>
+<li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li>
+<li><a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a></li>
+<li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li>
+<li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer, WAV-Meldungen und CW-Makros</a></li>
+<li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li>
+<li><a href="DE-Panadapter.html">Panadapter</a></li>
+<li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb und Pedal</a></li>
+<li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li>
+<li><a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a></li>
+<li><a href="DE-Farbthemen.html">Farbthemen</a></li>
+<li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li>
+<li><a href="DE-Kompatible-Versionen.html">Kompatible Versionen</a></li>
+<li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li>
+<li><a href="DE-Lizenzen.html">Lizenzen</a></li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/Deutsch">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Deutsch.html" aria-current=page>IP-TRX-CTRL</a></li><li><a href="DE-Videokurs.html">Videokurs</a></li><li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a></li><li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li><li><a href="DE-Panadapter.html">Panadapter des Funkgeräts</a></li><li><a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a></li><li><a href="DE-Hauptfenster.html">Hauptfenster</a></li><li><a href="DE-Zugriff-uber-den-Browser.html">Zugriff über den Browser</a></li><li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li><li><a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a></li><li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li><li><a href="DE-Farbthemen.html">Farbthemen</a></li><li><a href="DE-Kompatible-Versionen.html">Kompatible Versionen</a></li><li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li><li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li><li><a href="DE-Kopplung-und-MQTT.html">Kopplung und Treffpunkt über MQTT</a></li><li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li><li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer: WAV-Meldungen und CW-Makros</a></li><li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li><li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li><li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li><li><a href="DE-Lizenzen.html">Lizenzen der Fremdkomponenten</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

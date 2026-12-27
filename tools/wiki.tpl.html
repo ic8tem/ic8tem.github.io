@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}" dir="{{DIR}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} – {{NAME}} Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="{{NAME}} Wiki: {{TITLE}}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/{{SLUG}}/{{FILE}}">
+<meta property="og:title" content="{{TITLE}} – {{NAME}} Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+{{ALTERNATES}}
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="{{HOME}}">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="{{HOME}}#news">{{nav_news}}</a>
+    <a href="{{HOME}}#programmi">{{nav_programs}}</a>
+    <a href="{{HOME}}#download">Download</a>
+    <a href="{{HOME}}#video">{{nav_video}}</a>
+    <a href="{{HOME}}#contatti">{{nav_contacts}}</a>
+  </nav>
+  {{temasel}}
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value">{{LANGOPTS}}</select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="{{HOME}}">{{pg_home}}</a> › <a href="{{HOME}}#programmi">{{nav_programs}}</a> › {{PROG}} › <a href="{{WHOME}}">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+{{BODY}}
+      <p class="wiki-gh"><a href="{{GH}}">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="{{NAME}} Wiki"><strong>{{NAME}} Wiki</strong><ul>{{NAV}}</ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">{{btn_fbgroup}}</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p>{{CONSENSO}}</div></footer>
+</body>
+</html>

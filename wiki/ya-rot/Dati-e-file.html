@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dati e file – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Dati e file">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file.html">
+<meta property="og:title" content="Dati e file – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Dati-e-file.html" selected>Italiano</option><option value="Dati-e-file-en.html">English</option><option value="Dati-e-file-fr.html">Français</option><option value="Dati-e-file-de.html">Deutsch</option><option value="Dati-e-file-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="dati-e-file">Dati e file</h1>
+<p>Tutto sta nella cartella <strong>Dati</strong> accanto al programma, <strong>mai in AppData</strong>. Su Mac sta accanto a YA-ROT.app.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>YA-ROT.json</code></td>
+<td>impostazioni</td>
+</tr>
+<tr>
+<td><code>YA-ROT.json.bak</code></td>
+<td>copia di sicurezza dell'ultimo file buono delle impostazioni (dalla 1.0.6)</td>
+</tr>
+<tr>
+<td><code>CALL3.TXT</code></td>
+<td>nominativi e locatori</td>
+</tr>
+<tr>
+<td><code>ne_50m_*.geojson</code>, <code>ne_10m_*.geojson</code></td>
+<td>coste, terre e confini (Natural Earth)</td>
+</tr>
+<tr>
+<td><code>satelliti.tle</code>, <code>satnogs_transmitters.json</code></td>
+<td>elementi kepleriani e frequenze dei satelliti</td>
+</tr>
+<tr>
+<td><code>orizzonte.txt</code></td>
+<td>orizzonte dal terreno</td>
+</tr>
+<tr>
+<td><code>registro.txt</code>, <code>errori.txt</code></td>
+<td>registro dei comandi e degli errori</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="riconoscimenti">Riconoscimenti</h2>
+<ul>
+<li>Hamlib (protocolli dei rotori; driver Prosistel di IZ7CRX)</li>
+<li><a href="http://SGP.NET">SGP.NET</a> (MIT)</li>
+<li>CelesTrak</li>
+<li>SatNOGS DB</li>
+<li>Natural Earth</li>
+<li>Copernicus DEM GLO-90 tramite Open-Meteo</li>
+<li>AirScout di DL2ALF (messaggi Win-Test)</li>
+<li>YAEC (Luna, Sole, radiosorgenti)</li>
+<li>YA-NEC (temi e stile)</li>
+</ul>
+<h2 id="più-istanze-sullo-stesso-pc">Più istanze sullo stesso PC</h2>
+<p>Puoi aprire YA-ROT più volte, per esempio una per il rotore dei 2 m e una per quello delle HF.</p>
+<ul>
+<li>Ogni istanza ha le sue impostazioni: <code>YA-ROT.json</code> per la prima, <code>YA-ROT-2.json</code>, <code>YA-ROT-3.json</code>… per le altre, e il suo <code>registro-2.txt</code>.</li>
+<li><strong>Si avvia una sola istanza</strong> (dalla 1.0.6): riaprendo YA-ROT mentre è già aperto non nasce una copia, torna davanti la finestra aperta. Un rotore indipendente si aggiunge con <strong>Impostazioni › Rotore › Altri rotori › «Rotore indipendente in un'altra finestra»</strong> (o con <code>--nuova-istanza</code>), che apre l'istanza col primo numero libero. Per aprire un'istanza precisa: <code>--istanza 2</code> (per esempio <code>YA-ROT.exe --istanza 2</code> in un collegamento sul desktop).</li>
+<li><strong>La prima istanza avvia le altre</strong>: all'avvio cerca le istanze configurate, cioè <code>YA-ROT-2.json</code>, <code>YA-ROT-3.json</code>… con un rotore diverso da quello della prima (altro tipo, porta o indirizzo), e le fa partire se non sono già aperte. Le copie con lo stesso rotore della prima non partono, nemmeno aprendole con <code>--istanza N</code>: al loro posto si mostra la prima (dalla 1.0.7).</li>
+<li>Una nuova istanza parte dalle impostazioni della prima, con le porte UDP spostate di 10 (12010, 12050, 9881, 9882), l'ascolto WSJT-X e la scheda relè spenti e senza collegarsi da sola al rotore: scegli in <strong>Impostazioni › Rotore</strong> il suo protocollo e la sua porta.</li>
+<li>Il numero compare nel titolo, per esempio <strong>YA-ROT [2]</strong>, e le strisce delle altre istanze si affiancano invece di sovrapporsi.</li>
+</ul>
+<h2 id="se-il-file-delle-impostazioni-si-rovina">Se il file delle impostazioni si rovina</h2>
+<p>Dalla 1.0.6, a ogni salvataggio l'ultimo file buono diventa <code>YA-ROT.json.bak</code> e il nuovo prende il suo posto in un colpo solo. Se all'avvio <code>YA-ROT.json</code> è rovinato (crash o mancanza di corrente mentre si salvava), YA-ROT lo mette da parte come <code>YA-ROT.json.rovinato-&lt;data&gt;</code>, riparte dalla copia di sicurezza e lo dice con un avviso. Solo se manca anche la copia riparte dalle impostazioni di serie.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Dati-e-file">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html">Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html" aria-current=page>Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

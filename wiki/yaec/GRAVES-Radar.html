@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GRAVES radar – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: GRAVES radar">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/GRAVES-Radar.html">
+<meta property="og:title" content="GRAVES radar – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/GRAVES-Radar.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="GRAVES-Radar.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="graves-radar">GRAVES radar</h1>
+<p><em>Group: Link</em> (the <strong>GRAVES radar</strong> tab, since 1.5), and the <strong>GRAVES</strong> button on the main screen.</p>
+<h2 id="what-graves-is">What GRAVES is</h2>
+<p><strong>GRAVES</strong> is a French radar that transmits <strong>continuously on 143.050 MHz</strong> from locator <strong>JN27SI</strong> (transmitter near Broye-lès-Pesmes, eastern France). Its powerful signal is reflected by the Moon, and its echo is the most widely used <strong>test bench on 144 MHz</strong> for reception via the Moon: if you can hear the GRAVES echo, your receive chain and your pointing work.</p>
+<p>According to PE1ITR, the transmitter illuminates the southern sky (azimuth 90° to 270°) in four 45° sectors, stepping the beam in a fixed sequence – which is why the Moon echo is not a steady carrier but appears as a dashed line on the waterfall. As the tab explains: four phased arrays cover the four sectors (D, C, B, A); each sector is divided into 6 steps of 7.5°, illuminated one after another, at the same time in all four sectors. The beam is about 25° wide in elevation: lunar echoes are received well with the Moon between 15° and 40° elevation as seen from GRAVES. Details and timing: Rob Hardenberg PE1ITR, <em>"The 143.050 MHz Graves Radar, a VHF Beacon"</em> (DUBUS 4/2007) and <em>"Graves Radar Update April 2021"</em> – <a href="https://pe1itr.com/graves">pe1itr.com/graves</a>.</p>
+<h2 id="the-graves-button">The GRAVES button</h2>
+<p>In the <strong>DX station</strong> card of <a href="Live-Position.html">Live position and +- 24h</a>, the <strong>GRAVES</strong> button sets the GRAVES radar as the DX station: callsign <em>GRAVES</em>, locator <strong>JN27SI</strong>, second station enabled in all tabs.</p>
+<p>From then on, the <strong>common windows</strong> shown everywhere in YAEC (status band, 24-hour bar, <a href="Moon-Position.html">Moon position</a>, <a href="Distance-and-Dgrd.html">Distance and Dgrd</a>) are the moments when the Moon is visible both from your station and from GRAVES – <strong>the moments when you can receive its echo</strong> and check your receiver and pointing.</p>
+<blockquote>
+<p>The button changes the DX, not your working frequency: for the Doppler values of the GRAVES echo, set the frequency to 143 MHz + 050 kHz in the Echo and frequencies card.</p>
+</blockquote>
+<p>To go back to your normal DX, type its callsign or locator again.</p>
+<h2 id="the-graves-radar-tab">The GRAVES radar tab</h2>
+<p>The French GRAVES radar (143.050 MHz) as a test bench: when the Moon is in its beam and within your antenna limits, the Doppler and delay of the echo, the next beam pass on the Moon, the sky seen from GRAVES with the four sectors, the reconstruction of the 24 UTC hours and tips for hearing the echo.</p>
+<h3 id="top-bar">Top bar</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Now</strong></td>
+<td>Recomputes the tab at the current time.</td>
+</tr>
+<tr>
+<td><strong>SET GRAVES AS DX</strong></td>
+<td>The same as the GRAVES button of the main screen: GRAVES becomes the DX station.</td>
+</tr>
+<tr>
+<td><strong>Beam sequence:</strong></td>
+<td><em>0.8 s per step · cycle 4.8 s (PE1ITR 2021)</em> or <em>3.2 s per step · cycle 19.2 s (PE1ITR 2007)</em>.</td>
+</tr>
+<tr>
+<td><strong>Sound alert when the window opens</strong></td>
+<td>A sound when the common window with GRAVES opens (Moon in the radar beam and within your antenna limits).</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cards">Cards</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Card</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>MOON IN THE GRAVES BEAM</strong></td>
+<td><em>YES · sector …</em> or <em>NO</em>, with the Moon azimuth and elevation from GRAVES and the step (of 6) of the sector.</td>
+</tr>
+<tr>
+<td><strong>COMMON WINDOW WITH YOU</strong></td>
+<td><em>open</em> (with its duration and when it closes) or <em>closed</em> (when it opens, or <em>no window in the next 24 hours</em>).</td>
+</tr>
+<tr>
+<td><strong>ECHO DOPPLER ON 143.050</strong></td>
+<td>Bistatic Doppler GRAVES → Moon → you, the frequency to listen on and the echo delay.</td>
+</tr>
+<tr>
+<td><strong>NEXT BEAM PASS OVER THE MOON</strong></td>
+<td>In how many seconds the beam step that contains the Moon is illuminated again, how often, and when the echo arrives.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Below them:</p>
+<ul>
+<li><strong>THE SKY AS SEEN FROM GRAVES</strong> – the four sectors and their steps, with the Moon and its path over the next 12 hours.</li>
+<li><strong>CHRONOLOGICAL RECONSTRUCTION OF THE TRANSMISSIONS</strong> – the 24 UTC hours with the Moon from GRAVES, the Moon from your station, the illuminated sector and the common window, and the <strong>detail of the next 10 s</strong>: beam steps in the Moon's sector and the expected echo arrival. The sequence is tied to UTC time (PE1ITR); the control station sometimes shifts it by a few steps, so the detail is a prediction to be confirmed by listening – keep the PC clock synchronised.</li>
+<li><strong>HOW TO HEAR THE ECHO (NJ9R, PE1ITR)</strong> – receiver, antenna, waterfall and test, summarized in the table below; on the waterfall the echo is a dashed line at about 1240 Hz (± Doppler), while aircraft are lines near the direct signal.</li>
+<li><strong>Sources</strong> – PE1ITR (DUBUS 4/2007 and <em>Graves Radar Update April 2021</em>), Bolidozor wiki, Wikipedia (<em>GRAVES (system)</em>), NJ9R, Grupo Bandas Altas DX (<em>Desafío EME GRAVES</em>).</li>
+</ul>
+<h2 id="how-to-hear-the-moon-echo-nj9r">How to hear the Moon echo (NJ9R)</h2>
+<p>From Relu NJ9R, <em>"2M EME the easy way… the secret sauce to success"</em> (summarized in THEORY AND TIPS ON EME § 1.11):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Receiver</td>
+<td><strong>SSB on 143.050 MHz</strong> (or 143.0495 MHz), audio bandwidth <strong>at least 2.4 kHz</strong>, <strong>AGC off</strong>, <strong>noise blanker on</strong>, no other filter, notch or DSP.</td>
+</tr>
+<tr>
+<td>Radio</td>
+<td>Many radios do not tune outside the 2 m band: in that case use an <strong>SDR receiver</strong>.</td>
+</tr>
+<tr>
+<td>Antenna</td>
+<td>Point at the Moon as seen from your station. Without elevation the echo is usually received only with the Moon between <strong>0° and 15°</strong> elevation, at moonrise or moonset.</td>
+</tr>
+<tr>
+<td>Waterfall</td>
+<td>The GRAVES echo shows up as a <strong>dashed line</strong>: the stronger it is, the better the antenna is aimed.</td>
+</tr>
+<tr>
+<td>Peak the pointing</td>
+<td>Move the rotator in small steps, first azimuth then elevation, up to the maximum, and compare the position found with the calculated one.</td>
+</tr>
+</tbody>
+</table></div>
+<p>NJ9R also uses GRAVES as an S-meter: with the gain slider zeroed he reads the average signal over one minute, and before every session he checks with GRAVES that the station is still in tune. If you use a mast camera, mark the centre of the Moon on the monitor after peaking the GRAVES echo.</p>
+<h2 id="why-it-is-useful">Why it is useful</h2>
+<ul>
+<li>It is a <strong>free, always-on signal</strong> from the Moon: no sked needed.</li>
+<li>It checks the <strong>whole receive chain</strong> (antenna, preamp, cables, radio, software) and the <strong>pointing</strong> (compare the peak with YAEC's azimuth and elevation and keep an error log).</li>
+<li>NJ9R started this way with a 7-element Yagi and no preamplifier.</li>
+</ul>
+<p>See also: <a href="EME-Budget.html">EME budget</a> (what your station should receive) and THEORY AND TIPS ON EME § 1.11 and § 1.13 in the <a href="Manuals.html">Manuals</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/GRAVES-Radar">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html" aria-current=page>GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

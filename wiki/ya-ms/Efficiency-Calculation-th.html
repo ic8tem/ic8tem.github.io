@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>การคำนวณประสิทธิภาพ – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: การคำนวณประสิทธิภาพ">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<meta property="og:title" content="การคำนวณประสิทธิภาพ – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../th/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../th/#news">ข่าว</a>
+    <a href="../../th/#programmi">โปรแกรม</a>
+    <a href="../../th/#download">Download</a>
+    <a href="../../th/#video">วิดีโอ</a>
+    <a href="../../th/#contatti">ติดต่อ</a>
+  </nav>
+  <select class="langsel temasel" aria-label="สี" title="สี"><option value="notte">กลางคืน</option><option value="nero">ดำ</option><option value="blu">น้ำเงิน</option><option value="verde">เขียว</option><option value="viola">ม่วง</option><option value="chiaro">สว่าง</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html" selected>ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../th/">หน้าแรก</a> › <a href="../../th/#programmi">โปรแกรม</a> › <a href="../../th/programs/ya-ms.html">YA-MS</a> › <a href="Home-th.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="การคำนวณประสทธภาพ">การคำนวณประสิทธิภาพ</h1>
+<p><em>แท็บ: การคำนวณพยากรณ์ › การคำนวณประสิทธิภาพ</em></p>
+<p><strong>การตั้งค่า › ตัวเลือกประสิทธิภาพ</strong>: ตัวเลือกเหล่านี้ใช้กับการคำนวณประสิทธิภาพทั้งหมดของโปรแกรม: ตารางและกราฟ 24 ชั่วโมง กล่องสรุป การพยากรณ์ และการตรวจสอบกับ spot</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Efficiency calculation"></a></p>
+<p><strong>ประสิทธิภาพ</strong> ของฝนดาวตกบอกเป็นเปอร์เซ็นต์ว่าตำแหน่งของจุดเรเดียนต์เอื้อให้เกิดการสะท้อนบนเส้นทาง <strong>ของคุณ</strong> ได้มากเพียงใด แนวคิดนี้เป็นของ Ilkka <strong>OH5IY</strong> (MS-Soft) และถูกนำมาใช้ในบทความของ Cerrotta–Sartori: จุดสูงสุดของประสิทธิภาพไม่ตรงกับจุดสูงสุดที่มองเห็นด้วยตา (ZHR) เพราะขึ้นอยู่กับตำแหน่งของจุดเรเดียนต์เทียบกับสองสถานี MCG_MS ของ DL5MCG ใช้แนวคิดเดียวกันกับทิศคงที่สี่ทิศ ส่วน YA-MS คำนวณสำหรับ <strong>เส้นทางจริง</strong> ระหว่างสอง locator</p>
+<p>แท็บนี้แสดงค่าทีละชั่วโมงสำหรับวันที่เลือกใน <em>วันที่คำนวณ (UTC)</em> (ค่า ณ ครึ่งชั่วโมงของแต่ละชั่วโมง)</p>
+<h2 id="การดสรป">การ์ดสรุป</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>การ์ด</th>
+<th>เนื้อหา</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>เวลาที่ดีที่สุดของวัน</strong></td>
+<td>ชั่วโมงที่ดัชนีเส้นทางสูงที่สุด ค่าดัชนี และด้านที่เด่น (A/B พร้อม %)</td>
+</tr>
+<tr>
+<td><strong>ฝนดาวตกที่เอื้ออำนวยที่สุด</strong></td>
+<td>ฝนดาวตกที่มี ZHR × ประสิทธิภาพ สูงที่สุดของวัน ประสิทธิภาพ ชั่วโมง และด้าน และ <strong>ทิศที่ดีที่สุด</strong> (แอซิมัทของจุดเรเดียนต์ +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>ตอนนี้ · อีก 1, 3, 6, 12 และ 24 ชั่วโมง</strong></td>
+<td>สำหรับแต่ละช่วงเวลา ค่าเฉลี่ยของชั่วโมงที่เริ่มตรงนั้น (สี่ตัวอย่าง): ดัชนีเส้นทาง ด้านหลัก ฝนดาวตกที่มีส่วนมากที่สุด และเมื่อมีข้อมูลเรดาร์ จำนวนการสะท้อนต่อชั่วโมงจากการพยากรณ์ทดลอง ในช่อง ตอนนี้ หากไม่มีข้อมูลเรดาร์จะแสดง Hot ที่แนะนำ อัปเดตทุกนาที</td>
+</tr>
+</tbody>
+</table></div>
+<p>กล่องเหล่านี้อยู่ในแถบใต้แถวเวลา เหนือแท็บ มองเห็นได้เสมอแม้พับแถวคำสั่งไว้: ด้านซ้ายคือสองกล่องของวันที่เลือก ตามด้วยช่วงพยากรณ์หกช่วงที่เริ่มจากตอนนี้</p>
+<p>ใต้การ์ดมีแถบอธิบายตัวอักษร A และ B (ดูด้านล่าง)</p>
+<h2 id="กราฟ">กราฟ</h2>
+<p><em>ประสิทธิภาพรายชั่วโมงสำหรับ … วันที่ … (UTC, ค่า ณ ครึ่งชั่วโมง)</em> สำหรับฝนดาวตกสูงสุดห้ากลุ่ม: ประสิทธิภาพ % เป็นเส้นทึบ และสูตรของ DH9GCD เป็นเส้นประสีเดียวกัน <strong>ดัชนีเส้นทาง</strong> เป็นแท่งสีน้ำเงินตามสเกลด้านขวา</p>
+<h2 id="ตารางรายชวโมง">ตารางรายชั่วโมง</h2>
+<p>หนึ่งแถวต่อฝนดาวตกหนึ่งกลุ่มที่เกิดขึ้นในวันนั้น (เรียงตาม ZHR) 24 คอลัมน์สำหรับแต่ละชั่วโมง (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>ช่อง</th>
+<th>ความหมาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>ประสิทธิภาพ 63 % การสะท้อนส่วนใหญ่มาจากด้าน <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>ประสิทธิภาพ 41 % ด้าน <strong>B</strong></td>
+</tr>
+<tr>
+<td>ว่าง</td>
+<td>ประสิทธิภาพต่ำกว่า 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>จุดเรเดียนต์อยู่ <strong>สูงกว่า 70°</strong> เมื่อมองจากสถานีของคุณในชั่วโมงนั้น (สูงเกินไป)</td>
+</tr>
+<tr>
+<td>ข้อความสีเหลือง</td>
+<td>ประสิทธิภาพ ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>ด้านซ้าย</strong> เมื่อมองจากสถานีของคุณไปยังสถานี DX (โซน Hot A); <strong>B</strong> = <strong>ด้านขวา</strong> (โซน Hot B) ควรหมุนสายอากาศ <strong>10–30° ไปทางด้านนั้น</strong> (side-scatter, บทความของ Cerrotta–Sartori)</li>
+<li><strong>แถวสีฟ้าอ่อน</strong> (<em>DH9GCD %</em> ใต้ฝนดาวตกแต่ละกลุ่ม): สูตรของ DH9GCD เพื่อการเปรียบเทียบ</li>
+<li><strong>แถว Σ</strong>: <em>ดัชนีเส้นทาง (ZHR×ประสิทธิภาพ)</em></li>
+<li><strong>แถวสีส้ม</strong> (<em>พยากรณ์ … MHz (การสะท้อน/ชั่วโมง)</em>): การพยากรณ์ทดลอง สำหรับชั่วโมงที่มีข้อมูล (วันนี้และบางส่วนของพรุ่งนี้)</li>
+</ul>
+<h2 id="แบบจำลอง">แบบจำลอง</h2>
+<p>ทุกขั้นตอนอยู่ใน <a href="Efficiency-Explanation-th.html">คู่มือการคำนวณ</a> (<code>doc/YA-MS_manuale_calcoli.docx</code> บทที่ 5) โดยสรุป:</p>
+<p><strong>1. การสะท้อนแบบสเปคูลาร์</strong> รอยดาวตกจะส่งสัญญาณจาก A ไป B ได้ก็ต่อเมื่อสัมผัสกับทรงรีที่มี A และ B เป็นจุดโฟกัส (McKinley 1961) รอยดาวตกของฝนดาวตกกลุ่มหนึ่งขนานกับทิศของจุดเรเดียนต์ ŝ (บทความ; McKinley) สำหรับแต่ละจุด P บนชั้น E โดยมีเวกเตอร์หนึ่งหน่วยชี้ไปยังสถานี:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>กฎเดียวกันนี้เป็นพื้นฐานของ QTFGUI ของ DJ5HG และบทความของเขา <em>"Die Geometrie von Meteorscatterverbindungen"</em> (2004): รอยดาวตกกระเจิงคลื่นบนกรวยที่มีรอยดาวตกเป็นแกน และมีเพียงเครื่องรับที่อยู่บนกรวยเท่านั้นที่ได้ยิน สำหรับรอยดาวตกในอุดมคติ ผนังกรวยจะบางมาก (ตัวแผ่คลื่นที่ยาวหลายพันความยาวคลื่น) โปรแกรมยอมรับเงื่อนไขนี้ด้วยค่าคลาดเคลื่อนแบบเกาส์เซียน σ = 0.05 rad (ประมาณ 3°) ซึ่งแทนสิ่งที่กรวยในอุดมคติมองไม่เห็น: การกระจายของจุดเรเดียนต์ของฝนดาวตก (0.3–1.4° ที่วัดโดย GMN) รอยดาวตกที่โค้งเพราะลม และความยาวจำกัดของมัน – <em>การเลือกของโปรแกรม</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. น้ำหนักของแต่ละจุด</strong> กำลังของรอยดาวตกแบบ underdense (McKinley; ITU-R P.843, สมการ 3) φ = ครึ่งหนึ่งของมุมกระเจิง (จำกัดที่ 85°, <em>การเลือก</em>) β = มุมระหว่างรอยดาวตกกับระนาบการแพร่กระจาย A-P-B, p̂ = เวกเตอร์หนึ่งหน่วยที่ตั้งฉากกับระนาบนั้น:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>ตัวเลือก "มุม β ระหว่างรอยดาวตกกับเส้นทาง (McKinley เต็มรูปแบบ)"</strong> (เปิดเป็นค่าเริ่มต้น เป็นการตั้งค่าแบบระมัดระวัง) เมื่อเปิด: รอยดาวตกที่ตัดผ่านระนาบการแพร่กระจายมีค่าน้อยกว่ารอยที่อยู่ในระนาบ 10–15 dB จึงไม่มีรอยดาวตกใดถูกประเมินสูงเกินจริง เมื่อปิด: รอยดาวตกทุกรอยถูกถ่วงน้ำหนักเหมือนอยู่ในระนาบ (β = 0 น้ำหนักด้วย cos²φ) เหมือนจนถึงเวอร์ชัน 1.6 <em>การตรวจสอบ:</em> บนเส้นทาง 1000 km เมื่อไม่มี β แอซิมัทของจุดเรเดียนต์ที่ดีที่สุดห่างจากเส้นทาง 15°–90° ขึ้นกับมุมเงยของจุดเรเดียนต์ (30° เมื่อจุดเรเดียนต์อยู่ที่ 30°, ตั้งฉากกับเส้นทางเมื่อจุดเรเดียนต์อยู่ที่ 60°) และจุดเรเดียนต์ที่ตั้งฉากกับเส้นทางมีค่า 67 % ที่มุมเงย 30° เมื่อมี β จุดเรเดียนต์ที่ดีที่สุดจะอยู่ตามแนวเส้นทางเสมอ และจุดที่ตั้งฉากลดลงเหลือ 15 % เมื่อมี β กฎทิศที่ดีที่สุดของ SM6FHZ / DH9GCD จะหายไป β จึงยังเป็นตัวเลือก ซึ่งเปิดเป็นค่าเริ่มต้นเพราะให้ค่าที่ระมัดระวังที่สุด และการปิดจะทำให้กฎนั้นกลับมา</p>
+<p>จำนวนดาวตกที่มาถึงจุดหนึ่งเป็นสัดส่วนกับไซน์ของมุมเงยของจุดเรเดียนต์ ณ จุดนั้น (ŝ·û_P) ซึ่งเป็นการแก้ไขแบบเดียวกับที่ IMO ใช้สำหรับ ZHR</p>
+<p><strong>ตัวเลือก "รอยดาวตกยาวขึ้นเมื่อจุดเรเดียนต์ต่ำ (DJ5HG)"</strong> (ช่องทำเครื่องหมายเหนือกราฟ ปิดเป็นค่าเริ่มต้น มีคำแนะนำเครื่องมือ): DJ5HG ตั้งข้อสังเกตว่าเมื่อจุดเรเดียนต์ต่ำ ดาวตกที่ตกต่อ km² จะน้อยลง แต่รอยดาวตกยาวขึ้น (ใช้ได้ถึง 100 km) และสอดคล้องกับกฎการสะท้อนบ่อยขึ้น เมื่อเปิดตัวเลือกนี้ น้ำหนักจะกลายเป็น min(sin El, 15/100): ความหนาของชั้นที่ใช้ได้ 15 km หารด้วยไซน์ของมุมเงยจะได้ความยาวของรอยดาวตก โดยจำกัดไว้ที่ 100 km เหนือราว 9° ผลทั้งสองจะหักล้างกัน เมื่อปิด การคำนวณยังคงระมัดระวัง</p>
+<p>สไตล์การพยากรณ์ ในแถวเดียวกัน: "ระมัดระวัง" (ค่าเริ่มต้น: ทุกตัวเลือกทำให้ความคาดหวังต่ำ), "เชิงรุก" (ทุกตัวเลือกไปทางกรณีที่เป็นผลดี โดยมีแหล่งอ้างอิงที่ตีพิมพ์เสมอ) และ "แบบผสม…" ซึ่งเปิดหน้าต่างให้เลือกตามกลุ่มปรากฏการณ์และแจ้งการผสมที่ไม่ค่อยสอดคล้อง ร้อยละเทียบกับทิศที่ดีที่สุดของเส้นทางในสไตล์ที่เลือก: ระหว่างสไตล์ต่างกันให้เทียบ dB</p>
+<p><strong>3. ผลรวมและเปอร์เซ็นต์</strong> จุดทุก 15 km ที่ความสูงของรอยดาวตก ที่ทั้งสองสถานีเห็นเหนือขอบฟ้าและถ่วงน้ำหนักด้วยแบบรูปแนวตั้งของสายอากาศทั้งสอง (ช่อง <em>แบบรูปสายอากาศ</em> เปิดไว้เป็นค่าเริ่มต้น เมื่อปิดใช้เฉพาะจุดที่สูงกว่ามุมเงยของลำคลื่น) (<em>ทางเลือก</em>) 100 % คือตำแหน่งจุดกระจายที่ดีที่สุดสำหรับเส้นทางนั้น:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F คำนวณครั้งเดียวต่อเส้นทางบนกริดของทิศทาง (แอซิมัททุก 5° มุมเงยทุก 2.5°) แล้วประมาณค่าในช่วง</p>
+<p><strong>ประสิทธิภาพเป็น dB (ค่าอ้างอิงของ DJ5HG)</strong> เปอร์เซ็นต์เป็นค่าสัมพัทธ์กับตำแหน่งที่ดีที่สุดของจุดเรเดียนต์สำหรับเส้นทางนั้นเท่านั้น เพื่อเปรียบเทียบเส้นทางต่าง ๆ โปรแกรมยังให้ประสิทธิภาพเป็น dB เทียบกับค่าอ้างอิงคงที่ของ DJ5HG ด้วย: 0 dB คือค่าสูงสุดของเส้นทางเหนือ–ใต้ยาว 1000 km ที่ตัดผ่านเส้นศูนย์สูตร โดยจุดเรเดียนต์อยู่บนเส้นศูนย์สูตรฟ้าในวันวิษุวัต คำนวณด้วยความสูงและน้ำหนักเดียวกัน DJ5HG ให้ค่าของเขาว่าแม่นยำกว่า 6 dB</p>
+<p><strong>4. ด้านและดัชนี</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>ตัวอักษรในตารางคือด้านที่มีสัดส่วนมากกว่า <em>การเลือกของโปรแกรม (คู่มือ สมการ 32–33)</em></p>
+<h2 id="การเปรยบเทยบกบ-dh9gcd">การเปรียบเทียบกับ DH9GCD</h2>
+<p>แหล่งอ้างอิงปฐมภูมิสำหรับทิศที่ดีที่สุดคือ Eshleman &amp; Mlodnosky และ Meeks &amp; James (Proc. IRE, 1957), Hines (1955) และการตรวจสอบเชิงทดลองโดย Forsyth, Hines &amp; Vogan (1955): มีเพียงจุดเรเดียนต์บนครึ่งวงกลมของท้องฟ้าที่ตั้งฉากกับเส้นแบ่งครึ่งมุมกระเจิงเท่านั้นที่ใช้ได้ จำนวนรอยดาวตกเพิ่มขึ้นตาม sin El และใกล้จุดกึ่งกลาง รอยดาวตกที่ใช้ได้จะอยู่ห่างออกไปด้านข้างประมาณ H·tan El ในด้านตรงข้ามกับจุดเรเดียนต์ DJ5HG มีข้อสงวนเพิ่มเติม: เมื่อจุดเรเดียนต์ <strong>ต่ำ</strong> และอยู่ตามแนวเส้นทางพอดี สูตรของ McKinley ให้สัญญาณแรง (Hamburg–Narvik, Quadrantids, ราว 19 UTC) ดังนั้น "จุดเรเดียนต์อยู่แนวเดียวกับเส้นทาง = เกือบเป็นศูนย์" จึงใช้ได้เฉพาะกับจุดเรเดียนต์ที่สูงเท่านั้น โปรแกรมยังคงระมัดระวังและแสดงคำเตือน <em>จุดเรเดียนต์ต่ำตามแนวเส้นทาง</em></p>
+<p>การตรวจสอบอิสระ: สูตรทิศที่ดีที่สุดของ <strong>DH9GCD</strong> ที่รายงานโดย <strong>DF5HC</strong> (การประชุม DARC มกราคม 2018) – ไม่มีแหล่งอ้างอิงปฐมภูมิที่ตีพิมพ์ – โดย El และ Az คือมุมเงยและแอซิมัทของจุดเรเดียนต์เมื่อมองจากสถานีของคุณ และ P คือแอซิมัทของสถานี DX:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>ค่าจะสูงสุดเมื่อจุดเรเดียนต์อยู่ที่ 45° และตั้งฉากกับเส้นทาง DF5HC ถือว่าจุดเรเดียนต์ต่ำเกินไปเมื่อต่ำกว่า 20° และ <strong>สูงเกินไปเมื่อเกิน 70°</strong>: ชั่วโมงเหล่านี้จะมี ↑ ในตาราง และมีคำเตือนบน <a href="Sky-View-th.html#%e0%b8%84%e0%b8%b3%e0%b9%80%e0%b8%95%e0%b8%b7%e0%b8%ad%e0%b8%99">โดมท้องฟ้า</a> สูตรนี้ไม่คำนึงถึงระยะทางและความสูง แต่เป็นค่าอ้างอิงที่ดี</p>
+<h2 id="การตรวจสอบ">การตรวจสอบ</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>การตรวจสอบ</th>
+<th>ผลลัพธ์</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>กฎของ SM6FHZ (VUSHF 2025): เส้นทางที่ดีที่สุดตั้งฉากกับแอซิมัทของจุดเรเดียนต์ ทิศ = az ของจุดเรเดียนต์ ±90° ค่าคลาดเคลื่อน ±40–50°</td>
+<td>แบบจำลองให้ผลตรงกัน เมื่อจุดเรเดียนต์อยู่แนวเดียวกับเส้นทางและอยู่สูงบนท้องฟ้า ประสิทธิภาพเกือบเป็นศูนย์</td>
+</tr>
+<tr>
+<td>QTFGUI ของ DJ5HG, Hamburg JO53IM – Barcelona, Quadrantids, 4 มกราคม (ตัวอย่างในคู่มือ)</td>
+<td>QTFGUI: 07:00 ทิศ 252°, −8 dB; 08:00 ไม่มีโซนสะท้อน; 09:00 ทิศ 168°, −4 dB. YA-MS (ความสูง 102 km เหมือน QTFGUI): 07:00 241°, −5.4 dB; 08:00 0.6 % (−22 dB); 09:00 161°, −4.0 dB. DH9GCD: 26 %, 2 %, 32 % ทั้งสามวิธีเห็นช่วงว่างตอน 08:00 เมื่อจุดเรเดียนต์เกือบอยู่ที่จุดเหนือศีรษะ</td>
+</tr>
+<tr>
+<td>เส้นโค้งของ DJ5HG (<em>Die Geometrie…</em>, Bild 8–9: จาก Hamburg และ Munich, Quadrantids, 4 มกราคม อ่านจากกราฟ ประมาณ ±0.5 dB และ ±15 นาที) เทียบกับการทดสอบอัตโนมัติ <code>--prova-dj5hg</code> (หนึ่งค่าต่อชั่วโมง)</td>
+<td>จังหวะเวลา: ช่วงว่างเมื่อจุดเรเดียนต์ใกล้จุดเหนือศีรษะตกอยู่ในชั่วโมงเดียวกัน (Barcelona 07:30–08:30 เทียบกับ 07–09; Sofia 06:36–07:48 เทียบกับ 07–08; Narvik 07–08:30 เทียบกับ 07–09) Moscow ปิดช่วง 03–10 ในทั้งสองกรณี เปิดจาก Hamburg จนถึงราว 02:30 และจาก Munich จนถึงราว 00:30 ตามที่ DJ5HG เขียนไว้ ทิศ: ต่างกัน 2–10° ระดับและรูปร่างที่ 102 km (ค่าเฉลี่ยและ RMS ของผลต่างจากเส้นโค้ง): ไม่มี β ไม่มีรอยดาวตกยาวขึ้น −1.6 / 4.0 dB; รอยดาวตกยาวขึ้น +1.1 / 4.6 dB; β −5.4 / 6.2 dB แต่ได้รูปร่างดีที่สุด (3.0 dB หลังหักค่าเฉลี่ย เทียบกับ 3.6): ค่าต่ำสุดลึกเมื่อจุดเรเดียนต์ต่ำปรากฏขึ้น (Barcelona −15.6 dB ที่ 17 เทียบกับ −16 dB ที่ 19:36; Sofia −18.5 dB ที่ 20 เทียบกับ −14 dB) β และรอยดาวตกยาวขึ้น (<em>แบบ DJ5HG</em>) −2.2 / 4.7 dB; การตั้งค่าแบบระมัดระวัง (ความสูงจากเรดาร์ 89.5 km เปิด β ไม่มีรอยดาวตกยาวขึ้น) −6.9 / 7.6 dB รูปร่าง 3.3 dB เมื่อไม่มี β YA-MS แทบไม่แสดงค่าต่ำสุดเมื่อจุดเรเดียนต์ต่ำและเกือบอยู่แนวเดียวกับเส้นทาง (−8.6 และ −10.4 dB): นี่คือข้อสงวนของ DJ5HG เอง จึงมีคำเตือน</td>
+</tr>
+<tr>
+<td>สุ่มจุดทุก 5 km แทน 15 km</td>
+<td>เปอร์เซ็นต์เปลี่ยนไม่ถึง 0.3 จุด</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>เอกสารของ MS-Soft 5.2 นิยามประสิทธิภาพของ OH5IY ว่าเป็นดัชนีสัมพัทธ์สำหรับรอยดาวตกแบบ underdense เท่านั้น โดยมีสองปัจจัย (มุมเงยของจุดเรเดียนต์ ดีที่สุดประมาณ 45° และมุมเทียบกับเส้นทาง ดีที่สุด 90°) และมีค่าต่ำสุดที่ยกขึ้นด้วยมือเป็น 20 % สำหรับรอยดาวตกแบบ overdense สูตรนี้ไม่ได้ตีพิมพ์ MCG_MS คำนวณสำหรับทิศคงที่สี่ทิศ และเมื่อมี locator DX ก็คำนวณสำหรับเส้นทางจริง แบบจำลองนี้พิจารณาเฉพาะรอยดาวตกแบบ underdense กับสายอากาศไอโซทรอปิก การปะทุแบบ overdense และพื้นหลังจากดาวตกประปรายไม่รวมอยู่ในประสิทธิภาพ (พื้นหลังจากดาวตกประปรายแสดงด้วยฟลักซ์เรดาร์) ตั้งแต่ 1.8.1 เมื่อเปิดช่อง «แบบรูปสายอากาศ» จะใช้แบบรูปแนวตั้งของสายอากาศ ส่วนในแนวทิศ (azimuth) สายอากาศยังคงเป็นแบบไอโซทรอปิก</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-th">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-th.html">YA-MS – พยากรณ์ meteor scatter และประสิทธิภาพของฝนดาวตกแบบสด</a></li><li><a href="Installation-th.html">การติดตั้ง</a></li><li><a href="Getting-Started-th.html">เริ่มต้นใช้งาน</a></li><li><a href="Video-th.html">วิดีโอแนะนำ</a></li><li><a href="Live-Traffic-th.html">ทราฟฟิกสด</a></li><li><a href="Radar-Flux-th.html">ฟลักซ์เรดาร์</a></li><li><a href="GRAVES-Radar-th.html">เรดาร์ GRAVES</a></li><li><a href="Data-Collection-th.html">การเก็บข้อมูล</a></li><li><a href="Sky-View-th.html">โดมท้องฟ้า</a></li><li><a href="Geometry-and-Path-Loss-th.html">เรขาคณิตและการลดทอน</a></li><li><a href="Efficiency-Calculation-th.html" aria-current=page>การคำนวณประสิทธิภาพ</a></li><li><a href="Experimental-Forecasts-th.html">การพยากรณ์ทดลอง</a></li><li><a href="Live-Showers-th.html">ฝนดาวตกสด</a></li><li><a href="Showers-th.html">ฝนดาวตก</a></li><li><a href="Grid-Square-Map-th.html">แผนที่ช่องกริด</a></li><li><a href="Sources-th.html">แหล่งอ้างอิง</a></li><li><a href="European-Radar-Map-th.html">แผนที่เรดาร์ในยุโรป</a></li><li><a href="Efficiency-Explanation-th.html">คำอธิบายการคำนวณประสิทธิภาพ</a></li><li><a href="Settings-and-Data-Folder-th.html">การตั้งค่าและโฟลเดอร์ข้อมูล</a></li><li><a href="Troubleshooting-FAQ-th.html">การแก้ปัญหาและคำถามที่พบบ่อย</a></li><li><a href="Operating-Links-th.html">ลิงก์ใช้งาน</a></li><li><a href="Credits-and-Thanks-th.html">เครดิตและคำขอบคุณ</a></li><li><a href="Contributing-and-Contacts-th.html">การมีส่วนร่วมและการติดต่อ</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">กลุ่ม Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../th/privacy.html">ความเป็นส่วนตัวและคุกกี้</a><button type="button" class="cambia-consenso">เปลี่ยนตัวเลือกคุกกี้</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">ขอนับจำนวนผู้เข้าชมได้ไหม</strong><p>คุกกี้ของ Google Analytics ช่วยให้ผมเห็นว่าผู้เข้าชมมาจากประเทศใดและดาวน์โหลดโปรแกรมใด ผมจะเปิดใช้เฉพาะเมื่อคุณยอมรับเท่านั้น หากปฏิเสธ เว็บไซต์และการดาวน์โหลดยังทำงานเหมือนเดิม <a href="../../th/privacy.html">ความเป็นส่วนตัวและคุกกี้</a></p></div><div class="scelte"><button type="button" id="consenso-no">ปฏิเสธ</button><button type="button" id="consenso-si">ยอมรับ</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

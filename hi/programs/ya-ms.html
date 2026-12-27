@@ -49,7 +49,8 @@
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../../assets/site.css?v=16">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,6 +62,7 @@
     <a href="../#video">वीडियो</a>
     <a href="../#contatti">संपर्क</a>
   </nav>
+  <select class="langsel temasel" aria-label="रंग" title="रंग"><option value="notte">रात</option><option value="nero">काला</option><option value="blu">नीला</option><option value="verde">हरा</option><option value="viola">बैंगनी</option><option value="chiaro">हल्का</option></select>
   <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../../programs/ya-ms.html">Italiano</option><option value="../../en/programs/ya-ms.html">English</option><option value="../../fr/programs/ya-ms.html">Français</option><option value="../../de/programs/ya-ms.html">Deutsch</option><option value="../../es/programs/ya-ms.html">Español</option><option value="../../pt/programs/ya-ms.html">Português</option><option value="../../pt-br/programs/ya-ms.html">Português (Brasil)</option><option value="../../hi/programs/ya-ms.html" selected>हिन्दी</option><option value="../../ja/programs/ya-ms.html">日本語</option><option value="../../zh/programs/ya-ms.html">中文</option><option value="../../zh-tw/programs/ya-ms.html">繁體中文</option><option value="../../id/programs/ya-ms.html">Bahasa Indonesia</option><option value="../../ru/programs/ya-ms.html">Русский</option><option value="../../uk/programs/ya-ms.html">Українська</option><option value="../../pl/programs/ya-ms.html">Polski</option><option value="../../cs/programs/ya-ms.html">Čeština</option><option value="../../sk/programs/ya-ms.html">Slovenčina</option><option value="../../sl/programs/ya-ms.html">Slovenščina</option><option value="../../hu/programs/ya-ms.html">Magyar</option><option value="../../ro/programs/ya-ms.html">Română</option><option value="../../el/programs/ya-ms.html">Ελληνικά</option><option value="../../nl/programs/ya-ms.html">Nederlands</option><option value="../../sv/programs/ya-ms.html">Svenska</option><option value="../../da/programs/ya-ms.html">Dansk</option><option value="../../nb/programs/ya-ms.html">Norsk bokmål</option><option value="../../is/programs/ya-ms.html">Íslenska</option><option value="../../et/programs/ya-ms.html">Eesti</option><option value="../../lv/programs/ya-ms.html">Latviešu</option><option value="../../lt/programs/ya-ms.html">Lietuvių</option><option value="../../tr/programs/ya-ms.html">Türkçe</option><option value="../../ar/programs/ya-ms.html">العربية</option><option value="../../he/programs/ya-ms.html">עברית</option><option value="../../ur/programs/ya-ms.html">اردو</option><option value="../../bn/programs/ya-ms.html">বাংলা</option><option value="../../th/programs/ya-ms.html">ไทย</option><option value="../../ko/programs/ya-ms.html">한국어</option><option value="../../tl/programs/ya-ms.html">Tagalog</option><option value="../../af/programs/ya-ms.html">Afrikaans</option></select>
 </div></header>
 <main class="wrap">
@@ -69,6 +71,7 @@
     <a class="btn pri" href="../?p=YA-MS#download">⬇️ अपने सिस्टम के लिए डाउनलोड करें</a>
     <a class="btn" href="https://github.com/ic8tem/YA-MS/releases/latest">सभी फ़ाइलें (GitHub Releases)</a>
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
+    <a class="btn" href="../../wiki/ya-ms/Home-hi.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
   <p class="note">यह पृष्ठ GitHub पर प्रोग्राम के README का अनुवाद है। इस अनुवाद के बाद GitHub पर README बदल गया है: अंग्रेज़ी पृष्ठ अद्यतित है।</p>
@@ -103,7 +106,7 @@
 - <strong>Linux ARM</strong> (उदा. Slackware ARM64, armv7l बोर्ड): <code>...-linux-arm64.tar.gz</code> या <code>...-linux-armv7l.tar.gz</code>;
 - <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> या <code>...-mac-intel.dmg</code> (या app.zip)। यदि macOS पहली बार चलाने को रोकता है: System Settings &gt; Privacy &amp; Security &gt; <strong>Open Anyway</strong>। macOS 11-13 पर: <code>...-mac-legacy-...</code> पैकेज (.NET 8)।
 - <strong>Homebrew के साथ Mac</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (Applications/YA-MS में इंस्टॉल होता है);</p>
-<p>डेटा प्रोग्राम के पास वाले <code>data</code> फ़ोल्डर में रहता है। पूरे निर्देश <strong><a href="https://github.com/ic8tem/YA-MS/wiki">विकी</a></strong> में और <code>LEGGIMI.txt</code> में।</p>
+<p>डेटा प्रोग्राम के पास वाले <code>data</code> फ़ोल्डर में रहता है। पूरे निर्देश <strong><a href="../../wiki/ya-ms/Home-hi.html">विकी</a></strong> में और <code>LEGGIMI.txt</code> में।</p>
 <p>1.8.0 से YA-MS स्वयं GitHub पर नए संस्करण की जाँच करता है और एक क्लिक से अपडेट होता है (नीचे <strong>Updates</strong> बटन), <code>data</code> फ़ोल्डर को सुरक्षित रखते हुए; यदि प्रोग्राम फ़ाइलें गायब हों तो वह उन्हें फिर से डाउनलोड करने की पेशकश करता है।</p>
 <h2>मुख्य स्रोत</h2>
 <p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (मीटियोर स्कैटर: बिना बड़े साधनों के पूरे साल VHF पर पूरे यूरोप तक कैसे पहुँचें)। अन्य स्रोत प्रोग्राम में और विकी में सूचीबद्ध हैं।</p>

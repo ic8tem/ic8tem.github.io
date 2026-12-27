@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instalación – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Instalación">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Installazione-es.html">
+<meta property="og:title" content="Instalación – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Installazione.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../es/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../es/#news">Novedades</a>
+    <a href="../../es/#programmi">Programas</a>
+    <a href="../../es/#download">Download</a>
+    <a href="../../es/#video">Vídeos</a>
+    <a href="../../es/#contatti">Contacto</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colores" title="Colores"><option value="notte">Noche</option><option value="nero">Negro</option><option value="blu">Azul</option><option value="verde">Verde</option><option value="viola">Violeta</option><option value="chiaro">Claro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Installazione.html">Italiano</option><option value="Installazione-en.html">English</option><option value="Installazione-fr.html">Français</option><option value="Installazione-de.html">Deutsch</option><option value="Installazione-es.html" selected>Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../es/">Inicio</a> › <a href="../../es/#programmi">Programas</a> › <a href="../../es/programs/ya-rot.html">YA-ROT</a> › <a href="Home-es.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="instalación">Instalación</h1>
+<p>Descarga el paquete adecuado de la página Releases (<a href="http://github.com/ic8tem/YA-ROT/releases">github.com/ic8tem/YA-ROT/releases</a>).</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Qué descargar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10/11</td>
+<td><code>YA-ROT-&lt;versión&gt;-windows-x64-setup.exe</code>, o el zip <code>-portatile</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1</td>
+<td><code>-windows7-x64-setup.exe</code> o <code>-windows7-x86-setup.exe</code></td>
+</tr>
+<tr>
+<td>Mac Apple Silicon / Intel</td>
+<td><code>-mac-apple-silicon.dmg</code> / <code>-mac-intel.dmg</code></td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint</td>
+<td><code>ya-rot_&lt;versión&gt;_amd64.deb</code></td>
+</tr>
+<tr>
+<td>Fedora, openSUSE</td>
+<td><code>.x86_64.rpm</code></td>
+</tr>
+<tr>
+<td>Arch, Manjaro</td>
+<td><code>.pkg.tar.zst</code></td>
+</tr>
+<tr>
+<td>Cualquier Linux</td>
+<td><code>.AppImage</code> o <code>-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi</td>
+<td><code>_arm64.deb</code> (64 bits) o <code>_armhf.deb</code> (32 bits)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Windows</strong>: el instalador pone el programa en <code>C:\YA-ROT</code> sin pedir derechos de administrador.</li>
+<li><strong>Mac</strong>: arrastra la carpeta YA-ROT a Aplicaciones; la primera vez clic derecho en YA-ROT.app › Abrir, porque el programa no está firmado por Apple.</li>
+<li><strong>Linux</strong>: los paquetes instalan en <code>/opt/YA-ROT</code> con entrada en el menú. Para el puerto serie añade tu usuario al grupo <code>dialout</code>: <code>sudo usermod -aG dialout $USER</code></li>
+</ul>
+<h2 id="actualización-automática">Actualización automática</h2>
+<p>YA-ROT busca una versión nueva cada 5 minutos. Tras la instalación se cierra y se vuelve a abrir solo (Windows, Linux y Mac), esperando a que la copia antigua termine, aparcamiento incluido.</p>
+<h2 id="parámetros-de-línea-de-comandos">Parámetros de línea de comandos</h2>
+<p>Por ejemplo desde un terminal: <code>YA-ROT --help</code>.</p>
+<ul>
+<li><code>--help</code>, <code>-h</code>: lista de parámetros</li>
+<li><code>--version</code>, <code>-v</code>: solo la versión</li>
+<li><code>--view-cfg</code>: dónde están ajustes, logs y archivos de datos, rotor y puertos serie encontrados</li>
+<li><code>--force-setup</code>: vuelve a abrir la configuración inicial al arrancar (los ajustes se conservan y aparecen rellenados)</li>
+<li><code>--instance N</code>, <code>-i N</code>: instancia número N, con sus ajustes y puertos UDP</li>
+</ul>
+<p>En Windows el texto aparece en la ventana del símbolo del sistema desde la que se lanza el programa. La configuración inicial también se repite en Ajustes › Estación › «Repetir la configuración inicial…».</p>
+<p><a href="Home-es.html">Home</a> · 🇮🇹 <a href="Installazione.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione-es">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-es.html">YA-ROT (Español)</a></li><li><a href="Installazione-es.html" aria-current=page>Instalación</a></li><li><a href="Primo-avvio-es.html">Primer inicio</a></li><li><a href="Strisce-es.html">Barras y módulos</a></li><li><a href="Mappa-es.html">El mapa</a></li><li><a href="Zone-es.html">Zonas de apuntamiento</a></li><li><a href="Antenne-es.html">Antenas en el rotor</a></li><li><a href="Rotori-es.html">Rotores</a></li><li><a href="Limiti-e-overlap-es.html">Límites, overlap y horizonte</a></li><li><a href="Inseguimento-es.html">Seguimiento: Luna, Sol, satélites, radiofuentes</a></li><li><a href="Propagazione-es.html">Propagación</a></li><li><a href="Altri-programmi-es.html">Otros programas: AirScout, FT8, logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-es.html">Placa de relés</a></li><li><a href="Beacon-es.html">Balizas</a></li><li><a href="Memorie-es.html">Memorias, aparcamiento, calibración, teclas</a></li><li><a href="Aiuto-es.html">Ayuda y manual PDF</a></li><li><a href="CALL3.TXT-es.html">CALL3.TXT</a></li><li><a href="Dati-e-file-es.html">Datos y archivos</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../es/privacy.html">Privacidad y cookies</a><button type="button" class="cambia-consenso">Cambiar la elección sobre cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">¿Puedo contar las visitas?</strong><p>Con las cookies de Google Analytics veo de qué países llegan las visitas y qué programas se descargan. Solo las activo si aceptas. Si las rechazas, el sitio y las descargas funcionan igual. <a href="../../es/privacy.html">Privacidad y cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rechazar</button><button type="button" id="consenso-si">Aceptar</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

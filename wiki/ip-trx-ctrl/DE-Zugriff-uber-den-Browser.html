@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zugriff über den Browser – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Zugriff über den Browser">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Zugriff-uber-den-Browser.html">
+<meta property="og:title" content="Zugriff über den Browser – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Accesso-dal-browser.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Browser-access.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Acces-depuis-le-navigateur.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Zugriff-uber-den-Browser.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Acceso-desde-el-navegador.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Accesso-dal-browser.html">Italiano</option><option value="EN-Browser-access.html">English</option><option value="FR-Acces-depuis-le-navigateur.html">Français</option><option value="DE-Zugriff-uber-den-Browser.html" selected>Deutsch</option><option value="ES-Acceso-desde-el-navegador.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="zugriff-über-den-browser">Zugriff über den Browser</h1>
+<p>Seit 0.3.1 kann der Server als kleine <strong>HTTPS</strong>-Website dienen: im Browser eines Telefons, Tablets oder PCs steuert man das Funkgerät, <strong>ohne etwas zu installieren</strong>. Das Client-Programm bleibt der vollständige Weg (Keyer, CW, Digitalbetriebsarten, umgekehrte Verbindung); die Webseite bietet das Wesentliche.</p>
+<h2 id="einschalten-auf-dem-server">Einschalten (auf dem Server)</h2>
+<p><strong>Impostazioni › Accesso dal browser (server)</strong> (Einstellungen › Zugriff über den Browser):</p>
+<ul>
+<li><strong>Accesso dal browser</strong> (Zugriff über den Browser): nach der Installation aus.</li>
+<li><strong>Porta HTTPS</strong> (HTTPS-Port): standardmäßig 8443.</li>
+<li><strong>Apri la porta anche sul router (UPnP)</strong> (Port auch am Router öffnen): um ohne VPN aus dem Internet hineinzukommen. Standardmäßig aus.</li>
+<li><strong>Il browser parte in solo ascolto</strong> (der Browser startet nur mit Empfang): danach wird er in der Client-Liste freigegeben (Eintrag «Browser»).</li>
+</ul>
+<p>Man meldet sich mit dem <strong>festen Code des Servers</strong> an (12 Stellen, derselbe wie bei der Kopplung): gibt es ihn noch nicht, erzeugt der Server ihn. Ändert man den festen Code, ändert sich auch der für den Browser.</p>
+<h2 id="die-seite-trova-il-server-server-finden">Die Seite «Trova il server» (Server finden)</h2>
+<p>Es ist eine einzige Datei, <code>trova-server.html</code>, die man <strong>auf dem Telefon oder dem PC</strong> aufbewahrt: sie liegt auf keiner Website, und die Desktop-App ist nicht nötig.</p>
+<ul>
+<li>Man speichert sie über <strong>Impostazioni › «Salva la pagina «Trova il server»…»</strong> (auf Server oder Client) oder im Heimnetz über <code>https://&lt;Adresse des Servers&gt;:8443/trova-server.html</code>.</li>
+<li>Man öffnet sie im Browser, gibt den festen Code ein und drückt <strong>Trova il server</strong>.</li>
+<li>Die Seite fragt die öffentlichen MQTT-Broker (<a href="http://broker.hivemq.com">broker.hivemq.com</a>, <a href="http://broker.emqx.io">broker.emqx.io</a>, <a href="http://test.mosquitto.org">test.mosquitto.org</a>, über sicheres WebSocket) nach der Nachricht, die der Server alle 10 Minuten hinterlegt. Die Nachricht ist <strong>verschlüsselt</strong> (AES-256-GCM) mit einem aus dem Code abgeleiteten Schlüssel (PBKDF2-SHA256, 600 000 Iterationen): sie enthält Rufzeichen, Version, Port, Adressen (VPN, Heimnetz, öffentliche IP, wenn der Port offen ist) und den <strong>Fingerabdruck des Zertifikats</strong>. Der Kanalname auf dem Broker wird aus dem Code abgeleitet und verrät nichts.</li>
+<li><strong>Apri la stazione (HTTPS)</strong> (Station öffnen) probiert der Reihe nach das <strong>VPN</strong>, dann das <strong>Heimnetz</strong>, dann die <strong>öffentliche IP</strong>; die anderen Adressen bleiben als Links.</li>
+</ul>
+<p>Der Server sitzt hinter <strong>CGNAT</strong>? Von außerhalb erreicht der Browser ihn nur über ein <strong>VPN</strong> (Tailscale, WireGuard, ZeroTier…), das auf Server und Telefon installiert ist: die Seite weist darauf hin. Der Browser kann die umgekehrte Verbindung des Client-Programms nicht herstellen.</p>
+<h2 id="beim-ersten-mal-das-zertifikat">Beim ersten Mal: das Zertifikat</h2>
+<p>Der Server verwendet ein selbst erstelltes HTTPS-Zertifikat (ECDSA P-256, 800 Tage). Der Browser warnt einmal pro Adresse:</p>
+<ol>
+<li>«Dies ist keine sichere Verbindung» erscheint;</li>
+<li>in den Zertifikatsdetails vergleicht man den SHA-256-Fingerabdruck mit dem von «Trova il server» angezeigten (er kommt verschlüsselt an: ohne Code kann ihn niemand fälschen);</li>
+<li>stimmt er überein: «Erweitert» › «Weiter»; weicht er ab, nicht hineingehen.</li>
+</ol>
+<p><strong>iPhone</strong>: das Zertifikat muss als Profil installiert werden: man lädt es von <code>https://&lt;Adresse&gt;:8443/certificato.cer</code>, dann Einstellungen › Profil geladen › Installieren, und Einstellungen › Allgemein › Info › Zertifikatsvertrauenseinstellungen.</p>
+<h2 id="die-seite-der-station">Die Seite der Station</h2>
+<ul>
+<li><strong>Anmeldung</strong>: fester Code und Rufzeichen. Der Code <strong>geht nicht übers Netz</strong>: der Server schickt eine Herausforderung, die Seite antwortet mit einem aus dem Code abgeleiteten Nachweis (HMAC-SHA256). Zehn Fehlversuche von derselben Adresse sperren den Zugang für 10 Minuten.</li>
+<li><strong>Telefon</strong>: Frequenz (antippen, um sie in kHz einzugeben), − / Betriebsart / +, Bänder, S / Po / SWR / ALC, NR, NB, NOTCH, ATT, Lautstärke, eine große <strong>PTT-Taste zum Gedrückthalten</strong>.</li>
+<li><strong>PC</strong>: zusätzlich VFO B, A/B, SPLIT, Schrittweite, COMP, PRE, AGC, Leistung, Wahl von Mikrofon und Lautsprecher, Jitter und verlorene Pakete, <strong>Panadapter</strong> (wenn der Server ihn liefert: Klick = abstimmen, Mausrad = ein Schritt). PTT auch mit der Leertaste.</li>
+<li><strong>Audio</strong>: 8 kHz 16 Bit wie im Programm, im selben durch HTTPS verschlüsselten WebSocket. Das Mikrofon des Browsers erreicht das Funkgerät <strong>nur</strong>, solange Senden aus dem Browser erlaubt ist und läuft.</li>
+<li>Alle Sicherheiten des Servers gelten: maximale Sendezeit, kein QSY beim Senden, Vorrang für den Operator am Gerät, nur Empfang, SWR-Schutz. Die PTT wird gelöst, wenn die Seite in den Hintergrund geht oder die Verbindung abbricht.</li>
+<li><strong>Jeweils ein Operator</strong>: ist ein Client verbunden, findet der Browser «server occupato» (Server belegt) und umgekehrt. Der Browser erscheint in der Client-Liste des Servers als «Browser».</li>
+</ul>
+<h2 id="datenschutz-und-externe-dienste">Datenschutz und externe Dienste</h2>
+<ul>
+<li>Öffentliche MQTT-Broker: sie sehen nur einen Kanal mit unauffälligem Namen und eine verschlüsselte Nachricht (wie beim Client-Programm).</li>
+<li>Schriften der Seite: Inter und JetBrains Mono von Google Fonts (Google sieht die IP-Adresse dessen, der die Seite öffnet); ohne Internet verwendet die Seite die Systemschriften.</li>
+<li>Kein anderer Dienst.</li>
+</ul>
+<h2 id="quellen">Quellen</h2>
+<ul>
+<li>MQTT 3.1.1 (OASIS) für den minimalen Dialog mit den Brokern über WebSocket.</li>
+<li>Web Crypto API (W3C): PBKDF2, HKDF, AES-GCM, HMAC im Browser; dieselben Berechnungen wie im Programm (.NET <code>System.Security.Cryptography</code>).</li>
+<li>Sichere WebSocket-Ports der Broker: Liste öffentlicher Broker im Wiki von <a href="http://mqtt.org">mqtt.org</a> (EMQX 8084, Mosquitto 8081) und Seite des öffentlichen HiveMQ-Brokers (8884).</li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/DE-Zugriff-%C3%BCber-den-Browser">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Deutsch.html">IP-TRX-CTRL</a></li><li><a href="DE-Videokurs.html">Videokurs</a></li><li><a href="DE-Digitalbetrieb-und-Pedal.html">Digitalbetrieb, PTT-Pedal und CW-Taste</a></li><li><a href="DE-Ports-und-Verbindung.html">Ports und Verbindung</a></li><li><a href="DE-Panadapter.html">Panadapter des Funkgeräts</a></li><li><a href="DE-Funkgerat-Split-und-Leistung.html">Funkgerät, Split und Leistung</a></li><li><a href="DE-Hauptfenster.html">Hauptfenster</a></li><li><a href="DE-Zugriff-uber-den-Browser.html" aria-current=page>Zugriff über den Browser</a></li><li><a href="DE-Protokolle-und-Fehlersuche.html">Protokolle und Fehlersuche</a></li><li><a href="DE-Neu-in-0.3.7.html">Neu in 0.3.7</a></li><li><a href="DE-Neu-in-0.3.6.html">Neu in 0.3.6</a></li><li><a href="DE-Farbthemen.html">Farbthemen</a></li><li><a href="DE-Kompatible-Versionen.html">Kompatible Versionen</a></li><li><a href="DE-Neu-in-0.4.0.html">Neu in 0.4.0</a></li><li><a href="DE-Neu-in-0.3.9.html">Neu in 0.3.9</a></li><li><a href="DE-Kopplung-und-MQTT.html">Kopplung und Treffpunkt über MQTT</a></li><li><a href="DE-Audio-und-Soundkarten-des-Servers.html">Audio und Soundkarten des Servers</a></li><li><a href="DE-Keyer-WAV-Meldungen-und-CW-Makros.html">Keyer: WAV-Meldungen und CW-Makros</a></li><li><a href="DE-CW-Betrieb.html">CW-Betrieb</a></li><li><a href="DE-TCI-Verbindung.html">TCI-Verbindung</a></li><li><a href="DE-Plattformen-und-Kompilierung.html">Plattformen und Kompilierung</a></li><li><a href="DE-Lizenzen.html">Lizenzen der Fremdkomponenten</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Wiki">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/Francais.html">
+<meta property="og:title" content="Wiki – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Italiano.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/English.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Francais.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Deutsch.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/Espanol.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Italiano.html">Italiano</option><option value="English.html">English</option><option value="Francais.html" selected>Français</option><option value="Deutsch.html">Deutsch</option><option value="Espanol.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="ip-trx-ctrl">IP-TRX-CTRL</h1>
+<p>IP-TRX-CTRL permet d'utiliser une radio HF à distance, via internet, comme si elle était sur votre bureau. Un seul programme tourne sur deux PC :</p>
+<ul>
+<li><strong>serveur</strong> : le PC relié à la radio (audio, CAT via Hamlib/rigctld, PTT) ;</li>
+<li><strong>client</strong> : le PC de l'opérateur, qui reçoit l'audio de la radio, émet avec son propre micro et commande la radio.</li>
+</ul>
+<p>Les rôles se choisissent au premier lancement et peuvent être inversés à tout moment.</p>
+<blockquote>
+<p><strong>Version actuelle : 0.4.0.</strong> Les images sont de vraies captures du programme (un client connecté à un serveur avec une radio simulée par Hamlib). L'interface du programme est en italien : ces pages donnent la signification de chaque libellé.</p>
+</blockquote>
+<h2 id="en-bref">En bref</h2>
+<ul>
+<li>Audio bidirectionnel à 8 kHz, chiffré en AES-256 : <strong>Opus</strong> entre programmes 0.3.6, PCM 16 bits mono avec les versions précédentes et le navigateur.</li>
+<li>Ports, clés et reconnexions gérés automatiquement ; le serveur est retrouvé même quand son adresse IP change, grâce à un broker MQTT public.</li>
+<li>Commande CAT de la radio : fréquence, mode, VFO A/B avec split, puissance TX, lectures du S-mètre, de la puissance et du ROS, protection ROS avec blocage de l'émission.</li>
+<li><strong>Keyer</strong> intégré au client (issu du programme WavPTT) : en BLU huit messages WAV sur F1…F8, en CW huit macros de texte émises par la radio.</li>
+<li>En mode CW : cascade 0–2000 Hz avec la fréquence réelle des signaux, décodeur sur le pitch et fenêtres de décodage supplémentaires pour les autres signaux.</li>
+<li>Programmes numériques sur le client (WSJT-X, JTDX, fldigi…) via un rigctld local et des câbles audio virtuels : voir <a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a>.</li>
+<li>Pédale PTT et manipulateur CW mécanique sur un port série du client.</li>
+<li>Cycle des ports entre serveur et client (UPnP vérifié de l'extérieur, connexion inverse, 20 tours) et audio en UDP si possible : voir <a href="FR-Ports-et-liaison.html">Ports et liaison</a>.</li>
+<li>Depuis la 0.3.0 : sécurité en émission (durée maximale, pas de changement de fréquence en émission, priorité à celui qui est à la radio, clients en écoute seule), commandes de la radio (NR, NB, Notch, ATT, préampli, AGC, compresseur, squelch, ALC), bandes, pas et mémoires, le <a href="FR-Panadapter.html">panadapter de la radio</a>, rapport de problème et avis de nouvelle version. Voir <a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a> et <a href="FR-Fenetre-principale.html">Fenêtre principale</a>.</li>
+<li>Depuis la 0.3.1 : <a href="FR-Acces-depuis-le-navigateur.html">accès depuis le navigateur</a> de téléphones, tablettes et PC, avec la page «Trova il server» (trouver le serveur).</li>
+<li>Depuis la 0.3.2 : mises à jour automatiques (pas pour les paquets .deb, .rpm, Arch et Slackware) et paquets pour Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage et Alpine : voir <a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a>.</li>
+<li>Depuis la 0.4.0 : .NET 10, mises à jour signées par l'auteur, Flatpak pour Linux, Homebrew (Mac) et winget (Windows).</li>
+<li>Depuis la 0.3.9 : décodage CW avec le réseau neuronal DeepCW, cascade CW façon SkyRoof (VE3NEA) avec contraste et palettes, moins de RAM et plus de CPU gaspillé à chercher le routeur.</li>
+<li>Depuis la 0.3.8 : liaison chiffrée (TLS) avec les brokers MQTT avec retour automatique au port 1883, clés éphémères pour chaque session (confidentialité persistante) et limite sur toutes les tentatives de code.</li>
+<li>Depuis la 0.3.7 : réduction de bruit neuronale HamNoise, VOX avec le bouton à côté du PTT, squelch vocal, notes entre opérateur et auditeurs, enregistrement des QSO, IPv6 direct avec PCP, serveur sans fenêtre et émulation WinKeyer : voir <a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a>.</li>
+<li>Depuis la 0.3.6 : audio Opus, plusieurs auditeurs sur le même serveur, manipulateur CW USB et MIDI, journal des QSO avec envoi UDP aux logiciels de log et export ADIF, radios Icom en réseau sans PC à côté : voir <a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a>. Licence GNU AGPL 3.0 ou ultérieure, avec le lien vers le code source dans la page web.</li>
+<li>Depuis la 0.3.5 : paquets pour Windows 7 SP1, 8 et 8.1 (<code>-win7-x64-</code>, <code>-win7-x86-</code>, avec .NET 6) ; en haut de chaque release, le tableau avec le lien vers chaque paquet.</li>
+<li>Depuis la 0.3.4 : ports choisis par vous dans les réglages (avec la liste des deux ports à ouvrir) ; double NAT et UPnP d'un appareil qui n'est pas le routeur reconnus.</li>
+<li>Depuis la 0.3.3 : sous Linux, Raspberry Pi et Mac, la première configuration, les réglages et les licences ne se bloquent plus ; libellés ROS et Gain visibles.</li>
+<li>Six thèmes de couleur : Chiaro, Notte, Nero, Blu, Viola, Verde (clair, nuit, noir, bleu, violet, vert) : voir <a href="FR-Themes-de-couleur.html">Thèmes de couleur</a>.</li>
+<li>Un seul code source pour <strong>Windows 64 bits, 32 bits et ARM, macOS, Linux (Alpine aussi) et Raspberry Pi</strong>.</li>
+</ul>
+<p>Avant de mettre à jour l'un des deux PC, consultez les <a href="FR-Versions-compatibles.html">Versions compatibles</a>.</p>
+<p><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/IP-TRX-CTRL/video-corso/wiki-images/main.png" alt="Client connecté, thème Chiaro"></p>
+<h2 id="pages">Pages</h2>
+<ul>
+<li><a href="FR-Cours-video.html">Cours vidéo</a></li>
+<li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li>
+<li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li>
+<li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li>
+<li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li>
+<li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li>
+<li><a href="FR-Appairage-et-MQTT.html">Appairage et MQTT</a></li>
+<li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li>
+<li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li>
+<li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li>
+<li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer, messages WAV et macros CW</a></li>
+<li><a href="FR-Mode-CW.html">Mode CW</a></li>
+<li><a href="FR-Panadapter.html">Panadapter</a></li>
+<li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques et pédale</a></li>
+<li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li>
+<li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li>
+<li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li>
+<li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li>
+<li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li>
+<li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li>
+<li><a href="FR-Licences.html">Licences</a></li>
+</ul>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/Fran%C3%A7ais">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html" aria-current=page>IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Données et fichiers – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Données et fichiers">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-fr.html">
+<meta property="og:title" content="Données et fichiers – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Dati-e-file-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Dati-e-file.html">Italiano</option><option value="Dati-e-file-en.html">English</option><option value="Dati-e-file-fr.html" selected>Français</option><option value="Dati-e-file-de.html">Deutsch</option><option value="Dati-e-file-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ya-rot.html">YA-ROT</a> › <a href="Home-fr.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="données-et-fichiers">Données et fichiers</h1>
+<p>Tout se trouve dans le dossier <strong>Dati</strong> à côté du programme, <strong>jamais dans AppData</strong>. Sur Mac, à côté de YA-ROT.app.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Fichier</th>
+<th>Contenu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>YA-ROT.json</code></td>
+<td>paramètres</td>
+</tr>
+<tr>
+<td><code>CALL3.TXT</code></td>
+<td>indicatifs et locators</td>
+</tr>
+<tr>
+<td><code>ne_50m_*.geojson</code>, <code>ne_10m_*.geojson</code></td>
+<td>côtes, terres et frontières (Natural Earth)</td>
+</tr>
+<tr>
+<td><code>satelliti.tle</code>, <code>satnogs_transmitters.json</code></td>
+<td>éléments képlériens et fréquences des satellites</td>
+</tr>
+<tr>
+<td><code>orizzonte.txt</code></td>
+<td>horizon du terrain</td>
+</tr>
+<tr>
+<td><code>registro.txt</code>, <code>errori.txt</code></td>
+<td>journal des commandes et des erreurs</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="plusieurs-instances-sur-le-même-pc">Plusieurs instances sur le même PC</h2>
+<p>YA-ROT peut s'ouvrir plusieurs fois, par exemple une pour le rotor 2 m et une pour le rotor HF. Chaque instance a ses paramètres (<code>YA-ROT-2.json</code>, …) et son journal. Sans paramètre, le premier numéro libre est pris ; pour le fixer : <code>--istanza 2</code> (par ex. <code>YA-ROT.exe --istanza 2</code>). Une nouvelle instance reprend les paramètres de la première, avec les ports UDP décalés de 10, l'écoute WSJT-X et les relais désactivés, sans se connecter seule au rotor. Le numéro figure dans le titre, par ex. <strong>YA-ROT [2]</strong>.</p>
+<h2 id="remerciements">Remerciements</h2>
+<p>Hamlib (protocoles des rotors ; pilote Prosistel d'IZ7CRX), <a href="http://SGP.NET">SGP.NET</a> (MIT), CelesTrak, SatNOGS DB, Natural Earth, Copernicus DEM GLO-90 via Open-Meteo, AirScout de DL2ALF, KMTronic, YAEC (Lune, Soleil, radiosources), YA-NEC (thèmes et style).</p>
+<p><a href="Home-fr.html">Home</a> · 🇮🇹 <a href="Dati-e-file.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Dati-e-file-fr">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-fr.html">YA-ROT (Français)</a></li><li><a href="Installazione-fr.html">Installation</a></li><li><a href="Primo-avvio-fr.html">Premier démarrage</a></li><li><a href="Strisce-fr.html">Bandeaux et modules</a></li><li><a href="Mappa-fr.html">La carte</a></li><li><a href="Zone-fr.html">Zones de pointage</a></li><li><a href="Antenne-fr.html">Antennes sur le rotor</a></li><li><a href="Rotori-fr.html">Rotors</a></li><li><a href="Limiti-e-overlap-fr.html">Limites, overlap et horizon</a></li><li><a href="Inseguimento-fr.html">Poursuite : Lune, Soleil, satellites, radiosources</a></li><li><a href="Propagazione-fr.html">Propagation</a></li><li><a href="Altri-programmi-fr.html">Autres programmes : AirScout, FT8, logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-fr.html">Carte relais</a></li><li><a href="Beacon-fr.html">Balises</a></li><li><a href="Memorie-fr.html">Mémoires, parking, étalonnage, touches</a></li><li><a href="Aiuto-fr.html">Aide et manuel PDF</a></li><li><a href="CALL3.TXT-fr.html">CALL3.TXT</a></li><li><a href="Dati-e-file-fr.html" aria-current=page>Données et fichiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

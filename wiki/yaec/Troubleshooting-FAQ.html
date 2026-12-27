@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Troubleshooting and FAQ – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Troubleshooting and FAQ">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Troubleshooting-FAQ.html">
+<meta property="og:title" content="Troubleshooting and FAQ – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Troubleshooting-FAQ.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Troubleshooting-FAQ.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="troubleshooting-and-faq">Troubleshooting and FAQ</h1>
+<h2 id="installation-and-start-up">Installation and start-up</h2>
+<p><strong>Windows SmartScreen says "Windows protected your PC".</strong>
+The installer is not signed with a commercial certificate. Click <em>More info</em> → <em>Run anyway</em>. You can first check the file with <code>SHA256SUMS.txt</code> (see <a href="Installation.html#checking-the-downloaded-files-sha-256">Installation</a>).</p>
+<p><strong>Windows: settings are not saved / "Cannot write to the data folder".</strong>
+YAEC keeps its <code>data</code> folder next to <code>YAEC.exe</code>. Put the program in a folder where you can write (e.g. <code>Documents\YAEC</code>), not in <em>Program Files</em>.</p>
+<p><strong>Linux: "YAEC needs Mono".</strong>
+Install Mono: <code>sudo apt install mono-complete</code> (Debian/Ubuntu/Mint), <code>sudo dnf install mono-complete</code> (Fedora), <code>sudo pacman -S mono</code> (Arch), <code>sudo zypper install mono-complete</code> (openSUSE). The <code>.deb</code> package installs it automatically.</p>
+<p><strong>macOS: "YAEC cannot be opened because it is from an unidentified developer".</strong>
+The app is not signed by Apple. The first time, <strong>right-click YAEC → Open</strong> and confirm.</p>
+<p><strong>macOS: "YAEC needs Mono" or "YAEC needs XQuartz".</strong>
+Install Mono for macOS (<a href="https://www.mono-project.com/download/stable/">mono-project.com</a> or the <em>Framework Mono</em> package from WineHQ) and <a href="https://www.xquartz.org">XQuartz</a>; after installing XQuartz, <strong>log out and in again</strong>. Mono draws the window through X11. If something goes wrong, look at <code>~/Library/Application Support/YAEC/data/mono-log.txt</code>. macOS support is experimental.</p>
+<p><strong>macOS (Apple Silicon): Mono and XQuartz are installed but YAEC does not open.</strong>
+Use the official Mono package from <a href="http://mono-project.com">mono-project.com</a> (Mono 6.12 "Stable", universal): the Homebrew <code>mono</code> has no libgdiplus, so the window cannot be drawn (with Homebrew also run <code>brew install mono-libgdiplus</code>). On macOS 15, after the first attempt go to <em>System Settings → Privacy &amp; Security</em> and click <strong>Open Anyway</strong>, or run <code>xattr -dr com.apple.quarantine /Applications/YAEC.app</code>. From version 1.8 the launcher starts XQuartz by itself, writes the Mono version and the architecture in <code>mono-log.txt</code> and shows a message if YAEC does not start; to see the error directly run <code>/Applications/YAEC.app/Contents/MacOS/YAEC</code> in Terminal and send the output and the log to the author.</p>
+<h2 id="display">Display</h2>
+<p><strong>Linux: some languages show boxes or empty squares (Urdu, Bengali, Hindi, Arabic, Hebrew, Chinese, Japanese, Korean…).</strong>
+Your system lacks fonts for that script. Install the <strong>Noto</strong> fonts, which cover all of them, for example:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Distribution</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Debian, Ubuntu, Mint</td>
+<td><code>sudo apt install fonts-noto-core fonts-noto-cjk</code></td>
+</tr>
+<tr>
+<td>Fedora</td>
+<td><code>sudo dnf install google-noto-sans-fonts</code> plus the <code>google-noto-sans-*-fonts</code> packages for the scripts you need (e.g. Bengali, Arabic, CJK)</td>
+</tr>
+<tr>
+<td>Arch</td>
+<td><code>sudo pacman -S noto-fonts noto-fonts-cjk</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Then restart YAEC and, in the settings bar, set <strong>Font</strong> to <em>System default</em> or choose a Noto font from the list (each font name is written in its own font, so you can see which ones work).</p>
+<p><strong>Text is cut or too small / too large.</strong>
+Change <strong>Font size</strong> (%) or <strong>Font</strong> in the settings bar; they apply at once.</p>
+<p><strong>I work at night and the screen is too bright.</strong>
+Choose the <strong>Night</strong> or <strong>Black</strong> colour scheme.</p>
+<h2 id="tabs-and-calculations">Tabs and calculations</h2>
+<p><strong>Solar noise, Export calculations to Excel and Calculation check are grey.</strong>
+Tick <strong>IN-DEPTH CALCULATIONS</strong> (estimated S/N card on the main screen, or top right of the EME budget).</p>
+<p><strong>The estimated S/N on the main screen is empty.</strong>
+Tick <strong>SHOW COMPLEX DATA ON THE MAIN SCREEN</strong>; a valid locator for your station and an active DX are needed.</p>
+<p><strong>"No useful window" / "No common window".</strong>
+With your antenna limits the Moon never becomes pointable in the period. Check the azimuth sector (clockwise <em>from → to</em>; 0 → 360 = no limit) and the minimum/maximum elevation, widen the period, or look further ahead in <a href="Distance-and-Dgrd.html">Distance and Dgrd</a>.</p>
+<p><strong>The Moon direction looks slightly different from another program.</strong>
+Check the <strong>Correct for atmospheric refraction</strong> box in Moon position: unticked, YAEC gives the geometric elevation, as most EME programs do. Also use a locator with at least 6 characters (4 characters can be off by about 1°).</p>
+<p><strong>The Dgrd is different from WSJT-X (or another program).</strong>
+The Dgrd shown by other software (<a href="http://mmmonvhf.de">mmmonvhf.de</a>, MoonTracker…) may be computed differently and is not directly comparable (THEORY AND TIPS ON EME); with the usual calculation (fixed 80 K receiver, sky at the Moon centre) YAEC uses the same formula as WSJT-X. In YAEC the noise model of the Dgrd is chosen in <a href="DGRD-by-Frequency.html">DGRD by frequency</a>; by default it uses your station's noise and the sky averaged over the antenna beam. Choose <em>fixed 80 K, like WSJT-X</em> and <em>Moon center only</em> there to get values comparable with WSJT-X.</p>
+<p><strong>The EME budget says "the locators of both stations are needed".</strong>
+Enter a valid DX locator (or callsign from CALL3.TXT) so that the second station is active.</p>
+<p><strong>The radio noise figure looks wrong.</strong>
+The radio NF is derived from its MDS: NF = MDS + 174 − 10·log B. Set the budget <strong>Bandwidth</strong> to the one in which the MDS is specified (usually 500 Hz).</p>
+<h2 id="data-and-internet">Data and internet</h2>
+<p><strong>Maps are empty.</strong>
+Map tiles and aerial images come from the internet and are stored in <code>data/tiles</code>. Offline, choose <em>No map (grid only, no internet)</em> in the WWL map.</p>
+<p><strong>Solar flux: download error.</strong>
+YAEC uses the saved data. Try <strong>Update from web</strong> later, choose another source, or enter a <strong>manual flux</strong>.</p>
+<p><strong>LoTW: login failed.</strong>
+Check username and password. The password is stored encrypted for the current user: on another computer or Windows user it must be entered again.</p>
+<p><strong>CALL3.TXT: "WSJT-X folder not found".</strong>
+Choose the folder yourself: in WSJT-X use <em>File → Open log directory</em> to find it. Restart WSJT-X after copying.</p>
+<p><strong>The ground height was not found.</strong>
+It is looked up only with a 10-character locator and needs internet; otherwise enter it by hand in Moon position.</p>
+<h2 id="other-questions">Other questions</h2>
+<p><strong>Is YAEC really free?</strong> Yes, for amateur radio use, study and teaching; the source is always included. Selling it or including it in paid products needs the author's written permission. See <a href="Licence.html">Licence</a>.</p>
+<p><strong>Does YAEC cover 1296 MHz and up?</strong> Since 1.6 YAEC covers <strong>902 MHz and the 23 cm band</strong> (1296 MHz) in the whole program (up to 1.5 it stopped at 432 MHz), with the <a href="EME-Budget-Dishes.html">EME budget dishes</a> tab for dish antennas at 432 MHz, 902 MHz and 23 cm. For the bands above 432 MHz the program is still being completed, but it already computes the <strong>DGRD correctly at every frequency</strong> (<a href="DGRD-by-Frequency.html">DGRD by frequency</a> tab); further advice for those who are new to the frequencies above 900 MHz will follow. Above 1296 MHz, and for a complete dish analysis (1 – 300 GHz), the manual recommends the <a href="https://wettersat.bplaced.net/EME/EME.html">EME Link Budget &amp; Analysis Tool</a> by OE2IGL and DF3GJ.</p>
+<p><strong>Does it control my rotator or radio?</strong> No. YAEC is a calculator and planning tool; for Doppler tracking via CAT use your digital program (e.g. WSJT-X <em>Astronomical Data</em>).</p>
+<p><strong>Something crashed.</strong> The error is shown in a message and written to <code>data/errori.txt</code>. Please send that file to the author – see <a href="Contributing-and-Contacts.html">Contributing and contacts</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Troubleshooting-FAQ">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html" aria-current=page>Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

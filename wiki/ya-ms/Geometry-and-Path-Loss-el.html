@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Γεωμετρία και απώλεια διαδρομής – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Γεωμετρία και απώλεια διαδρομής">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<meta property="og:title" content="Γεωμετρία και απώλεια διαδρομής – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Geometry-and-Path-Loss-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../el/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../el/#news">Νέα</a>
+    <a href="../../el/#programmi">Προγράμματα</a>
+    <a href="../../el/#download">Download</a>
+    <a href="../../el/#video">Βίντεο</a>
+    <a href="../../el/#contatti">Επικοινωνία</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Χρώματα" title="Χρώματα"><option value="notte">Νύχτα</option><option value="nero">Μαύρο</option><option value="blu">Μπλε</option><option value="verde">Πράσινο</option><option value="viola">Μωβ</option><option value="chiaro">Φωτεινό</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Geometry-and-Path-Loss-it.html">Italiano</option><option value="Geometry-and-Path-Loss.html">English</option><option value="Geometry-and-Path-Loss-fr.html">Français</option><option value="Geometry-and-Path-Loss-de.html">Deutsch</option><option value="Geometry-and-Path-Loss-es.html">Español</option><option value="Geometry-and-Path-Loss-pt.html">Português</option><option value="Geometry-and-Path-Loss-pt-br.html">Português (Brasil)</option><option value="Geometry-and-Path-Loss-hi.html">हिन्दी</option><option value="Geometry-and-Path-Loss-ja.html">日本語</option><option value="Geometry-and-Path-Loss-zh.html">中文</option><option value="Geometry-and-Path-Loss-zh-tw.html">繁體中文</option><option value="Geometry-and-Path-Loss-id.html">Bahasa Indonesia</option><option value="Geometry-and-Path-Loss-ru.html">Русский</option><option value="Geometry-and-Path-Loss-uk.html">Українська</option><option value="Geometry-and-Path-Loss-pl.html">Polski</option><option value="Geometry-and-Path-Loss-cs.html">Čeština</option><option value="Geometry-and-Path-Loss-hu.html">Magyar</option><option value="Geometry-and-Path-Loss-ro.html">Română</option><option value="Geometry-and-Path-Loss-el.html" selected>Ελληνικά</option><option value="Geometry-and-Path-Loss-nl.html">Nederlands</option><option value="Geometry-and-Path-Loss-sv.html">Svenska</option><option value="Geometry-and-Path-Loss-da.html">Dansk</option><option value="Geometry-and-Path-Loss-nb.html">Norsk bokmål</option><option value="Geometry-and-Path-Loss-is.html">Íslenska</option><option value="Geometry-and-Path-Loss-et.html">Eesti</option><option value="Geometry-and-Path-Loss-lv.html">Latviešu</option><option value="Geometry-and-Path-Loss-lt.html">Lietuvių</option><option value="Geometry-and-Path-Loss-tr.html">Türkçe</option><option value="Geometry-and-Path-Loss-ar.html">العربية</option><option value="Geometry-and-Path-Loss-he.html">עברית</option><option value="Geometry-and-Path-Loss-ur.html">اردو</option><option value="Geometry-and-Path-Loss-bn.html">বাংলা</option><option value="Geometry-and-Path-Loss-th.html">ไทย</option><option value="Geometry-and-Path-Loss-ko.html">한국어</option><option value="Geometry-and-Path-Loss-tl.html">Tagalog</option><option value="Geometry-and-Path-Loss-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../el/">Αρχική</a> › <a href="../../el/#programmi">Προγράμματα</a> › <a href="../../el/programs/ya-ms.html">YA-MS</a> › <a href="Home-el.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="γεωμετρία-και-απώλεια-διαδρομής">Γεωμετρία και απώλεια διαδρομής</h1>
+<p><em>Καρτέλα: Υπολογισμός πρόγνωσης › Γεωμετρία και απώλεια διαδρομής.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_2.png" alt="Γεωμετρία και απώλεια διαδρομής"></a></p>
+<p>Μια αναφορά κειμένου για τη διαδρομή (μπορεί να επιλεγεί, ώστε να την αντιγράψετε) και, στα δεξιά, το διάγραμμα <strong>Ανύψωση κεραίας ως προς την απόσταση από το σημείο σκέδασης</strong>. Οι αριθμοί σε αγκύλες παραπέμπουν στις εξισώσεις του εγχειριδίου υπολογισμών (<code>doc/YA-MS_manuale_calcoli.docx</code>).</p>
+<h2 id="είσοδοι-αυτής-της-καρτέλας">Είσοδοι αυτής της καρτέλας</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Πεδίο</th>
+<th>Προεπιλογή</th>
+<th>Χρήση</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ισχύς W</strong></td>
+<td>400</td>
+<td>Ισχύς του πομπού για το ισοζύγιο ζεύξης</td>
+</tr>
+<tr>
+<td><strong>Κέρδος κεραίας dBi (tx = rx)</strong></td>
+<td>14</td>
+<td>Ίδια κεραία και στα δύο άκρα</td>
+</tr>
+<tr>
+<td><strong>Ελάχιστο σήμα dBm</strong></td>
+<td>−130</td>
+<td>Ελάχιστο ανιχνεύσιμο σήμα (άρθρο: Yagi 8 στοιχείων + προενισχυτής)</td>
+</tr>
+<tr>
+<td><strong>Πυκνότητα ίχνους q = 10^ … ηλεκτρόνια/m</strong></td>
+<td>14</td>
+<td>Γραμμική πυκνότητα ηλεκτρονίων του υποπυκνού ίχνους</td>
+</tr>
+</tbody>
+</table></div>
+<p>Οι σταθμοί, η μπάντα, το ύψος ιχνών, η ανύψωση λοβού, το boom και η απόσταση hot spot προέρχονται από τις <a href="Getting-Started-el.html#1-%ce%bf%ce%b9-%cf%84%cf%81%ce%b5%ce%b9%cf%82-%cf%83%ce%b5%ce%b9%cf%81%ce%ad%cf%82-%cf%87%ce%b5%ce%b9%cf%81%ce%b9%cf%83%cf%84%ce%b7%cf%81%ce%af%cf%89%ce%bd">σειρές χειριστηρίων</a>.</p>
+<h2 id="ενότητες-της-αναφοράς">Ενότητες της αναφοράς</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ενότητα</th>
+<th>Περιεχόμενο</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ΓΕΩΜΕΤΡΙΑ ΔΙΑΔΡΟΜΗΣ (ελλειψοειδές WGS84)</strong></td>
+<td>Σταθμός και DX με τα ύψη τους· απόσταση, αζιμούθιο και αντίστροφο αζιμούθιο· μέσο (locator και συντεταγμένες)· ύψος ιχνών (<em>← επικρατούσα τιμή που μέτρησε το ραντάρ του Collm</em> όταν λαμβάνεται από το ραντάρ)· ανύψωση κεραίας προς το μέσο</td>
+</tr>
+<tr>
+<td><strong>HOT A / HOT B (κλασικά hot spots, για τη στόχευση της κεραίας)</strong></td>
+<td>Για καθένα: locator, αζιμούθιο από εσάς και μετατόπιση από την άμεση διαδρομή, αζιμούθιο από τον DX, απόσταση, ανύψωση</td>
+</tr>
+<tr>
+<td><strong>ΟΡΙΑ ΚΟΙΝΗΣ ΖΩΝΗΣ</strong></td>
+<td>Εμβέλεια στο ύψος ιχνών με την ανύψωση του λοβού· Όριο A / Όριο B με τα αζιμούθια</td>
+</tr>
+<tr>
+<td>Κεραία</td>
+<td>Boom σε λ, κέρδος, οριζόντιος / κατακόρυφος λοβός· αν τα Hot A και Hot B είναι μέσα ή έξω από τον λοβό</td>
+</tr>
+<tr>
+<td><strong>ΑΠΩΛΕΙΑ ΔΙΑΔΡΟΜΗΣ (υποπυκνό ίχνος, McKinley 1961· χωρίς τα κέρδη κεραιών)</strong></td>
+<td>Πίνακας για το μέσο (forward), Hot A και Hot B στους 28, 50, 70, 144, 222 και 432 MHz</td>
+</tr>
+<tr>
+<td><strong>ΙΣΟΖΥΓΙΟ ΖΕΥΞΗΣ ΣΤΟΥΣ … MHz (μέσο)</strong></td>
+<td>Ισχύς και EIRP, απώλεια διαδρομής, σήμα στην κεραία, ελάχιστο ανιχνεύσιμο, <strong>περιθώριο</strong>· το ίδιο περιθώριο με τη μέση απώλεια του OH5IY</td>
+</tr>
+<tr>
+<td><strong>ΠΕΙΡΑΜΑΤΙΚΟΙ ΚΑΝΟΝΕΣ ΜΕΤΑΞΥ ΜΠΑΝΤΩΝ (SM6FHZ, VUSHF 2025)</strong></td>
+<td>Αριθμός/ένταση και διάρκεια σε σύγκριση με τους 144 MHz· μέγιστο ping κατά IARU</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="locator-και-διαδρομή">Locator και διαδρομή</h2>
+<p>Locator (4, 6 ή 8 χαρακτήρες· κέντρο του τετραγώνου, σύστημα IARU Maidenhead) [14]. Απόσταση, αζιμούθιο και μέσο σημείο πάνω στη γεωδαισιακή γραμμή του ελλειψοειδούς <strong>WGS84</strong> με τη μέθοδο του Karney (από την έκδοση 1.8.24· πριν, σφαίρα ακτίνας r = 6372,7955 km από το άρθρο Cerrotta–Sartori [15–16]). Οι υπολογισμοί που εξαρτώνται από τον χρόνο αναφέρονται στο <strong>μέσο</strong>, επειδή η καλύτερη ώρα μπορεί να διαφέρει έως και 1,5 ώρα ανάμεσα στα δύο άκρα (SM6FHZ).</p>
+<h2 id="ανύψωση-κεραίας">Ανύψωση κεραίας</h2>
+<p><strong>Πηγή:</strong> τύπος του άρθρου Cerrotta–Sartori (Σχήμα 7), με x = d/r, d την απόσταση στο έδαφος έως το σημείο ανάκλασης, H το ύψος ιχνών και h το ύψος του σταθμού [17]:</p>
+<pre><code>e = 90^\circ - 57{.}3\,\arctan\left[\frac{r\tan x + \left(H - \frac{r(1-\cos x)}{\cos x}\right)\sin x}{H - \frac{r(1-\cos x)}{\cos x} - h\sin x}\right]
+</code></pre>
+<p><strong>Έλεγχος:</strong> συμφωνεί με την ακριβή σφαιρική γεωμετρία με απόκλιση έως 0,03°. Το πρόγραμμα χρησιμοποιεί την τοξεφαπτομένη δύο ορισμάτων, που δίνει αρνητικές τιμές πέρα από τον ορίζοντα και αποφεύγει το πρόβλημα περιοδικότητας που αναφέρεται στο άρθρο. Αρνητική ανύψωση προς το μέσο σημαίνει <em>διαδρομή πέρα από τη γεωμετρική εμβέλεια ενός single hop</em>.</p>
+<h2 id="εμβέλεια-ορίζοντα">Εμβέλεια ορίζοντα</h2>
+<p>Απόσταση στο έδαφος στην οποία μια ακτίνα με ανύψωση e φτάνει στο ύψος H (γεωμετρικό αντίστροφο του παραπάνω τύπου) [18]:</p>
+<pre><code>d_H = r\left[\frac{\pi}{2} - e - \arcsin\left(\frac{(r+h)\cos e}{r+H}\right)\right]
+</code></pre>
+<p><strong>Έλεγχος:</strong> H = 89,5 km, e = 0° → <strong>1062 km</strong>. Στο παράδειγμα του άρθρου (JN44BB–IO53RT) το σχέδιο τοποθετεί τις τομές του ορίζοντα περίπου 870 km από τους σταθμούς, που αντιστοιχεί σε λοβό ανυψωμένο περίπου 2° (865 km).</p>
+<h2 id="τροποσφαιρική-διάθλαση-gfs">Τροποσφαιρική διάθλαση (GFS)</h2>
+<p>Τροποσφαιρική διάθλαση (πλαίσιο «Τροποσφαιρική διάθλαση (GFS)», ανενεργό κατά την εκκίνηση). Με το πλαίσιο ενεργό το πρόγραμμα κατεβάζει από το Open-Meteo το προφίλ του μοντέλου GFS πάνω από τους δύο σταθμούς (πίεση, θερμοκρασία και υγρασία στο έδαφος και στα επίπεδα από 1000 έως 500 hPa, για την πλησιέστερη ώρα εντός 6 ωρών), υπολογίζει τα ύψη των επιπέδων με την υψομετρική εξίσωση (εικονική θερμοκρασία) και τη διαθλαστικότητα με τον τύπο της Σύστασης ITU-R P.453:</p>
+<pre><code>N = \frac{77{.}6}{T}\left(P + \frac{4810\,e}{T}\right)
+</code></pre>
+<p>όπου P και e (τάση ατμών, από τον τύπο Magnus) σε hPa και T σε kelvin. Πάνω από το ανώτερο επίπεδο το N μειώνεται εκθετικά με ύψος κλίμακας 7,35 km. Αν το GFS δεν απαντήσει, χρησιμοποιείται η ατμόσφαιρα αναφοράς της P.453, N = 315·exp(−h/7,35), και η αναφορά το δηλώνει.</p>
+<p>Η ακτίνα ακολουθείται μέσα από λεπτά σφαιρικά κελύφη με τον νόμο του Snell σε σφαιρική μορφή (n·r·cos e σταθερό) έως το ύψος των ιχνών· από αυτό προκύπτουν η εμβέλεια στο ύψος H και η διόρθωση της ανύψωσης:</p>
+<pre><code>\Delta\varphi = \frac{k\,\Delta r}{r_m\,\bar u},\quad u = \sqrt{n^2r^2-k^2},\quad k = n_0 r_0\cos e
+</code></pre>
+<p>Παράδειγμα με την ατμόσφαιρα αναφοράς και ίχνη στα 89,5 km: στις 0° η εμβέλεια περνά από 1061,5 σε περίπου 1133 km (+72 km) και το σημείο φαίνεται 0,62° ψηλότερα· στις 4° η εμβέλεια αυξάνεται κατά 14 km και η διόρθωση είναι 0,20°· πάνω από 10° η επίδραση είναι αμελητέα. Η διόρθωση εφαρμόζεται στην ανύψωση προς το μέσο σημείο, στην ακτίνα της κοινής ζώνης, στα hot spots και στα σημεία του χάρτη απόδοσης· τα σημεία κάτω από τον διαθλασμένο ορίζοντα απορρίπτονται. Η αναφορά τη δίνει στη γραμμή «Διάθλαση».</p>
+<p>Η ισοδύναμη ακτίνα της Γης k = 4/3 ισχύει για ακτίνες που μένουν στα πρώτα χιλιόμετρα της τροπόσφαιρας, όπου το N μειώνεται κατά περίπου 40 μονάδες ανά km. Η ακτίνα προς ένα ίχνος στα 90 km διασχίζει όλη την τροπόσφαιρα και πάνω από 10-15 km, όπου το N είναι σχεδόν μηδέν, συνεχίζει σχεδόν ευθεία: με k = 4/3 σε όλη την άνοδο η εμβέλεια στις 0° θα ήταν περίπου 1230 km, σχεδόν 100 km περισσότερο από την ακτίνα που ακολουθήθηκε. Γι' αυτό το πρόγραμμα ακολουθεί την ακτίνα στο προφίλ GFS, όπως κάνει το LIVETROPOVHF του συγγραφέα για την τροποσφαιρική διάδοση, αντί να χρησιμοποιεί k = 4/3.</p>
+<p>→ <a href="https://open-meteo.com/">Open-Meteo (GFS)</a> · <a href="https://www.itu.int/rec/R-REC-P.453">ITU-R P.453</a></p>
+<h2 id="όρια-κοινής-ζώνης">Όρια κοινής ζώνης</h2>
+<p><strong>Πηγή:</strong> το άρθρο εντοπίζει τις τομές των καμπυλών όπου ο ορίζοντας κάθε σταθμού συναντά το στρώμα E: τις τομές δύο κύκλων γωνιακής ακτίνας ρ = d_H/r με κέντρα τα A και B [19–20]:</p>
+<pre><code>p_0 = \frac{\cos\rho}{1+\hat{u}_A\cdot\hat{u}_B}\,(\hat{u}_A+\hat{u}_B),\qquad p_{A,B} = p_0 \pm \sqrt{\frac{1-|p_0|^2}{|\hat{u}_A\times\hat{u}_B|^2}}\,(\hat{u}_A\times\hat{u}_B)
+</code></pre>
+<p>Αν 1 − |p0|² &lt; 0, η διαδρομή είναι μεγαλύτερη από 2·d_H και οι σταθμοί <strong>δεν βλέπουν κοινή ζώνη στο στρώμα E</strong>.</p>
+<p><strong>Έλεγχος:</strong> αυτά είναι τα <strong>πιο απομακρυσμένα άκρα</strong> του ουρανού που βλέπουν και οι δύο σταθμοί, <strong>όχι σημεία προς στόχευση</strong>. Στη διαδρομή JN70CN–IN78UO (1710 km, αζιμούθιο 308°) πέφτουν 1062 km από τον σταθμό, 37° αριστερά και δεξιά της άμεσης διαδρομής, ενώ το MSHV προτείνει 10°. Γι' αυτό ονομάζονται <em>Όριο A</em> / <em>Όριο B</em> και σχεδιάζονται αχνά στον χάρτη.</p>
+<h2 id="hot-a-και-hot-b">Hot A και Hot B</h2>
+<p><strong>Πηγή:</strong> οι ανακλάσεις των σποραδικών μετεώρων συγκεντρώνονται σε δύο ζώνες («hot spots») εκατέρωθεν του μέσου. Ο J. Richardson (AMS), στον πίνακα που παραθέτει ο DJ5HG (<em>Die Geometrie von Meteorscatterverbindungen</em>, 2004), δίνει τη μετατόπιση της κεραίας από την άμεση κατεύθυνση: <strong>13° στα 1000 km, 11° στα 1250 km, 10° στα 1500 και 2000 km</strong>. Το AMS Bulletin No. 203, που υιοθετεί ο W8WN, δίνει 10° στα 1500 και 1800 km.</p>
+<p><strong>Επιλογή:</strong> τα Hot A και Hot B είναι τα σημεία σε απόσταση s από το μέσο M, κάθετα στη διαδρομή. Με επιλεγμένο το <em>αυτόματο (AMS)</em> (προεπιλογή) το s προκύπτει από τη μετατόπιση του πίνακα του Richardson, με γραμμική παρεμβολή (13° κάτω από 1000 km, 10° πάνω από 2000 km): s = (D/2)·tan(μετατόπιση). Χωρίς την επιλογή, το s εισάγεται χειροκίνητα, 30–400 km (το MSHV χρησιμοποιεί 150 km)· το A αριστερά κοιτάζοντας από τον σταθμό σας προς τον DX, το B δεξιά [21]. Η μετατόπιση όπως φαίνεται από τον σταθμό είναι περίπου [22]:</p>
+<pre><code>\Delta Az_{hot} \approx \arctan\frac{s}{D/2}
+</code></pre>
+<p><strong>Έλεγχος:</strong> με τον πίνακα του AMS, 1000 km → 13°, s ≈ 115 km· 1250 km → 11°, s ≈ 121 km· 1500 km → 10°, s ≈ 132 km· 2000 km → 10°, s ≈ 176 km. JN70CN–IN78UO (1710 km) → 10°, s ≈ 151 km, όσο και τα 150 km που χρησιμοποιούνταν πριν και από το MSHV· σε σύντομες διαδρομές ο πίνακας φέρνει τα hot spots πιο κοντά στο μέσο.</p>
+<h2 id="απώλεια-διαδρομής-υποπυκνού-ίχνους">Απώλεια διαδρομής υποπυκνού ίχνους</h2>
+<p><strong>Πηγή:</strong> η εξίσωση του McKinley και η Σύσταση ITU-R P.843 για υποπυκνά ίχνη (sin α = 1), χωρίς τα κέρδη κεραιών· q = γραμμική πυκνότητα ηλεκτρονίων, r_e = κλασική ακτίνα ηλεκτρονίου = 2,818·10⁻¹⁵ m, R1, R2 αποστάσεις από το ίχνος, φ το μισό της γωνίας σκέδασης, β γωνία ανάμεσα στο ίχνος και το επίπεδο της διαδρομής, a₁ συντελεστής αρχικής ακτίνας με r₀ σε m και h σε km (P.843, εξ. 4 και 7) [36]:</p>
+<pre><code>L = 10\log_{10}\left[\frac{16\pi^2 R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}{\lambda^3 q^2 r_e^2}\right] - 10\log_{10} a_1\ \mathrm{dB},\qquad a_1 = \exp\left(-\frac{8\pi^2 r_0^2}{\lambda^2\sec^2\varphi}\right),\qquad \log_{10} r_0 = 0{.}035\,h - 3{.}45
+</code></pre>
+<p><strong>Επιλογή:</strong> το ισοζύγιο και ο πίνακας απωλειών χρησιμοποιούν β = 90° (ίχνος που διασχίζει το επίπεδο της διαδρομής, η λιγότερο ευνοϊκή περίπτωση: συντηρητική τιμή) και το ισοζύγιο δείχνει επίσης την καλύτερη περίπτωση, β = 0. Το r₀ λαμβάνεται στο μέσο ύψος ηχούς για τη συχνότητα, h = 124 − 17 log f (P.843, εξ. 15): 0,76 m στα 95 km για 50 MHz, 0,40 m στα 87 km για 144 MHz, 0,21 m στα 79 km για 432 MHz. Στα 1000 km το a₁ είναι 0,2 dB στους 50 MHz, 0,6 dB στους 144 MHz και 1,4 dB στους 432 MHz (2,9 dB στα 600 km)· στα σταθερά 102 km του DJ5HG θα ήταν περίπου 70 dB στους 432 MHz, δηλαδή καμία ηχώ.</p>
+<p><strong>Έλεγχος:</strong> με q = 10¹⁴ ηλεκτρόνια/m, ίχνη στα 89,5 km και β = 0, στους 144 MHz: <strong>182–192 dB</strong> μεταξύ 600 και 2100 km (185 dB στα 1000 km), μέσα στο εύρος <strong>172–190 dB</strong> που υπολόγισε ο John Worsnop <strong>G4BAO</strong> στη διδακτορική του διατριβή, όπως αναφέρει ο GM8JBJ. Με β = 90° η απώλεια αυξάνεται κατά 10 dB στα 600 km, 13 dB στα 1000 km και 16 dB στα 2100 km· η <strong>μέση τιμή 200 dB</strong> του OH5IY βρίσκεται ανάμεσα στις δύο περιπτώσεις. Τα 182 dB του πίνακα του GM8JBJ δεν αποτελούν επιβεβαίωση: ο πίνακας δεν δίνει συχνότητα, τα 86,4 dB του ανά σκέλος είναι η απώλεια ελεύθερου χώρου στα 500 km σε 1 MHz (λείπει ο όρος 20 log f: 129,6 dB στους 144 MHz) και τα στοιχεία του αθροίζονται σε 163,8 dB, όχι 182· η σελίδα δεν λέει ούτε «ελάχιστο» ούτε «144 MHz».</p>
+<h2 id="ισοζύγιο-ζεύξης">Ισοζύγιο ζεύξης</h2>
+<pre><code>P_{rx} = P_{tx}(\mathrm{dBm}) + G_{tx} - L + G_{rx},\qquad M = P_{rx} - P_{min},\quad P_{min} = -130\ \mathrm{dBm}
+</code></pre>
+<p>[37–38]. Τα κέρδη εισάγονται και χρησιμοποιούνται σε dBi: η απώλεια του McKinley αναφέρεται σε ισοτροπικές κεραίες, οπότε δεν αφαιρείται διόρθωση διπόλου 2,15 dB (EIRP = ισχύς + κέρδος). Η αναφορά δίνει επίσης το περιθώριο με τη <strong>μέση απώλεια διαδρομής του OH5IY</strong> (200 dB στους 144 MHz, κλιμακωμένη με λ³ στην επιλεγμένη μπάντα). Αναφορά του άρθρου: χρειάζονται περίπου <strong>70 dBm EIRP</strong> (−130 dBm + 200 dB, π.χ. περίπου 400 W σε 14 dBi).</p>
+<h2 id="κέρδος-και-λοβός-κεραίας">Κέρδος και λοβός κεραίας</h2>
+<p><strong>VE7BQH</strong> – Κέρδος κεραίας Yagi συναρτήσει του μήκους του boom L: μέση ευθεία των πινάκων του VE7BQH ανά μπάντα (περίπου 60 Yagi ανά μπάντα, κέρδη NEC). Σε παρένθεση το εύρος του δείγματος και η τυπική απόκλιση:</p>
+<pre><code>\begin{aligned}50\,\mathrm{MHz}:\ &amp; G = 7{.}36\,\log_{10}(L/\lambda) + 11{.}67\ \mathrm{dBi} \\ 144\,\mathrm{MHz}:\ &amp; G = 8{.}27\,\log_{10}(L/\lambda) + 11{.}31\ \mathrm{dBi} \\ 432\,\mathrm{MHz}:\ &amp; G = 8{.}68\,\log_{10}(L/\lambda) + 11{.}03\ \mathrm{dBi}\end{aligned}
+</code></pre>
+<p>(50 MHz: 0,3–5 λ, 0,25 dB · 144 MHz: 0,75–8,9 λ, 0,15 dB · 432 MHz: 1,8–16 λ, 0,17 dB)</p>
+<p>Χρησιμοποιείται η ευθεία της πλησιέστερης μπάντας: κάτω από 100 MHz αυτή των 50 MHz, από 100 έως 300 MHz αυτή των 144 MHz, πάνω από 300 MHz αυτή των 432 MHz (για τα 1296 MHz είναι παρέκταση). Εκτός του εύρους του δείγματος το κύριο παράθυρο προειδοποιεί ότι η εκτίμηση είναι πρόχειρη.</p>
+<p>Ιστορική καμπύλη του DL6WU (VHF Communications 3/1982, σχ. 1): μετρήσεις στα 432 και 1296 MHz του 1981, 2,35 dB ανά οκτάβα μήκους boom, δηλωμένη ακρίβεια 0,5 dB· G ≈ 9,2 + 7,81 log10(L/λ) dBd. Ο W8IO τη δίνει ως 7,773 log10(L/λ) + 11,43 dBi (διαφορά κάτω από 0,1 dB). Το πρόγραμμα τη γράφει στην αναφορά για σύγκριση:</p>
+<pre><code>G = 7{.}81\,\log_{10}(L/\lambda) + 11{.}35\ \mathrm{dBi}
+</code></pre>
+<p><strong>Έλεγχος έναντι των μοντέλων NEC του L.B. Cebik W4RNL στους 432 MHz</strong> (<em>Appreciating DL6WU Wide-Band Long-Boom Yagi Design</em>· <em>70-CM Yagi Stacks Part 2</em>):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Yagi</th>
+<th>Στοιχεία</th>
+<th>Boom (λ)</th>
+<th>W4RNL NEC (dBi)</th>
+<th>Τύπος (dBi)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DL6WU</td>
+<td>13 / 22 / 31</td>
+<td>3,23 / 6,82 / 10,42</td>
+<td>15,28 / 17,82 / 19,35</td>
+<td>15,38 / 17,91 / 19,34</td>
+</tr>
+<tr>
+<td>VK3AUU (David Tanner)</td>
+<td>16 / 28 / 40</td>
+<td>3,12 / 6,88 / 10,79</td>
+<td>15,17 / 17,91 / 19,46</td>
+<td>15,27 / 17,94 / 19,45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Η διαφορά δεν ξεπερνά ποτέ τα <strong>0,1 dB</strong>: το κέρδος εξαρτάται περισσότερο από το μήκος του boom παρά από τη σχεδίαση (οι Yagi VK3AUU έχουν μικρότερο boom για τον ίδιο αριθμό στοιχείων). Το Yagi Calculator του VK5DJ δίνει επίσης εκτιμήσεις για τις παραλλαγές VK3AUU, WA2PHW και DJ9BV, των οποίων οι τύποι δεν έχουν δημοσιευθεί.</p>
+<p>Μέσος όρος VE7BQH μείον καμπύλη DL6WU: στα 50 MHz εντός 0,25 dB από 2 έως 16 λ· στα 144 MHz από −0,04 dB στο 1 λ έως +0,42 dB στα 10 λ· στα 432 MHz από −0,06 dB στα 2 λ έως +0,55 dB στα 10 λ. Στις κεραίες DL6WU και VK3AUU που προσομοίωσε ο W4RNL στα 432 MHz ο μέσος όρος VE7BQH είναι 0,15–0,55 dB πάνω από το NEC: σε μακριά boom οι βελτιστοποιημένες με υπολογιστή κεραίες των πινάκων αποδίδουν περισσότερο από τα αρχικά σχέδια.</p>
+<p><strong>Λοβός – πηγή:</strong> κανόνας του Kraus, με κυκλικό λοβό θE = θH = θK [40]:</p>
+<pre><code>G_{lin} = \frac{41253}{\theta_E\,\theta_H}\quad\Rightarrow\quad \theta_K = \sqrt{\frac{41253}{10^{G/10}}}
+</code></pre>
+<p><strong>Έλεγχος:</strong> τα μοντέλα NEC του W4RNL για Yagi DL6WU δίνουν <strong>οριζόντιο λοβό 5–10 % στενότερο</strong> από τον Kraus: 33,8° / 26,4° / 22,6° για 12, 19 και 26 στοιχεία, έναντι 37,3° / 28,0° / 23,9°. Οι απλοί τύποι αγνοούν τους εμπρόσθιους πλευρικούς λοβούς (W4RNL, <em>Long-Boom Yagi Rules of Thumb</em>). Σε μακριά boom ο κατακόρυφος λοβός είναι ελαφρώς ευρύτερος από τον οριζόντιο (14 λ: 18,4° / 18,8°).</p>
+<p><strong>Επιλογή</strong> [41]:</p>
+<pre><code>\theta_{horizontal} = 0{.}93\,\theta_K,\qquad \theta_{vertical} = \theta_K
+</code></pre>
+<p>Παράδειγμα: Yagi 14 λ στους 432 MHz → 20,3 dBi, λοβός 18,1° οριζόντια και 19,5° κατακόρυφα· τα μοντέλα του W4RNL δίνουν 20,4 dBi και 18,4° / 18,8°. Πρόκειται για προσεγγιστικούς κανόνες που προκύπτουν από λίγες κεραίες DL6WU.</p>
+<p>Με τον μέσο όρο VE7BQH η ίδια Yagi 14 λ δίνει 21,0 dBi και λοβό 16,9° οριζόντιο και 18,1° κατακόρυφο· τα 20,3 dBi παραπάνω προέρχονται από την καμπύλη DL6WU. Οι διορθώσεις του λοβού (0,93 · θK και θK) παραμένουν αυτές που προέκυψαν από τις κεραίες DL6WU.</p>
+<p>Η κεραία θεωρείται πάντα στραμμένη προς τον DX. Ένα hot spot είναι <strong>μέσα στον λοβό</strong> αν |Az(Hot) − Az(κεραία)| ≤ θ_horizontal/2: τότε σχεδιάζεται γκρι στη <a href="Sky-View-el.html">Θόλο του ουρανού</a> και εμφανίζεται προειδοποίηση. Ο κατακόρυφος λοβός μπαίνει και στον υπολογισμό της απόδοσης: με το πλαίσιο <em>διάγραμμα κεραίας</em> ενεργό, τα σημεία ανάκλασης σταθμίζονται με το κατακόρυφο κέρδος και των δύο κεραιών (εύρος θ_vertical, μέγιστο στην ανύψωση του λοβού, συντελεστής εδάφους μέχρι μηδέν στον ορίζοντα).</p>
+<h2 id="πειραματικοί-κανόνες-μεταξύ-μπαντών">Πειραματικοί κανόνες μεταξύ μπαντών</h2>
+<p>Σε σύγκριση με τους 144 MHz: αριθμός/ένταση × (144/f)³ (σε dB), διάρκεια × (144/f)² (SM6FHZ, VUSHF 2025). Μέγιστη διάρκεια ping κατά IARU Region 1: 1000 ms στους 50 MHz, 500 ms στους 70 MHz, 100 ms στους 144 MHz, 13 ms στους 432 MHz (VHF Handbook, όπως παρατίθεται στο άρθρο). Δείτε επίσης <a href="Experimental-Forecasts-el.html">Πειραματικές προγνώσεις</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Geometry-and-Path-Loss-el">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-el.html">YA-MS – προγνώσεις meteor scatter και απόδοση βροχών μετεώρων σε πραγματικό χρόνο</a></li><li><a href="Installation-el.html">Εγκατάσταση</a></li><li><a href="Getting-Started-el.html">Πρώτα βήματα</a></li><li><a href="Video-el.html">Βίντεο παρουσίασης</a></li><li><a href="Live-Traffic-el.html">Ζωντανή κίνηση</a></li><li><a href="Radar-Flux-el.html">Ροή ραντάρ</a></li><li><a href="GRAVES-Radar-el.html">Ραντάρ GRAVES</a></li><li><a href="Data-Collection-el.html">Συλλογή δεδομένων</a></li><li><a href="Sky-View-el.html">Θόλος του ουρανού</a></li><li><a href="Geometry-and-Path-Loss-el.html" aria-current=page>Γεωμετρία και απώλεια διαδρομής</a></li><li><a href="Efficiency-Calculation-el.html">Υπολογισμός απόδοσης</a></li><li><a href="Experimental-Forecasts-el.html">Πειραματικές προγνώσεις</a></li><li><a href="Live-Showers-el.html">Ζωντανές βροχές</a></li><li><a href="Showers-el.html">Βροχές μετεώρων</a></li><li><a href="Grid-Square-Map-el.html">Χάρτης τετραγώνων</a></li><li><a href="Sources-el.html">Πηγές</a></li><li><a href="European-Radar-Map-el.html">Χάρτης ευρωπαϊκών ραντάρ</a></li><li><a href="Efficiency-Explanation-el.html">Εξήγηση του υπολογισμού της απόδοσης</a></li><li><a href="Settings-and-Data-Folder-el.html">Ρυθμίσεις και φάκελος δεδομένων</a></li><li><a href="Troubleshooting-FAQ-el.html">Επίλυση προβλημάτων και συχνές ερωτήσεις</a></li><li><a href="Operating-Links-el.html">Πρακτικοί σύνδεσμοι</a></li><li><a href="Credits-and-Thanks-el.html">Αναφορές και ευχαριστίες</a></li><li><a href="Contributing-and-Contacts-el.html">Συνεισφορά και επικοινωνία</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Ομάδα στο Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../el/privacy.html">Απόρρητο και cookies</a><button type="button" class="cambia-consenso">Αλλαγή επιλογής για τα cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Μπορώ να μετράω τις επισκέψεις;</strong><p>Με τα cookies του Google Analytics βλέπω από ποιες χώρες έρχονται οι επισκέψεις και ποια προγράμματα κατεβαίνουν. Τα ενεργοποιώ μόνο αν αποδεχτείς. Αν αρνηθείς, ο ιστότοπος και οι λήψεις λειτουργούν το ίδιο. <a href="../../el/privacy.html">Απόρρητο και cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Απόρριψη</button><button type="button" id="consenso-si">Αποδοχή</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Getting started">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Getting-Started.html">
+<meta property="og:title" content="Getting started – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Getting-Started.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Getting-Started.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="getting-started">Getting started</h1>
+<p>YAEC starts in English with no default locator or callsign. These first steps take a few minutes and are enough for every tab to work.</p>
+<h2 id="1-general-settings-top-bar-of-the-main-screen">1. General settings (top bar of the main screen)</h2>
+<p>At the top of <strong>Live position and +- 24h</strong> there is a white settings bar:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Callsign</strong></td>
+<td>Your amateur radio callsign: it appears in the window title, on the main screen and on the map.</td>
+</tr>
+<tr>
+<td><strong>Language</strong></td>
+<td>One of the 28 interface languages; applied at once, without restarting.</td>
+</tr>
+<tr>
+<td><strong>Colours</strong></td>
+<td>Light, Night (blue tones), Black or one of eight pastel schemes.</td>
+</tr>
+<tr>
+<td><strong>Font size</strong></td>
+<td>Size of all the program fonts, in %; applied at once.</td>
+</tr>
+<tr>
+<td><strong>Font</strong></td>
+<td><em>System default</em> (the font suited to the chosen language) or one of the <em>Fonts recommended for YAEC</em>: up to 10 fonts installed on your computer, chosen from a tested list for Windows, Linux and macOS.</td>
+</tr>
+</tbody>
+</table></div>
+<p>On the right of the bar: the <strong>BAND SELECTION</strong> button and the <strong>SHOW COMPLEX DATA ON THE MAIN SCREEN</strong> box. More in <a href="Settings-and-Data-Folder.html">Settings and data folder</a>.</p>
+<h2 id="2-your-locator">2. Your locator</h2>
+<p>Enter your Maidenhead <strong>WWL locator</strong> in <em>QTH - My WWL locator</em>. YAEC accepts 4 to 14 characters and uses the centre of the square:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Characters</th>
+<th>Accuracy</th>
+<th>Use in YAEC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>±106 km</td>
+<td>rough estimate only (Moon direction can be off by up to about 1°)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>±4.4 km</td>
+<td>DX locator, QSOs, EME budget</td>
+</tr>
+<tr>
+<td><strong>8</strong></td>
+<td>±450 m</td>
+<td>your station, for obstacles</td>
+</tr>
+<tr>
+<td><strong>10</strong></td>
+<td>±20 m</td>
+<td>your station, best result; the ground height is taken from the web automatically</td>
+</tr>
+<tr>
+<td>12 – 14</td>
+<td>metres or better</td>
+<td>accepted, but they add nothing</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Tip.</strong> Derive the 10-character locator from the GPS coordinates of the point where the antenna stands (not the house entrance). For the DX the 6-character locator he gives you is enough. You can also pick your 10-character locator by clicking the map in <a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a>.</p>
+</blockquote>
+<p>With a 10-character locator the ground height above sea level is looked up on the web (Open Topo Data, or Open-Meteo as an alternative); with shorter locators enter it by hand in the <strong>Moon position</strong> tab. It is the ground height at the locator point, not the height of the antenna above ground, and it changes the Moon parallax only very little.</p>
+<h2 id="3-the-dx-station">3. The DX station</h2>
+<p>In the <em>DX station — callsign and WWL locator</em> card type the <strong>DX callsign</strong>: if it is in <a href="CALL3-TXT.html">CALL3.TXT</a>, YAEC suggests the locator and enters it when you press <strong>Enter</strong>. Otherwise type the locator. An orange border around the callsign means the station has been active in the N0UK EME chat in the last 90 days. When the DX locator is valid, the second station is enabled in all tabs and YAEC computes the <strong>common windows</strong> (Moon pointable from both stations).</p>
+<p>Want to test your receiver first? Press <strong>GRAVES</strong> in the same card, then open the <strong>GRAVES radar</strong> tab (group <em>Link</em>): see <a href="GRAVES-Radar.html">GRAVES radar</a>.</p>
+<h2 id="4-your-antenna-limits">4. Your antenna limits</h2>
+<p>In the <strong>Moon position</strong> tab (group <em>Planning</em>) set what your antenna can really reach:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Azimuth from / to (°)</strong></td>
+<td>Useful sector, travelled <strong>clockwise</strong></td>
+<td>0 → 360 = no limit; 270 → 90 = north sector through 0°; 90 → 270 = south only</td>
+</tr>
+<tr>
+<td><strong>Elevation min (°)</strong></td>
+<td>Lowest reachable elevation (horizon, obstacles, rotator)</td>
+<td>obstacles up to 8° → 8</td>
+</tr>
+<tr>
+<td><strong>Elevation max (°)</strong></td>
+<td>Highest reachable elevation</td>
+<td>antenna fixed on the horizon → 0 (or 10 – 12 for the lobe); full elevation rotator → 90; rotator stopping at 60° → 60</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can also drag the limits with the mouse (yellow handles) in <a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a>: the values are the same.</p>
+<h2 id="5-frequency-and-bands">5. Frequency and bands</h2>
+<ul>
+<li>The <strong>frequency</strong> is chosen in the <strong>Echo and frequencies (CFOM)</strong> card of the main screen: the MHz (from the list or typed) plus the kHz from 000 to 999, e.g. 144 and 180 = 144.180 MHz. It is the CFOM frequency used for Doppler, Tsky and Dgrd, and it is copied to every tab. The MHz list always contains all the bands (70, 222 and 902 MHz included); for the 23 cm band choose <strong>1296</strong> or <strong>1298</strong> MHz (both belong to the 23 cm band).</li>
+<li><strong>BAND SELECTION</strong> chooses the bands used in the calculations and lists: 50, 70, 144, 222, 432, 902 MHz and <strong>23 cm</strong> (in the band lists the 1296 MHz band is shown as <em>23 cm</em>). If the MHz match one of the selected bands, the EME budget switches to that band automatically (and vice versa). Band lists saved by an older version get the new bands added automatically.</li>
+</ul>
+<h2 id="6-in-depth-calculations">6. IN-DEPTH CALCULATIONS</h2>
+<p>The <strong>IN-DEPTH CALCULATIONS</strong> box (in the estimated S/N card of the main screen and at the top right of the EME budget; they are the same box) shows the advanced data: the columns from Dpol onwards in Moon position and all the intermediate rows of the EME budget. It also enables the <strong>Solar noise</strong>, <strong>Export calculations to Excel</strong> and <strong>Calculation check</strong> tabs, which are grey without it. All calculations are always made; the box only controls what you see.</p>
+<h2 id="7-describe-your-station">7. Describe your station</h2>
+<p>Open the <a href="EME-Budget.html">EME budget Yagi</a> (called <em>EME budget</em> up to 1.5) and fill in the station diagram for each band: antenna gain and number, antenna temperature from the VE7BQH tables, cables, relay, preamplifier, transmitter power, radio MDS and mode. Each band keeps its own parameters. With a dish on 432 MHz, 902 MHz or 23 cm, use the <a href="EME-Budget-Dishes.html">EME budget dishes</a> tab.</p>
+<h2 id="8-find-the-good-moments">8. Find the good moments</h2>
+<ul>
+<li><strong>Now:</strong> look at the status band of <a href="Live-Position.html">Live position and +- 24h</a> (green = pointable, blue = common window with the DX).</li>
+<li><strong>Next days:</strong> <a href="Distance-and-Dgrd.html">Distance and Dgrd</a> shows the three best days; <a href="DGRD-by-Frequency.html">DGRD by frequency</a> shows the Dgrd at your frequency with your station's noise.</li>
+<li><strong>Exact windows:</strong> <a href="Moon-Position.html">Moon position</a> → <strong>Compute table</strong>.</li>
+</ul>
+<h2 id="advice-for-constrained-stations">Advice for constrained stations</h2>
+<ul>
+<li><strong>Antenna fixed on the horizon:</strong> set elevation from 0 to the upper limit of the lobe (e.g. 0 – 12°), tick <strong>BETA- antenna without elevation</strong> in the EME budget with the real height above ground, and look for the best days in Distance and Dgrd: windows will be short, at moonrise and moonset.</li>
+<li><strong>QTH obstructions:</strong> if an obstacle covers only a sector, narrow the azimuth sector or raise the minimum elevation; check the result in the <a href="Sky-View.html">Sky view</a> (yellow lines).</li>
+<li><strong>For a QSO with a DX</strong> the <em>common</em> windows count, and the Dgrd of the more disadvantaged station.</li>
+<li><strong>Near new Moon</strong> check <a href="Solar-Noise.html">Solar noise</a>: with the Sun close to the Moon the noise can rise by many dB.</li>
+</ul>
+<blockquote>
+<p><strong>The look of the controls (since 1.6).</strong> Drop-down lists and dates have a rounded frame with a "v" arrow and a calendar icon drawn by YAEC, text boxes have rounded frames, buttons are written in capitals (e.g. <strong>COMPUTE TABLE</strong>) and the sliders have a thin track with a round knob. The names in this wiki are the same, only the capitals differ.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Getting-Started">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html" aria-current=page>Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

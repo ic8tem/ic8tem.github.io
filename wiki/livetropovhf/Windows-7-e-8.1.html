@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows 7 e 8.1 – LIVETROPOVHF Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="LIVETROPOVHF Wiki: Windows 7 e 8.1">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/livetropovhf/Windows-7-e-8.1.html">
+<meta property="og:title" content="Windows 7 e 8.1 – LIVETROPOVHF Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/livetropovhf/Windows-7-e-8.1.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Windows-7-e-8.1.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/livetropovhf.html">LIVETROPOVHF</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="windows-7-e-81">Windows 7 e 8.1</h1>
+<h2 id="il-problema">Il problema</h2>
+<p>Su Windows 7 la versione 1.0.0 non partiva e mostrava l'errore:</p>
+<blockquote>
+<p>Impossibile trovare il punto di ingresso GetSystemTimePreciseAsFileTime della procedura nella libreria di collegamento dinamico KERNEL32.dll.</p>
+</blockquote>
+<p>LIVETROPOVHF per Windows 10 e 11 è compilato con .NET 10, che all'avvio usa la funzione di Windows <code>GetSystemTimePreciseAsFileTime</code>, presente solo da Windows 8. I pacchetti della 1.0.1, compilati con .NET 6, non partivano comunque su alcuni Windows 7.</p>
+<h2 id="la-soluzione-la-versione-102-per-windows-7">La soluzione: la versione 1.0.2 per Windows 7</h2>
+<p>Dalla 1.0.2 i pacchetti <strong>windows7</strong> sono un programma scritto apposta per <strong>Microsoft .NET Framework 4.8</strong>, che su Windows 7 SP1 e 8.1 è supportato, con una finestra WinForms. Il motore (cluster, PSKReporter, UDP, CALL3, previsione tropo, criteri di scarto, segnalazioni sospette, aggiornamenti automatici) e il disegno della mappa e del cielo di GRAVES sono gli stessi file della versione normale; cambiano solo la finestra e il modo di disegnare (GDI+). Ci sono le stesse linguette e le stesse 36 lingue.</p>
+<p>Si trovano nelle <a href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Release</a>:</p>
+<ul>
+<li><code>LIVETROPOVHF-…-windows7-x64-setup.exe</code> per Windows a 64 bit, oppure <code>-windows7-x86-setup.exe</code> per Windows a 32 bit;</li>
+<li>in alternativa gli zip portatili <code>LIVETROPOVHF-…-windows7-…-portatile.zip</code>.</li>
+</ul>
+<h2 id="che-cosa-serve">Che cosa serve</h2>
+<p><strong>.NET Framework 4.8</strong>. Su Windows 10 e 11 c'è già; su Windows 7 SP1 e 8.1 si scarica gratis da Microsoft (<a href="https://dotnet.microsoft.com/download/dotnet-framework/net48">https://dotnet.microsoft.com/download/dotnet-framework/net48</a>). L'installatore controlla da solo e, se manca, propone di aprire la pagina di download: dopo l'installazione di .NET Framework 4.8 si avvia di nuovo il setup.</p>
+<h2 id="che-cosa-fare">Che cosa fare</h2>
+<p>Se avevi installato la 1.0.0 o la 1.0.1 su Windows 7, scarica a mano il setup <code>windows7</code> 1.0.2 e installalo sopra: le versioni precedenti non si avviano, quindi non possono aggiornarsi da sole. Impostazioni e dati restano. Con lo zip portatile conviene estrarlo in una cartella nuova e copiarci LIVETROPOVHF.ini, LIVETROPOVHF.db, la cartella Dati e CALL3.TXT.</p>
+<h2 id="che-cosa-cambia-su-windows-7">Che cosa cambia su Windows 7</h2>
+<ul>
+<li>Gli aggiornamenti automatici prendono sempre i pacchetti <code>windows7</code>.</li>
+<li>Mancano la lettura OCR degli assi delle mappe e il banco di taratura manuale: le regioni Hepburn e F5LEN hanno già le misure di fabbrica, quindi in pratica non cambia nulla. L'anteprima della fusione con le regioni c'è.</li>
+</ul>
+<h2 id="se-ancora-non-parte">Se ancora non parte</h2>
+<p>Accanto al programma si crea il file <code>errore-avvio.txt</code> con la descrizione dell'errore: apri una segnalazione allegando quel file o la foto del messaggio.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="LIVETROPOVHF Wiki"><strong>LIVETROPOVHF Wiki</strong><ul><li><a href="index.html">LIVETROPOVHF</a></li><li><a href="Guida-rapida.html">Guida rapida</a></li><li><a href="Criteri-di-scarto.html">Criteri di scarto dei contatti</a></li><li><a href="Colori-e-simboli.html">Colori e simboli</a></li><li><a href="Previsioni-sperimentale.html">Previsioni</a></li><li><a href="Windows-7-e-8.1.html" aria-current=page>Windows 7 e 8.1</a></li><li><a href="Storia-delle-versioni.html">LIVETROPOVHF – storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

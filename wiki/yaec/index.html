@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAEC – Yet Another EME Calc – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: YAEC – Yet Another EME Calc">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/">
+<meta property="og:title" content="YAEC – Yet Another EME Calc – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/index.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="index.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="yaec--yet-another-eme-calc">YAEC – Yet Another EME Calc</h1>
+<p><em>by Costantino IC8TEM</em></p>
+<p><strong>YAEC</strong> is a free program for radio amateurs who work <strong>EME (Earth–Moon–Earth)</strong> on <strong>50, 70, 144, 222, 432 and 902 MHz and on the 23 cm band</strong> (1296 MHz). It computes the Moon position, the pointing windows, the EME link budget, sky noise and solar noise, all on your own computer, in <strong>36 languages</strong>, on <strong>Windows, Linux and macOS</strong> (Linux and macOS with Mono).</p>
+<blockquote>
+<p>This wiki describes YAEC <strong>1.8</strong> (37 languages).</p>
+</blockquote>
+<blockquote>
+<p><strong>Bands above 432 MHz.</strong> For the bands above 432 MHz (902 MHz and 23 cm) the program is still being completed, but it already computes the <strong>DGRD correctly at every frequency</strong> (tab <a href="DGRD-by-Frequency.html">DGRD by frequency</a>). Further advice for those who are new to the frequencies above 900 MHz will follow.</p>
+</blockquote>
+<p>YAEC was created to put in a single program everything that is useful for operating an EME station, <strong>especially when the station has limits</strong>: an antenna without elevation, a rotator with limited travel, obstacles (buildings, trees, hills, the coastline) that hide part of the sky. The most common EME programs tell you where the Moon is; YAEC also tells you whether <strong>your</strong> antenna can really reach it, when, under which conditions (distance, sky noise, polarization, Sun) and how much signal you can expect.</p>
+<div class="tab"><table><tbody><tr>
+<td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-1.jpg" alt="Live position and +- 24h"></a><br><sub>Live position and +- 24h</sub></td>
+<td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-2.jpg" alt="EME budget"></a><br><sub>EME budget</sub></td>
+<td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YAEC/main/docs/screenshots/en-3.jpg" alt="Distance and Dgrd"></a><br><sub>Distance and Dgrd</sub></td>
+</tr></tbody></table></div>
+<h2 id="who-it-is-for">Who it is for</h2>
+<ul>
+<li>Operators who are <strong>starting EME</strong> with a small station (a single Yagi, maybe without elevation) and want to know when a QSO is realistic.</li>
+<li>Stations with <strong>mechanical or site constraints</strong> that need to know the real windows, not only moonrise and moonset.</li>
+<li>Anyone who wants to <strong>understand the numbers</strong>: every formula of the budget is visible with the values substituted, and every data item cites its source.</li>
+</ul>
+<h2 id="main-features">Main features</h2>
+<p>The tabs are gathered in six groups in the bar at the top. Click a group in the first row, then a tab in the second; each group remembers the last tab opened.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Tabs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Live</strong></td>
+<td><a href="Live-Position.html">Live position and +- 24h</a> · <a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a> · <a href="Sky-View.html">Sky view</a></td>
+</tr>
+<tr>
+<td><strong>Planning</strong></td>
+<td><a href="Distance-and-Dgrd.html">Distance and Dgrd</a> · <a href="DGRD-by-Frequency.html">DGRD by frequency</a> · <a href="Moon-Position.html">Moon position</a> · <a href="Moon-over-the-World.html">Moon over the world</a> · <a href="Sky-Noise.html">Sky noise (Skynoise)</a></td>
+</tr>
+<tr>
+<td><strong>Link</strong></td>
+<td><a href="EME-Budget.html">EME budget Yagi</a> (called <em>EME budget</em> up to 1.5) · <a href="EME-Budget-Dishes.html">EME budget dishes</a> · <a href="GRAVES-Radar.html">GRAVES radar</a> · <a href="Solar-Noise.html">Solar noise</a> · <a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></td>
+</tr>
+<tr>
+<td><strong>Log</strong></td>
+<td><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></td>
+</tr>
+<tr>
+<td><strong>Help and tools</strong></td>
+<td><a href="Manuals.html">USER MANUAL and THEORY AND TIPS ON EME</a> · <a href="Coaxial-Cables.html">COAXIAL CABLES</a></td>
+</tr>
+<tr>
+<td><strong>Credits and thanks</strong></td>
+<td>ABOUT &amp; CREDITS · AUTHOR CONTACTS AND ACKNOWLEDGEMENTS · LICENCE (see <a href="Credits-and-Thanks.html">Credits and thanks</a> and <a href="Licence.html">Licence</a>)</td>
+</tr>
+</tbody>
+</table></div>
+<p>In short:</p>
+<ul>
+<li><strong>Live position and +- 24h</strong> – main screen updated every second: your locator and the DX's (4 to 14 characters), frequency, UTC / local / DX clocks, a status band (pointable, outside the limits, below the horizon, common window) with countdown, compass and elevation arc. Typing the DX callsign fills in its locator from <a href="CALL3-TXT.html">CALL3.TXT</a>, with an orange border if the station has been active in the N0UK EME chat in the last 90 days; the <a href="GRAVES-Radar.html">GRAVES</a> button sets the GRAVES radar as the DX.</li>
+<li><strong>Reconnaissance of my obstacles</strong> – aerial or topographic map centred on your station with the sky drawn on it; drag the antenna limits with the mouse.</li>
+<li><strong>Sky view</strong> – the sky from your QTH coloured by sky noise at your frequency, with antenna limits (and dashed purple boxes around the pointable area), DX horizon, radio sources, Sun and Moon path.</li>
+<li><strong>Distance and Dgrd</strong> – 7 to 61 days of Dgrd and Moon distance, declination, perigee/apogee, new Moon, the three best days (plus a possible fourth useful day) and a warning when the Moon is near the Sun. Only the hours in which the Moon is really pointable with your limits are counted.</li>
+<li><strong>DGRD by frequency</strong> (since 1.6) – the Dgrd at your working frequency with your station's real noise (Tant and Te from the EME budget) and the sky averaged over the antenna beam, compared with the usual WSJT-X calculation; the choice applies to the whole program.</li>
+<li><strong>Moon position</strong> – table for any period, coloured by pointability, with the common windows; CSV export.</li>
+<li><strong>Moon over the world</strong> – world map coloured by Moon elevation; one click makes that point the DX.</li>
+<li><strong>EME budget Yagi</strong> (called <em>EME budget</em> up to 1.5) – link budget for every band, with six indicators, the full table of steps and an interactive diagram of the station (antenna, cables, relay, one- or two-stage preamplifier, transverter with its TX output and the cable to the PA, check of the drive power, radio). Modes with a 60 s period: JT65, Q65-60A, Q65-60B, Q65-60C and custom.</li>
+<li><strong>EME budget dishes</strong> (since 1.6) – the same budget for dish antennas at 432 MHz, 902 MHz and 23 cm: diameter, efficiency, f/D and mount, gain with the PE1RKI formula.</li>
+<li><strong>GRAVES radar</strong> – the French radar on 143.050 MHz as a test bench: Moon in the beam, common window, echo Doppler and delay, next beam pass, the sky seen from GRAVES, the 24 UTC hours and how to hear the echo.</li>
+<li><strong>Solar noise</strong> – solar fluxes measured by the RSTN network (NOAA) and the noise added by the Sun near new Moon.</li>
+<li><strong>Export calculations to Excel</strong> and <strong>Calculation check</strong> – the budget as an editable sheet, and every formula with substituted values.</li>
+<li><strong>WWL map and ADIF</strong> – worked and confirmed Maidenhead squares from your ADIF file or directly from LoTW.</li>
+<li><strong>USER MANUAL</strong> and <strong>THEORY AND TIPS ON EME</strong> – full manuals inside the program, in every language, exportable to Word.</li>
+<li><strong>COAXIAL CABLES</strong> – database of 50 Ω cables with sourced attenuation figures and a loss calculator, from 50 to 1296 MHz, with the formula α = k1·√f + k2·f.</li>
+<li><a href="Warnings.html">Warnings</a> for polar-cap and auroral absorption, strong polarization offset and the Sun near the Moon.</li>
+<li>Light, Night (blue), Black and eight pastel colour schemes; 10 recommended fonts for each system; 38 languages; rounded drop-downs, dates and text boxes, buttons in capitals.</li>
+<li>Moon positions accurate to about 0.01° (Meeus, ELP-2000/82); all data in a single <code>data</code> folder.</li>
+</ul>
+<h2 id="free-software">Free software</h2>
+<p>YAEC is <strong>free</strong>: you can use it without limits for your amateur radio activity, for study and for teaching. The <strong>source is always included</strong>. Commercial use (selling it or including it in paid products) is not allowed without the author's written permission. See <a href="Licence.html">Licence</a>.</p>
+<h2 id="where-to-start">Where to start</h2>
+<ol>
+<li><a href="Installation.html">Installation</a></li>
+<li><a href="Getting-Started.html">Getting started</a></li>
+<li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a> if something does not work.</li>
+</ol>
+<p>Downloads: <strong><a href="https://github.com/ic8tem/YAEC/releases/latest">Releases</a></strong> on GitHub.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html" aria-current=page>YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

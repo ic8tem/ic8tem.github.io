@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Export calculations to Excel and Calculation check – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Export calculations to Excel and Calculation check">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Excel-Export-and-Calculation-Check.html">
+<meta property="og:title" content="Export calculations to Excel and Calculation check – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Excel-Export-and-Calculation-Check.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Excel-Export-and-Calculation-Check.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="export-calculations-to-excel-and-calculation-check">Export calculations to Excel and Calculation check</h1>
+<p><em>Group: Link.</em> Both tabs are enabled with the <strong>IN-DEPTH CALCULATIONS</strong> box (main screen or EME budget); without it they are grey. They exist for transparency: <strong>every formula is visible and every number can be checked.</strong></p>
+<h2 id="export-calculations-to-excel">Export calculations to Excel</h2>
+<p>The same <a href="EME-Budget.html">EME budget</a> laid out as a <strong>spreadsheet</strong> inside the program.</p>
+<ul>
+<li>The parameters are the same as in the EME budget tab, band and instant included.</li>
+<li><strong>Green cells can be edited</strong>: type a value and press <strong>Enter</strong>; the results update at once.</li>
+<li>Useful to try "what if" changes in a familiar spreadsheet layout.</li>
+</ul>
+<h2 id="calculation-check">Calculation check</h2>
+<p>(Formerly <em>FORMULA DEBUG</em>.) All the parameters and formulas of the <strong>EME budget</strong> and of <strong>Solar noise</strong>, for the instant and band chosen in the EME budget, with:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>formula</strong></td>
+<td>the equation, in Equation Editor style</td>
+</tr>
+<tr>
+<td><strong>values</strong></td>
+<td>the same equation with the numbers substituted</td>
+</tr>
+<tr>
+<td><strong>result</strong></td>
+<td>the value obtained</td>
+</tr>
+</tbody>
+</table></div>
+<p>It covers both directions (<strong>you → DX</strong> and <strong>DX → you</strong>, selectable with <strong>Direction</strong>), step by step:</p>
+<ul>
+<li>time and band; input parameters;</li>
+<li>wavelength and radar cross-section of the Moon, Moon azimuth / elevation / topocentric distance, Earth–Moon–Earth path loss;</li>
+<li>EIRP (PA–relay cable + relay + antenna cable + connectors, antennas);</li>
+<li>signal along the receive chain (before the preamp, preamp, downlead cable, transverter, cables to the radio), radio NF from the MDS, receiver NF (Friis), temperatures, noise in the bandwidth and S/N;</li>
+<li>for the Sun: flux, beam, pattern attenuation, effective area and noise increase.</li>
+</ul>
+<p>It is updated at every recalculation and is laid out like a Word document. Buttons:</p>
+<ul>
+<li><strong>Copy to clipboard</strong></li>
+<li><strong>Save as Word (.docx)</strong> – with Word (Office Math) formulas</li>
+<li><strong>Zoom</strong></li>
+</ul>
+<blockquote>
+<p>The licence promise: <em>"every formula is visible in the Calculation check tab and every data item gives its source. No black boxes."</em> If you doubt a result, check it here – and if you find an error, please <a href="Contributing-and-Contacts.html">report it</a>.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Excel-Export-and-Calculation-Check">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html" aria-current=page>Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

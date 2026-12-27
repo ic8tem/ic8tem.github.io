@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DGRD by frequency – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: DGRD by frequency">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/DGRD-by-Frequency.html">
+<meta property="og:title" content="DGRD by frequency – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/DGRD-by-Frequency.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="DGRD-by-Frequency.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="dgrd-by-frequency">DGRD by frequency</h1>
+<p><em>Group: Planning. (since 1.6)</em></p>
+<p><strong>Dgrd at your working frequency</strong>, compared with the usual calculation (80 K receiver, sky only at the Moon's position, as in WSJT-X). Here you can use your station's <strong>real noise</strong> (Tant and Te from the band's <a href="EME-Budget.html">EME budget</a>) and the <strong>sky averaged over the antenna beam</strong>. On the right, how the Dgrd of the selected day builds up and the same moment on the other bands. <strong>The choices apply throughout the program</strong>, including the best days in <a href="Distance-and-Dgrd.html">Distance and Dgrd</a>.</p>
+<h2 id="controls">Controls</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Days</strong> · <strong>from</strong></td>
+<td>Number of days from today to show in the chart (7 to 61); the start date is today (UTC).</td>
+</tr>
+<tr>
+<td><strong>CALCULATE</strong></td>
+<td>Computes the chart again (every 30 minutes of the period).</td>
+</tr>
+<tr>
+<td><strong>Dgrd calculated with</strong> · <strong>Frequency</strong></td>
+<td>The MHz and kHz of the working frequency of the main screen (read only here: <em>= working frequency of the main screen</em>).</td>
+</tr>
+<tr>
+<td><strong>Receiver noise:</strong> <em>fixed 80 K, like WSJT-X</em></td>
+<td>Same 80 K receiver for everyone, as in the WSJT-X Dgrd: values can be compared with those of WSJT-X.</td>
+</tr>
+<tr>
+<td><strong>Receiver noise:</strong> <em>my station from the EME budget</em></td>
+<td>Tant and Te of your station, taken from the band's EME budget: sky noise counts as much as it really does on your setup.</td>
+</tr>
+<tr>
+<td><strong>Sky:</strong> <em>Moon center only</em></td>
+<td>Sky noise only at the Moon's position (table along the ecliptic, as in WSJT-X).</td>
+</tr>
+<tr>
+<td><strong>Sky:</strong> <em>averaged over the antenna beam (…°)</em></td>
+<td>Sky noise averaged over the whole antenna beam, with the width derived from the gain set in the EME budget (shown in brackets).</td>
+</tr>
+<tr>
+<td><strong>Click a day</strong> in the chart</td>
+<td>Shows how its Dgrd builds up and the values on the other bands.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The new calculation (<em>my station from the EME budget</em> and <em>averaged over the antenna beam</em>) is the default. To get the same Dgrd as WSJT-X, choose <em>fixed 80 K, like WSJT-X</em> and <em>Moon center only</em>.</p>
+<h2 id="what-it-shows">What it shows</h2>
+<p><strong>Chart</strong> – <em>DGRD OF</em> your locator <em>AT</em> the frequency, <em>FROM … TO …</em>, <em>0 dB AT BOTTOM</em>:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>grey dashed</td>
+<td><em>current calculation</em> (band, 80 K receiver, sky at Moon center)</td>
+</tr>
+<tr>
+<td>purple</td>
+<td><em>new calculation</em> (frequency, receiver noise and sky as chosen)</td>
+</tr>
+<tr>
+<td>light blue band</td>
+<td><em>selected day</em> (with <em>perigee</em> if it falls on that day)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The worst point of the current calculation is labelled with both values (<em>current</em> and <em>new</em>), and <em>Moon on the Milky Way</em> when the sky there is hot. As the note under the chart says: distance affects all bands equally; what changes is the weight of sky noise. Where the Moon crosses the Milky Way the new calculation gives a less severe Dgrd, because the wide antenna beam "sees" an average of the hot region, not just its hottest point.</p>
+<p><strong>HOW THE DGRD BUILDS UP</strong> – for the best moment of the selected day: sky behind the Moon (centre or beam), Tsys, Moon distance and the dB of each part.</p>
+<p><strong>SAME MOMENT ON THE OTHER BANDS (dB)</strong> – current and new Dgrd on every band, with Tant and Te taken from each band's EME budget.</p>
+<p><strong>WHY IT CHANGES WITH FREQUENCY</strong></p>
+<ul>
+<li>Sky noise drops with frequency (index 2.6): at 50 MHz it is thousands of kelvin, at 432 MHz a few tens.</li>
+<li>How much it counts depends on the station's own noise: with real Tant and Te, not with the same 80 K for everyone.</li>
+<li>The antenna beam widens or narrows the patch of sky that enters the calculation.</li>
+<li>The DX has their own Dgrd, calculated with their station.</li>
+</ul>
+<h2 id="how-it-is-calculated">How it is calculated</h2>
+<p>In both cases $Dgrd = -40\log_{10}(d/356,903\ \text{km}) - 10\log_{10}(T_{sys}/T_{sys,0})$, with $d$ the topocentric Moon distance.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>$T_{sys}$</th>
+<th>$T_{sys,0}$ (cold sky)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fixed 80 K, like WSJT-X</td>
+<td>$T_{sky} + 80\ \text{K}$</td>
+<td>$13,(408/f)^{2.6} + 80\ \text{K}$</td>
+</tr>
+<tr>
+<td>my station from the EME budget</td>
+<td>$T_{ant} + \max(0,\ T_{sky} - T_{ref}) + T_e$</td>
+<td>$T_{ant} + T_e$</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>$T_e = 290,(10^{NF/10} - 1)$, with NF the receiver noise figure of the band's EME budget (Friis, in 2500 Hz); $T_{ref}$ is the reference sky of the budget (200 K at 144 MHz, scaled with index 2.6).</li>
+<li><em>Moon center only</em>: $T_{sky}$ from the table along the ecliptic derived from the 408 MHz Haslam (1982) map (since 1.9.15; before, the WSJT-X table). <em>Averaged over the antenna beam</em>: the Global Sky Model at 144 MHz averaged over a Gaussian beam with half-power width $\approx 0.93\sqrt{41253/G}$ for Yagis (G = total gain of the EME budget) or $70\lambda/D$ for dishes, then scaled to the working frequency with index 2.6.</li>
+</ul>
+<p>The tooltip of the Dgrd in the other tabs reminds you: <em>The noise model (receiver and sky) is chosen in the DGRD by frequency tab.</em></p>
+<p>See also: <a href="Distance-and-Dgrd.html">Distance and Dgrd</a> (what Dgrd means), <a href="Sky-View.html">Sky view</a> (the sky noise map), <a href="EME-Budget.html">EME budget</a> (Tant and receiver).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/DGRD-by-Frequency">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html" aria-current=page>DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

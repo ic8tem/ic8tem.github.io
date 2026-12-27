@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>COAXIAL CABLES – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: COAXIAL CABLES">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Coaxial-Cables.html">
+<meta property="og:title" content="COAXIAL CABLES – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Coaxial-Cables.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Coaxial-Cables.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="coaxial-cables">COAXIAL CABLES</h1>
+<p><em>Group: Help and tools.</em></p>
+<p>A <strong>database of 50 Ω coaxial cables</strong> with the attenuation in <strong>dB/100 m at 20 °C</strong> at <strong>50, 70, 144, 222, 432, 902 and 1296 MHz</strong>, and the <strong>source of every value</strong>. The cables you choose here are used in the station diagrams of the <a href="EME-Budget.html">EME budget Yagi</a> and of the <a href="EME-Budget-Dishes.html">EME budget dishes</a>.</p>
+<h2 id="using-the-table">Using the table</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Search</strong></td>
+<td>By name, code or manufacturer (magnifier box).</td>
+</tr>
+<tr>
+<td><strong>Filter</strong></td>
+<td>By type: All, Flexible, Superflexible, Semi-rigid (corrugated), Custom; and by diameter.</td>
+</tr>
+<tr>
+<td><strong>Sort by</strong></td>
+<td>Diameter, loss ascending / descending in the highlighted band, name, manufacturer or type. You can also click a band heading (first click ascending, second descending).</td>
+</tr>
+<tr>
+<td><strong>Highlighted band</strong></td>
+<td>The band used for sorting and for the loss calculation; the band of the EME budget is marked <em>(from the EME budget)</em>.</td>
+</tr>
+<tr>
+<td><strong>Tick cables</strong></td>
+<td>Compares them on the chart (1 – 20 dB/100 m) and in the <strong>COMPARISON OF THE TICKED CABLES</strong> card.</td>
+</tr>
+<tr>
+<td><strong>LOSS OVER YOUR LENGTH</strong></td>
+<td>Loss of the ticked cables over your own length, in the chosen band.</td>
+</tr>
+<tr>
+<td><strong>use in the EME budget</strong></td>
+<td>Puts the first ticked cable, with this length, as the <strong>downlead cable</strong> of your station in the EME budget.</td>
+</tr>
+<tr>
+<td>Tooltip on a row</td>
+<td>The sources of that cable.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="how-to-read-the-values">How to read the values</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Mark</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>plain number</td>
+<td>value of the manufacturer's data sheet at that frequency (within 2.5 %)</td>
+</tr>
+<tr>
+<td><strong>≈</strong></td>
+<td>computed with the formula α = k1·√f + k2·f (conductors + dielectric) within the frequencies of the data sheet (up to 1.5: interpolated between two data-sheet frequencies with the power law)</td>
+</tr>
+<tr>
+<td><strong>e</strong></td>
+<td>computed with the same formula outside the frequencies of the data sheet – use with caution (up to 1.5: extrapolated beyond the last data-sheet frequency)</td>
+</tr>
+<tr>
+<td><strong>≡</strong></td>
+<td>cables merged into one row: same type, diameter within ±0.2 mm, attenuation within 0.2 dB/100 m on all bands; the value is the mean</td>
+</tr>
+<tr>
+<td><strong>also:</strong></td>
+<td>equivalent commercial names (e.g. LMR-400 = HF400, CNT-400)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Since 1.6 the values are brought to the bands from 50 to 1296 MHz with the physical formula for coaxial cable attenuation, the sum of the losses in the conductors (skin effect, growing with $\sqrt{f}$) and of those in the dielectric (growing with $f$):</p>
+<p>$$\alpha(f) = k_1\sqrt{f} + k_2 f, \qquad L = \alpha(f)\cdot\frac{\ell}{100}$$</p>
+<p>with α in dB/100 m, f in MHz and ℓ in metres. For each cable $k_1$ and $k_2$ (never negative) are obtained by least squares, weighting the relative error, from the values in the maker's data sheet. With a single term the formula reduces to a cable dominated by the conductors ($k_2 = 0$) or by the dielectric ($k_1 = 0$). The values at 902 and 1296 MHz come from the data sheets where the makers give them.</p>
+<p>Up to 1.5 the values were interpolated with the power law, $\alpha(f) = \alpha_1 (f/f_1)^n$, with $n = \log(\alpha_2/\alpha_1)/\log(f_2/f_1)$.</p>
+<p>The Chinese codes 50-3, 50-5, 50-7, 50-9, 50-12 give the dielectric diameter in mm: 50-7 ≈ RG-213/LMR-400 class, 50-9 ≈ 1/2" superflexible, 50-12 ≈ 1/2" corrugated.</p>
+<h2 id="custom-cables">Custom cables</h2>
+<p><strong>Add custom cable</strong> with its name, diameter and attenuations on seven bands (50 to 1296 MHz); a custom cable saved with five bands by an older version (up to 1.5) gets the missing ones from the formula. Custom cables are saved in <code>data/cavi_personali.txt</code> and also appear in the drop-down lists of the EME budget diagram. To remove them, tick them and use <strong>Remove the ticked custom cables</strong> (right-click menu).</p>
+<h2 id="connectors-count-too">Connectors count too</h2>
+<p>NJ9R's practical advice: about <strong>1 dB every 8 – 10 connectors</strong> (adapters, relays and splitters included) – in his four-antenna system 24 connectors are worth more than 2 dB, as much as 40 – 45 m of new LMR-400 at 144 MHz. In the <a href="EME-Budget.html">EME budget</a> the coaxial relay box has two fields, <strong>TX connectors</strong> and <strong>RX connectors</strong> (0.11 dB each: NJ9R's rule is for 144 MHz, and YAEC applies it to all bands).</p>
+<h2 id="sources">Sources</h2>
+<p>Data sheets of Times Microwave (LMR), RFS (CELLFLEX), CommScope Andrew (HELIAX), Siva Cavi, SSB-Electronic (Aircell, Ecoflex, SeaTex, Aircom Premium), Messi &amp; Paoloni (Hyperflex, Ultraflex, Airborne), Symair, SYV50-7, Belden (H1000, 8237, 9913), Tasker, Prospecta (RT5020, XT2400), QAXIAL (LLF195), Caledonian Cables (MIL-C-17F: RG-142, RG-393), R.F. elettronica (RG-115), the DD1US and EA5IP tables and the SV1BSX table (values to be verified). Full list in THEORY AND TIPS ON EME § 1.8.</p>
+<blockquote>
+<p>Know a better value or a missing cable? See <a href="Contributing-and-Contacts.html">Contributing and contacts</a>.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Coaxial-Cables">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html" aria-current=page>COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

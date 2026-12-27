@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effektivitetsberäkning – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Effektivitetsberäkning">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<meta property="og:title" content="Effektivitetsberäkning – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../sv/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../sv/#news">Nyheter</a>
+    <a href="../../sv/#programmi">Program</a>
+    <a href="../../sv/#download">Download</a>
+    <a href="../../sv/#video">Videor</a>
+    <a href="../../sv/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Färger" title="Färger"><option value="notte">Natt</option><option value="nero">Svart</option><option value="blu">Blå</option><option value="verde">Grön</option><option value="viola">Lila</option><option value="chiaro">Ljus</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html" selected>Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../sv/">Hem</a> › <a href="../../sv/#programmi">Program</a> › <a href="../../sv/programs/ya-ms.html">YA-MS</a> › <a href="Home-sv.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="effektivitetsberäkning">Effektivitetsberäkning</h1>
+<p><em>Flik: Prognosberäkning › Effektivitetsberäkning.</em></p>
+<p><strong>Inställningar › Alternativ för effektivitet</strong>: Dessa val gäller för alla programmets effektivitetsberäkningar: 24-timmarstabell och diagram, översiktsrutor, prognoser och kontroll mot spottar.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Effektivitetsberäkning"></a></p>
+<p>En svärms <strong>effektivitet</strong> anger i procent hur mycket radiantens läge tillåter reflexer på <strong>din</strong> sträcka. Begreppet kommer från Ilkka <strong>OH5IY</strong> (MS-Soft) och tas upp i artikeln av Cerrotta–Sartori: effektivitetens maximum sammanfaller inte med det visuella maximumet (ZHR), eftersom det beror på var radianten står i förhållande till de två stationerna. MCG_MS av DL5MCG tillämpar samma idé på fyra fasta riktningar; YA-MS beräknar den för den <strong>verkliga sträckan</strong> mellan de två lokatorerna.</p>
+<p>Den här fliken visar den timme för timme för den dag som valts i <em>Beräkningsdatum (UTC)</em> (värden vid halvtimme).</p>
+<h2 id="översiktskort">Översiktskort</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kort</th>
+<th>Innehåll</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DAGENS BÄSTA TID</strong></td>
+<td>Timmen med högst sträckindex, indexet och den dominerande sidan (A/B med dess %)</td>
+</tr>
+<tr>
+<td><strong>MEST GYNNSAM SVÄRM</strong></td>
+<td>Den svärm som har störst ZHR × effektivitet under dagen, dess effektivitet, timme och sida, samt <strong>bästa riktning</strong> (radiantens azimut +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>NU · OM 1, 3, 6, 12 OCH 24 TIMMAR</strong></td>
+<td>för varje horisont medelvärdet för timmen som börjar där (fyra stickprov): sträckindex, dominerande sida, svärmen som bidrar mest och, när radardata finns, reflexer per timme från den experimentella prognosen. I NU visas utan radardata den rekommenderade Hot. Uppdateras varje minut.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rutorna ligger i ett band under tidsraden, ovanför flikarna, alltid synligt även med kommandoraderna hopfällda: till vänster de två rutorna för vald dag, sedan de sex prognoshorisonterna, som börjar nu.</p>
+<p>Under korten förklarar ett band bokstäverna A och B (se nedan).</p>
+<h2 id="diagram">Diagram</h2>
+<p><em>Effektivitet per timme för … den … (UTC, värden vid halvtimme).</em> För upp till fem svärmar: effektivitet i % som heldragen linje och DH9GCD-formeln som prickad linje i samma färg; <strong>sträckindex</strong> som blå staplar mot den högra skalan.</p>
+<h2 id="timtabell">Timtabell</h2>
+<p>En rad per svärm som är aktiv den dagen (sorterade efter ZHR), 24 kolumner för timmarna (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Cell</th>
+<th>Betydelse</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>effektivitet 63 %, flest reflexer från sida <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>effektivitet 41 %, sida <strong>B</strong></td>
+</tr>
+<tr>
+<td>tom</td>
+<td>effektivitet under 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>radianten står <strong>över 70°</strong> sett från din station vid den timmen (för högt)</td>
+</tr>
+<tr>
+<td>gul text</td>
+<td>effektivitet ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>vänster</strong> sett från din station mot motstationen (zonen Hot A); <strong>B</strong> = <strong>höger</strong> (zonen Hot B). Det lönar sig att vrida antennen <strong>10–30° åt den sidan</strong> (side-scatter, artikeln av Cerrotta–Sartori).</li>
+<li><strong>Ljusblå rader</strong> (<em>DH9GCD %</em>, under varje svärm): DH9GCD-formeln, för jämförelse.</li>
+<li><strong>Σ-raden</strong>: <em>Sträckindex (ZHR×eff.)</em>.</li>
+<li><strong>Orange rad</strong> (<em>Prognos … MHz (refl./timme)</em>): den experimentella prognosen, för de timmar där den finns (idag och en del av morgondagen).</li>
+</ul>
+<h2 id="modellen">Modellen</h2>
+<p>Alla steg finns i <a href="Efficiency-Explanation-sv.html">beräkningshandboken</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, kapitel 5). I korthet:</p>
+<p><strong>1. Spegelreflexion.</strong> Ett spår skickar signalen från A till B endast om det tangerar en ellipsoid med A och B i brännpunkterna (McKinley 1961). En svärms spår är parallella med radiantens riktning ŝ (artikeln; McKinley). För varje punkt P i E-skiktet, med enhetsvektorer mot stationerna:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Samma lag ligger till grund för QTFGUI av DJ5HG och hans text <em>"Die Geometrie von Meteorscatterverbindungen"</em> (2004): spåret sprider på en kon med spåret som axel, och bara en mottagare på konen hör det. För ett idealt spår är konens vägg mycket tunn (en strålare tusentals våglängder lång); programmet godtar villkoret med en gaussisk tolerans σ = 0,05 rad (omkring 3°), som står för det som den ideala konen inte ser: spridningen hos svärmarnas radianter (0,3–1,4° uppmätt av GMN), spår som böjts av vinden och deras ändliga längd – <em>programmets val</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Varje punkts vikt.</strong> Effekten från ett underdenst spår (McKinley; ITU-R P.843, ekv. 3), φ = halva spridningsvinkeln (begränsad till 85°, <em>val</em>), β = vinkeln mellan spåret och utbredningsplanet A-P-B, p̂ = enhetsnormalen till det planet:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>Alternativet "β-vinkel mellan spår och sträcka (fullständig McKinley)"</strong> (på som standard, försiktig inställning). På: spår som korsar utbredningsplanet är värda 10–15 dB mindre än de som ligger i det, så att inget spår överskattas. Av: varje spår viktas som om det låg i planet (β = 0, vikt med cos²φ), som till och med version 1.6. <em>Kontroll:</em> på en sträcka på 1000 km ligger den bästa radiantazimuten utan β 15°–90° från sträckan beroende på radiantens elevation (30° med radianten på 30°, tvärs sträckan med radianten på 60°), och den tvärställda radianten är värd 67 % vid 30° elevation; med β ligger den bästa radianten alltid längs sträckan och den tvärställda sjunker till 15 %. Med β går SM6FHZ / DH9GCD-regeln för bästa riktning förlorad; β förblir ett alternativ, på som standard eftersom det ger de mest försiktiga värdena, och stängs det av kommer regeln tillbaka.</p>
+<p>Antalet meteorer som når en punkt är proportionellt mot sinus för radiantens elevation där (ŝ·û_P), samma korrektion som IMO använder för ZHR.</p>
+<p><strong>Alternativet "Längre spår med låg radiant (DJ5HG)"</strong> (kryssruta ovanför diagrammet, av som standard, med verktygstips): DJ5HG påpekar att med låg radiant faller färre meteorer per km², men spåren är längre (upp till 100 km användbara) och uppfyller reflexionslagen oftare. Med alternativet på blir vikten min(sin El, 15/100): den användbara skikttjockleken, 15 km, delad med sinus för elevationen ger spårlängden, begränsad till 100 km. Över omkring 9° tar de två effekterna ut varandra. Av förblir beräkningen försiktig.</p>
+<p>Prognosstil, på samma rad: "Försiktig" (standard: varje val håller förväntan låg), "Offensiv" (varje val går mot det gynnsamma fallet, alltid med publicerade källor) och "Blandad…", som öppnar ett fönster för att välja per grupp av fenomen och flaggar föga sammanhängande blandningar. Procenten är relativa till sträckans bästa riktning med vald stil: mellan olika stilar jämför man dB.</p>
+<p><strong>3. Summa och procent.</strong> Punkter var 15:e km på spårhöjd, sedda av båda stationerna över horisonten och vägda med båda antennernas vertikala diagram (rutan <em>antenndiagram</em>, på som standard; av bara punkter över lobens elevation) (<em>val</em>). 100 % är det mest gynnsamma radiantläget för den sträckan:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F beräknas en gång per sträcka på ett rutnät av riktningar (azimut var 5:e grad, elevation var 2,5:e grad) och interpoleras.</p>
+<p><strong>Effektivitet i dB (DJ5HG-referens).</strong> Procentsatsen är bara relativ till den bästa radiantpositionen för den sträckan. För att jämföra olika sträckor anger programmet också effektiviteten i dB relativt DJ5HG:s fasta referens: 0 dB är maximum för en 1000 km lång nord–sydlig sträcka över ekvatorn med radianten på himmelsekvatorn vid dagjämning, beräknat med samma höjd och samma vikter. DJ5HG anger sina värden som bättre än 6 dB.</p>
+<p><strong>4. Sida och index.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>Bokstaven i tabellen är den sida som har störst andel. <em>Programmets val (handboken ekv. 32–33).</em></p>
+<h2 id="jämförelse-med-dh9gcd">Jämförelse med DH9GCD</h2>
+<p>Primärkällorna för bästa riktning är Eshleman &amp; Mlodnosky och Meeks &amp; James (Proc. IRE, 1957), Hines (1955) och den experimentella kontrollen av den gjord av Forsyth, Hines &amp; Vogan (1955): bara radianter på den halvcirkel av himlen som står vinkelrätt mot bisektrisen till spridningsvinkeln är användbara, antalet spår växer med sin El, och nära mittpunkten hamnar de användbara spåren omkring H·tan El åt sidan, på motsatt sida om radianten. DJ5HG gör en reservation: med en <strong>låg</strong> radiant rakt längs sträckan ger McKinleys formel starka signaler (Hamburg–Narvik, Kvadrantiderna, omkring 19 UTC), så "radiant i linje med sträckan = nästan noll" gäller bara för en hög radiant; programmet förblir försiktigt och visar varningen <em>LÅG RADIANT LÄNGS STRÄCKAN</em>.</p>
+<p>En oberoende kontroll: formeln för bästa riktning av <strong>DH9GCD</strong>, återgiven av <strong>DF5HC</strong> (DARC-konferensen, januari 2018) – den har ingen publicerad primärkälla – där El och Az är radiantens elevation och azimut sett från din station och P motstationens azimut:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Den är störst när radianten står på 45° och tvärs mot sträckan. DF5HC anser att radianten står för lågt under 20° och <strong>för högt över 70°</strong>: dessa timmar får ↑ i tabellen och en varning i <a href="Sky-View-sv.html#varningar">Himlavalvet</a>. Formeln bortser från avstånd och höjder, men är en bra referens.</p>
+<h2 id="kontroller">Kontroller</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kontroll</th>
+<th>Resultat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SM6FHZ:s regel (VUSHF 2025): bästa sträcka ortogonal mot radiantens azimut, riktning = radiantens az ±90°, tolerans ±40–50°</td>
+<td>Återges av modellen; med radianten i linje med sträckan och högt på himlen är effektiviteten nästan noll</td>
+</tr>
+<tr>
+<td>QTFGUI av DJ5HG, Hamburg JO53IM – Barcelona, Quadrantiderna, 4 januari (exempel ur dess handbok)</td>
+<td>QTFGUI: 07:00 riktning 252°, −8 dB; 08:00 ingen reflexionszon; 09:00 riktning 168°, −4 dB. YA-MS (höjd 102 km som i QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Alla tre metoderna ser hålet kl. 08:00, med radianten nästan i zenit</td>
+</tr>
+<tr>
+<td>DJ5HG:s kurvor (<em>Die Geometrie…</em>, Bild 8–9: från Hamburg och München, Kvadrantiderna, 4 januari; avlästa ur diagrammet, omkring ±0,5 dB och ±15 min) mot det automatiska testet <code>--prova-dj5hg</code> (ett värde per timme)</td>
+<td>Tider: hålet med radianten nära zenit infaller vid samma timmar (Barcelona 07:30–08:30 mot 07–09; Sofia 06:36–07:48 mot 07–08; Narvik 07–08:30 mot 07–09); Moskva är stängt 03–10 i båda, öppet från Hamburg till omkring 02:30 och från München till omkring 00:30, som DJ5HG skriver. Riktningar: 2–10° skillnad. Nivåer och form vid 102 km (medel- och RMS-avvikelse från kurvorna): inget β, inga längre spår −1,6 / 4,0 dB; längre spår +1,1 / 4,6 dB; β −5,4 / 6,2 dB men med bäst form (3,0 dB efter att medelvärdet dragits bort, mot 3,6): de djupa minimumen med låg radiant syns (Barcelona −15,6 dB kl. 17 mot −16 dB kl. 19:36; Sofia −18,5 dB kl. 20 mot −14 dB). β och längre spår (<em>Som DJ5HG</em>) −2,2 / 4,7 dB; den försiktiga inställningen (radarhöjd 89,5 km, β på, inga längre spår) −6,9 / 7,6 dB, form 3,3 dB. Utan β visar YA-MS knappt minimumet med radianten lågt och nästan i linje med sträckan (−8,6 och −10,4 dB): detta är DJ5HG:s eget förbehåll, därav varningen</td>
+</tr>
+<tr>
+<td>Sampling var 5:e km i stället för var 15:e km</td>
+<td>procentsatserna ändras med mindre än 0,3 enheter</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Dokumentationen till MS-Soft 5.2 definierar OH5IY:s effektivitet som ett relativt index enbart för underdensa spår, med två faktorer (radiantens elevation, bäst omkring 45°, och vinkel mot sträckan, bäst 90°) och ett minimum som höjts för hand till 20 % för overdensa spår; formeln är inte publicerad. MCG_MS beräknar den för fyra fasta riktningar och, med DX-lokatorn, för den verkliga sträckan. Modellen tar bara hänsyn till underdensa spår, med isotropa antenner; overdensa skurar och den sporadiska bakgrunden ingår inte i effektiviteten (den sporadiska bakgrunden representeras av radarflödet). Sedan 1.8.1 tillämpas antennernas vertikala diagram när rutan «antenndiagram» är på; i azimut förblir antennerna isotropa.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-sv">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-sv.html">YA-MS – meteorscatterprognoser och svärmarnas effektivitet live</a></li><li><a href="Installation-sv.html">Installation</a></li><li><a href="Getting-Started-sv.html">Kom igång</a></li><li><a href="Video-sv.html">Presentationsvideo</a></li><li><a href="Live-Traffic-sv.html">Trafik live</a></li><li><a href="Radar-Flux-sv.html">Radarflöde</a></li><li><a href="GRAVES-Radar-sv.html">GRAVES-radar</a></li><li><a href="Data-Collection-sv.html">Datainsamling</a></li><li><a href="Sky-View-sv.html">Himlavalv</a></li><li><a href="Geometry-and-Path-Loss-sv.html">Geometri och dämpning</a></li><li><a href="Efficiency-Calculation-sv.html" aria-current=page>Effektivitetsberäkning</a></li><li><a href="Experimental-Forecasts-sv.html">Experimentella prognoser</a></li><li><a href="Live-Showers-sv.html">Svärmar live</a></li><li><a href="Showers-sv.html">Svärmar</a></li><li><a href="Grid-Square-Map-sv.html">Rutkarta</a></li><li><a href="Sources-sv.html">Källor</a></li><li><a href="European-Radar-Map-sv.html">Karta över europeiska radarer</a></li><li><a href="Efficiency-Explanation-sv.html">Förklaring av effektivitetsberäkningen</a></li><li><a href="Settings-and-Data-Folder-sv.html">Inställningar och datamapp</a></li><li><a href="Troubleshooting-FAQ-sv.html">Felsökning och FAQ</a></li><li><a href="Operating-Links-sv.html">Praktiska länkar</a></li><li><a href="Credits-and-Thanks-sv.html">Erkännanden och tack</a></li><li><a href="Contributing-and-Contacts-sv.html">Bidrag och kontakter</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebookgrupp</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../sv/privacy.html">Integritet och cookies</a><button type="button" class="cambia-consenso">Ändra ditt cookieval</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Får jag räkna besöken?</strong><p>Med cookies från Google Analytics ser jag vilka länder besöken kommer från och vilka program som laddas ner. Jag aktiverar dem bara om du godkänner. Om du avböjer fungerar webbplatsen och nedladdningarna precis likadant. <a href="../../sv/privacy.html">Integritet och cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Avböj</button><button type="button" id="consenso-si">Godkänn</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

@@ -49,7 +49,8 @@
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../../assets/site.css?v=16">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,6 +62,7 @@
     <a href="../#video">Video</a>
     <a href="../#contatti">Kontakti</a>
   </nav>
+  <select class="langsel temasel" aria-label="Krāsas" title="Krāsas"><option value="notte">Nakts</option><option value="nero">Melna</option><option value="blu">Zila</option><option value="verde">Zaļa</option><option value="viola">Violeta</option><option value="chiaro">Gaiša</option></select>
   <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../../programs/livetropovhf.html">Italiano</option><option value="../../en/programs/livetropovhf.html">English</option><option value="../../fr/programs/livetropovhf.html">Français</option><option value="../../de/programs/livetropovhf.html">Deutsch</option><option value="../../es/programs/livetropovhf.html">Español</option><option value="../../pt/programs/livetropovhf.html">Português</option><option value="../../pt-br/programs/livetropovhf.html">Português (Brasil)</option><option value="../../hi/programs/livetropovhf.html">हिन्दी</option><option value="../../ja/programs/livetropovhf.html">日本語</option><option value="../../zh/programs/livetropovhf.html">中文</option><option value="../../zh-tw/programs/livetropovhf.html">繁體中文</option><option value="../../id/programs/livetropovhf.html">Bahasa Indonesia</option><option value="../../ru/programs/livetropovhf.html">Русский</option><option value="../../uk/programs/livetropovhf.html">Українська</option><option value="../../pl/programs/livetropovhf.html">Polski</option><option value="../../cs/programs/livetropovhf.html">Čeština</option><option value="../../sk/programs/livetropovhf.html">Slovenčina</option><option value="../../sl/programs/livetropovhf.html">Slovenščina</option><option value="../../hu/programs/livetropovhf.html">Magyar</option><option value="../../ro/programs/livetropovhf.html">Română</option><option value="../../el/programs/livetropovhf.html">Ελληνικά</option><option value="../../nl/programs/livetropovhf.html">Nederlands</option><option value="../../sv/programs/livetropovhf.html">Svenska</option><option value="../../da/programs/livetropovhf.html">Dansk</option><option value="../../nb/programs/livetropovhf.html">Norsk bokmål</option><option value="../../is/programs/livetropovhf.html">Íslenska</option><option value="../../et/programs/livetropovhf.html">Eesti</option><option value="../../lv/programs/livetropovhf.html" selected>Latviešu</option><option value="../../lt/programs/livetropovhf.html">Lietuvių</option><option value="../../tr/programs/livetropovhf.html">Türkçe</option><option value="../../ar/programs/livetropovhf.html">العربية</option><option value="../../he/programs/livetropovhf.html">עברית</option><option value="../../ur/programs/livetropovhf.html">اردو</option><option value="../../bn/programs/livetropovhf.html">বাংলা</option><option value="../../th/programs/livetropovhf.html">ไทย</option><option value="../../ko/programs/livetropovhf.html">한국어</option><option value="../../tl/programs/livetropovhf.html">Tagalog</option><option value="../../af/programs/livetropovhf.html">Afrikaans</option></select>
 </div></header>
 <main class="wrap">
@@ -69,6 +71,7 @@
     <a class="btn pri" href="../?p=LIVETROPOVHF#download">⬇️ Lejupielādēt savai sistēmai</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF/releases/latest">Visi faili (GitHub Releases)</a>
     <a class="btn" href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a>
+    <a class="btn" href="../../wiki/livetropovhf/index.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
   <p class="note">Šī lapa ir programmas README tulkojums no GitHub. README GitHub ir mainījies kopš šī tulkojuma: angļu lapa ir aktuāla.</p>
@@ -101,12 +104,12 @@
 - Sākot no <strong>1.0.2</strong>, pakotnes <strong><code>-windows7-x64</code></strong> un <strong><code>-windows7-x86</code></strong> (setup vai portatīvais zip) ir atsevišķa programma, uzrakstīta <strong>.NET Framework 4.8</strong> ar WinForms logu (mape <code>Win7</code> pirmkodā). Dzinējs, karte un GRAVES skats ir tas pats kods, kas standarta būvējumā; logs un zīmēšana (GDI+) ir pārrakstīti. Tās pašas cilnes, tās pašas 36 valodas.
 - Nepieciešams <strong>Microsoft .NET Framework 4.8</strong> (iekļauts Windows 10/11, bezmaksas lejupielāde Windows 7 SP1 un 8.1): setup to pārbauda un, ja tā trūkst, atver Microsoft lejupielādes lapu.
 - Windows 7 versijā trūkst: karšu asu OCR nolasīšanas un manuālā kalibrēšanas stenda (Hepburn un F5LEN reģioniem ir rūpnīcas robežas, tāpēc praktiski nekas nemainās).
-- Ja uz Windows 7 instalējāt 1.0.0 vai 1.0.1, manuāli lejupielādējiet <code>windows7</code> setup un instalējiet to pāri vecajai versijai. Iestatījumi un dati tiek saglabāti; turpmāk atjauninājumi ir automātiski. Sīkāka informācija: <a href="https://github.com/ic8tem/LIVETROPOVHF/wiki/Windows-7-e-8.1">Wiki – Windows 7 un 8.1</a>.</p>
+- Ja uz Windows 7 instalējāt 1.0.0 vai 1.0.1, manuāli lejupielādējiet <code>windows7</code> setup un instalējiet to pāri vecajai versijai. Iestatījumi un dati tiek saglabāti; turpmāk atjauninājumi ir automātiski. Sīkāka informācija: <a href="../../wiki/livetropovhf/Windows-7-e-8.1.html">Wiki – Windows 7 un 8.1</a>.</p>
 <h2>Automātiskā atjaunināšana</h2>
 <p>Ik pēc 30 minūtēm programma pārbauda jaunāko Release un, ja tas ir jaunāks, lejupielādē savai platformai paredzēto portatīvo pakotni un klusi aizstāj savus failus; jaunā versija sāk darboties nākamajā palaišanā. Iestatījumi, arhīvs, <code>Dati\</code> un <code>CALL3.TXT</code> nekad netiek skarti.</p>
 <h2>Dokumentācija</h2>
 <ul>
-<li><a href="https://github.com/ic8tem/LIVETROPOVHF/wiki">Wiki</a> – ātrais sākums, atmešanas kritēriji, kartes krāsas.</li>
+<li><a href="../../wiki/livetropovhf/index.html">Wiki</a> – ātrais sākums, atmešanas kritēriji, kartes krāsas.</li>
 <li><a href="https://github.com/ic8tem/LIVETROPOVHF/blob/main/CHANGELOG.md">CHANGELOG.md</a> – versiju vēsture.</li>
 <li>Programmā: cilnes <em>Funzionamento</em>, <em>Costruzione della mappa</em>, <em>Come si forma la tropo</em> (itāļu valodā, eksportējamas uz Word).</li>
 </ul>

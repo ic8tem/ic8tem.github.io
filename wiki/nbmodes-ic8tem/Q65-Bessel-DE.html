@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q65 Bessel DE – NBMODES-IC8TEM Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="NBMODES-IC8TEM Wiki: Q65 Bessel DE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel-DE.html">
+<meta property="og:title" content="Q65 Bessel DE – NBMODES-IC8TEM Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel-EN.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel-DE.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Q65-Bessel.html">Italiano</option><option value="Q65-Bessel-EN.html">English</option><option value="Q65-Bessel-DE.html" selected>Deutsch</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/nbmodes-ic8tem.html">NBMODES-IC8TEM</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<p><a href="Q65-Bessel.html">Italiano</a> · <a href="Q65-Bessel-EN.html">English</a> · Deutsch</p>
+<p>Für Nutzer von NBMODES-IC8TEM. Die Bessel-Metrik ist seit Version 1.14.0 im Programm. Die Messungen sind vom
+23.12.2026, der Text ist auf dem Stand vom 25.12.2026. Fassung mit Bildern: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-de.pdf">PDF</a>.</p>
+<h2 id="kurz-gesagt">Kurz gesagt</h2>
+<ul>
+<li>Sie ist eine zweite Art, die Q65-Töne auszuwerten. Sie hilft bei <strong>schwachen, schmalen</strong> Signalen von Stationen, <strong>die
+nicht als DX eingetragen sind</strong>.</li>
+<li>In Tests am Computer wurde mehr dekodiert: in Q65-60A bei −27 dB 188 von 200 Durchgängen statt 126.</li>
+<li>Ist das Signal durch Doppler verbreitert oder das DX-Rufzeichen schon eingetragen, ändert sich fast nichts.</li>
+<li>Sie kostet etwa <strong>28 % mehr Rechenzeit</strong> in Durchgängen, in denen nichts dekodiert wird.</li>
+<li>Sie ist <strong>ab Werk eingeschaltet</strong> und lässt sich mit einem Klick abschalten.</li>
+<li><strong>Sie wurde noch nicht im Funkbetrieb und noch nicht auf einem PC mit 2 Kernen getestet.</strong></li>
+</ul>
+<h2 id="1-q65-und-signale-die-breiter-werden">1. Q65 und Signale, die breiter werden</h2>
+<p>Q65 ist eine Betriebsart für sehr schwache Signale: EME, Scatter, Troposcatter, höhere Bänder. Sie verwendet 65 Töne:
+einer dient der Synchronisation, die anderen 64 tragen die Nachricht. Jede Aussendung hat 85 Symbole, 22 für die
+Synchronisation und 63 für Daten. Für jedes Symbol muss der Decoder herausfinden, welcher Ton gesendet wurde.</p>
+<p>Ein Ton wird schmal gesendet, kommt aber nicht immer schmal an. Der Mond hat eine unebene Oberfläche und bewegt sich von
+uns aus gesehen: Jeder Punkt wirft das Signal mit etwas anderer Dopplerverschiebung zurück. Bei Scatter ist es ähnlich,
+weil das Signal von vielen bewegten Punkten kommt. Die Energie des Tons verteilt sich so auf benachbarte Frequenzen: Das
+ist die <strong>Dopplerverbreiterung</strong> (Doppler Spread). Meist nimmt sie mit der Frequenz zu.</p>
+<p>In anderen Fällen bleibt das Signal fast stabil und schmal. Genau dann hilft die Bessel-Metrik.</p>
+<h2 id="2-was-sich-im-decoder-ändert">2. Was sich im Decoder ändert</h2>
+<p>Der Decoder teilt das Spektrum in schmale Abschnitte, die <em>Bins</em>, und misst in jedem die Energie. Dann gibt er für jedes
+Symbol jedem der 64 Töne eine Wahrscheinlichkeit. Die Regel, die aus Energien Wahrscheinlichkeiten macht, heißt
+<strong>Metrik</strong>.</p>
+<p><strong>Bisher: nur verbreiterte Signale.</strong> Der Decoder nimmt an, dass der Ton über mehrere Bins verteilt ist. Er addiert die
+Energien rund um jeden Ton, wobei die Mitte mehr zählt, und probiert nacheinander mehrere Breiten:</p>
+<blockquote>
+<p>Logarithmus der Wahrscheinlichkeit des Tons = Summe aus (Gewicht × Energie des Bins) / Rauschen</p>
+</blockquote>
+<p>Das passt, wenn das Signal wirklich breit ist. Ist es schmal, enthalten die seitlichen Bins nur Rauschen, und das
+Addieren verschlechtert die Auswertung. Ein Beispiel: Bei der Dekodiertiefe „Tief“ ist die kleinste probierte Breite in
+60A etwa 1,7 Hz, in 60D aber etwa 26 Hz. Das kann erklären, warum der Gewinn in 60D bei stabilem Signal so groß ist.</p>
+<p><strong>Jetzt: Zuerst wird der schmale Ton probiert.</strong> Die Bessel-Metrik betrachtet nur ein Bin pro Ton, das mittlere:</p>
+<blockquote>
+<p>Wahrscheinlichkeit des Tons ∝ I₀(C × Amplitude des Bins)</p>
+</blockquote>
+<ul>
+<li><strong>I₀</strong> ist die modifizierte Besselfunktion nullter Ordnung. Sie sagt, wie glaubwürdig die gemessene Amplitude ist, wenn
+in diesem Bin ein stabiler Ton plus Rauschen liegt, ohne die Phase des Tons zu kennen.</li>
+<li><strong>C</strong> hängt vom geschätzten Rauschen und von einem festen, für den Decoder gewählten Signal-Rausch-Verhältnis ab.</li>
+<li><strong>∝</strong> bedeutet „proportional zu“: Am Ende werden die 64 Wahrscheinlichkeiten so skaliert, dass ihre Summe 1 ist.</li>
+</ul>
+<p>Reicht die Bessel-Metrik nicht, macht der Decoder mit den üblichen Breiten weiter. Sie ist also ein <strong>zusätzlicher</strong>
+Versuch, kein Ersatz. Das gesendete Signal ändert sich nicht, und die Gegenstation braucht nichts Besonderes.</p>
+<p><strong>Das Zeichen (B).</strong> So dekodierte Zeilen tragen <strong>(B)</strong> nach dem Kürzel, zum Beispiel <code>q0 (B)</code>. Das heißt „mit der
+Bessel-Metrik gelesen“, nicht „nur dank ihr gelesen“: Weil sie zuerst probiert wird, erscheint das Zeichen auch bei
+starken Signalen, die schon vorher dekodiert wurden.</p>
+<p><strong>Wo sie nicht verwendet wird.</strong> Bei der Suche mit bekannten Rufzeichen (<code>q3</code>-Zeilen) und in den schmalen Fenstern von
+„Q65 Mehrfach-FTOL (schmale Fenster)“. Dort erscheint das Zeichen (B) nicht.</p>
+<h2 id="3-was-man-gewinnt">3. Was man gewinnt</h2>
+<p>Tests mit <strong>simulierten Signalen</strong> (Programm <code>q65sim</code>), 200 Dateien pro Zeile, <strong>ohne bekannte Rufzeichen</strong>. Die Zahlen
+geben an, wie viele der 200 Dateien dekodiert wurden.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Submodus und Signal</th>
+<th>dB</th>
+<th>Bisher</th>
+<th>Mit Bessel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60A, stabil</td>
+<td>−26</td>
+<td>200</td>
+<td>200</td>
+</tr>
+<tr>
+<td>60A, stabil</td>
+<td>−27</td>
+<td>126</td>
+<td><strong>188</strong></td>
+</tr>
+<tr>
+<td>60A, stabil</td>
+<td>−28</td>
+<td>20</td>
+<td><strong>87</strong></td>
+</tr>
+<tr>
+<td>60A, stabil</td>
+<td>−29</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>30A, stabil</td>
+<td>−25</td>
+<td>46</td>
+<td><strong>85</strong></td>
+</tr>
+<tr>
+<td>15A, stabil</td>
+<td>−22</td>
+<td>54</td>
+<td><strong>71</strong></td>
+</tr>
+<tr>
+<td>60B, stabil</td>
+<td>−27</td>
+<td>63</td>
+<td><strong>191</strong></td>
+</tr>
+<tr>
+<td>60D, stabil</td>
+<td>−25</td>
+<td>9</td>
+<td><strong>198</strong></td>
+</tr>
+<tr>
+<td>60B, Doppler 5 Hz</td>
+<td>−25</td>
+<td>167</td>
+<td>169</td>
+</tr>
+<tr>
+<td>60B, Doppler 5 Hz</td>
+<td>−26</td>
+<td>54</td>
+<td>54</td>
+</tr>
+<tr>
+<td>60D, Doppler 20 Hz</td>
+<td>−23</td>
+<td>174</td>
+<td>174</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Stabile, schmale Signale:</strong> etwa 0,6 dB in 60A, etwa 0,3 dB in 30A, etwa 1 dB oder mehr in 60B und 60D.</li>
+<li><strong>Durch Doppler verbreiterte Signale:</strong> kein nutzbarer Gewinn.</li>
+<li><strong>Mit bekannten Rufzeichen:</strong> gleiche Ergebnisse, denn dort arbeitet schon die <code>q3</code>-Suche.</li>
+<li><strong>Verlorene Dekodierungen:</strong> keine, an keinem Messpunkt.</li>
+<li><strong>Falsche Zeilen:</strong> keine in drei Tests mit je 1000 Durchgängen nur mit Rauschen, weder bisher noch mit Bessel. Null von
+1000 heißt nicht „nie“, sondern weniger als etwa 3 von 1000.</li>
+</ul>
+<p>Bei EME hilft sie also, wenn die Verbreiterung klein ist und die Gegenstation nicht als DX eingetragen ist.</p>
+<h2 id="4-was-sie-kostet">4. Was sie kostet</h2>
+<p>Rechenzeit für einen Durchgang <strong>nur mit Rauschen</strong>: Es gibt nichts zu lesen, also probiert der Decoder alle Wege.
+Mittelwert über 1000 Durchgänge auf dem Entwicklungs-PC, mit einem Thread und Dekodiertiefe „Tief“:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Fall</th>
+<th>Bisher</th>
+<th>Mit Bessel</th>
+<th>Mehr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60A, ohne Rufzeichen</td>
+<td>2599 ms</td>
+<td>3340 ms</td>
+<td>etwa 28 %</td>
+</tr>
+<tr>
+<td>60A, mit Rufzeichen</td>
+<td>2964 ms</td>
+<td>3790 ms</td>
+<td>etwa 28 %</td>
+</tr>
+<tr>
+<td>60B, ohne Rufzeichen</td>
+<td>3096 ms</td>
+<td>3950 ms</td>
+<td>etwa 28 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Liest die Bessel-Metrik das Signal sofort, ist der Decoder <strong>früher</strong> fertig: in 60A bei −27 dB 656 statt 1851 ms.</li>
+<li>Am längsten dauerte ein Durchgang in 60A bei −28 dB: Das Maximum steigt von 8,3 auf 10,4 Sekunden.</li>
+<li>Der RAM-Bedarf bleibt nach Schätzung gleich.</li>
+<li>Auf einem langsamen PC dauert es länger. Das Programm nennt etwa 3 Sekunden mehr pro Durchgang: Das ist eine
+<strong>Schätzung</strong>, keine Messung.</li>
+</ul>
+<h2 id="5-ein--und-ausschalten">5. Ein- und Ausschalten</h2>
+<p><strong>☰ › Dekodieren › Q65 Bessel metric (narrow signals)</strong>, ganz unten im Menü. Mit Häkchen ist sie eingeschaltet. Der
+Menüpunkt ist noch nicht ins Deutsche übersetzt und erscheint deshalb auf Englisch.</p>
+<ul>
+<li>Nach Entscheidung von IC8TEM ist sie <strong>ab Werk eingeschaltet</strong>.</li>
+<li>Die Wahl gilt ab der nächsten Dekodierung, nur in Q65, und bleibt gespeichert.</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Empfehlung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normaler PC</td>
+<td>Eingeschaltet lassen.</td>
+</tr>
+<tr>
+<td>Langsamer PC, Dekodierungen kommen rechtzeitig</td>
+<td>Eingeschaltet lassen.</td>
+</tr>
+<tr>
+<td>Langsamer PC, Dekodierungen kommen zu spät</td>
+<td>Ausschalten, vor allem bei Durchgängen von 15 Sekunden.</td>
+</tr>
+<tr>
+<td>Nur Stationen, die schon als DX eingetragen sind</td>
+<td>Kann aus bleiben: Der Gewinn ist fast null.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="6-was-noch-nicht-getestet-wurde">6. Was noch nicht getestet wurde</h2>
+<ul>
+<li><strong>Im Funkbetrieb: nichts.</strong> Alle Zahlen stammen von simulierten Signalen. Seit 1.15.0 ist Q65 immer
+eingeschaltet, wie die anderen Betriebsarten: Rückmeldungen aus dem Funkbetrieb sind willkommen.</li>
+<li><strong>Auf einem PC mit 2 Kernen:</strong> keine Messung. Die 28 % stammen nur vom Entwicklungs-PC.</li>
+<li><strong>Mit eingeschalteter Mittelung mehrerer Perioden:</strong> keine Messung.</li>
+<li><strong>Durchgänge von 120 und 300 Sekunden, Submodi C und E:</strong> Dazu gibt es in den Notizen keine Messungen.</li>
+</ul>
+<p>Wer es im Funkbetrieb ausprobiert, schreibt bitte an <a href="mailto:ic8tem@gmail.com">ic8tem@gmail.com</a>, wie es gelaufen ist: mit Submodus, Band, Art der
+Verbindung, verwendetem PC und einigen Zeilen mit und ohne (B).</p>
+<h2 id="7-quellen-und-dank">7. Quellen und Dank</h2>
+<ul>
+<li><strong>Q65:</strong> K1JT, G4WJS, K9AN und Nico Palermo IV3NWV, aus dem Projekt WSJT-X. QRA-Code und -Decoder stammen von IV3NWV
+(GPLv3).</li>
+<li><strong>Die Bessel-Funktion</strong> war schon im Q65-Code von IV3NWV enthalten, der mit WSJT-X kam, aber unser Decoder nutzte sie
+nicht.</li>
+<li><strong>Die Idee, sie zuerst zu probieren,</strong> wurde im Programm Aurora von IU3WJQ gesehen (GPLv3).</li>
+<li><strong>Die Anbindung an den Decoder, der Menüpunkt und das Zeichen (B)</strong> stammen von NBMODES. Aus Aurora oder mfsk-core wurde
+kein Code kopiert.</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Fundstelle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bessel-Metrik</td>
+<td><code>lib/qra/q65/qracodes.c</code> (<code>qra_mfskbesselmetric</code>), <code>lib/qra/q65/q65_subs.c</code> (<code>q65_codec_intrinsics_narrow</code>)</td>
+</tr>
+<tr>
+<td>Metrik für verbreiterte Signale</td>
+<td><code>lib/qra/q65/q65.c</code> (<code>q65_intrinsics_fastfading</code>)</td>
+</tr>
+<tr>
+<td>Reihenfolge der Versuche und Breiten</td>
+<td><code>lib/qra/q65/q65.f90</code>, <code>lib/qra/q65/q65_loops.f90</code>, <code>lib/q65_decode.f90</code></td>
+</tr>
+<tr>
+<td>Töne und Symbole</td>
+<td><code>docs/DECODIFICA-MODI.md</code>, Kapitel 5 (auf Italienisch)</td>
+</tr>
+<tr>
+<td>Wichtigste Messungen und Entscheidung</td>
+<td><code>docs/REQUISITI-IC8TEM.md</code>, Punkt 716 (auf Italienisch)</td>
+</tr>
+<tr>
+<td>Vollständige Tabellen und Zeiten</td>
+<td>Übergabenotiz zu Punkt 716, 23.12.2026 (nicht im Repository)</td>
+</tr>
+<tr>
+<td>Schätzung für den langsamen PC</td>
+<td><code>widgets/NbmCpuLoadCatalog.cpp</code>, Eintrag <code>q65_bessel</code></td>
+</tr>
+<tr>
+<td>Commits</td>
+<td><code>4d9d0c3b0</code>, <code>9323abfb8</code>, <code>0068eafdd</code></td>
+</tr>
+</tbody>
+</table></div>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/wiki/Q65-Bessel-DE">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="NBMODES-IC8TEM Wiki"><strong>NBMODES-IC8TEM Wiki</strong><ul><li><a href="index.html" lang="it">NBMODES-IC8TEM</a></li><li><a href="Q65-Bessel-DE.html" aria-current=page>Q65 Bessel DE</a></li><li><a href="Optimizations.html" lang="en">Optimizations</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

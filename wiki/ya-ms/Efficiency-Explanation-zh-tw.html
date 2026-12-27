@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-tw" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>效率計算說明 – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: 效率計算說明">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh-tw.html">
+<meta property="og:title" content="效率計算說明 – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../zh-tw/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../zh-tw/#news">最新消息</a>
+    <a href="../../zh-tw/#programmi">程式</a>
+    <a href="../../zh-tw/#download">Download</a>
+    <a href="../../zh-tw/#video">影片</a>
+    <a href="../../zh-tw/#contatti">聯絡</a>
+  </nav>
+  <select class="langsel temasel" aria-label="配色" title="配色"><option value="notte">夜間</option><option value="nero">黑色</option><option value="blu">藍色</option><option value="verde">綠色</option><option value="viola">紫色</option><option value="chiaro">淺色</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Explanation-it.html">Italiano</option><option value="Efficiency-Explanation.html">English</option><option value="Efficiency-Explanation-fr.html">Français</option><option value="Efficiency-Explanation-de.html">Deutsch</option><option value="Efficiency-Explanation-es.html">Español</option><option value="Efficiency-Explanation-pt.html">Português</option><option value="Efficiency-Explanation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Explanation-hi.html">हिन्दी</option><option value="Efficiency-Explanation-ja.html">日本語</option><option value="Efficiency-Explanation-zh.html">中文</option><option value="Efficiency-Explanation-zh-tw.html" selected>繁體中文</option><option value="Efficiency-Explanation-id.html">Bahasa Indonesia</option><option value="Efficiency-Explanation-ru.html">Русский</option><option value="Efficiency-Explanation-uk.html">Українська</option><option value="Efficiency-Explanation-pl.html">Polski</option><option value="Efficiency-Explanation-cs.html">Čeština</option><option value="Efficiency-Explanation-hu.html">Magyar</option><option value="Efficiency-Explanation-ro.html">Română</option><option value="Efficiency-Explanation-el.html">Ελληνικά</option><option value="Efficiency-Explanation-nl.html">Nederlands</option><option value="Efficiency-Explanation-sv.html">Svenska</option><option value="Efficiency-Explanation-da.html">Dansk</option><option value="Efficiency-Explanation-nb.html">Norsk bokmål</option><option value="Efficiency-Explanation-is.html">Íslenska</option><option value="Efficiency-Explanation-et.html">Eesti</option><option value="Efficiency-Explanation-lv.html">Latviešu</option><option value="Efficiency-Explanation-lt.html">Lietuvių</option><option value="Efficiency-Explanation-tr.html">Türkçe</option><option value="Efficiency-Explanation-ar.html">العربية</option><option value="Efficiency-Explanation-he.html">עברית</option><option value="Efficiency-Explanation-ur.html">اردو</option><option value="Efficiency-Explanation-bn.html">বাংলা</option><option value="Efficiency-Explanation-th.html">ไทย</option><option value="Efficiency-Explanation-ko.html">한국어</option><option value="Efficiency-Explanation-tl.html">Tagalog</option><option value="Efficiency-Explanation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../zh-tw/">首頁</a> › <a href="../../zh-tw/#programmi">程式</a> › <a href="../../zh-tw/programs/ya-ms.html">YA-MS</a> › <a href="Home-zh-tw.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="效率計算說明">效率計算說明</h1>
+<p><em>分頁：技術文件 › 效率計算說明。</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-3_3.png" alt="效率計算說明"></a></p>
+<p>一份技術文件 <em>"Come YA-MS calcola l'efficienza di uno sciame"</em>（YA-MS 如何計算流星雨的效率），在程式內以淺色頁面顯示。它<strong>逐步</strong>說明效率是如何得出的，並對每一步說明其<strong>出處</strong>。程式以<strong>介面語言</strong>（全部 36 種語言）顯示該文件，計算手冊亦然；本 wiki 也在<a href="Efficiency-Calculation-zh-tw.html#%e6%a8%a1%e5%9e%8b">效率計算</a>和<a href="Geometry-and-Path-Loss-zh-tw.html">幾何與路徑損耗</a>中提供了其內容。</p>
+<h2 id="標籤">標籤</h2>
+<p>每一步都帶有一個彩色標籤：</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>標籤</th>
+<th>顏色</th>
+<th>含義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FONTE</strong>（來源）</td>
+<td>藍色</td>
+<td>該步驟採用了所引用的來源；方括號中的數字對應文末的來源清單</td>
+</tr>
+<tr>
+<td><strong>RILIEVO</strong>（驗證）</td>
+<td>綠色</td>
+<td>程式與來源之間的比較及其結果</td>
+</tr>
+<tr>
+<td><strong>SCELTA</strong>（選擇）</td>
+<td>橘色</td>
+<td>程式自己的選擇，並非取自某個來源：有待實際上線經驗檢驗</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="章節">章節</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>章節</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 引言</td>
+<td>目的、標籤、效率的含義（OH5IY、MCG_MS；YA-MS 使用實際路徑）</td>
+</tr>
+<tr>
+<td>2. 反射發生在哪裡：E 層</td>
+<td>餘跡位於 80–120 km；餘跡高度 = Collm 直方圖的眾數（驗證：2026 年 11 月 5 日為 89.5 km）</td>
+</tr>
+<tr>
+<td>3. 路徑幾何</td>
+<td>地球與中點；天線仰角（文章公式）；公共區域及其邊界；Hot A / Hot B；天線波瓣（VE7BQH, DL6WU、Kraus、W4RNL）</td>
+</tr>
+<tr>
+<td>4. 流星雨的輻射點</td>
+<td>輻射點位置（IMO 2026/2027）、峰值日期（IMO 或太陽黃經）、活動曲線</td>
+</tr>
+<tr>
+<td>5. 反射條件</td>
+<td>鏡面反射（McKinley）、高斯容差 0.05 rad、最佳指向（SM6FHZ）、DH9GCD 公式</td>
+</tr>
+<tr>
+<td>6. 從單個點到效率</td>
+<td>每 15 km 一個反射點、各點權重、百分比；與 QTFGUI（DJ5HG）的比較</td>
+</tr>
+<tr>
+<td>7. 解讀結果</td>
+<td>A / B 側、路徑指數、輻射點顏色、PREV 區域、從天線看出去的剖面</td>
+</tr>
+<tr>
+<td>8. 工作頻率與路徑損耗</td>
+<td>λ³ / λ² 規則、從雷達到業餘頻段、路徑損耗參考值</td>
+</tr>
+<tr>
+<td>9. 已知限制</td>
+<td>僅限欠密餘跡、等向性天線（方位上；垂直場型可選）、工作值</td>
+</tr>
+<tr>
+<td>10. 來源</td>
+<td>17 個編號來源</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="按鈕">按鈕</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>按鈕</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>匯出為 Word (.docx)...</strong></td>
+<td>將 <code>data/efficienza_spiegazione.docx</code> 的副本儲存到您選擇的位置（建議檔名 <em>YA-MS - calcolo dell'efficienza.docx</em>）</td>
+</tr>
+<tr>
+<td><strong>在 Word 中開啟</strong></td>
+<td>用 Word 文件的預設程式（Word、LibreOffice 等）開啟同一個 <code>.docx</code></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="檔案">檔案</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>檔案</th>
+<th>內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/efficienza_spiegazione.txt</code></td>
+<td>分頁中顯示的文字，每行一個區塊（<code>TITLE</code>、<code>SUB</code>、<code>H1</code>、<code>H2</code>、<code>P</code>、`TAG</td>
+</tr>
+<tr>
+<td><code>data/efficienza_spiegazione.docx</code></td>
+<td>Word 版本</td>
+</tr>
+<tr>
+<td><code>data/spiegazione/efficienza_spiegazione_&lt;code&gt;.txt</code> / <code>.docx</code></td>
+<td>同一文件的其他 35 種語言版本（例如 <code>_en</code>、<code>_de</code>、<code>_pt-br</code>）</td>
+</tr>
+<tr>
+<td><code>doc/YA-MS_manuale_calcoli.docx</code></td>
+<td><strong>計算手冊</strong>（義大利文）：全部公式（Word 方程式編輯器），附編號及出處</td>
+</tr>
+<tr>
+<td><code>doc/manuali/YA-MS_manuale_calcoli_&lt;code&gt;.docx</code></td>
+<td>其他 35 種語言的計算手冊</td>
+</tr>
+</tbody>
+</table></div>
+<p>這兩份文件透過 <code>tools/build_spiegazione.py data [code]</code> 和 <code>node tools/build_manuale.js &lt;file.docx&gt; [code]</code> 從原始碼重新產生；翻譯位於 <code>tools/traduzioni_doc/</code>（<code>tools/build_documenti.sh</code> 會重建所有語言）。</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Explanation-zh-tw">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-zh-tw.html">YA-MS – 流星散射預報與流星雨效率即時計算</a></li><li><a href="Installation-zh-tw.html">安裝</a></li><li><a href="Getting-Started-zh-tw.html">入門</a></li><li><a href="Video-zh-tw.html">介紹影片</a></li><li><a href="Live-Traffic-zh-tw.html">即時通訊</a></li><li><a href="Radar-Flux-zh-tw.html">雷達流量</a></li><li><a href="GRAVES-Radar-zh-tw.html">GRAVES 雷達</a></li><li><a href="Data-Collection-zh-tw.html">資料收集</a></li><li><a href="Sky-View-zh-tw.html">天穹</a></li><li><a href="Geometry-and-Path-Loss-zh-tw.html">幾何與路徑損耗</a></li><li><a href="Efficiency-Calculation-zh-tw.html">效率計算</a></li><li><a href="Experimental-Forecasts-zh-tw.html">試驗性預報</a></li><li><a href="Live-Showers-zh-tw.html">即時流星雨</a></li><li><a href="Showers-zh-tw.html">流星雨</a></li><li><a href="Grid-Square-Map-zh-tw.html">方格地圖</a></li><li><a href="Sources-zh-tw.html">來源</a></li><li><a href="European-Radar-Map-zh-tw.html">歐洲雷達地圖</a></li><li><a href="Efficiency-Explanation-zh-tw.html" aria-current=page>效率計算說明</a></li><li><a href="Settings-and-Data-Folder-zh-tw.html">設定與資料資料夾</a></li><li><a href="Troubleshooting-FAQ-zh-tw.html">疑難排解與常見問題</a></li><li><a href="Operating-Links-zh-tw.html">實用連結</a></li><li><a href="Credits-and-Thanks-zh-tw.html">致謝</a></li><li><a href="Contributing-and-Contacts-zh-tw.html">參與貢獻與聯絡方式</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook 社團</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../zh-tw/privacy.html">隱私權與 Cookie</a><button type="button" class="cambia-consenso">變更 Cookie 選擇</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">可以統計造訪次數嗎?</strong><p>透過 Google Analytics 的 Cookie,我可以了解造訪來自哪些國家,以及哪些程式被下載。只有在您同意後才會啟用。如果拒絕,網站和下載同樣正常使用。 <a href="../../zh-tw/privacy.html">隱私權與 Cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">拒絕</button><button type="button" id="consenso-si">同意</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

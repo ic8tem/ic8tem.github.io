@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hatékonyság-számítás – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Hatékonyság-számítás">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<meta property="og:title" content="Hatékonyság-számítás – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../hu/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../hu/#news">Hírek</a>
+    <a href="../../hu/#programmi">Programok</a>
+    <a href="../../hu/#download">Download</a>
+    <a href="../../hu/#video">Videók</a>
+    <a href="../../hu/#contatti">Kapcsolat</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Színek" title="Színek"><option value="notte">Éjszaka</option><option value="nero">Fekete</option><option value="blu">Kék</option><option value="verde">Zöld</option><option value="viola">Lila</option><option value="chiaro">Világos</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html" selected>Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html">Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../hu/">Kezdőlap</a> › <a href="../../hu/#programmi">Programok</a> › <a href="../../hu/programs/ya-ms.html">YA-MS</a> › <a href="Home-hu.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="hatékonyság-számítás">Hatékonyság-számítás</h1>
+<p><em>Fül: Előrejelzés-számítás › Hatékonyság-számítás.</em></p>
+<p><strong>Beállítások › Hatékonysági beállítások</strong>: Ezek a beállítások a program minden hatékonysági számítására érvényesek: 24 órás táblázat és grafikon, áttekintő mezők, előrejelzések és ellenőrzés a spotokon.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Hatékonyság-számítás"></a></p>
+<p>Egy raj <strong>hatékonysága</strong> százalékban fejezi ki, mennyire teszi lehetővé a radiáns helyzete a reflexiókat az <strong>Ön</strong> útvonalán. A fogalom Ilkka <strong>OH5IY</strong>-tól (MS-Soft) származik, és a Cerrotta–Sartori-cikk is átveszi: a hatékonyság csúcsa nem esik egybe a vizuális csúccsal (ZHR), mert attól függ, hol van a radiáns a két állomáshoz képest. A DL5MCG-féle MCG_MS ugyanezt az elvet négy rögzített irányra alkalmazza; a YA-MS a két lokátor közötti <strong>valós útvonalra</strong> számítja.</p>
+<p>Ez a fül óránként mutatja a hatékonyságot az <em>Számítás dátuma (UTC)</em> mezőben választott napra (az értékek minden óra felénél érvényesek).</p>
+<h2 id="áttekintő-kártyák">Áttekintő kártyák</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kártya</th>
+<th>Tartalom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A NAP LEGJOBB IDŐPONTJA</strong></td>
+<td>A legnagyobb útvonalindexű óra, az index és a túlsúlyban lévő oldal (A/B a %-ával)</td>
+</tr>
+<tr>
+<td><strong>LEGKEDVEZŐBB RAJ</strong></td>
+<td>A nap legnagyobb ZHR × hatékonyság értékű raja, hatékonysága, órája és oldala, valamint a <strong>legjobb irány</strong> (radiáns azimutja +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>MOST · 1, 3, 6, 12 ÉS 24 ÓRA MÚLVA</strong></td>
+<td>minden időtávra az ott kezdődő óra átlaga (négy minta): útvonalindex, domináns oldal, a legtöbbet hozzájáruló raj és, ha van radaradat, a kísérleti előrejelzés óránkénti visszaverődései. A MOST dobozban radaradat nélkül az ajánlott Hot jelenik meg. Percenként frissül.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ezek a dobozok az idősor alatti sávban vannak, a fülek fölött, mindig láthatók, összecsukott parancssorokkal is: balra a választott nap két doboza, aztán a hat előrejelzési időtáv, amelyek mosttól indulnak.</p>
+<p>A kártyák alatti sáv elmagyarázza az A és B betűket (lásd lent).</p>
+<h2 id="grafikon">Grafikon</h2>
+<p><em>Óránkénti hatékonyság … számára, … napon (UTC, az értékek az óra felénél).</em> Legfeljebb öt rajra: a hatékonyság %-ban folytonos vonallal, a DH9GCD-képlet azonos színű pontozott vonallal; az <strong>útvonalindex</strong> kék oszlopokkal a jobb oldali skálán.</p>
+<h2 id="óránkénti-táblázat">Óránkénti táblázat</h2>
+<p>Az adott napon aktív rajonként egy sor (ZHR szerint rendezve), 24 oszlop az órákhoz (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Cella</th>
+<th>Jelentés</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>hatékonyság 63 %, a legtöbb reflexió az <strong>A</strong> oldalról</td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>hatékonyság 41 %, <strong>B</strong> oldal</td>
+</tr>
+<tr>
+<td>üres</td>
+<td>1 % alatti hatékonyság</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>a radiáns abban az órában az Ön állomásáról nézve <strong>70° felett</strong> van (túl magasan)</td>
+</tr>
+<tr>
+<td>sárga szöveg</td>
+<td>hatékonyság ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>balra</strong> az Ön állomásától a DX-állomás felé nézve (Hot A zóna); <strong>B</strong> = <strong>jobbra</strong> (Hot B zóna). Érdemes az antennát <strong>10–30°-kal e felé az oldal felé</strong> fordítani (oldalszórás, Cerrotta–Sartori-cikk).</li>
+<li><strong>Világoskék sorok</strong> (<em>DH9GCD %</em>, minden raj alatt): a DH9GCD-képlet, összehasonlításként.</li>
+<li><strong>Σ sor</strong>: <em>Útvonalindex (ZHR×hat.)</em>.</li>
+<li><strong>Narancs sor</strong> (<em>Előrejelzés … MHz (refl./óra)</em>): a kísérleti előrejelzés azokra az órákra, amelyekre létezik (ma és holnap egy része).</li>
+</ul>
+<h2 id="a-modell">A modell</h2>
+<p>Minden lépés megtalálható a <a href="Efficiency-Explanation-hu.html">számítási kézikönyvben</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, 5. fejezet). Röviden:</p>
+<p><strong>1. Tükrös reflexió.</strong> Egy nyom csak akkor juttatja el a jelet A-ból B-be, ha érinti azt az ellipszoidot, amelynek fókuszai A és B (McKinley 1961). Egy raj nyomai párhuzamosak a radiáns ŝ irányával (cikk; McKinley). Az E-réteg minden P pontjára, az állomások felé mutató egységvektorokkal:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Ugyanez a törvény áll DJ5HG QTFGUI programja és <em>„Die Geometrie von Meteorscatterverbindungen”</em> (2004) című írása mögött: a nyom egy olyan kúp mentén szór, amelynek tengelye maga a nyom, és csak a kúpon lévő vevő hallja. Ideális nyomnál a kúp fala nagyon vékony (több ezer hullámhossz hosszú sugárzó); a program a feltételt σ = 0,05 rad (kb. 3°) Gauss-tűréssel fogadja el, amely azt képviseli, amit az ideális kúp nem lát: a rajradiánsok szóródását (a GMN mérései szerint 0,3–1,4°), a szél által meghajlított nyomokat és véges hosszukat – <em>a program döntése</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Az egyes pontok súlya.</strong> Egy alulsűrű nyom teljesítménye (McKinley; ITU-R P.843, 3. egyenlet), φ = a szórási szög fele (85°-ra korlátozva, <em>döntés</em>), β = a nyom és az A-P-B terjedési sík által bezárt szög, p̂ = e sík egységnormálisa:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>„β szög a nyom és az útvonal között (teljes McKinley)” opció</strong> (alapértelmezésben bekapcsolva, óvatos beállítás). Bekapcsolva: a terjedési síkot keresztező nyomok 10–15 dB-lel kevesebbet érnek, mint a síkban fekvők, így egyetlen nyom sincs túlbecsülve. Kikapcsolva: minden nyomot úgy súlyoz, mintha a síkban feküdne (β = 0, cos²φ súllyal), ahogy az 1.6-os változatig. <em>Ellenőrzés:</em> egy 1000 km-es útvonalon β nélkül a legjobb radiánsazimut az útvonaltól 15°–90°-ra van a radiáns elevációjától függően (30°, ha a radiáns 30°-on van, merőleges, ha 60°-on), és a merőleges radiáns 30°-os elevációnál 67 %-ot ér; β-val a legjobb radiáns mindig az útvonal mentén van, a merőleges pedig 15 %-ra esik. β-val elvész az SM6FHZ / DH9GCD-féle legjobbirány-szabály; β opció marad, alapértelmezésben bekapcsolva, mert ez adja a legóvatosabb értékeket, kikapcsolása pedig visszahozza a szabályt.</p>
+<p>Egy pontot elérő meteorok száma arányos az ott mért radiánseleváció szinuszával (ŝ·û_P), ez ugyanaz a korrekció, amelyet az IMO a ZHR-nél használ.</p>
+<p><strong>„Hosszabb nyomok alacsony radiánsnál (DJ5HG)” opció</strong> (jelölőnégyzet a grafikon felett, alapértelmezésben kikapcsolva, súgóbuborékkal): DJ5HG megjegyzi, hogy alacsony radiánsnál kevesebb meteor esik egy km²-re, de a nyomok hosszabbak (akár 100 km hasznos hossz), és gyakrabban teljesítik a reflexiós törvényt. Bekapcsolt opciónál a súly min(sin El, 15/100) lesz: a hasznos rétegvastagság (15 km) osztva az eleváció szinuszával adja a nyomhosszt, 100 km-re korlátozva. Kb. 9° felett a két hatás kioltja egymást. Kikapcsolva a számítás óvatos marad.</p>
+<p>Előrejelzési stílus, ugyanabban a sorban: „Óvatos” (alapértelmezett: minden választás alacsonyan tartja a várakozást), „Merész” (minden választás a kedvező eset felé megy, mindig publikált forrásokkal) és „Vegyes…”, amely ablakot nyit a jelenségcsoportok szerinti választáshoz, és jelzi a kevéssé következetes keverékeket. A százalékok az útvonal legjobb irányához viszonyulnak a választott stílusban: különböző stílusok között a dB-t kell összevetni.</p>
+<p><strong>3. Összeg és százalék.</strong> Pontok 15 km-enként a nyomok magasságában, amelyeket mindkét állomás a horizont felett lát, a két antenna függőleges iránykarakterisztikájával súlyozva (<em>antenna iránykarakterisztika</em> jelölőnégyzet, alapértelmezésben bekapcsolva; kikapcsolva csak a nyaláb emelkedési szöge feletti pontok) (<em>választás</em>). 100 % a radiáns legkedvezőbb helyzete az adott útvonalra:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F-et útvonalanként egyszer számítja ki egy iránybeli rácson (azimut 5°-onként, eleváció 2,5°-onként), majd interpolál.</p>
+<p><strong>Hatékonyság dB-ben (DJ5HG-referencia).</strong> A százalék csak az adott útvonal legjobb radiánshelyzetéhez viszonyított. Különböző útvonalak összehasonlításához a program a hatékonyságot dB-ben is megadja DJ5HG rögzített referenciájához képest: 0 dB egy 1000 km-es, az egyenlítőt keresztező észak–déli útvonal maximuma, a radiánssal az égi egyenlítőn napéjegyenlőségkor, ugyanazzal a magassággal és súlyokkal számítva. DJ5HG értékeit 6 dB-nél pontosabbnak adja meg.</p>
+<p><strong>4. Oldal és index.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>A táblázatban szereplő betű a nagyobb arányú oldal. <em>A program döntései (kézikönyv, 32–33. egyenlet).</em></p>
+<h2 id="összehasonlítás-a-dh9gcd-képlettel">Összehasonlítás a DH9GCD-képlettel</h2>
+<p>A legjobb irány elsődleges forrásai Eshleman &amp; Mlodnosky és Meeks &amp; James (Proc. IRE, 1957), Hines (1955), valamint ennek kísérleti ellenőrzése Forsyth, Hines &amp; Vogan által (1955): csak a szórási szög felezőjére merőleges égbolt-félkörön lévő radiánsok hasznosak, a nyomok száma sin El-lel nő, és a felezőpont közelében a hasznos nyomok kb. H·tan El távolságra esnek oldalra, a radiánssal ellentétes oldalon. DJ5HG fenntartással él: <strong>alacsony</strong> radiánsnál, pontosan az útvonal mentén McKinley képlete erős jeleket ad (Hamburg–Narvik, Quadrantidák, kb. 19 UTC), így a „radiáns az útvonal irányában = szinte nulla” csak magas radiánsra érvényes; a program óvatos marad, és megjeleníti az <em>ALACSONY RADIÁNS AZ ÚTVONAL MENTÉN</em> figyelmeztetést.</p>
+<p>Független ellenőrzés: <strong>DH9GCD</strong> legjobbirány-képlete, <strong>DF5HC</strong> közlése szerint (DARC-konferencia, 2018. január) – nincs publikált elsődleges forrása –, ahol El és Az a radiáns Ön állomásáról látott elevációja és azimutja, P pedig a DX-állomás azimutja:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Akkor maximális, ha a radiáns 45°-on van és merőleges az útvonalra. DF5HC 20° alatt túl alacsonynak, <strong>70° felett túl magasnak</strong> tartja a radiánst: ezek az órák ↑ jelet kapnak a táblázatban és figyelmeztetést az <a href="Sky-View-hu.html#figyelmeztet%c3%a9sek">Égbolt-kupolán</a>. A képlet nem veszi figyelembe a távolságot és a magasságokat, de jó viszonyítási alap.</p>
+<h2 id="ellenőrzések">Ellenőrzések</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Ellenőrzés</th>
+<th>Eredmény</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SM6FHZ-szabály (VUSHF 2025): a legjobb útvonal merőleges a radiáns azimutjára, irány = radiáns az. ±90°, tűrés ±40–50°</td>
+<td>A modell reprodukálja; ha a radiáns az útvonal irányában és magasan az égen van, a hatékonyság szinte nulla</td>
+</tr>
+<tr>
+<td>DJ5HG QTFGUI programja, Hamburg JO53IM – Barcelona, Quadrantidák, január 4. (a kézikönyvében szereplő példa)</td>
+<td>QTFGUI: 07:00 irány 252°, −8 dB; 08:00 nincs reflexiós zóna; 09:00 irány 168°, −4 dB. YA-MS (magasság 102 km, mint a QTFGUI-nál): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Mindhárom módszer látja a 08:00-s lyukat, amikor a radiáns szinte a zenitben van</td>
+</tr>
+<tr>
+<td>DJ5HG görbéi (<em>Die Geometrie…</em>, 8–9. ábra: Hamburgból és Münchenből, Quadrantidák, január 4.; a grafikonról leolvasva, kb. ±0,5 dB és ±15 perc) a <code>--prova-dj5hg</code> automatikus teszttel összevetve (óránként egy érték)</td>
+<td>Időzítés: a zenitközeli radiánshoz tartozó lyuk ugyanazokra az órákra esik (Barcelona 07:30–08:30 vs. 07–09; Szófia 06:36–07:48 vs. 07–08; Narvik 07–08:30 vs. 07–09); Moszkva mindkettőnél zárva van 03–10 között, Hamburgból kb. 02:30-ig, Münchenből kb. 00:30-ig nyitva, ahogy DJ5HG írja. Irányok: 2–10° eltérés. Szintek és alak 102 km-en (átlagos és RMS-eltérés a görbéktől): β és hosszabb nyomok nélkül −1,6 / 4,0 dB; hosszabb nyomokkal +1,1 / 4,6 dB; β-val −5,4 / 6,2 dB, de a legjobb alakkal (3,0 dB az átlag levonása után, szemben a 3,6-del): megjelennek az alacsony radiánshoz tartozó mély minimumok (Barcelona −15,6 dB 17-kor vs. −16 dB 19:36-kor; Szófia −18,5 dB 20-kor vs. −14 dB). β és hosszabb nyomok (<em>DJ5HG szerint</em>) −2,2 / 4,7 dB; az óvatos beállítás (radarmagasság 89,5 km, β bekapcsolva, hosszabb nyomok nélkül) −6,9 / 7,6 dB, alak 3,3 dB. β nélkül a YA-MS alig mutatja a minimumot alacsony, az útvonallal szinte egy irányba eső radiánsnál (−8,6 és −10,4 dB): ez éppen DJ5HG saját fenntartása, innen a figyelmeztetés</td>
+</tr>
+<tr>
+<td>Mintavételezés 5 km-enként 15 km helyett</td>
+<td>a százalékok kevesebb mint 0,3 ponttal változnak</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Az MS-Soft 5.2 dokumentációja OH5IY hatékonyságát csak alulsűrű nyomokra vonatkozó relatív indexként definiálja, két tényezővel (radiánseleváció, legjobb kb. 45°, és az útvonallal bezárt szög, legjobb 90°), túlsűrű nyomokra pedig kézzel 20 %-ra emelt minimummal; a képlet nem publikus. Az MCG_MS négy rögzített irányra, a DX-lokátorral pedig a valós útvonalra számítja. A modell csak alulsűrű nyomokat vesz figyelembe, izotróp antennákkal; a túlsűrű kitörések és a sporadikus háttér nem szerepelnek a hatékonyságban (a sporadikus hátteret a radarfluxus képviseli). Az 1.8.1 óta bekapcsolt «antenna iránykarakterisztika» jelölőnégyzettel az antennák függőleges iránykarakterisztikáját is alkalmazza; azimutban az antennák izotropok maradnak.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-hu">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-hu.html">YA-MS – meteorszórás-előrejelzés és a meteorrajok élő hatékonysága</a></li><li><a href="Installation-hu.html">Telepítés</a></li><li><a href="Getting-Started-hu.html">Első lépések</a></li><li><a href="Video-hu.html">Bemutató videó</a></li><li><a href="Live-Traffic-hu.html">Élő forgalom</a></li><li><a href="Radar-Flux-hu.html">Radarfluxus</a></li><li><a href="GRAVES-Radar-hu.html">GRAVES-radar</a></li><li><a href="Data-Collection-hu.html">Adatgyűjtés</a></li><li><a href="Sky-View-hu.html">Égbolt-kupola</a></li><li><a href="Geometry-and-Path-Loss-hu.html">Geometria és útcsillapítás</a></li><li><a href="Efficiency-Calculation-hu.html" aria-current=page>Hatékonyság-számítás</a></li><li><a href="Experimental-Forecasts-hu.html">Kísérleti előrejelzések</a></li><li><a href="Live-Showers-hu.html">Élő rajok</a></li><li><a href="Showers-hu.html">Meteorrajok</a></li><li><a href="Grid-Square-Map-hu.html">Lokátornégyzet-térkép</a></li><li><a href="Sources-hu.html">Források</a></li><li><a href="European-Radar-Map-hu.html">Európai radarok térképe</a></li><li><a href="Efficiency-Explanation-hu.html">A hatásfok számításának magyarázata</a></li><li><a href="Settings-and-Data-Folder-hu.html">Beállítások és adatmappa</a></li><li><a href="Troubleshooting-FAQ-hu.html">Hibaelhárítás és GYIK</a></li><li><a href="Operating-Links-hu.html">Hasznos linkek</a></li><li><a href="Credits-and-Thanks-hu.html">Közreműködők és köszönetnyilvánítás</a></li><li><a href="Contributing-and-Contacts-hu.html">Közreműködés és kapcsolat</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-csoport</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../hu/privacy.html">Adatvédelem és sütik</a><button type="button" class="cambia-consenso">Sütibeállítás módosítása</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Megszámolhatom a látogatásokat?</strong><p>A Google Analytics sütijeivel látom, mely országokból érkeznek a látogatások, és mely programokat töltik le. Csak akkor kapcsolom be őket, ha elfogadod. Ha elutasítod, az oldal és a letöltések ugyanúgy működnek. <a href="../../hu/privacy.html">Adatvédelem és sütik</a></p></div><div class="scelte"><button type="button" id="consenso-no">Elutasítom</button><button type="button" id="consenso-si">Elfogadom</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

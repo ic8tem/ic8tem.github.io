@@ -51,7 +51,8 @@
 <link rel="alternate" hreflang="af" href="https://ic8tem.github.io/af/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../assets/site.css?v=16">
+<script src="../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../assets/site.css?v=17">
 </head>
 <body>
 
@@ -65,6 +66,7 @@
     <a href="#video">Videók</a>
     <a href="#contatti">Kapcsolat</a>
   </nav>
+  <select class="langsel temasel" aria-label="Színek" title="Színek"><option value="notte">Éjszaka</option><option value="nero">Fekete</option><option value="blu">Kék</option><option value="verde">Zöld</option><option value="viola">Lila</option><option value="chiaro">Világos</option></select>
   <select class="langsel" aria-label="Language" onchange="pickLang(this.value)"><option value="it">Italiano</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="pt-br">Português (Brasil)</option><option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="zh">中文</option><option value="zh-tw">繁體中文</option><option value="id">Bahasa Indonesia</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="pl">Polski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="hu" selected>Magyar</option><option value="ro">Română</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="nb">Norsk bokmål</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="he">עברית</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="th">ไทย</option><option value="ko">한국어</option><option value="tl">Tagalog</option><option value="af">Afrikaans</option></select>
 </div></header>
 
@@ -152,7 +154,7 @@
         <div class="tag">Yet Another NEC <span class="ver">1.12.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>NEC-2 antennaszimulátor rádióamatőröknek: huzalantennák, dipólok és csapdák, rövidhullámú irányantennák, vételi antennák, URH Yagik, antennarendszerek és G/T, optimalizáló, valós terep. Megnyitja a NEC2, MMANA, AutoEZ/MultiNEC és EZNEC fájlokat. 32 leckés videótanfolyam.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/ya-nec.html">Teljes leírás</a><a href="?p=YA-NEC#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">Videótanfolyam (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">Videótanfolyam (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Felhasználói kézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Számítási és forráskézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Hivatkozások (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-nec.html">Teljes leírás</a><a href="?p=YA-NEC#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-hu.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">Videótanfolyam (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">Videótanfolyam (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Felhasználói kézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Számítási és forráskézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Hivatkozások (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
@@ -162,7 +164,7 @@
         <div class="tag">Keskenysávú digitális üzemmódok (FT8, FT4, MSK144, FSK441) <span class="ver">1.16.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
         <p>Keskenysávú digitális üzemmódok, a WSJT-X 3.3 módosított változata (nem a hivatalos WSJT-X): FT8/FT4 késői dekódolási menettel és könnyű neurális hálókkal, kétmotoros MSK144, FSK441 a gyenge pingek összegzésével, JT6M, ISCAT és JTMS; vétel SDR-ről (SDRplay, IC-7610 I/Q, TCI, ExtIO). Régi gépeken is fut: Windows 7, 4 GB RAM, 2 mag. GPLv3 licenc.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/nbmodes-ic8tem.html">Teljes leírás</a><a href="?p=NBMODES-IC8TEM#download">Minden fájl</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-hu.pdf">📄 Felhasználói kézikönyv (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce kézikönyv (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Hogyan dekódolja az üzemmódokat (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/nbmodes-ic8tem.html">Teljes leírás</a><a href="?p=NBMODES-IC8TEM#download">Minden fájl</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-hu.pdf">📄 Felhasználói kézikönyv (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce kézikönyv (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Hogyan dekódolja az üzemmódokat (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Mi a Bessel-metrika a Q65-ben (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
@@ -172,7 +174,7 @@
         <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
         <p>Meteorszórás 50–432 MHz: előrejelzések és a meteorrajok élő hatékonysága az ön útvonalán, melyik raj működik épp, legjobb irányok (Hot A / Hot B), útvonal-geometria és veszteségek, élő meteorradar-adatok, MS spotok a PSKReporterből, négyzettérkép, műszaki dokumentumok.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/ya-ms.html">Teljes leírás</a><a href="?p=YA-MS#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-ms.html">Teljes leírás</a><a href="?p=YA-MS#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-hu.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ping" data-b0="1" data-b1="7">
@@ -192,7 +194,7 @@
         <div class="tag">Yet Another EME Calc <span class="ver">1.9.23</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
         <p>Tervezze meg EME-összeköttetéseit: a Hold helyzete az ön lokátorából és közös ablakok a DX-állomással, Doppler és frekvenciakorrekció, degradáció (DGRD), linkbudget Yagikhoz és parabolákhoz, ég- és napzaj. „Az én horizontom”: a valós tereprofilja magassági adatokból, a Hold útjával és a pontos idővel, amikor az akadályai mögött felkel és lenyugszik. 38 nyelv.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/yaec.html">Teljes leírás</a><a href="?p=YAEC#download">Minden fájl</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">Kézikönyvek és tippek</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/yaec.html">Teljes leírás</a><a href="?p=YAEC#download">Minden fájl</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="../wiki/yaec/index.html">📖 Wiki</a><a href="../wiki/yaec/Manuals.html">Kézikönyvek és tippek</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-e-layer-analyzer" data-b0="1" data-b1="5">
@@ -202,7 +204,7 @@
         <div class="tag">URH terjedés az E-rétegen át <span class="ver">0.9.5</span> <span class="bbadge">28 → 144 MHz</span></div>
         <p>Sporadikus E (többugrásos és interkontinentális is), FAI, meteorszórás (beépített YA-MS-sel) és rádiós sarki fény; élő GIRO-ionoszondák és Es-felhők időben. 38 nyelv, magától frissül.</p>
         <div class="dl"><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=E-LAYER-ANALYZER#download">Minden rendszer (kísérleti FreeBSD is)</a></div>
-        <div class="links"><a href="programs/e-layer-analyzer.html">Teljes leírás</a><a href="?p=E-LAYER-ANALYZER#download">Minden fájl</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/e-layer-analyzer.html">Teljes leírás</a><a href="?p=E-LAYER-ANALYZER#download">Minden fájl</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-hu.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
@@ -212,7 +214,7 @@
         <div class="tag">Rövidhullámú rádió távvezérlése <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
         <p>Rövidhullámú rádió távvezérlése interneten: kétirányú, AES-256-tal titkosított hang, CAT Hamlibbel vagy TCI-vel, PTT, CW-billentyűző és -dekóder, digitális üzemmódok a kliensen, elérés telefonos böngészőből is. Egy program mindkét gépre: szerver (a rádiónál) és kliens (az operátornál).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/ip-trx-ctrl.html">Teljes leírás</a><a href="?p=IP-TRX-CTRL#download">Minden fájl</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ip-trx-ctrl.html">Teljes leírás</a><a href="?p=IP-TRX-CTRL#download">Minden fájl</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-livetropovhf" data-b0="5" data-b1="11">
@@ -222,7 +224,7 @@
         <div class="tag">Live VHF/UHF tropo <span class="ver">1.8.3</span> <span class="bbadge">144 MHz → 10 GHz</span></div>
         <p>Élő troposzferikus URH-terjedés 144 MHz-től felfelé: Hepburn és F5LEN előrejelző térképek, élő spotok DX-clusterekből, RBN-ből, PSKReporterből és saját WSJT-X/JTDX/MSHV dekódjaiból, saját előrejelzés két állomás közti linkbudgettel (terep, diffrakció, troposzórás, csatornák, zaj, digitális üzemmódok). Windows 7-re is.</p>
         <div class="dl"><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=LIVETROPOVHF#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/livetropovhf.html">Teljes leírás</a><a href="?p=LIVETROPOVHF#download">Minden fájl</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videóleckék</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/livetropovhf.html">Teljes leírás</a><a href="?p=LIVETROPOVHF#download">Minden fájl</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videóleckék</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
@@ -242,7 +244,7 @@
         <div class="tag">Antennaforgató azimutális térképpel <span class="ver">1.1.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>Az antennaforgató vezérlése a lokátorára középre igazított azimutális térképről (kontinentális vagy világ), szürkevonallal, Nappal, Holddal és az antenna nyalábjával: kattintásra lokátor, távolság és irány, dupla kattintásra forog az antenna. Prosistel, Yaesu GS-232, SPID, EasyComm, Hy-Gain és Hamlib rotctld; átfedés 540°-ig és tiltott szektorok; a Hold, a Nap, műholdak és rádióforrások követése; parancsok PstRotatorból, N1MM-ből, Win-Testből, AirScoutból és FT8 programokból. Kísérleti, Windows 7-re és Raspberry Pi-re is.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-ROT#download">Minden rendszer</a></div>
-        <div class="links"><a href="programs/ya-rot.html">Teljes leírás</a><a href="?p=YA-ROT#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Raspberry-útmutató (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32-útmutató (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-rot.html">Teljes leírás</a><a href="?p=YA-ROT#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 Raspberry-útmutató (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32-útmutató (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-prop" data-b0="0" data-b1="3">
@@ -266,7 +268,7 @@
       <time>26/12/2026</time>
       <h3>📄 Mi a Bessel-metrika a Q65-ben</h3>
       <p>Egy ábrákkal ellátott dokumentum elmagyarázza, hogyan olvassa az NBMODES-IC8TEM a gyenge, keskeny Q65-jeleket, mennyit nyerünk vele és mibe kerül. PDF olaszul, angolul és németül. A számok szimulált jelekből származnak: az éterben végzett próbák még hátravannak.</p>
-      <div class="links"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+      <div class="links"><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -284,7 +286,7 @@
       <time>26/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.4</h3>
       <p>IP-DESK-CTRL 0.7.4: a „Vágólap” gombbal eldöntheti, hogy a másolt szöveg, képek és fájlok átkerüljenek-e a két PC között; aki csak néz, azt többé nem bontja le tétlenség miatt; kikerült két nem válaszoló MQTT-kiszolgáló.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -314,7 +316,7 @@
       <time>24/12/2026</time>
       <h3>🧭 YA-ROT 1.1</h3>
       <p>YA-ROT 1.1: Hold ablak (égbolt a QTH-ról a mai pályával és a tereppel, időpontok, visszhang Doppler, parkolás holdnyugtakor, utalás a YAEC-re az EME részletekért); 1, 2, 5 és 10 fokos lépések (köszönet IW5DHN); szakaszos rámpa idővel és százalékkal induláskor és érkezéskor; jól látható követés a térképen és a sávokon (köszönet IZ7NLJ); az FT8 programok kézi parancs után kattintás nélkül folytatják.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Inseguimento">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">Újdonságok</a><a href="../wiki/ya-rot/Inseguimento-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
     </article>
     <article class="item">
       <time>24/12/2026</time>
@@ -411,25 +413,25 @@
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.1</h3>
       <p>IP-DESK-CTRL 0.7.1: a Windows szolgáltatással futó gépeken az egér és a billentyűzet azonnal működik (a 0.7.0-ban nem reagálhattak), nincs több hamis «A távoli gép zárolva van», és az egérellenőrzést most a vezérelt gép végzi, hálózati késés és megszakadt húzás nélkül.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🧭 YA-ROT 1.0.7</h3>
       <p>YA-ROT 1.0.7: nincs többé 5-6 YA-ROT a gép indításakor. A rendszerrel csak az első példány indul, majd az indítja a többi beállítottat; a másolatok régi automatikus indítási bejegyzései maguktól törlődnek, és az első puszta másolata már nem nyílik meg.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">Újdonságok</a><a href="../wiki/ya-rot/Installazione-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.0</h3>
       <p>IP-DESK-CTRL 0.7.0, a távoli asztal programom: ha az egér nem irányítja a távoli gépet, a program magától újrapróbálja, és ha ez nem elég, megmondja az okát (zárolt gép, UAC-ablak, csak megtekintés); a Ctrl+C a távoli gépen és a Ctrl+V itt fájlokkal is működik; Macen és Linuxon az ablakból kihúzott fájlok az Asztalra kerülnek; aki másokkal együtt irányít egy gépet, látja, ki csatlakozik még; a nyitva felejtett kapcsolatok az indításkor választott idő után bezárulnak (vagy soha); Debianon, Ubuntun, Minten és Raspberry Pi OS-en az új verziók az apt upgrade paranccsal is megérkeznek; „ffmpeg eltávolítása” gomb, figyelmeztetés 4K-s képernyőkhöz és két további titkosított MQTT-szerver.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
       <h3>🧭 YA-ROT 1.0.6</h3>
       <p>YA-ROT 1.0.6: csak egy példány indul (a YA-ROT újranyitása előre hozza a nyitott ablakot), és az első magától elindítja a többi beállított példányt, vagyis a saját beállítású független rotorokat; új gomb: «Független rotor egy másik ablakban». A beállítások biztonsági másolata: ha a fájl összeomlás vagy áramszünet miatt megsérül, a YA-ROT a másolatból indul és figyelmeztet.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Dati-e-file">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">Újdonságok</a><a href="../wiki/ya-rot/Dati-e-file-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
@@ -465,7 +467,7 @@
       <time>18/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
       <p>IP-DESK-CTRL 0.6.7 (a 0.6.1 óta), a távoli asztalom: automatikus minőségben a videó sávszélessége követi a vonal valódi teljesítményét (4G-n és vegyes kapcsolaton nincs többé lefagyásig gyűlő késés), de nem esik a felbontáshoz kötött küszöb alá, így a kép éles marad; rövidebb sorok és késés nélküli hang, ha nincs UDP; a kurzor mobilhálózaton is mozog; Windows x64-en egy program új virtuális monitorra tehető, amely a megjelenítő ablakában nyílik meg, eltérő méretezésnél is pontos mutatóval; kapcsolódás telefonról a szolgáltatói CGNAT mögül is; a mappára húzott fájlok bekerülnek a mappába, mindkét irányban; az „Ezt a PC-t vezérli…” keret mozgatható és összecsukható; javítva az Android-alkalmazás hirtelen bezáródása.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">Újdonságok</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>18/12/2026</time>
@@ -477,44 +479,44 @@
       <time>17/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.5.4</h3>
       <p>IP-TRX-CTRL 0.5.4 (a 0.4.0 óta): új közvetlen kliens hálózati rádiókhoz, köztes szerver-PC nélkül: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 és Kenwood TS-890S (KNS), hanggal, CAT-tel, PTT-vel, CW-vel, a rádió scope-jából származó panadapterrel és rádiónként LAN-profillal; a hálózati Icomokat magától felismeri (típus és CI-V-cím, IC-7300MK2-n kipróbálva). TCI-szerver a kliensben: a JTDX, a WSJT-X improved és az MSHV virtuális hangkábel nélkül csatlakozik. A 0.4.0-val: .NET 10, automatikus frissítés csak érvényes aláírással, Flatpak-, Homebrew- és winget-csomagok. Visszatértek a macOS-csomagok.</p>
-      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Újdonságok a 0.5.4-ben (jegyzetek)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 Újdonságok a 0.4.0-ben (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">Újdonságok a 0.5.4-ben (jegyzetek)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.4.0.html">📖 Újdonságok a 0.4.0-ben (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>
       <h3>🧭 YA-ROT 1.0.5</h3>
       <p>YA-ROT 1.0.5: az egész világ városai irányzó gombként, minden ország fővárosával (RH-kritérium, «JA Tokyo») vagy a fontos városokkal 1000–2500 km-en belül (URH-kritérium); szürkék, ha tiltottak vagy a terep takarja őket. Kézi parancs után a programok 60 s-ig várnak, majd a YA-ROT felajánlja az utolsó állomást; figyelmeztetés, ha forgás közben megszakad a kapcsolat; kérdés bezáráskor forgó rotornál; az átfedési ív választható.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Zone">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">Újdonságok</a><a href="../wiki/ya-rot/Zone-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.4</h3>
       <p>YA-ROT 1.0.4, a felhasználók javaslatára: egy kattintással vált a «követi az FT8-at» és a «kézi» között (FT8 gomb a sávon, jelölőnégyzet a térképen vagy F billentyű), és a WSJT-X, JTDX, MSHV és NBMODES csak a választott sávokon követhető; a többin az antenna áll.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Altri-programmi">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">Újdonságok</a><a href="../wiki/ya-rot/Altri-programmi-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.3</h3>
       <p>YA-ROT 1.0.3: ha meteor scatterben a választott HOT (az MSHV és az NBMODES A vagy B pontja, vagy a YA-ROT által számolt forró pont) tiltott szektorba esik, a másik oldali pedig nem, a YA-ROT jelzi és a másik HOT-ra fordul.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Meteor-scatter">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">Újdonságok</a><a href="../wiki/ya-rot/Meteor-scatter.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.2</h3>
       <p>YA-ROT 1.0.2, az IC8TEM állomásán végzett próbákból: Csatlakozás/Leválasztás a sávon is; kikapcsolt rotornál sárga sáv és automatikus csatlakozás bekapcsoláskor; a Prosistelnél mindig a vezérlő dönt, paramétereit bekapcsoláskor újraolvassa; STOP új parancs előtt, 3° alatti javítások figyelmen kívül; csak sávos nézetek; alapbeállítások, speciálisak kérésre.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.1</h3>
       <p>YA-ROT 1.0.1: az átfedés a kézikönyvek szerint javítva (Prosistel déli végállással és déli átfedéssel, a vezérlőből olvasva; Yaesu 450° vagy 360°), HOT A / HOT B lista a forró pont követéséhez meteor scatterben, ahogy az MSHV és az NBMODES számolja, terephorizont (Copernicus) a takart irányok megértéséhez: színes sáv végállással és átfedéssel, figyelmeztetések, terep által takart HOT és javasolt szektorok, amelyek csak mentés után kötelezőek.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Limiti-e-overlap">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">Újdonságok</a><a href="../wiki/ya-rot/Limiti-e-overlap-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
     </article>
     <article class="item">
       <time>14/12/2026</time>
       <h3>🧭 YA-ROT 1.0</h3>
       <p>YA-ROT 1.0: legfeljebb 4 rotor együtt vagy egyenként, szerver a hálózathoz és a Raspberry Pi-hez (rotorónként rotctld, jelszavas weboldal a telefonhoz), TCP-hálózat minden protokollhoz, Hamlib-könyvtár, Prosistel a hivatalos dokumentum szerint a vezérlő paramétereivel, meteor scatter irányzás a forró pontra, forgatási biztonság, megállós útvonalak, nagy rózsa és éjszakai téma. Két PDF-útmutató mutatja be a Raspberry Pi-t rotorszerverként és az Arduino/ESP32 interfészek építését.</p>
       <img loading="lazy" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" alt="YA-ROT 1.0" style="max-width:100%;height:auto;border-radius:8px;margin:10px 0;display:block">
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 Raspberry-útmutató (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32-útmutató (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 Raspberry-útmutató (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 Arduino/ESP32-útmutató (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
     </article>
     <article class="item">
       <time>13/12/2026</time>
@@ -551,55 +553,55 @@
       <time>12/12/2026</time>
       <h3>🧭 YA-ROT 0.7.5</h3>
       <p>YA-ROT 0.7.5: a sávon «–» gomb van a kis méretre váltáshoz; térképpel és oldalsávval a két ablak együtt kicsinyedik és tér vissza.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.4</h3>
       <p>YA-ROT 0.7.4: Linuxon nem reagáltak a térképablak felső gombjai (a térkép elvette a kattintásokat) – javítva, IU5HIU Simona tesztjeinek köszönhetően derült ki; az állapotsor mutatja a betöltött műholdak számát, és figyelmeztetés jelenik meg, ha a beállítások nem menthetők.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.3</h3>
       <p>YA-ROT 0.7.3: parancssori kapcsolók IU5HIU Simona javaslatára: --help, --version, --view-cfg (hol vannak a beállítások, naplók és adatok, valamint a talált soros portok) és --force-setup (újra megnyitja az első beállítást).</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.7.2</h3>
       <p>YA-ROT 0.7.2: azimutot mutató ikon az értesítési területen (Windows, Linux, Mac); térkép az első indításkor, választható, mozgatható oldalablakkal; 6 saját irány-gomb és az ablakból létrehozott memóriák; a saját ország városai gombokként; külső vezérlés rotctld-n át a Gpredicthez és Hamlib-programokhoz; Prosistel átfedéssel; frissítéskeresés 5 percenként automatikus újraindítással; mind a 37 nyelv teljes. A 0.7.1-ben: magától frissülő soros portlista (Linuxon ttyUSB/ttyACM is), valamint a rotctld címe és portja már az első indításkor. A 0.7.2-ben: javítva a térkép lefagyása az első beállítás után Linux KDE alatt, és új az «Első beállítás újra».</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.6.0</h3>
       <p>YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.5.0</h3>
       <p>YA-ROT 0.5.0: automatic update with a prompt. The program checks GitHub for new versions by itself; on Windows it downloads the setup, verifies it with SHA-256 hash and digital signature and asks «Install now / Later», then reopens updated with settings and data intact. Also fixed: clicking «Map» from the strip closed the program. Users of 0.4.0 install 0.5.0 by hand one last time.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.4.0</h3>
       <p>YA-ROT 0.4.0: the horizontal strip can be resized in height and width by dragging its edges and moved anywhere (it snaps near the top and bottom edges); the buttons always stay visible, also on 4K screens, and a right click offers «Close YA-ROT»; switching from the strip to the map no longer closes the program; settings saving fixed; translations completed in all 37 languages; help and wiki in Italian, English, German, French and Spanish.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.3.0</h3>
       <p>YA-ROT 0.3.0: relay board as in PstRotator (KMTronic 8/16 relays over network or USB, Modbus) to select the antenna, switch fixed sector antennas, select the band read from FT8 programs and block TX while the rotator turns; built-in help (F1) exportable to PDF; interface in 37 languages; several instances on the same PC, each with its own settings.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.2.0</h3>
       <p>YA-ROT 0.2.0, új program: az antennaforgató vezérlése (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 és minden Hamlib-forgató a rotctld-n át). Kompakt, mindig felül lévő sáv, egy 1366×768-as képernyő kevesebb mint 15%-a, kattintható azimutskálával és stilizált térképpel; igény szerint kontinentális vagy világ azimutális térkép; akár 4 antenna egy forgatón eltolásokkal; kontinensenkénti irányzónák; átfedés-figyelmeztetés és tiltott szektorok; Hold, Nap, műholdak és rádióforrások emelkedési szög nélkül is; AirScout, WSJT-X, JTDX, MSHV és NBMODES; KC2G MUF és auroraovális; 10 karakteres lokátor és terepmagasság a Copernicus DEM-ből.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">Újdonságok</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">Újdonságok</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
@@ -659,13 +661,13 @@
       <time>02/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.9</h3>
       <p>Az IP-TRX-CTRL 0.3.9 a DeepCW neurális hálózattal dekódolja a CW-t (az e04 deepcw-engine modellje C#-ban újraírva): a zaj alatti jeleket is veszi, automatikus finomhangolással; a klasszikus dekóder továbbra is elérhető. A CW-vízesés a VE3NEA SkyRoof stílusát veszi át: egyenletes háttér AGC-vel is, kontraszt, SkyRoof-paletták (a panoráma-kijelzőhöz is) és el nem tűnő keskeny jelek. Ráadásul 26–40 MB-tal kevesebb RAM, és nincs a router keresésére (UPnP) pazarolt CPU.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">Újdonságok a 0.3.9-ben (jegyzetek)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">Újdonságok a 0.3.9-ben (jegyzetek)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.9.html">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
       <h3>🍎 YAEC 1.9.18</h3>
       <p>YAEC 1.9.18 macOS-re: telepítés egyetlen Terminál-paranccsal (curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash), amely a Monót, az XQuartz-ot és szükség esetén a Rosettát is telepíti. Ettől kezdve az indító magától frissíti a YAEC-et, akkor is, ha egy változat nem indul, és ha a YAEC induláskor leáll, egy kattintással hibajelentést küldhet a szerzőnek (GitHubon vagy e-mailben), amelyet elküldés előtt elolvashat, és amely nem tartalmazza a felhasználónevét. A GitHub Intel és Apple Silicon Macjein tesztelve.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">Újdonságok</a><a href="https://github.com/ic8tem/YAEC/wiki/Installation">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">Újdonságok</a><a href="../wiki/yaec/Installation.html">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
@@ -779,7 +781,7 @@
       <time>23/11/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.7</h3>
       <p>Megjelent az IP-TRX-CTRL 0.3.7, a rádió távvezérlése interneten. Újdonságok: HamNoise neurális zajcsökkentés hanghoz és CW-hez; VOX gombbal a PTT mellett; jegyzetek az operátor és a hallgatók között, böngészőből is; a hallgatók azt is hallják, aki ad (hasznos körökhöz); hangzárás; QSO-felvétel WAV-ba; közvetlen IPv6-kapcsolat PCP-vel nyitott portokkal, amely a CGNAT-on is átjut; ablak nélküli szerver képernyő nélküli Raspberry Pi-hez; WinKeyer-emuláció az N1MM-hez, DXLoghoz és QLoghoz. 0.3.6 óta: Opus hang, több hallgató egy szerveren, USB és MIDI CW-billentyű (VBand, Vail), QSO-napló a GridTrackerbe, JTAlertbe és Log4OM-be ADIF-exporttal a LoTW-hez, hálózati Icom rádiók PC nélkül. GNU AGPL 3.0 licenc.</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7">Újdonságok a 0.3.7-ben (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.7.html">Újdonságok a 0.3.7-ben (wiki)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>23/11/2026</time>
@@ -834,7 +836,7 @@
       <time>21/11/2026</time>
       <h3>🎬 YA-NEC 30-31</h3>
       <p>YA-NEC videótanfolyam: két új lecke. A 30. lecke, „Kábelek és VNA-mérések”, kiszámolja a kábelveszteséget és a negyedhullámú illesztést, és összeveti a NEC-számítást egy .s1p méréssel; a 31. lecke, „További kalkulátorok”, bemutatja a Loop Skywire-t, a téglalap hurkot, a HEN-t, a Big Wheelt, a biquadot és a NYÁK-antennákat. A tanfolyam most 32 leckés, olaszul és angolul.</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Olasz nyelvű tanfolyam</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Angol nyelvű tanfolyam</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Olasz nyelvű tanfolyam</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Angol nyelvű tanfolyam</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>
@@ -846,7 +848,7 @@
       <time>21/11/2026</time>
       <h3>🎬 A YA-NEC videótanfolyam újra felvéve az 1.5.3-mal</h3>
       <p>A YA-NEC videótanfolyam mind a 30 leckéjét újra felvettük az 1.5.3-as változattal, olaszul és angolul, az aktuális változat ábráival. Új 29. lecke, Átméretezés és újraközépre állítás: az MMANA-ból vett I4GBZ 11 elemes Yagi egy kattintással 7,4-es SWR-ről 1,07-re kerül.</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Olasz nyelvű tanfolyam</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Angol nyelvű tanfolyam</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ Olasz nyelvű tanfolyam</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ Angol nyelvű tanfolyam</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>

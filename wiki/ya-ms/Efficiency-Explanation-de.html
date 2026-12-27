@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erklärung der Wirkungsgradberechnung – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Erklärung der Wirkungsgradberechnung">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-de.html">
+<meta property="og:title" content="Erklärung der Wirkungsgradberechnung – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Explanation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Explanation-it.html">Italiano</option><option value="Efficiency-Explanation.html">English</option><option value="Efficiency-Explanation-fr.html">Français</option><option value="Efficiency-Explanation-de.html" selected>Deutsch</option><option value="Efficiency-Explanation-es.html">Español</option><option value="Efficiency-Explanation-pt.html">Português</option><option value="Efficiency-Explanation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Explanation-hi.html">हिन्दी</option><option value="Efficiency-Explanation-ja.html">日本語</option><option value="Efficiency-Explanation-zh.html">中文</option><option value="Efficiency-Explanation-zh-tw.html">繁體中文</option><option value="Efficiency-Explanation-id.html">Bahasa Indonesia</option><option value="Efficiency-Explanation-ru.html">Русский</option><option value="Efficiency-Explanation-uk.html">Українська</option><option value="Efficiency-Explanation-pl.html">Polski</option><option value="Efficiency-Explanation-cs.html">Čeština</option><option value="Efficiency-Explanation-hu.html">Magyar</option><option value="Efficiency-Explanation-ro.html">Română</option><option value="Efficiency-Explanation-el.html">Ελληνικά</option><option value="Efficiency-Explanation-nl.html">Nederlands</option><option value="Efficiency-Explanation-sv.html">Svenska</option><option value="Efficiency-Explanation-da.html">Dansk</option><option value="Efficiency-Explanation-nb.html">Norsk bokmål</option><option value="Efficiency-Explanation-is.html">Íslenska</option><option value="Efficiency-Explanation-et.html">Eesti</option><option value="Efficiency-Explanation-lv.html">Latviešu</option><option value="Efficiency-Explanation-lt.html">Lietuvių</option><option value="Efficiency-Explanation-tr.html">Türkçe</option><option value="Efficiency-Explanation-ar.html">العربية</option><option value="Efficiency-Explanation-he.html">עברית</option><option value="Efficiency-Explanation-ur.html">اردو</option><option value="Efficiency-Explanation-bn.html">বাংলা</option><option value="Efficiency-Explanation-th.html">ไทย</option><option value="Efficiency-Explanation-ko.html">한국어</option><option value="Efficiency-Explanation-tl.html">Tagalog</option><option value="Efficiency-Explanation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ya-ms.html">YA-MS</a> › <a href="Home-de.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="erklärung-der-wirkungsgradberechnung">Erklärung der Wirkungsgradberechnung</h1>
+<p><em>Reiter: Technische Dokumente › Erklärung der Wirkungsgradberechnung.</em></p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/de-3_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/de-3_3.png" alt="Erklärung der Wirkungsgradberechnung"></a></p>
+<p>Ein technisches Dokument, <em>"Come YA-MS calcola l'efficienza di uno sciame"</em> (Wie YA-MS die Effektivität eines Meteorstroms berechnet), das im Programm als helle Seite angezeigt wird. Es erklärt <strong>Schritt für Schritt</strong>, wie die Effektivität ermittelt wird, und gibt bei jedem Schritt an, <strong>woher er stammt</strong>. Das Programm zeigt es <strong>in der Sprache der Oberfläche</strong> (alle 36 Sprachen), ebenso das Berechnungshandbuch; dieses Wiki gibt seinen Inhalt außerdem in <a href="Efficiency-Calculation-de.html#das-modell">Effektivitätsberechnung</a> und <a href="Geometry-and-Path-Loss-de.html">Geometrie und Dämpfung</a> wieder.</p>
+<h2 id="kennzeichnungen">Kennzeichnungen</h2>
+<p>Jeder Schritt trägt eine farbige Kennzeichnung:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kennzeichnung</th>
+<th>Farbe</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>FONTE</strong> (Quelle)</td>
+<td>blau</td>
+<td>der Schritt greift eine zitierte Quelle auf; die Zahl in Klammern verweist auf die Liste am Ende</td>
+</tr>
+<tr>
+<td><strong>RILIEVO</strong> (Prüfung)</td>
+<td>grün</td>
+<td>Vergleich zwischen Programm und Quellen, mit dem Ergebnis</td>
+</tr>
+<tr>
+<td><strong>SCELTA</strong> (Entscheidung)</td>
+<td>orange</td>
+<td>eine Entscheidung des Programms, die nicht aus einer Quelle stammt: mit der Erfahrung auf dem Band zu prüfen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="kapitel">Kapitel</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Kapitel</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Einleitung</td>
+<td>Zweck, Kennzeichnungen, was Effektivität bedeutet (OH5IY, MCG_MS; YA-MS verwendet die tatsächliche Strecke)</td>
+</tr>
+<tr>
+<td>2. Wo Reflexionen entstehen: die E-Schicht</td>
+<td>Spuren in 80–120 km; Spurhöhe = Modalwert des Collm-Histogramms (Prüfung: 89,5 km am 5.11.2026)</td>
+</tr>
+<tr>
+<td>3. Geometrie der Strecke</td>
+<td>Erde und Mittelpunkt; Antennenelevation (Formel des Artikels); gemeinsame Zone und ihre Grenzen; Hot A / Hot B; Antennenkeule (VE7BQH, DL6WU, Kraus, W4RNL)</td>
+</tr>
+<tr>
+<td>4. Der Radiant des Stroms</td>
+<td>Position des Radianten (IMO 2026/2027), Datum des Maximums (IMO oder Sonnenlänge), Aktivitätsprofil</td>
+</tr>
+<tr>
+<td>5. Reflexionsbedingung</td>
+<td>Spiegelnde Reflexion (McKinley), gaußförmige Toleranz 0,05 rad, beste Ausrichtung (SM6FHZ), DH9GCD-Formel</td>
+</tr>
+<tr>
+<td>6. Vom einzelnen Punkt zur Effektivität</td>
+<td>Reflexionspunkte alle 15 km, Gewicht jedes Punktes, Prozentwert; Vergleich mit QTFGUI (DJ5HG)</td>
+</tr>
+<tr>
+<td>7. Ergebnisse lesen</td>
+<td>Seite A / B, Streckenindex, Farben der Radianten, PREV-Zonen, Schnitt von der Antenne aus gesehen</td>
+</tr>
+<tr>
+<td>8. Arbeitsfrequenz und Streckendämpfung</td>
+<td>λ³- / λ²-Regel, vom Radar zum Amateurfunkband, Referenzwerte der Streckendämpfung</td>
+</tr>
+<tr>
+<td>9. Bekannte Grenzen</td>
+<td>Nur unterdichte Spuren, isotrope Antennen (im Azimut; vertikales Diagramm optional), Arbeitswerte</td>
+</tr>
+<tr>
+<td>10. Quellen</td>
+<td>17 nummerierte Quellen</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="schaltflächen">Schaltflächen</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Schaltfläche</th>
+<th>Was sie tut</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Nach Word exportieren (.docx)...</strong></td>
+<td>Speichert eine Kopie von <code>data/efficienza_spiegazione.docx</code> an einem Ort deiner Wahl (vorgeschlagener Name <em>YA-MS - calcolo dell'efficienza.docx</em>)</td>
+</tr>
+<tr>
+<td><strong>In Word öffnen</strong></td>
+<td>Öffnet dieselbe <code>.docx</code> mit dem Standardprogramm für Word-Dokumente (Word, LibreOffice, …)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="dateien">Dateien</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Datei</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>data/efficienza_spiegazione.txt</code></td>
+<td>Der im Reiter angezeigte Text, ein Block pro Zeile (<code>TITLE</code>, <code>SUB</code>, <code>H1</code>, <code>H2</code>, <code>P</code>, `TAG</td>
+</tr>
+<tr>
+<td><code>data/efficienza_spiegazione.docx</code></td>
+<td>Die Word-Fassung</td>
+</tr>
+<tr>
+<td><code>data/spiegazione/efficienza_spiegazione_&lt;code&gt;.txt</code> / <code>.docx</code></td>
+<td>Dasselbe Dokument in den übrigen 35 Sprachen (z. B. <code>_en</code>, <code>_de</code>, <code>_pt-br</code>)</td>
+</tr>
+<tr>
+<td><code>doc/YA-MS_manuale_calcoli.docx</code></td>
+<td>Das <strong>Berechnungshandbuch</strong> (Italienisch): alle Gleichungen (Word-Formeleditor), nummeriert, mit ihren Quellen</td>
+</tr>
+<tr>
+<td><code>doc/manuali/YA-MS_manuale_calcoli_&lt;code&gt;.docx</code></td>
+<td>Das Berechnungshandbuch in den übrigen 35 Sprachen</td>
+</tr>
+</tbody>
+</table></div>
+<p>Die beiden Dokumente werden aus dem Quellcode mit <code>tools/build_spiegazione.py data [code]</code> und <code>node tools/build_manuale.js &lt;file.docx&gt; [code]</code> neu erzeugt. Die Übersetzungen liegen in <code>tools/traduzioni_doc/</code> (<code>tools/build_documenti.sh</code> erzeugt alle Sprachen neu).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Explanation-de">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-de.html">YA-MS – Meteorscatter-Vorhersagen und Live-Effektivität der Meteorströme</a></li><li><a href="Installation-de.html">Installation</a></li><li><a href="Getting-Started-de.html">Erste Schritte</a></li><li><a href="Video-de.html">Präsentationsvideo</a></li><li><a href="Live-Traffic-de.html">Verkehr live</a></li><li><a href="Radar-Flux-de.html">Radarfluss</a></li><li><a href="GRAVES-Radar-de.html">Radar GRAVES</a></li><li><a href="Data-Collection-de.html">Datensammlung</a></li><li><a href="Sky-View-de.html">Himmelsansicht</a></li><li><a href="Geometry-and-Path-Loss-de.html">Geometrie und Dämpfung</a></li><li><a href="Efficiency-Calculation-de.html">Effektivitätsberechnung</a></li><li><a href="Experimental-Forecasts-de.html">Experimentelle Vorhersage</a></li><li><a href="Live-Showers-de.html">Ströme live</a></li><li><a href="Showers-de.html">Ströme</a></li><li><a href="Grid-Square-Map-de.html">Feldkarte</a></li><li><a href="Sources-de.html">Quellen</a></li><li><a href="European-Radar-Map-de.html">Karte der europäischen Radare</a></li><li><a href="Efficiency-Explanation-de.html" aria-current=page>Erklärung der Wirkungsgradberechnung</a></li><li><a href="Settings-and-Data-Folder-de.html">Einstellungen und Datenordner</a></li><li><a href="Troubleshooting-FAQ-de.html">Fehlerbehebung und FAQ</a></li><li><a href="Operating-Links-de.html">Praktische Links</a></li><li><a href="Credits-and-Thanks-de.html">Danksagungen</a></li><li><a href="Contributing-and-Contacts-de.html">Mitarbeit und Kontakt</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

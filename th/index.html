@@ -51,7 +51,8 @@
 <link rel="alternate" hreflang="af" href="https://ic8tem.github.io/af/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../assets/site.css?v=16">
+<script src="../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../assets/site.css?v=17">
 </head>
 <body>
 
@@ -65,6 +66,7 @@
     <a href="#video">วิดีโอ</a>
     <a href="#contatti">ติดต่อ</a>
   </nav>
+  <select class="langsel temasel" aria-label="สี" title="สี"><option value="notte">กลางคืน</option><option value="nero">ดำ</option><option value="blu">น้ำเงิน</option><option value="verde">เขียว</option><option value="viola">ม่วง</option><option value="chiaro">สว่าง</option></select>
   <select class="langsel" aria-label="Language" onchange="pickLang(this.value)"><option value="it">Italiano</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="pt">Português</option><option value="pt-br">Português (Brasil)</option><option value="hi">हिन्दी</option><option value="ja">日本語</option><option value="zh">中文</option><option value="zh-tw">繁體中文</option><option value="id">Bahasa Indonesia</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="pl">Polski</option><option value="cs">Čeština</option><option value="sk">Slovenčina</option><option value="sl">Slovenščina</option><option value="hu">Magyar</option><option value="ro">Română</option><option value="el">Ελληνικά</option><option value="nl">Nederlands</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="nb">Norsk bokmål</option><option value="is">Íslenska</option><option value="et">Eesti</option><option value="lv">Latviešu</option><option value="lt">Lietuvių</option><option value="tr">Türkçe</option><option value="ar">العربية</option><option value="he">עברית</option><option value="ur">اردو</option><option value="bn">বাংলা</option><option value="th" selected>ไทย</option><option value="ko">한국어</option><option value="tl">Tagalog</option><option value="af">Afrikaans</option></select>
 </div></header>
 
@@ -152,7 +154,7 @@
         <div class="tag">Yet Another NEC <span class="ver">1.12.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>โปรแกรมจำลองสายอากาศ NEC-2 สำหรับนักวิทยุสมัครเล่น: สายอากาศแบบลวด ไดโพลและแทรป สายอากาศทิศทาง HF สายอากาศรับ ยากิ VHF/UHF การซ้อนและ G/T ตัวปรับค่าเหมาะสม ภูมิประเทศจริง เปิดไฟล์ NEC2, MMANA, AutoEZ/MultiNEC และ EZNEC ได้ มีคอร์สวิดีโอ 32 บทเรียน</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-NEC/releases/download/v1.12.2/YA-NEC-1.12.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-NEC#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/ya-nec.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-NEC#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">คอร์สวิดีโอ (IT)</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en">คอร์สวิดีโอ (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 คู่มือการใช้งาน (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 คู่มือการคำนวณและแหล่งอ้างอิง (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 การอ้างอิง (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-nec.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-NEC#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-th.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">คอร์สวิดีโอ (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">คอร์สวิดีโอ (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 คู่มือการใช้งาน (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 คู่มือการคำนวณและแหล่งอ้างอิง (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 การอ้างอิง (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
@@ -162,7 +164,7 @@
         <div class="tag">โหมดดิจิทัลแถบความถี่แคบ (FT8, FT4, MSK144, FSK441) <span class="ver">1.16.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
         <p>โหมดดิจิทัลแถบความถี่แคบ เป็นรุ่นดัดแปลงของ WSJT-X 3.3 (ไม่ใช่ WSJT-X อย่างเป็นทางการ): FT8/FT4 พร้อมรอบถอดรหัสช่วงท้ายและโครงข่ายประสาทแบบเบา MSK144 แบบสองเอนจิน FSK441 ที่รวมพิงที่อ่อน JT6M ISCAT และ JTMS รับสัญญาณจาก SDR (SDRplay, I/Q ของ IC-7610, TCI, ExtIO) ใช้งานได้บนพีซีเก่าด้วย: Windows 7, RAM 4 GB, 2 คอร์ สัญญาอนุญาต GPLv3</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.16.0/NBMODES-IC8TEM-1.16.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/nbmodes-ic8tem.html">คำอธิบายฉบับเต็ม</a><a href="?p=NBMODES-IC8TEM#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 คู่มือการใช้งาน (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 คู่มือ Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 การถอดรหัสโหมดต่างๆ (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/nbmodes-ic8tem.html">คำอธิบายฉบับเต็ม</a><a href="?p=NBMODES-IC8TEM#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 คู่มือการใช้งาน (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 คู่มือ Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 การถอดรหัสโหมดต่างๆ (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 เมตริกเบสเซลใน Q65 คืออะไร (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
@@ -172,7 +174,7 @@
         <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
         <p>Meteor scatter 50–432 MHz: การพยากรณ์และประสิทธิภาพแบบสดของฝนดาวตกบนเส้นทางของคุณ ฝนดาวตกใดใช้งานได้ตอนนี้ ทิศทางที่ดีที่สุด (Hot A / Hot B) เรขาคณิตและการสูญเสียของเส้นทาง ข้อมูลเรดาร์ดาวตกแบบสด สปอต MS จาก PSKReporter แผนที่กริด เอกสารทางเทคนิค</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/ya-ms.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-MS#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-ms.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-MS#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-th.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-ping" data-b0="1" data-b1="7">
@@ -192,7 +194,7 @@
         <div class="tag">Yet Another EME Calc <span class="ver">1.9.23</span> <span class="bbadge">50 MHz → 24 GHz</span></div>
         <p>วางแผนการติดต่อ EME: ตำแหน่งดวงจันทร์จากโลเคเตอร์ของคุณและช่วงเวลาร่วมกับสถานี DX, ดอปเพลอร์และการแก้ความถี่, การเสื่อม (DGRD), งบลิงก์สำหรับยากิและจาน, สัญญาณรบกวนจากท้องฟ้าและดวงอาทิตย์ «ขอบฟ้าของฉัน»: โปรไฟล์ภูมิประเทศจริงจากข้อมูลความสูง พร้อมเส้นทางดวงจันทร์และเวลาที่แน่นอนที่ขึ้นและตกหลังสิ่งกีดขวาง 38 ภาษา</p>
         <div class="dl"><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YAEC/releases/download/v1.9.23/YAEC-1.9.23-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YAEC#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/yaec.html">คำอธิบายฉบับเต็ม</a><a href="?p=YAEC#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="https://github.com/ic8tem/YAEC/wiki/Manuals">คู่มือและเคล็ดลับ</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/yaec.html">คำอธิบายฉบับเต็ม</a><a href="?p=YAEC#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YAEC">GitHub</a><a href="../wiki/yaec/index.html">📖 Wiki</a><a href="../wiki/yaec/Manuals.html">คู่มือและเคล็ดลับ</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-e-layer-analyzer" data-b0="1" data-b1="5">
@@ -202,7 +204,7 @@
         <div class="tag">การแพร่กระจาย VHF ผ่านชั้น E <span class="ver">0.9.5</span> <span class="bbadge">28 → 144 MHz</span></div>
         <p>Sporadic-E (รวมถึงหลายช่วงกระโดดและข้ามทวีป), FAI, meteor scatter (มี YA-MS ในตัว) และแสงออโรราทางวิทยุ; ไอโอโนซอนด์ GIRO แบบสดและเมฆ Es ตามเวลา 38 ภาษา อัปเดตตัวเองได้</p>
         <div class="dl"><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER/releases/download/v0.9.5/E-LAYER-ANALYZER-0.9.5-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=E-LAYER-ANALYZER#download">ทุกระบบ (รวมถึง FreeBSD แบบทดลอง)</a></div>
-        <div class="links"><a href="programs/e-layer-analyzer.html">คำอธิบายฉบับเต็ม</a><a href="?p=E-LAYER-ANALYZER#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/e-layer-analyzer.html">คำอธิบายฉบับเต็ม</a><a href="?p=E-LAYER-ANALYZER#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-th.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
@@ -212,7 +214,7 @@
         <div class="tag">ควบคุมวิทยุ HF ระยะไกล <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
         <p>ควบคุมวิทยุ HF ระยะไกลผ่านอินเทอร์เน็ต: เสียงสองทางเข้ารหัส AES-256, CAT ผ่าน Hamlib หรือ TCI, PTT, คีย์และตัวถอดรหัส CW, โหมดดิจิทัลที่ฝั่งไคลเอนต์ และเข้าถึงได้จากเบราว์เซอร์มือถือ โปรแกรมเดียวสำหรับทั้งสองเครื่อง: เซิร์ฟเวอร์ (ข้างวิทยุ) และไคลเอนต์ (ฝั่งผู้ใช้งาน)</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/ip-trx-ctrl.html">คำอธิบายฉบับเต็ม</a><a href="?p=IP-TRX-CTRL#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ip-trx-ctrl.html">คำอธิบายฉบับเต็ม</a><a href="?p=IP-TRX-CTRL#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-livetropovhf" data-b0="5" data-b1="11">
@@ -222,7 +224,7 @@
         <div class="tag">Live VHF/UHF tropo <span class="ver">1.8.3</span> <span class="bbadge">144 MHz → 10 GHz</span></div>
         <p>การแพร่กระจายแบบโทรโพสเฟียร์ VHF/UHF แบบสดตั้งแต่ 144 MHz ขึ้นไป: แผนที่พยากรณ์ Hepburn และ F5LEN, สปอตสดจาก DX cluster, RBN, PSKReporter และการถอดรหัส WSJT-X/JTDX/MSHV ของคุณเอง, การพยากรณ์ของตัวเองพร้อมงบลิงก์ระหว่างสองสถานี (ภูมิประเทศ การเลี้ยวเบน troposcatter ท่อนำคลื่น สัญญาณรบกวน โหมดดิจิทัล) ใช้ได้กับ Windows 7 ด้วย</p>
         <div class="dl"><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/LIVETROPOVHF/releases/download/v1.8.3/LIVETROPOVHF-1.8.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=LIVETROPOVHF#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/livetropovhf.html">คำอธิบายฉบับเต็ม</a><a href="?p=LIVETROPOVHF#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">บทเรียนวิดีโอ</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/livetropovhf.html">คำอธิบายฉบับเต็ม</a><a href="?p=LIVETROPOVHF#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">บทเรียนวิดีโอ</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
@@ -242,7 +244,7 @@
         <div class="tag">ตัวหมุนสายอากาศพร้อมแผนที่อะซิมัท <span class="ver">1.1.2</span> <span class="bbadge">0 MHz → µW</span></div>
         <p>ควบคุมตัวหมุนสายอากาศจากแผนที่อะซิมัทที่มีโลเคเตอร์ของคุณเป็นศูนย์กลาง (ทวีปหรือทั่วโลก) พร้อมเส้นแสงสนธยา ดวงอาทิตย์ ดวงจันทร์ และกลีบสายอากาศ: คลิกเพื่อดูโลเคเตอร์ ระยะทางและทิศทาง ดับเบิลคลิกแล้วสายอากาศจะหมุน รองรับ Prosistel, Yaesu GS-232, SPID, EasyComm, Hy-Gain และ Hamlib rotctld; ซ้อนทับได้ถึง 540° และเขตห้าม; ติดตามดวงจันทร์ ดวงอาทิตย์ ดาวเทียม และแหล่งวิทยุ; รับคำสั่งจาก PstRotator, N1MM, Win-Test, AirScout และโปรแกรม FT8 รุ่นทดลอง ใช้ได้กับ Windows 7 และ Raspberry Pi ด้วย</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-ROT/releases/download/v1.1.2/YA-ROT-1.1.2-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-ROT#download">ทุกระบบ</a></div>
-        <div class="links"><a href="programs/ya-rot.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-ROT#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 คู่มือ Raspberry (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 คู่มือ Arduino/ESP32 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+        <div class="links"><a href="programs/ya-rot.html">คำอธิบายฉบับเต็ม</a><a href="?p=YA-ROT#download">ไฟล์ทั้งหมด</a><a href="https://github.com/ic8tem/YA-ROT">GitHub</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Raspberry-server.pdf">📄 คู่มือ Raspberry (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-rot/YA-ROT-Arduino-ESP32.pdf">📄 คู่มือ Arduino/ESP32 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
     <article class="show" id="p-ya-prop" data-b0="0" data-b1="3">
@@ -266,7 +268,7 @@
       <time>26/12/2026</time>
       <h3>📄 เมตริกเบสเซลใน Q65 คืออะไร</h3>
       <p>เอกสารพร้อมภาพประกอบอธิบายว่า NBMODES-IC8TEM อ่านสัญญาณ Q65 ที่อ่อนและแคบอย่างไร ได้ประโยชน์เท่าใด และต้องแลกกับอะไร มี PDF ภาษาอิตาลี อังกฤษ และเยอรมัน ตัวเลขมาจากสัญญาณจำลอง ยังไม่ได้ทดสอบออกอากาศจริง</p>
-      <div class="links"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
+      <div class="links"><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-it.pdf">PDF (IT)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">PDF (EN)</a><a href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-de.pdf">PDF (DE)</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub NBMODES-IC8TEM</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -284,7 +286,7 @@
       <time>26/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.4</h3>
       <p>IP-DESK-CTRL 0.7.4: ปุ่ม “คลิปบอร์ด” ให้คุณเลือกว่าจะให้ข้อความ รูปภาพ และไฟล์ที่คัดลอกส่งผ่านระหว่างพีซีสองเครื่องหรือไม่ ผู้ที่ดูอย่างเดียวจะไม่ถูกตัดการเชื่อมต่อเพราะไม่มีการใช้งานอีกต่อไป และนำเซิร์ฟเวอร์ MQTT สองแห่งที่ไม่ตอบสนองออกแล้ว</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>26/12/2026</time>
@@ -314,7 +316,7 @@
       <time>24/12/2026</time>
       <h3>🧭 YA-ROT 1.1</h3>
       <p>YA-ROT 1.1: หน้าต่างดวงจันทร์ (ท้องฟ้าจาก QTH พร้อมเส้นทางวันนี้และภูมิประเทศ เวลา ดอปเปลอร์ของเสียงสะท้อน จอดเมื่อดวงจันทร์ตก และลิงก์ไป YAEC สำหรับรายละเอียด EME) ระยะก้าว 1, 2, 5 และ 10 องศา (ขอบคุณ IW5DHN) ทางลาดเป็นช่วงพร้อมเวลาและเปอร์เซ็นต์ตอนเริ่มและถึง การติดตามเห็นชัดบนแผนที่และแถบ (ขอบคุณ IZ7NLJ) โปรแกรม FT8 ทำงานต่อโดยไม่ต้องคลิกหลังคำสั่งด้วยมือ</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Inseguimento">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.1.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Inseguimento-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.1</a></div>
     </article>
     <article class="item">
       <time>24/12/2026</time>
@@ -411,25 +413,25 @@
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.1</h3>
       <p>IP-DESK-CTRL 0.7.1: บนพีซีที่ใช้บริการ Windows เมาส์และคีย์บอร์ดใช้ได้ทันที (ใน 0.7.0 อาจไม่ตอบสนอง) ไม่มีข้อความ «พีซีระยะไกลถูกล็อก» ผิดๆ อีก และการตรวจเมาส์ทำโดยพีซีที่ถูกควบคุม ไม่มีความหน่วงของเครือข่ายหรือการลากที่ขาดตอน</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL 0.7.1</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🧭 YA-ROT 1.0.7</h3>
       <p>YA-ROT 1.0.7: ไม่มี YA-ROT 5 หรือ 6 ตัวตอนเปิดเครื่องอีกแล้ว พร้อมระบบจะเริ่มเฉพาะอินสแตนซ์แรก แล้วจึงเริ่มอินสแตนซ์อื่นที่ตั้งค่าไว้ รายการเริ่มอัตโนมัติเก่าของสำเนาจะถูกลบเอง และอินสแตนซ์ที่เป็นเพียงสำเนาของตัวแรกจะไม่เปิดอีก</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.7">มีอะไรใหม่</a><a href="../wiki/ya-rot/Installazione-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.7</a></div>
     </article>
     <article class="item">
       <time>22/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.7.0</h3>
       <p>IP-DESK-CTRL 0.7.0 เดสก์ท็อประยะไกลของผม: ถ้าเมาส์ควบคุมพีซีระยะไกลไม่ได้ โปรแกรมจะลองใหม่เอง และถ้ายังไม่พอก็จะบอกสาเหตุ (พีซีล็อกอยู่ หน้าต่าง UAC ดูได้อย่างเดียว); Ctrl+C บนพีซีระยะไกลแล้ว Ctrl+V ที่นี่ใช้กับไฟล์ได้ด้วย; บน Mac และ Linux ไฟล์ที่ลากออกนอกหน้าต่างจะไปอยู่บนเดสก์ท็อป; ผู้ที่ควบคุมพีซีร่วมกับคนอื่นจะเห็นว่าใครเชื่อมต่ออยู่; การเชื่อมต่อที่ลืมเปิดค้างไว้จะปิดเองหลังเวลาที่เลือกตอนเริ่มโปรแกรม (หรือไม่ปิดเลย); บน Debian, Ubuntu, Mint และ Raspberry Pi OS เวอร์ชันใหม่มาทาง apt upgrade ได้ด้วย; ปุ่ม “ถอนการติดตั้ง ffmpeg” ข้อความแจ้งสำหรับจอ 4K และเซิร์ฟเวอร์ MQTT แบบเข้ารหัสเพิ่มอีกสองตัว</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
       <h3>🧭 YA-ROT 1.0.6</h3>
       <p>YA-ROT 1.0.6: เริ่มเพียงอินสแตนซ์เดียว (การเปิด YA-ROT อีกครั้งจะนำหน้าต่างที่เปิดอยู่ขึ้นมาด้านหน้า) และอินสแตนซ์แรกจะเริ่มอินสแตนซ์อื่นที่ตั้งค่าไว้เอง คือโรเตเตอร์อิสระที่มีการตั้งค่าของตนเอง ปุ่มใหม่ «โรเตเตอร์อิสระในหน้าต่างอื่น» สำเนาสำรองการตั้งค่า: หากไฟล์เสียหายจากโปรแกรมล่มหรือไฟดับ YA-ROT จะเริ่มจากสำเนาและแจ้งเตือน</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Dati-e-file">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.6">มีอะไรใหม่</a><a href="../wiki/ya-rot/Dati-e-file-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.6</a></div>
     </article>
     <article class="item">
       <time>20/12/2026</time>
@@ -465,7 +467,7 @@
       <time>18/12/2026</time>
       <h3>🖥️ IP-DESK-CTRL 0.6.7</h3>
       <p>IP-DESK-CTRL 0.6.7 (ตั้งแต่ 0.6.1) เดสก์ท็อประยะไกลของผม: ในคุณภาพอัตโนมัติ แบนด์วิดท์วิดีโอจะตามความสามารถจริงของสาย (บน 4G และการเชื่อมต่อแบบผสมไม่มีความหน่วงสะสมจนค้างอีกแล้ว) โดยไม่ต่ำกว่าเกณฑ์ที่ผูกกับความละเอียด ภาพจึงคมชัด; คิวสั้นลงและเสียงไม่หน่วงเมื่อไม่มี UDP; เคอร์เซอร์ขยับได้บนเครือข่ายมือถือด้วย; บน Windows x64 ย้ายโปรแกรมไปยังจอเสมือนใหม่ที่เปิดในหน้าต่างของตัวแสดงผลได้ ตัวชี้แม่นยำแม้สเกลต่างกัน; เชื่อมต่อจากโทรศัพท์ได้แม้อยู่หลัง CGNAT ของผู้ให้บริการ; ไฟล์ที่ลากไปวางบนโฟลเดอร์จะเข้าไปอยู่ในโฟลเดอร์นั้น ทั้งสองทิศทาง; กรอบ «พีซีเครื่องนี้ถูกควบคุมโดย…» ย้ายและย่อได้; แก้ปัญหาแอป Android ปิดตัวกะทันหัน</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Storia-delle-versioni">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-DESK-CTRL">GitHub IP-DESK-CTRL</a><a href="../wiki/ip-desk-ctrl/Storia-delle-versioni.html">มีอะไรใหม่</a><a href="https://github.com/ic8tem/IP-DESK-CTRL/releases/latest">⬇️ IP-DESK-CTRL</a></div>
     </article>
     <article class="item">
       <time>18/12/2026</time>
@@ -477,44 +479,44 @@
       <time>17/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.5.4</h3>
       <p>IP-TRX-CTRL 0.5.4 (ตั้งแต่ 0.4.0): ไคลเอนต์แบบตรงใหม่สำหรับวิทยุที่ต่อเครือข่าย ไม่ต้องมีพีซีเซิร์ฟเวอร์ตรงกลาง: Icom IC-9700, IC-7610, IC-7760, IC-7300MK2, IC-705, IC-905 และ Kenwood TS-890S (KNS) พร้อมเสียง CAT PTT CW แพนอะแดปเตอร์จากสโคปของวิทยุ และโปรไฟล์ LAN สำหรับแต่ละเครื่อง; Icom บนเครือข่ายถูกจดจำอัตโนมัติ (รุ่นและที่อยู่ CI-V ทดสอบกับ IC-7300MK2) เซิร์ฟเวอร์ TCI ในไคลเอนต์: JTDX, WSJT-X improved และ MSHV เชื่อมต่อได้โดยไม่ต้องใช้สายเสียงเสมือน ตั้งแต่ 0.4.0: .NET 10 อัปเดตอัตโนมัติเฉพาะเมื่อลายเซ็นถูกต้อง แพ็กเกจ Flatpak, Homebrew และ winget แพ็กเกจ macOS กลับมาแล้ว</p>
-      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">มีอะไรใหม่ใน 0.5.4 (บันทึก)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.4.0">📖 มีอะไรใหม่ใน 0.4.0 (วิกิ)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="programs/ip-trx-ctrl.html">IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.5.4">มีอะไรใหม่ใน 0.5.4 (บันทึก)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.4.0.html">📖 มีอะไรใหม่ใน 0.4.0 (วิกิ)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>17/12/2026</time>
       <h3>🧭 YA-ROT 1.0.5</h3>
       <p>YA-ROT 1.0.5: เมืองทั่วโลกเป็นปุ่มหันทิศ พร้อมเมืองหลวงของทุกประเทศ (เกณฑ์ HF, «JA Tokyo») หรือเมืองสำคัญในระยะ 1000–2500 กม. (เกณฑ์ VHF) เป็นสีเทาหากต้องห้ามหรือถูกภูมิประเทศบัง หลังคำสั่งด้วยมือ โปรแกรมรอ 60 วินาที แล้ว YA-ROT เสนอสถานีล่าสุด เตือนเมื่อการเชื่อมต่อหลุดขณะหมุน ถามเมื่อปิดขณะโรเตเตอร์หมุน ส่วนโค้งโอเวอร์แลปเลือกได้</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Zone">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.5">มีอะไรใหม่</a><a href="../wiki/ya-rot/Zone-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.5</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.4</h3>
       <p>YA-ROT 1.0.4 ตามคำแนะนำของผู้ใช้: สลับ «ตาม FT8» และ «ด้วยตนเอง» ด้วยคลิกเดียว (ปุ่ม FT8 บนแถบ ช่องในแผนที่ หรือปุ่ม F) และตาม WSJT-X, JTDX, MSHV และ NBMODES เฉพาะย่านที่เลือก ย่านอื่นสายอากาศอยู่นิ่ง</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Altri-programmi">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.4">มีอะไรใหม่</a><a href="../wiki/ya-rot/Altri-programmi-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.4</a></div>
     </article>
     <article class="item">
       <time>16/12/2026</time>
       <h3>🧭 YA-ROT 1.0.3</h3>
       <p>YA-ROT 1.0.3: ใน meteor scatter หาก HOT ที่เลือก (A หรือ B จาก MSHV และ NBMODES หรือจุดร้อนที่ YA-ROT คำนวณ) อยู่ในเซกเตอร์ต้องห้ามแต่อีกด้านไม่อยู่ YA-ROT จะแจ้งและหมุนไปยัง HOT อีกด้าน</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Meteor-scatter">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.3">มีอะไรใหม่</a><a href="../wiki/ya-rot/Meteor-scatter.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.3</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.2</h3>
       <p>YA-ROT 1.0.2 จากการทดสอบที่สถานี IC8TEM: ปุ่มเชื่อมต่อ/ตัดการเชื่อมต่อบนแถบด้วย เมื่อโรเตเตอร์ปิดจะมีแถบเหลืองและเชื่อมต่ออัตโนมัติเมื่อเปิด กับ Prosistel ตัวควบคุมเป็นผู้ตัดสินเสมอและอ่านพารามิเตอร์ใหม่ตอนเปิด STOP ก่อนคำสั่งใหม่ ข้ามการแก้ที่น้อยกว่า 3° มุมมองแถบอย่างเดียว การตั้งค่าพื้นฐานและขั้นสูงเมื่อต้องการ</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.2">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.2</a></div>
     </article>
     <article class="item">
       <time>15/12/2026</time>
       <h3>🧭 YA-ROT 1.0.1</h3>
       <p>YA-ROT 1.0.1: แก้โอเวอร์แลปตามคู่มือ (Prosistel จุดหยุดทิศใต้และโอเวอร์แลปทิศใต้ อ่านจากตัวควบคุม; Yaesu 450° หรือ 360°) รายการ HOT A / HOT B เพื่อตามจุดร้อน meteor scatter แบบ MSHV และ NBMODES ขอบฟ้าจากภูมิประเทศ (Copernicus) เพื่อเข้าใจทิศที่ถูกบัง: แถบสีพร้อมจุดหยุดและโอเวอร์แลป การแจ้งเตือน HOT ที่ถูกภูมิประเทศบัง และเซกเตอร์ที่เสนอซึ่งมีผลเมื่อบันทึกเท่านั้น</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki/Limiti-e-overlap">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.1">มีอะไรใหม่</a><a href="../wiki/ya-rot/Limiti-e-overlap-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0.1</a></div>
     </article>
     <article class="item">
       <time>14/12/2026</time>
       <h3>🧭 YA-ROT 1.0</h3>
       <p>YA-ROT 1.0: โรเตเตอร์สูงสุด 4 ตัวพร้อมกันหรือทีละตัว เซิร์ฟเวอร์สำหรับเครือข่ายและ Raspberry Pi (rotctld ต่อโรเตเตอร์ หน้าเว็บมีรหัสผ่านสำหรับโทรศัพท์) เครือข่าย TCP สำหรับทุกโปรโตคอล ไลบรารี Hamlib, Prosistel ตามเอกสารทางการพร้อมพารามิเตอร์ตัวควบคุม การชี้ meteor scatter ไปที่จุดร้อน ความปลอดภัยการหมุน เส้นทางมีจุดพัก กุหลาบใหญ่และธีมกลางคืน คู่มือ PDF สองฉบับอธิบาย Raspberry Pi ในฐานะเซิร์ฟเวอร์โรเตเตอร์และการสร้างอินเทอร์เฟซ Arduino/ESP32</p>
       <img loading="lazy" src="https://raw.githubusercontent.com/wiki/ic8tem/YA-ROT/immagini/01-mappa-continentale.png" alt="YA-ROT 1.0" style="max-width:100%;height:auto;border-radius:8px;margin:10px 0;display:block">
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 คู่มือ Raspberry (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 คู่มือ Arduino/ESP32 (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v1.0.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Raspberry-server.pdf">📄 คู่มือ Raspberry (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/raw/main/docs/YA-ROT-Arduino-ESP32.pdf">📄 คู่มือ Arduino/ESP32 (PDF)</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 1.0</a></div>
     </article>
     <article class="item">
       <time>13/12/2026</time>
@@ -551,55 +553,55 @@
       <time>12/12/2026</time>
       <h3>🧭 YA-ROT 0.7.5</h3>
       <p>YA-ROT 0.7.5: แถบมีปุ่ม «–» สำหรับย่อหน้าต่าง เมื่อใช้แผนที่กับแถบด้านข้าง ทั้งสองหน้าต่างจะย่อและกลับมาพร้อมกัน</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.5">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT 0.7.5</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.4</h3>
       <p>YA-ROT 0.7.4: แก้ปัญหาบน Linux ที่ปุ่มด้านบนของหน้าต่างแผนที่ไม่ตอบสนอง (แผนที่รับการคลิกไปเอง) พบได้จากการทดสอบของ IU5HIU Simona แถบสถานะแสดงจำนวนดาวเทียมที่โหลด และมีคำเตือนเมื่อบันทึกการตั้งค่าไม่ได้</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.4">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>11/12/2026</time>
       <h3>🧭 YA-ROT 0.7.3</h3>
       <p>YA-ROT 0.7.3: พารามิเตอร์บรรทัดคำสั่งตามข้อเสนอของ IU5HIU Simona: --help, --version, --view-cfg (ตำแหน่งการตั้งค่า บันทึก และข้อมูล พร้อมพอร์ตอนุกรมที่พบ) และ --force-setup (เปิดการตั้งค่าครั้งแรกอีกครั้ง)</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.3">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.7.2</h3>
       <p>YA-ROT 0.7.2: ไอคอนแสดงมุมทิศในพื้นที่แจ้งเตือน (Windows, Linux, Mac); แผนที่เมื่อเปิดครั้งแรกพร้อมหน้าต่างด้านข้างที่เลือกได้และย้ายได้; ปุ่มหันทิศ 6 ปุ่มที่กำหนดเองและหน่วยความจำจากหน้าต่าง; เมืองในประเทศของคุณเป็นปุ่ม; ควบคุมภายนอกผ่าน rotctld สำหรับ Gpredict และโปรแกรม Hamlib; Prosistel พร้อมส่วนซ้อนทับ; ตรวจหาอัปเดตทุก 5 นาทีพร้อมเริ่มใหม่อัตโนมัติ; ครบทั้ง 37 ภาษา ใน 0.7.1: รายการพอร์ตอนุกรมรีเฟรชเอง (รวม ttyUSB/ttyACM บน Linux) และตั้งที่อยู่กับพอร์ตของ rotctld ได้ตั้งแต่เปิดครั้งแรก ใน 0.7.2: แก้ปัญหาแผนที่ค้างหลังตั้งค่าครั้งแรกบน Linux KDE และเพิ่ม «ตั้งค่าเริ่มต้นใหม่»</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.7.2">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.6.0</h3>
       <p>YA-ROT 0.6.0: beacons from 50 MHz to 47 GHz, especially from 1296 MHz up (IARU Region 1 list, reachable or behind the horizon, one click points); north-passing or south-passing rotators; complete first start with rotator, language, view and theme; pointing memories, automatic parking, guided calibration, N1MM both ways, keyboard shortcuts, night themes; adjustable strips that stay on screen also on 4K monitors; log file for reports.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.6.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.5.0</h3>
       <p>YA-ROT 0.5.0: automatic update with a prompt. The program checks GitHub for new versions by itself; on Windows it downloads the setup, verifies it with SHA-256 hash and digital signature and asks «Install now / Later», then reopens updated with settings and data intact. Also fixed: clicking «Map» from the strip closed the program. Users of 0.4.0 install 0.5.0 by hand one last time.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.5.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.4.0</h3>
       <p>YA-ROT 0.4.0: the horizontal strip can be resized in height and width by dragging its edges and moved anywhere (it snaps near the top and bottom edges); the buttons always stay visible, also on 4K screens, and a right click offers «Close YA-ROT»; switching from the strip to the map no longer closes the program; settings saving fixed; translations completed in all 37 languages; help and wiki in Italian, English, German, French and Spanish.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.4.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.3.0</h3>
       <p>YA-ROT 0.3.0: relay board as in PstRotator (KMTronic 8/16 relays over network or USB, Modbus) to select the antenna, switch fixed sector antennas, select the band read from FT8 programs and block TX while the rotator turns; built-in help (F1) exportable to PDF; interface in 37 languages; several instances on the same PC, each with its own settings.</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.3.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
       <h3>🧭 YA-ROT 0.2.0</h3>
       <p>YA-ROT 0.2.0 โปรแกรมใหม่: ควบคุมโรเตเตอร์สายอากาศ (Prosistel, Yaesu GS-232, SPID, EasyComm, DCU-1 และโรเตเตอร์ Hamlib ทุกรุ่นผ่าน rotctld) แถบขนาดกะทัดรัดที่อยู่บนสุดเสมอ ใช้พื้นที่น้อยกว่า 15% ของจอ 1366×768 พร้อมหน้าปัด azimuth ที่คลิกได้และแผนที่แบบย่อ; แผนที่ azimuthal ระดับทวีปหรือทั่วโลกแบบเลือกได้; สายอากาศสูงสุด 4 ต้นบนโรเตเตอร์ตัวเดียวพร้อมค่าออฟเซ็ต; โซนการชี้ตามทวีป; คำเตือน overlap และภาคต้องห้าม; ดวงจันทร์ ดวงอาทิตย์ ดาวเทียม และแหล่งกำเนิดคลื่นวิทยุแม้ไม่มีมุมเงย; AirScout, WSJT-X, JTDX, MSHV และ NBMODES; MUF ของ KC2G และวงรีออโรรา; โลเคเตอร์ 10 ตัวอักษรและความสูงพื้นดินจาก Copernicus DEM</p>
-      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YA-ROT/wiki">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YA-ROT">GitHub YA-ROT</a><a href="https://github.com/ic8tem/YA-ROT/releases/tag/v0.2.0">มีอะไรใหม่</a><a href="../wiki/ya-rot/Home-en.html">📖 Wiki</a><a href="https://github.com/ic8tem/YA-ROT/releases/latest">⬇️ YA-ROT</a></div>
     </article>
     <article class="item">
       <time>10/12/2026</time>
@@ -659,13 +661,13 @@
       <time>02/12/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.9</h3>
       <p>IP-TRX-CTRL 0.3.9 ถอดรหัส CW ด้วยโครงข่ายประสาทเทียม DeepCW (แบบจำลอง deepcw-engine โดย e04 เขียนใหม่เป็น C#): รับสัญญาณได้แม้อยู่ใต้ระดับสัญญาณรบกวน พร้อมการปรับจูนละเอียดอัตโนมัติ; ตัวถอดรหัสแบบดั้งเดิมยังใช้ได้ waterfall CW ใช้สไตล์ของ SkyRoof โดย VE3NEA: พื้นหลังสม่ำเสมอแม้ใช้ AGC, คอนทราสต์, ชุดสีของ SkyRoof (สำหรับ panadapter ด้วย) และสัญญาณแคบที่ไม่หายไป นอกจากนี้ใช้ RAM น้อยลง 26-40 MB และไม่เปลือง CPU ในการค้นหาเราเตอร์ (UPnP)</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">มีอะไรใหม่ใน 0.3.9 (บันทึก)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.9">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/tag/v0.3.9">มีอะไรใหม่ใน 0.3.9 (บันทึก)</a><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.9.html">📖 Wiki</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
       <h3>🍎 YAEC 1.9.18</h3>
       <p>YAEC 1.9.18 สำหรับ macOS: ติดตั้งด้วยคำสั่ง Terminal เพียงคำสั่งเดียว (curl -fsSL https://raw.githubusercontent.com/ic8tem/YAEC/main/packaging/macos/install.sh | bash) ซึ่งติดตั้ง Mono, XQuartz และ Rosetta หากจำเป็นด้วย จากนั้นตัวเรียกใช้จะอัปเดต YAEC เอง แม้รุ่นใดรุ่นหนึ่งจะเปิดไม่ขึ้น และหาก YAEC หยุดทำงานตอนเริ่ม คลิกเดียวจะส่งรายงานข้อผิดพลาดถึงผู้เขียน (บน GitHub หรือทางอีเมล) ซึ่งคุณอ่านได้ก่อนส่งและไม่มีชื่อผู้ใช้ของคุณ ทดสอบบน Mac แบบ Intel และ Apple Silicon ของ GitHub แล้ว</p>
-      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">มีอะไรใหม่</a><a href="https://github.com/ic8tem/YAEC/wiki/Installation">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
+      <div class="links"><a href="https://github.com/ic8tem/YAEC/releases/tag/v1.9.18">มีอะไรใหม่</a><a href="../wiki/yaec/Installation.html">📖 Wiki</a><a href="https://github.com/ic8tem/YAEC/releases/latest">⬇️ YAEC</a></div>
     </article>
     <article class="item">
       <time>01/12/2026</time>
@@ -779,7 +781,7 @@
       <time>23/11/2026</time>
       <h3>📻 IP-TRX-CTRL 0.3.7</h3>
       <p>IP-TRX-CTRL 0.3.7 โปรแกรมควบคุมวิทยุของคุณระยะไกลผ่านอินเทอร์เน็ต ออกแล้ว ใหม่: การลดสัญญาณรบกวนด้วยโครงข่ายประสาทเทียม HamNoise สำหรับเสียงพูดและ CW; VOX พร้อมปุ่มข้าง PTT; บันทึกข้อความระหว่างผู้ใช้งานและผู้ฟัง รวมถึงจากเบราว์เซอร์; ผู้ฟังได้ยินผู้ที่กำลังส่งด้วย (สะดวกสำหรับข่ายสื่อสาร); squelch เสียงพูด; บันทึก QSO เป็น WAV; การเชื่อมต่อ IPv6 โดยตรงพร้อมพอร์ตที่เปิดผ่าน PCP ซึ่งผ่าน CGNAT ได้ด้วย; เซิร์ฟเวอร์แบบไม่มีหน้าต่างสำหรับ Raspberry Pi แบบ headless; การจำลอง WinKeyer สำหรับ N1MM, DXLog และ QLog ตั้งแต่ 0.3.6: เสียง Opus, ผู้ฟังหลายคนบนเซิร์ฟเวอร์เดียว, คีย์ CW แบบ USB และ MIDI (VBand, Vail), log QSO ไปยัง GridTracker, JTAlert และ Log4OM พร้อมส่งออก ADIF สำหรับ LoTW, วิทยุ Icom ที่เชื่อมต่อเครือข่ายโดยไม่ต้องมีพีซีอยู่ข้าง ๆ สัญญาอนุญาต GNU AGPL 3.0</p>
-      <div class="links"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/EN-New-in-0.3.7">มีอะไรใหม่ใน 0.3.7 (วิกิ)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
+      <div class="links"><a href="../wiki/ip-trx-ctrl/EN-New-in-0.3.7.html">มีอะไรใหม่ใน 0.3.7 (วิกิ)</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub IP-TRX-CTRL</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/latest">⬇️ IP-TRX-CTRL</a></div>
     </article>
     <article class="item">
       <time>23/11/2026</time>
@@ -834,7 +836,7 @@
       <time>21/11/2026</time>
       <h3>🎬 YA-NEC 30-31</h3>
       <p>คอร์สวิดีโอ YA-NEC: บทเรียนใหม่สองตอน บทเรียนที่ 30 «Cables and VNA measurements» คำนวณการสูญเสียในสายและการแมตช์แบบ quarter-wave และเปรียบเทียบการคำนวณด้วย NEC กับการวัดจากไฟล์ .s1p; บทเรียนที่ 31 «More calculators» แสดง Loop Skywire, ลูปสี่เหลี่ยม, HEN, Big Wheel, biquad และสายอากาศบน PCB ตอนนี้คอร์สมี 32 บทเรียน เป็นภาษาอิตาลีและอังกฤษ</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ คอร์สภาษาอิตาลี</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ คอร์สภาษาอังกฤษ</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ คอร์สภาษาอิตาลี</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ คอร์สภาษาอังกฤษ</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>
@@ -846,7 +848,7 @@
       <time>21/11/2026</time>
       <h3>🎬 คอร์สวิดีโอ YA-NEC ทำใหม่ด้วย 1.5.3</h3>
       <p>บทเรียนทั้ง 30 ตอนของคอร์สวิดีโอ YA-NEC ได้รับการบันทึกใหม่ด้วยรุ่น 1.5.3 เป็นภาษาอิตาลีและอังกฤษ พร้อมภาพของรุ่นปัจจุบัน บทเรียนใหม่ที่ 29 Resize and recentre: Yagi 11 อีลีเมนต์ของ I4GBZ ที่นำมาจาก MMANA ลด SWR จาก 7.4 เหลือ 1.07 ในคลิกเดียว</p>
-      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ คอร์สภาษาอิตาลี</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ คอร์สภาษาอังกฤษ</a><a href="https://github.com/ic8tem/YA-NEC/wiki/Videocorso">📖 Wiki</a></div>
+      <div class="links"><a href="https://www.youtube.com/playlist?list=PLdpN-XKt6Gxw">▶ คอร์สภาษาอิตาลี</a><a href="https://www.youtube.com/playlist?list=PLFfXLoSkjiJE">▶ คอร์สภาษาอังกฤษ</a><a href="../wiki/ya-nec/Videocorso.html">📖 Wiki</a></div>
     </article>
     <article class="item">
       <time>21/11/2026</time>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Q65 Bessel – NBMODES-IC8TEM Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="NBMODES-IC8TEM Wiki: Q65 Bessel">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel.html">
+<meta property="og:title" content="Q65 Bessel – NBMODES-IC8TEM Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel-EN.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/nbmodes-ic8tem/Q65-Bessel-DE.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Q65-Bessel.html" selected>Italiano</option><option value="Q65-Bessel-EN.html">English</option><option value="Q65-Bessel-DE.html">Deutsch</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/nbmodes-ic8tem.html">NBMODES-IC8TEM</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<p>Italiano · <a href="Q65-Bessel-EN.html">English</a> · <a href="Q65-Bessel-DE.html">Deutsch</a></p>
+<p>Documento per chi usa NBMODES-IC8TEM. La metrica di Bessel è nel programma dalla versione 1.14.0. Le misure sono del
+23/12/2026, il testo è aggiornato al 25/12/2026. Versione con le figure: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/collaudo/docs/Q65-BESSEL-it.pdf">PDF</a>.</p>
+<h2 id="in-breve">In breve</h2>
+<ul>
+<li>È un secondo modo di leggere i toni del Q65. Serve per i segnali <strong>deboli e stretti</strong> di stazioni <strong>che non hai messo
+come DX</strong>.</li>
+<li>Nelle prove al computer ha letto di più: in Q65-60A a −27 dB, 188 periodi su 200 invece di 126.</li>
+<li>Se il segnale è allargato dal Doppler, o se il DX è già impostato, non cambia quasi niente.</li>
+<li>Costa circa il <strong>28% di calcolo in più</strong> nei periodi in cui non si legge niente.</li>
+<li>È <strong>accesa di serie</strong> e si spegne con un clic.</li>
+<li><strong>Non è ancora stata provata in aria, né su un PC a 2 core.</strong></li>
+</ul>
+<h2 id="1-il-q65-e-i-segnali-che-si-allargano">1. Il Q65 e i segnali che si allargano</h2>
+<p>Il Q65 è un modo per segnali molto deboli: EME, scatter, troposcatter, bande alte. Usa 65 toni: uno serve per il
+sincronismo, gli altri 64 portano il messaggio. In ogni trasmissione ci sono 85 simboli, 22 di sincronismo e 63 di dati.
+Per ogni simbolo il decoder deve capire quale tono è stato trasmesso.</p>
+<p>Un tono parte stretto, ma non sempre arriva stretto. La Luna ha una superficie irregolare e, vista da noi, si muove: ogni
+punto rimanda il segnale con un Doppler un po' diverso. Nello scatter succede qualcosa di simile, perché il segnale
+arriva da tanti punti che si muovono. L'energia del tono si sparge così sulle frequenze vicine: è l'<strong>allargamento
+Doppler</strong>. Di solito cresce con la frequenza.</p>
+<p>Altre volte il segnale resta quasi fermo e stretto. È questo il caso in cui la metrica di Bessel aiuta.</p>
+<h2 id="2-che-cosa-cambia-nel-decoder">2. Che cosa cambia nel decoder</h2>
+<p>Il decoder divide lo spettro in caselle strette, chiamate <em>bin</em>, e misura l'energia in ognuna. Poi, per ogni simbolo, dà a
+ciascuno dei 64 toni una probabilità. La regola che trasforma le energie in probabilità si chiama <strong>metrica</strong>.</p>
+<p><strong>Prima: solo segnali allargati.</strong> Il decoder suppone che il tono sia sparso su più bin. Somma le energie attorno a ogni
+tono, dando più peso al centro, e prova diverse larghezze una dopo l'altra:</p>
+<blockquote>
+<p>logaritmo della probabilità del tono = somma di (peso × energia del bin) / rumore</p>
+</blockquote>
+<p>Va bene se il segnale è davvero largo. Se è stretto, i bin laterali contengono solo rumore, e sommarli peggiora la
+lettura. Un esempio: con la decodifica «Profondo» la larghezza più piccola provata è circa 1,7 Hz in 60A, ma circa 26 Hz
+in 60D. Questo può spiegare perché in 60D, con un segnale fermo, il guadagno è così grande.</p>
+<p><strong>Adesso: prima si prova anche il tono stretto.</strong> La metrica di Bessel guarda un bin solo per tono, quello centrale:</p>
+<blockquote>
+<p>probabilità del tono ∝ I₀(C × ampiezza del bin)</p>
+</blockquote>
+<ul>
+<li><strong>I₀</strong> è la funzione di Bessel modificata di ordine zero. Dice quanto è credibile l'ampiezza misurata se in quel bin
+c'è un tono fermo più il rumore, senza conoscere la fase del tono.</li>
+<li><strong>C</strong> dipende dal rumore stimato e da un rapporto segnale/rumore fisso, scelto per il decoder.</li>
+<li><strong>∝</strong> vuol dire «proporzionale a»: alla fine le 64 probabilità si riportano a somma 1.</li>
+</ul>
+<p>Se la Bessel non basta, il decoder continua con le larghezze di sempre. È quindi una prova <strong>in più</strong>, non una
+sostituzione. Il segnale trasmesso non cambia, e il corrispondente non deve avere niente di speciale.</p>
+<p><strong>Il segno (B).</strong> Le righe lette così hanno <strong>(B)</strong> dopo la sigla, per esempio <code>q0 (B)</code>. Vuol dire «letta con la Bessel»,
+non «letta solo grazie alla Bessel»: siccome si prova per prima, il segno compare anche su segnali forti che si leggevano
+già.</p>
+<p><strong>Dove non si usa.</strong> Nella ricerca con i nominativi noti (righe <code>q3</code>) e nelle finestre strette di «Q65, FTOL multiplo
+(finestre strette)». Lì il segno (B) non compare.</p>
+<h2 id="3-che-cosa-si-guadagna">3. Che cosa si guadagna</h2>
+<p>Prove con <strong>segnali simulati</strong> (programma <code>q65sim</code>), 200 file per ogni riga, <strong>senza nominativi noti</strong>. I numeri dicono
+quanti file su 200 sono stati letti.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sottomodo e segnale</th>
+<th>dB</th>
+<th>Prima</th>
+<th>Con la Bessel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60A, fermo</td>
+<td>−26</td>
+<td>200</td>
+<td>200</td>
+</tr>
+<tr>
+<td>60A, fermo</td>
+<td>−27</td>
+<td>126</td>
+<td><strong>188</strong></td>
+</tr>
+<tr>
+<td>60A, fermo</td>
+<td>−28</td>
+<td>20</td>
+<td><strong>87</strong></td>
+</tr>
+<tr>
+<td>60A, fermo</td>
+<td>−29</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>30A, fermo</td>
+<td>−25</td>
+<td>46</td>
+<td><strong>85</strong></td>
+</tr>
+<tr>
+<td>15A, fermo</td>
+<td>−22</td>
+<td>54</td>
+<td><strong>71</strong></td>
+</tr>
+<tr>
+<td>60B, fermo</td>
+<td>−27</td>
+<td>63</td>
+<td><strong>191</strong></td>
+</tr>
+<tr>
+<td>60D, fermo</td>
+<td>−25</td>
+<td>9</td>
+<td><strong>198</strong></td>
+</tr>
+<tr>
+<td>60B, Doppler 5 Hz</td>
+<td>−25</td>
+<td>167</td>
+<td>169</td>
+</tr>
+<tr>
+<td>60B, Doppler 5 Hz</td>
+<td>−26</td>
+<td>54</td>
+<td>54</td>
+</tr>
+<tr>
+<td>60D, Doppler 20 Hz</td>
+<td>−23</td>
+<td>174</td>
+<td>174</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Segnali fermi e stretti:</strong> circa 0,6 dB in 60A, circa 0,3 dB in 30A, circa 1 dB o più in 60B e 60D.</li>
+<li><strong>Segnali allargati dal Doppler:</strong> nessun guadagno utile.</li>
+<li><strong>Con i nominativi noti:</strong> risultati identici, perché lì lavora già la ricerca <code>q3</code>.</li>
+<li><strong>Decodifiche perse:</strong> nessuna, in nessun punto misurato.</li>
+<li><strong>Righe false:</strong> nessuna in tre prove da 1000 periodi di solo rumore, né prima né con la Bessel. Zero su 1000 non vuol
+dire «mai»: vuol dire meno di circa 3 ogni 1000.</li>
+</ul>
+<p>In EME, quindi, serve quando l'allargamento è piccolo e il corrispondente non è impostato come DX.</p>
+<h2 id="4-quanto-costa">4. Quanto costa</h2>
+<p>Tempo di calcolo per un periodo di <strong>solo rumore</strong>: non c'è niente da leggere, quindi il decoder prova tutte le strade.
+Media su 1000 periodi, sul PC di sviluppo, con un solo thread e decodifica «Profondo»:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Caso</th>
+<th>Prima</th>
+<th>Con la Bessel</th>
+<th>In più</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60A, senza nominativi</td>
+<td>2599 ms</td>
+<td>3340 ms</td>
+<td>circa 28%</td>
+</tr>
+<tr>
+<td>60A, con i nominativi</td>
+<td>2964 ms</td>
+<td>3790 ms</td>
+<td>circa 28%</td>
+</tr>
+<tr>
+<td>60B, senza nominativi</td>
+<td>3096 ms</td>
+<td>3950 ms</td>
+<td>circa 28%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Se la Bessel legge subito il segnale, il decoder finisce <strong>prima</strong>: in 60A a −27 dB da 1851 a 656 ms.</li>
+<li>Il periodo più lungo visto è in 60A a −28 dB: il massimo passa da 8,3 a 10,4 secondi.</li>
+<li>La RAM è stimata uguale.</li>
+<li>Su un PC lento i tempi sono più lunghi. Il programma indica circa 3 secondi in più a periodo: è una <strong>stima</strong>, non una
+misura.</li>
+</ul>
+<h2 id="5-dove-si-accende-e-si-spegne">5. Dove si accende e si spegne</h2>
+<p><strong>☰ › Decodifica › Q65, metrica di Bessel (segnali stretti)</strong>, in fondo al menu. Con la spunta è accesa.</p>
+<ul>
+<li>Per decisione di IC8TEM è <strong>accesa di serie</strong>.</li>
+<li>La scelta vale dalla decodifica successiva, solo in Q65, e resta salvata.</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Situazione</th>
+<th>Consiglio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PC normale</td>
+<td>Lasciala accesa.</td>
+</tr>
+<tr>
+<td>PC lento, decodifiche in tempo</td>
+<td>Lasciala accesa.</td>
+</tr>
+<tr>
+<td>PC lento, decodifiche in ritardo</td>
+<td>Spegnila, soprattutto con i periodi da 15 secondi.</td>
+</tr>
+<tr>
+<td>Lavori solo stazioni già impostate come DX</td>
+<td>Puoi spegnerla: il guadagno è quasi nullo.</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="6-che-cosa-non-è-ancora-stato-provato">6. Che cosa non è ancora stato provato</h2>
+<ul>
+<li><strong>In aria: niente.</strong> Tutti i numeri vengono da segnali simulati. Dalla 1.15.0 il Q65 è sempre abilitato,
+come gli altri modi: i riscontri dall'aria sono benvenuti.</li>
+<li><strong>Su un PC a 2 core:</strong> nessuna misura. Il 28% viene solo dal PC di sviluppo.</li>
+<li><strong>Con la media di più periodi accesa:</strong> nessuna misura.</li>
+<li><strong>Periodi da 120 e 300 secondi, sottomodi C ed E:</strong> non ci sono misure nelle note.</li>
+</ul>
+<p>Se lo provi in aria, scrivi com'è andata a <a href="mailto:ic8tem@gmail.com">ic8tem@gmail.com</a>: servono sottomodo, banda, tipo di collegamento, PC usato e
+qualche riga con e senza (B).</p>
+<h2 id="7-fonti-e-riconoscimenti">7. Fonti e riconoscimenti</h2>
+<ul>
+<li><strong>Q65:</strong> K1JT, G4WJS, K9AN e Nico Palermo IV3NWV, dal progetto WSJT-X. Codice e decoder QRA sono di IV3NWV (GPLv3).</li>
+<li><strong>La funzione con la Bessel</strong> era già nel codice Q65 di IV3NWV arrivato con WSJT-X, ma il nostro decoder non la usava.</li>
+<li><strong>L'idea di provarla per prima</strong> è stata vista nel programma Aurora di IU3WJQ (GPLv3).</li>
+<li><strong>Il collegamento al decoder, il menu e il segno (B)</strong> sono di NBMODES. Nessun codice è stato copiato da Aurora o da
+mfsk-core.</li>
+</ul>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Informazione</th>
+<th>Dove si trova</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Metrica di Bessel</td>
+<td><code>lib/qra/q65/qracodes.c</code> (<code>qra_mfskbesselmetric</code>), <code>lib/qra/q65/q65_subs.c</code> (<code>q65_codec_intrinsics_narrow</code>)</td>
+</tr>
+<tr>
+<td>Metrica per segnali allargati</td>
+<td><code>lib/qra/q65/q65.c</code> (<code>q65_intrinsics_fastfading</code>)</td>
+</tr>
+<tr>
+<td>Ordine delle prove e larghezze</td>
+<td><code>lib/qra/q65/q65.f90</code>, <code>lib/qra/q65/q65_loops.f90</code>, <code>lib/q65_decode.f90</code></td>
+</tr>
+<tr>
+<td>Toni e simboli</td>
+<td><code>docs/DECODIFICA-MODI.md</code>, capitolo 5</td>
+</tr>
+<tr>
+<td>Misure principali e decisione</td>
+<td><code>docs/REQUISITI-IC8TEM.md</code>, voce 716</td>
+</tr>
+<tr>
+<td>Tabelle complete e tempi</td>
+<td>nota di consegna della voce 716, 23/12/2026 (non è nel repository)</td>
+</tr>
+<tr>
+<td>Stima per il PC lento</td>
+<td><code>widgets/NbmCpuLoadCatalog.cpp</code>, voce <code>q65_bessel</code></td>
+</tr>
+<tr>
+<td>Commit</td>
+<td><code>4d9d0c3b0</code>, <code>9323abfb8</code>, <code>0068eafdd</code></td>
+</tr>
+</tbody>
+</table></div>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/wiki/Q65-Bessel">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="NBMODES-IC8TEM Wiki"><strong>NBMODES-IC8TEM Wiki</strong><ul><li><a href="index.html">NBMODES-IC8TEM</a></li><li><a href="Q65-Bessel.html" aria-current=page>Q65 Bessel</a></li><li><a href="Ottimizzazioni.html">Ottimizzazioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

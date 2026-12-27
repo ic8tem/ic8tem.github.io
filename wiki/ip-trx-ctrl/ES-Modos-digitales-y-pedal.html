@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modos digitales, pedal PTT y manipulador CW – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Modos digitales, pedal PTT y manipulador CW">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Modos-digitales-y-pedal.html">
+<meta property="og:title" content="Modos digitales, pedal PTT y manipulador CW – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Programmi-digitali-e-pedale.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Digital-modes-and-pedal.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Modes-numeriques-et-pedale.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Digitalbetrieb-und-Pedal.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Modos-digitales-y-pedal.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../es/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../es/#news">Novedades</a>
+    <a href="../../es/#programmi">Programas</a>
+    <a href="../../es/#download">Download</a>
+    <a href="../../es/#video">Vídeos</a>
+    <a href="../../es/#contatti">Contacto</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colores" title="Colores"><option value="notte">Noche</option><option value="nero">Negro</option><option value="blu">Azul</option><option value="verde">Verde</option><option value="viola">Violeta</option><option value="chiaro">Claro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Programmi-digitali-e-pedale.html">Italiano</option><option value="EN-Digital-modes-and-pedal.html">English</option><option value="FR-Modes-numeriques-et-pedale.html">Français</option><option value="DE-Digitalbetrieb-und-Pedal.html">Deutsch</option><option value="ES-Modos-digitales-y-pedal.html" selected>Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../es/">Inicio</a> › <a href="../../es/#programmi">Programas</a> › <a href="../../es/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="modos-digitales-pedal-ptt-y-manipulador-cw">Modos digitales, pedal PTT y manipulador CW</h1>
+<p>Estas funciones afectan al <strong>cliente</strong> (el PC del operador).</p>
+<h2 id="programas-digitales-wsjt-x-jtdx-js8call-fldigi">Programas digitales (WSJT-X, JTDX, JS8Call, fldigi…)</h2>
+<p>El cliente ofrece a los programas digitales dos cosas:</p>
+<ul>
+<li><strong>un rigctld local</strong> en <code>127.0.0.1:4532</code>: cada comando CAT viaja cifrado hasta el rigctld del servidor. Los comandos de PTT no se reenvían: se convierten en el PTT de IP-TRX-CTRL, con las mismas seguridades que el botón PTT;</li>
+<li><strong>dos recorridos de audio</strong> por cables virtuales: la recepción de la radio va hacia el programa, y durante la transmisión pedida por el programa el audio del programa va a la radio en lugar del micrófono.</li>
+</ul>
+<p>Se activa en Impostazioni › <strong>Programmi digitali</strong> (programas digitales) › «Usa programmi digitali» (usar programas digitales).</p>
+<h3 id="ajustes-en-el-programa-digital">Ajustes en el programa digital</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Elemento</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radio</td>
+<td>Hamlib <strong>NET rigctl</strong></td>
+</tr>
+<tr>
+<td>Dirección</td>
+<td><code>127.0.0.1:4532</code> (el puerto se cambia en los ajustes de IP-TRX-CTRL)</td>
+</tr>
+<tr>
+<td>PTT</td>
+<td>CAT</td>
+</tr>
+<tr>
+<td>Entrada de audio</td>
+<td>el cable que IP-TRX-CTRL usa como «verso il programma» (hacia el programa)</td>
+</tr>
+<tr>
+<td>Salida de audio</td>
+<td>el cable que IP-TRX-CTRL usa como «dal programma» (desde el programa)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="cables-de-audio-virtuales-por-sistema">Cables de audio virtuales por sistema</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Cable</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64 bits</td>
+<td><strong>VB-CABLE</strong> (VB-Audio, donationware)</td>
+<td>El instalador lo propone como tarea opcional, lo descarga del sitio del fabricante y lo omite si ya está instalado. Tras la instalación hace falta reiniciar.</td>
+</tr>
+<tr>
+<td>Windows 32 bits</td>
+<td>—</td>
+<td>Función no disponible.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><strong>BlackHole 2ch</strong> (MIT)</td>
+<td><code>brew install blackhole-2ch</code>, luego reinicia IP-TRX-CTRL.</td>
+</tr>
+<tr>
+<td>Linux / Raspberry Pi</td>
+<td>creados por el programa</td>
+<td>Dos «null sink» <code>IPTRX_RX</code> e <code>IPTRX_TX</code> con <code>pactl</code> (PipeWire o PulseAudio, paquete <code>pulseaudio-utils</code>). En el programa digital: entrada «Monitor of IP-TRX-CTRL_RX», salida «IP-TRX-CTRL_TX».</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Un solo cable</strong> (VB-CABLE gratuito): IP-TRX-CTRL escribe la recepción en «CABLE Input» y lee de «CABLE Output»; el programa digital hace lo mismo. Funciona en <strong>semidúplex</strong>: mientras el programa transmite, IP-TRX-CTRL deja de enviarle la recepción. <strong>Dos cables</strong> (por ejemplo VB-CABLE A+B): uno por dirección; el botón «Scegli i cavi in automatico» (elegir los cables automáticamente) los asigna.</p>
+<h2 id="pedal-ptt-y-manipulador-cw-mecánico">Pedal PTT y manipulador CW mecánico</h2>
+<p>Impostazioni › <strong>Pedale PTT e tasto CW</strong> (pedal PTT y manipulador CW). Se usa un puerto serie del cliente (también un adaptador USB-serie) como entrada:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Contacto</th>
+<th>Conexión</th>
+<th>Entrada que elegir</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pedal PTT</td>
+<td>entre <strong>RTS</strong> (pin 7 del DB9) y <strong>CTS</strong> (pin 8)</td>
+<td>CTS</td>
+</tr>
+<tr>
+<td>Manipulador vertical</td>
+<td>entre <strong>DTR</strong> (pin 4) y <strong>DSR</strong> (pin 6)</td>
+<td>DSR</td>
+</tr>
+<tr>
+<td>como alternativa</td>
+<td>entre DTR (pin 4) y <strong>DCD</strong> (pin 1)</td>
+<td>DCD</td>
+</tr>
+</tbody>
+</table></div>
+<p>El programa activa RTS y DTR y lee las entradas cada milisegundo. El pedal actúa como el botón PTT. El manipulador envía al servidor cada pulsación y suelta con su instante; el servidor los repite en el puerto CW de la radio con un <strong>retardo fijo</strong> (250 ms de serie, ajustable) que absorbe las variaciones de retardo de internet, así la duración de puntos y rayas sigue siendo exacta. El PTT de la radio se activa antes del primer signo y se suelta tras 800 ms sin signos; un manipulador que queda pulsado más de 10 segundos se suelta por seguridad.</p>
+<p><strong>Puerto virtual de otro programa.</strong> En lugar del hardware se puede usar el puerto virtual de un programa que maneja PTT o CW con RTS y DTR. En Windows hace falta un par de puertos virtuales <strong>com0com</strong>: el programa usa un puerto del par, IP-TRX-CTRL el otro (RTS llega a CTS, DTR a DSR). En Linux y macOS los pseudopuertos (pty) no tienen líneas de control: hace falta un adaptador real.</p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/ES-Modos-digitales-y-pedal">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Espanol.html">IP-TRX-CTRL</a></li><li><a href="ES-Videocurso.html">Videocurso</a></li><li><a href="ES-Modos-digitales-y-pedal.html" aria-current=page>Modos digitales, pedal PTT y manipulador CW</a></li><li><a href="ES-Puertos-y-conexion.html">Puertos y conexión</a></li><li><a href="ES-Panadaptador.html">Panadaptador de la radio</a></li><li><a href="ES-Radio-split-y-potencia.html">Radio, split y potencia</a></li><li><a href="ES-Ventana-principal.html">Ventana principal</a></li><li><a href="ES-Acceso-desde-el-navegador.html">Acceso desde el navegador</a></li><li><a href="ES-Registros-y-solucion-de-problemas.html">Registros y solución de problemas</a></li><li><a href="ES-Novedades-de-la-0.3.7.html">Novedades de la 0.3.7</a></li><li><a href="ES-Novedades-de-la-0.3.6.html">Novedades de la 0.3.6</a></li><li><a href="ES-Temas-de-color.html">Temas de color</a></li><li><a href="ES-Versiones-compatibles.html">Versiones compatibles</a></li><li><a href="ES-Novedades-de-la-0.4.0.html">Novedades de la 0.4.0</a></li><li><a href="ES-Novedades-de-la-0.3.9.html">Novedades de la 0.3.9</a></li><li><a href="ES-Emparejamiento-y-MQTT.html">Emparejamiento y encuentro mediante MQTT</a></li><li><a href="ES-Audio-y-tarjetas-de-sonido-del-servidor.html">Audio y tarjetas de sonido del servidor</a></li><li><a href="ES-Keyer-mensajes-WAV-y-macros-CW.html">Keyer: mensajes WAV y macros CW</a></li><li><a href="ES-Modo-CW.html">Modo CW</a></li><li><a href="ES-Conexion-TCI.html">Conexión TCI</a></li><li><a href="ES-Plataformas-y-compilacion.html">Plataformas y compilación</a></li><li><a href="ES-Licencias.html">Licencias de los componentes de terceros</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo de Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../es/privacy.html">Privacidad y cookies</a><button type="button" class="cambia-consenso">Cambiar la elección sobre cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">¿Puedo contar las visitas?</strong><p>Con las cookies de Google Analytics veo de qué países llegan las visitas y qué programas se descargan. Solo las activo si aceptas. Si las rechazas, el sitio y las descargas funcionan igual. <a href="../../es/privacy.html">Privacidad y cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rechazar</button><button type="button" id="consenso-si">Aceptar</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

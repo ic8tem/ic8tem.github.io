@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunnel di porte – IP-DESK-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-DESK-CTRL Wiki: Tunnel di porte">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-desk-ctrl/Tunnel-di-porte.html">
+<meta property="og:title" content="Tunnel di porte – IP-DESK-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-desk-ctrl/Tunnel-di-porte.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Tunnel-di-porte.html" selected>Italiano</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › IP-DESK-CTRL › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="tunnel-di-porte">Tunnel di porte</h1>
+<p>Un <strong>tunnel</strong> fa arrivare un programma di qui a un servizio raggiungibile dal PC remoto, passando nel collegamento cifrato. È pensato per la radio: il programma di log, WSJT-X o il comando del rotore sul tuo PC parla con <strong>rigctld</strong>, <strong>flrig</strong> o l'<strong>interfaccia web della radio</strong> che stanno vicino alla radio.</p>
+<h2 id="come-si-usa">Come si usa</h2>
+<ol>
+<li>Collegati al PC remoto (serve il permesso di mouse e tastiera).</li>
+<li>Nella plancia premi <strong>Tunnel ▾</strong>.</li>
+<li>Scegli un modello o scrivi tu:
+<ul>
+<li><strong>Porta di qui</strong>: il programma di qui si collegherà a <code>127.0.0.1:</code> questa porta;</li>
+<li><strong>Indirizzo dal PC remoto</strong>: <code>127.0.0.1</code> se il servizio gira sul PC remoto stesso, oppure l'indirizzo di un apparato della sua rete (es. <code>192.168.1.50</code> per l'interfaccia web della radio);</li>
+<li><strong>Porta</strong>: quella del servizio.</li>
+</ul>
+</li>
+<li><strong>Aggiungi e avvia</strong>. Nel programma di qui imposta <code>127.0.0.1</code> e la porta di qui.</li>
+</ol>
+<p>I tunnel si salvano per ogni PC; con <strong>Avvia questi tunnel da soli a ogni collegamento</strong> ripartono quando ti ricolleghi.</p>
+<h2 id="modelli-pronti">Modelli pronti</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Servizio</th>
+<th>Porta di qui</th>
+<th>Indirizzo e porta dal PC remoto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rigctld (Hamlib)</td>
+<td><strong>4542</strong></td>
+<td>127.0.0.1:4532</td>
+</tr>
+<tr>
+<td>rotctld (rotore, Hamlib)</td>
+<td>4533</td>
+<td>127.0.0.1:4533</td>
+</tr>
+<tr>
+<td>flrig</td>
+<td>12345</td>
+<td>127.0.0.1:12345</td>
+</tr>
+<tr>
+<td>fldigi (XML-RPC)</td>
+<td>7362</td>
+<td>127.0.0.1:7362</td>
+</tr>
+<tr>
+<td>Interfaccia web (radio, router…)</td>
+<td>8080</td>
+<td>192.168.1.1:80 (cambia l'indirizzo)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Per l'interfaccia web apri nel browser di qui <code>http://127.0.0.1:8080</code>.</p>
+<p>Per <strong>rigctld</strong> la porta di qui è <strong>4542</strong> e non 4532: sul PC da cui comandi la 4532 è spesso già occupata da un rigctld locale (IP-TRX-CTRL, WSJT-X…). Nel programma di qui imposta quindi <code>127.0.0.1:4542</code>, che arriva alla 4532 del PC remoto.</p>
+<h2 id="note">Note</h2>
+<ul>
+<li>Solo TCP. I programmi di qui si collegano solo da questo dispositivo (127.0.0.1), non da altri della tua rete.</li>
+<li>Se la porta di qui è occupata (per esempio rigctld gira anche qui), scegline un'altra e impostala nel programma.</li>
+<li>Chi è al PC remoto può impedire i tunnel: Impostazioni › <em>Chi si collega può aprire tunnel di porte</em>.</li>
+<li>Il PC remoto deve avere la 0.5 o successiva.</li>
+</ul>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Tunnel-di-porte">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-DESK-CTRL Wiki"><strong>IP-DESK-CTRL Wiki</strong><ul><li><a href="index.html">IP-DESK-CTRL</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-collegamento.html">Primo collegamento</a></li><li><a href="Plancia-di-comando.html">Plancia di comando</a></li><li><a href="File-e-appunti.html">File e appunti</a></li><li><a href="Accesso-senza-conferma.html">Accesso senza conferma</a></li><li><a href="Servizio-di-Windows.html">Servizio di Windows</a></li><li><a href="Android.html">Android</a></li><li><a href="Video.html">Video compresso (H.264, H.265, AV1)</a></li><li><a href="Tunnel-di-porte.html" aria-current=page>Tunnel di porte</a></li><li><a href="Rete-e-porte.html">Rete e porte</a></li><li><a href="Sicurezza.html">Sicurezza</a></li><li><a href="Problemi-e-registri.html">Problemi e registri</a></li><li><a href="Storia-delle-versioni.html">Storia delle versioni</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

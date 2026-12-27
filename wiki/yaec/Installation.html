@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Installation">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Installation.html">
+<meta property="og:title" content="Installation – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Installation.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Installation.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="installation">Installation</h1>
+<p>All the packages are on the <strong><a href="https://github.com/ic8tem/YAEC/releases/latest">Releases</a></strong> page (in the file names below, <code>x.y</code> is the version number, e.g. <code>1.2.1</code>). You do not need to compile anything. Every release also includes the source code and <code>SHA256SUMS.txt</code>.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>File</th>
+<th>Needs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 64-bit</td>
+<td><code>YAEC-x.y-windows-x64-setup.exe</code> (installer) or <code>YAEC-x.y-windows-x64-portatile.zip</code></td>
+<td>nothing (.NET Framework 4 is part of Windows)</td>
+</tr>
+<tr>
+<td>Windows 32-bit</td>
+<td><code>YAEC-x.y-windows-x86-setup.exe</code> (installer) or <code>YAEC-x.y-windows-x86-portatile.zip</code></td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>Windows 7 SP1 ¹</td>
+<td>the same packages as Windows 64-bit and 32-bit</td>
+<td>.NET Framework 4.8 (free from Microsoft) and the Windows updates that enable TLS 1.2, needed for the downloads from GitHub (updates, cty.dat, terrain data)</td>
+</tr>
+<tr>
+<td>Windows ARM64 (PC with Snapdragon) ¹</td>
+<td><code>YAEC-x.y-windows-arm64-setup.exe</code> (installer) or <code>YAEC-x.y-windows-arm64-portatile.zip</code></td>
+<td>nothing (same AnyCPU program; .NET Framework 4.8.1 runs it natively on ARM64)</td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint</td>
+<td><code>yaec_x.y_amd64.deb</code></td>
+<td>Mono (installed automatically by apt)</td>
+</tr>
+<tr>
+<td>Raspberry Pi (Raspberry Pi OS 64-bit, Pi 4 and 5)</td>
+<td><code>yaec_x.y_arm64.deb</code></td>
+<td>Mono (installed automatically by apt)</td>
+</tr>
+<tr>
+<td>Raspberry Pi OS 32-bit (armhf) ¹</td>
+<td><code>yaec_x.y_armhf.deb</code></td>
+<td>Mono (installed automatically by apt)</td>
+</tr>
+<tr>
+<td>Fedora, openSUSE</td>
+<td><code>yaec-x.y.x86_64.rpm</code></td>
+<td>Mono (<code>mono-core</code>, <code>mono-winforms</code>, installed by dnf/zypper)</td>
+</tr>
+<tr>
+<td>Arch Linux, Manjaro, EndeavourOS</td>
+<td><code>yaec-x.y-1-x86_64.pkg.tar.zst</code></td>
+<td>Mono (<code>mono</code>, installed by pacman)</td>
+</tr>
+<tr>
+<td>Slackware ¹</td>
+<td><code>yaec-x.y-x86_64-1_ic8tem.txz</code></td>
+<td>Mono (from SlackBuilds)</td>
+</tr>
+<tr>
+<td>Any Linux (AppImage) ¹</td>
+<td><code>YAEC-x.y-x86_64.AppImage</code> (PC), <code>YAEC-x.y-aarch64.AppImage</code> (ARM 64-bit)</td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>Alpine Linux (musl) ¹</td>
+<td><code>YAEC-x.y-alpine-x64.tar.gz</code>, <code>YAEC-x.y-alpine-arm64.tar.gz</code></td>
+<td>Mono from the Alpine repositories</td>
+</tr>
+<tr>
+<td>Linux aarch64 (ARM 64-bit PCs and mini PCs other than Raspberry Pi)</td>
+<td><code>YAEC-x.y-linux-arm64.tar.gz</code></td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>Other Linux distributions</td>
+<td><code>YAEC-x.y-linux-x64.tar.gz</code> (PC), <code>YAEC-x.y-linux-arm64.tar.gz</code> (ARM 64-bit), <code>YAEC-x.y-linux-armv7l.tar.gz</code> (ARM 32-bit)</td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>Linux i686 (32-bit) ¹</td>
+<td><code>YAEC-x.y-linux-x86.tar.gz</code></td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>Linux armv7l (Raspberry Pi OS 32-bit and other ARM 32-bit boards)</td>
+<td><code>YAEC-x.y-linux-armv7l.tar.gz</code></td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>Raspberry Pi Slackware ARM64 ¹</td>
+<td><code>YAEC-x.y-linux-arm64.tar.gz</code></td>
+<td>Mono</td>
+</tr>
+<tr>
+<td>FreeBSD amd64 ¹</td>
+<td><code>YAEC-x.y-freebsd-x64.tar.gz</code></td>
+<td>Mono and libgdiplus</td>
+</tr>
+<tr>
+<td>OpenBSD amd64 ¹</td>
+<td><code>YAEC-x.y-openbsd-x64.tar.gz</code></td>
+<td>Mono and libgdiplus</td>
+</tr>
+<tr>
+<td>macOS (experimental)</td>
+<td><code>YAEC-x.y-mac-apple-silicon.dmg</code> or <code>YAEC-x.y-mac-apple-silicon-app.zip</code> (Apple Silicon), <code>YAEC-x.y-mac-intel.dmg</code> or <code>YAEC-x.y-mac-intel-app.zip</code> (Intel)</td>
+<td>Mono for macOS and XQuartz</td>
+</tr>
+</tbody>
+</table></div>
+<p>¹ Same <code>YAEC.exe</code> as on the other systems; not yet tested on this platform: reports from users are welcome.</p>
+<blockquote>
+<p><strong>File names.</strong> These names apply from 1.6. Releases up to 1.5 use the old names (the 32-bit Windows and Raspberry Pi packages exist since 1.4): <code>YAEC-x.y-Setup.exe</code> and <code>YAEC-x.y-windows-portable.zip</code> (Windows), <code>YAEC-x.y-Setup-32bit.exe</code> and <code>YAEC-x.y-windows-32bit-portable.zip</code> (Windows 32-bit), <code>yaec_x.y_all.deb</code> (Debian, Ubuntu, Mint), <code>yaec_x.y_arm64.deb</code> (Raspberry Pi), <code>YAEC-x.y-linux.tar.gz</code> (other Linux) and <code>YAEC-x.y-macOS.dmg</code> (macOS).</p>
+</blockquote>
+<h2 id="windows">Windows</h2>
+<h3 id="installer">Installer</h3>
+<ol>
+<li>Download <code>YAEC-x.y-windows-x64-setup.exe</code> (32-bit Windows: <code>YAEC-x.y-windows-x86-setup.exe</code>) and run it.</li>
+<li>If <strong>SmartScreen</strong> shows a warning: <em>More info</em> → <em>Run anyway</em>.</li>
+<li>YAEC is installed into <strong>Documents\YAEC</strong>, <strong>without administrator rights</strong>, with Start menu and desktop shortcuts and an uninstaller.</li>
+</ol>
+<h3 id="portable">Portable</h3>
+<p>Extract <code>YAEC-x.y-windows-x64-portatile.zip</code> (32-bit: <code>YAEC-x.y-windows-x86-portatile.zip</code>) into a folder <strong>where you can write</strong> (e.g. <code>Documents\YAEC</code>) and run <code>YAEC.exe</code>. Do not put it in <em>Program Files</em>: YAEC keeps its <code>data</code> folder next to the executable. Because nothing is written elsewhere, you can copy the whole folder to a USB stick or another computer.</p>
+<h2 id="linux">Linux</h2>
+<p>YAEC runs with <strong>Mono</strong>, the open-source .NET runtime (maintained by WineHQ). It is the same program on every distribution.</p>
+<h3 id="debian-ubuntu-mint">Debian, Ubuntu, Mint</h3>
+<pre><code>sudo apt install ./yaec_x.y_amd64.deb
+</code></pre>
+<p>apt installs Mono as well. Start YAEC from the applications menu or with the command <code>yaec</code>.</p>
+<h3 id="raspberry-pi">Raspberry Pi</h3>
+<p>On Raspberry Pi OS 64-bit (Pi 4 and 5) the same, with the ARM package:</p>
+<pre><code>sudo apt install ./yaec_x.y_arm64.deb
+</code></pre>
+<h3 id="arch-linux-manjaro-endeavouros">Arch Linux, Manjaro, EndeavourOS</h3>
+<pre><code>sudo pacman -U yaec-x.y-1-x86_64.pkg.tar.zst
+</code></pre>
+<p>pacman installs Mono as well.</p>
+<h3 id="slackware">Slackware</h3>
+<p>Install Mono (SlackBuilds), then as root:</p>
+<pre><code>installpkg yaec-x.y-x86_64-1_ic8tem.txz
+</code></pre>
+<h3 id="appimage">AppImage</h3>
+<p>With Mono installed, make the file executable and run it:</p>
+<pre><code>chmod +x YAEC-x.y-x86_64.AppImage &amp;&amp; ./YAEC-x.y-x86_64.AppImage
+</code></pre>
+<h3 id="other-distributions">Other distributions</h3>
+<p>Install Mono first:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Distribution</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fedora</td>
+<td><code>sudo dnf install mono-complete</code></td>
+</tr>
+<tr>
+<td>Arch</td>
+<td><code>sudo pacman -S mono</code></td>
+</tr>
+<tr>
+<td>openSUSE</td>
+<td><code>sudo zypper install mono-complete</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Then extract <code>YAEC-x.y-linux-x64.tar.gz</code> (ARM: <code>YAEC-x.y-linux-arm64.tar.gz</code>, <code>YAEC-x.y-linux-armv7l.tar.gz</code>; Linux i686: <code>YAEC-x.y-linux-x86.tar.gz</code>; FreeBSD amd64: <code>YAEC-x.y-freebsd-x64.tar.gz</code>; OpenBSD amd64: <code>YAEC-x.y-openbsd-x64.tar.gz</code>) and run <code>./install.sh</code> (it installs into <code>~/.local</code>, no root needed), or simply run <code>./yaec</code> from the extracted folder.</p>
+<p>Data folder: <code>~/.local/share/YAEC/data</code>.</p>
+<h2 id="macos-experimental">macOS (experimental)</h2>
+<ol>
+<li>Install <strong>Mono for macOS</strong> (<a href="https://www.mono-project.com/download/stable/">mono-project.com</a> or the <em>Framework Mono</em> package from WineHQ) and <strong>XQuartz</strong> (<a href="https://www.xquartz.org">xquartz.org</a>). On macOS the Windows Forms window of Mono is drawn through X11, which is why XQuartz is needed.</li>
+<li>Open <code>YAEC-x.y-mac-apple-silicon.dmg</code> (Apple Silicon) / <code>YAEC-x.y-mac-intel.dmg</code> (Intel) and drag YAEC into <strong>Applications</strong>; or extract <code>YAEC.app</code> from <code>YAEC-x.y-mac-apple-silicon-app.zip</code> / <code>YAEC-x.y-mac-intel-app.zip</code>.</li>
+<li>The first time, <strong>right-click YAEC → Open</strong> (the app is not signed by Apple).</li>
+</ol>
+<p>If Mono or XQuartz is missing, YAEC shows an alert and opens the download page. After installing XQuartz, log out and in again.</p>
+<p>Data folder: <code>~/Library/Application Support/YAEC/data</code>.</p>
+<h2 id="checking-the-downloaded-files-sha-256">Checking the downloaded files (SHA-256)</h2>
+<p>Each release has <code>SHA256SUMS.txt</code> with the SHA-256 fingerprint of every package. Compare it with the fingerprint of the file you downloaded:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows (PowerShell)</td>
+<td><code>Get-FileHash .\YAEC-x.y-windows-x64-setup.exe -Algorithm SHA256</code></td>
+</tr>
+<tr>
+<td>Windows (command prompt)</td>
+<td><code>certutil -hashfile YAEC-x.y-windows-x64-setup.exe SHA256</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>sha256sum -c --ignore-missing SHA256SUMS.txt</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>shasum -a 256 -c --ignore-missing SHA256SUMS.txt</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>If the values differ, <strong>do not install</strong> the file: download it again from the <a href="https://github.com/ic8tem/YAEC/releases">Releases</a> page.</p>
+<h2 id="updating">Updating</h2>
+<p><strong>Automatic updates (from 1.9.1).</strong> At start-up (at most once every 20 hours) YAEC asks GitHub for the latest release. If it is newer, it offers to update and then:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Installed from</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows installer or portable zip (x64, x86, ARM64)</td>
+<td>downloads the same kind of package, checks it against <code>SHA256SUMS.txt</code>, closes, updates and restarts</td>
+</tr>
+<tr>
+<td>Portable <code>.tar.gz</code> (Linux, Raspberry Pi, FreeBSD, OpenBSD, Alpine), also when installed with <code>./install.sh</code></td>
+<td>downloads the archive for the system, checks it and replaces its files; the new version starts at the next launch</td>
+</tr>
+<tr>
+<td>AppImage</td>
+<td>downloads the new AppImage, checks it and replaces the file; the new version starts at the next launch</td>
+</tr>
+<tr>
+<td>macOS app (<code>.dmg</code> or <code>-app.zip</code>)</td>
+<td>downloads the <code>-app.zip</code>, checks it and replaces the files inside <code>YAEC.app</code>; the new version starts at the next launch</td>
+</tr>
+<tr>
+<td><code>.deb</code>, <code>.rpm</code>, Arch <code>.pkg.tar.zst</code>, Slackware <code>.txz</code></td>
+<td><strong>no automatic update</strong>: these packages belong to the system package manager. YAEC tells you about the new version and opens the GitHub page; install the new package as you installed the first one</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can also update by hand: install the new version over the old one (or extract the new portable package into the same folder). Your settings stay in the <code>data</code> folder; see <a href="Settings-and-Data-Folder.html">Settings and data folder</a>.</p>
+<h2 id="building-from-source-developers-only">Building from source (developers only)</h2>
+<p>On Windows, <code>compila.bat</code> compiles <code>YAEC.cs</code> with the C# compiler included in Windows (.NET Framework 4, C# 5). Every push to GitHub is compiled by GitHub Actions on Windows and started on Linux with Mono; when the <code>VERSION</code> file holds a new version, the workflow publishes the release with the Windows installer (Inno Setup) and the Linux and macOS packages.</p>
+<p>Next: <a href="Getting-Started.html">Getting started</a>.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Installation">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html" aria-current=page>Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html">Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

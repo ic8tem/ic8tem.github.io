@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installation – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Installation">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Installazione-de.html">
+<meta property="og:title" content="Installation – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Installazione.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Installazione-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Installazione.html">Italiano</option><option value="Installazione-en.html">English</option><option value="Installazione-fr.html">Français</option><option value="Installazione-de.html" selected>Deutsch</option><option value="Installazione-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ya-rot.html">YA-ROT</a> › <a href="Home-de.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="installation">Installation</h1>
+<p>Lade das passende Paket von der Releases-Seite (<a href="http://github.com/ic8tem/YA-ROT/releases">github.com/ic8tem/YA-ROT/releases</a>).</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Was laden</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10/11</td>
+<td><code>YA-ROT-&lt;Version&gt;-windows-x64-setup.exe</code> oder das <code>-portatile</code>-Zip</td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1</td>
+<td><code>-windows7-x64-setup.exe</code> oder <code>-windows7-x86-setup.exe</code></td>
+</tr>
+<tr>
+<td>Mac Apple Silicon / Intel</td>
+<td><code>-mac-apple-silicon.dmg</code> / <code>-mac-intel.dmg</code></td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint</td>
+<td><code>ya-rot_&lt;Version&gt;_amd64.deb</code></td>
+</tr>
+<tr>
+<td>Fedora, openSUSE</td>
+<td><code>.x86_64.rpm</code></td>
+</tr>
+<tr>
+<td>Arch, Manjaro</td>
+<td><code>.pkg.tar.zst</code></td>
+</tr>
+<tr>
+<td>Jedes Linux</td>
+<td><code>.AppImage</code> oder <code>-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi</td>
+<td><code>_arm64.deb</code> (64 Bit) oder <code>_armhf.deb</code> (32 Bit)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Windows</strong>: der Installer legt das Programm in <code>C:\YA-ROT</code> ab und braucht keine Administratorrechte.</li>
+<li><strong>Mac</strong>: den Ordner YA-ROT nach Programme ziehen; beim ersten Start Rechtsklick auf YA-ROT.app › Öffnen, da das Programm nicht von Apple signiert ist.</li>
+<li><strong>Linux</strong>: die Pakete installieren nach <code>/opt/YA-ROT</code> mit Menüeintrag. Für den seriellen Port den Benutzer zur Gruppe <code>dialout</code> hinzufügen: <code>sudo usermod -aG dialout $USER</code></li>
+</ul>
+<h2 id="automatische-aktualisierung">Automatische Aktualisierung</h2>
+<p>YA-ROT sucht alle 5 Minuten nach einer neuen Version. Nach der Installation schließt es sich und startet von selbst neu (Windows, Linux und Mac); es wartet, bis die alte Kopie fertig ist, Parken inklusive.</p>
+<h2 id="befehlszeilenparameter">Befehlszeilenparameter</h2>
+<p>Zum Beispiel im Terminal: <code>YA-ROT --help</code>.</p>
+<ul>
+<li><code>--help</code>, <code>-h</code>: Liste der Parameter</li>
+<li><code>--version</code>, <code>-v</code>: nur die Version</li>
+<li><code>--view-cfg</code>: wo Einstellungen, Logs und Datendateien liegen, Rotor und gefundene serielle Ports</li>
+<li><code>--force-setup</code>: Ersteinrichtung beim Start erneut öffnen (Einstellungen bleiben und sind vorausgefüllt)</li>
+<li><code>--instance N</code>, <code>-i N</code>: Instanz Nummer N mit eigenen Einstellungen und UDP-Ports</li>
+</ul>
+<p>Unter Windows erscheint der Text im Eingabeaufforderungsfenster, aus dem das Programm gestartet wird. Die Ersteinrichtung lässt sich auch unter Einstellungen › Station › «Ersteinrichtung wiederholen…» wiederholen.</p>
+<p><a href="Home-de.html">Home</a> · 🇮🇹 <a href="Installazione.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Installazione-de">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-de.html">YA-ROT (Deutsch)</a></li><li><a href="Installazione-de.html" aria-current=page>Installation</a></li><li><a href="Primo-avvio-de.html">Erster Start</a></li><li><a href="Strisce-de.html">Leisten und Module</a></li><li><a href="Mappa-de.html">Die Karte</a></li><li><a href="Zone-de.html">Richtungszonen</a></li><li><a href="Antenne-de.html">Antennen am Rotor</a></li><li><a href="Rotori-de.html">Rotoren</a></li><li><a href="Limiti-e-overlap-de.html">Grenzen, Overlap und Horizont</a></li><li><a href="Inseguimento-de.html">Nachführung: Mond, Sonne, Satelliten, Radioquellen</a></li><li><a href="Propagazione-de.html">Ausbreitung</a></li><li><a href="Altri-programmi-de.html">Andere Programme: AirScout, FT8, Logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-de.html">Relaiskarte</a></li><li><a href="Beacon-de.html">Baken</a></li><li><a href="Memorie-de.html">Speicher, Parken, Kalibrierung, Tasten</a></li><li><a href="Aiuto-de.html">Hilfe und PDF-Handbuch</a></li><li><a href="CALL3.TXT-de.html">CALL3.TXT</a></li><li><a href="Dati-e-file-de.html">Daten und Dateien</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

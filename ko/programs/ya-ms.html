@@ -49,7 +49,8 @@
 <meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
-<link rel="stylesheet" href="../../assets/site.css?v=16">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/site.css?v=17">
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -61,6 +62,7 @@
     <a href="../#video">동영상</a>
     <a href="../#contatti">연락처</a>
   </nav>
+  <select class="langsel temasel" aria-label="색상" title="색상"><option value="notte">야간</option><option value="nero">검정</option><option value="blu">파랑</option><option value="verde">초록</option><option value="viola">보라</option><option value="chiaro">밝게</option></select>
   <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="../../programs/ya-ms.html">Italiano</option><option value="../../en/programs/ya-ms.html">English</option><option value="../../fr/programs/ya-ms.html">Français</option><option value="../../de/programs/ya-ms.html">Deutsch</option><option value="../../es/programs/ya-ms.html">Español</option><option value="../../pt/programs/ya-ms.html">Português</option><option value="../../pt-br/programs/ya-ms.html">Português (Brasil)</option><option value="../../hi/programs/ya-ms.html">हिन्दी</option><option value="../../ja/programs/ya-ms.html">日本語</option><option value="../../zh/programs/ya-ms.html">中文</option><option value="../../zh-tw/programs/ya-ms.html">繁體中文</option><option value="../../id/programs/ya-ms.html">Bahasa Indonesia</option><option value="../../ru/programs/ya-ms.html">Русский</option><option value="../../uk/programs/ya-ms.html">Українська</option><option value="../../pl/programs/ya-ms.html">Polski</option><option value="../../cs/programs/ya-ms.html">Čeština</option><option value="../../sk/programs/ya-ms.html">Slovenčina</option><option value="../../sl/programs/ya-ms.html">Slovenščina</option><option value="../../hu/programs/ya-ms.html">Magyar</option><option value="../../ro/programs/ya-ms.html">Română</option><option value="../../el/programs/ya-ms.html">Ελληνικά</option><option value="../../nl/programs/ya-ms.html">Nederlands</option><option value="../../sv/programs/ya-ms.html">Svenska</option><option value="../../da/programs/ya-ms.html">Dansk</option><option value="../../nb/programs/ya-ms.html">Norsk bokmål</option><option value="../../is/programs/ya-ms.html">Íslenska</option><option value="../../et/programs/ya-ms.html">Eesti</option><option value="../../lv/programs/ya-ms.html">Latviešu</option><option value="../../lt/programs/ya-ms.html">Lietuvių</option><option value="../../tr/programs/ya-ms.html">Türkçe</option><option value="../../ar/programs/ya-ms.html">العربية</option><option value="../../he/programs/ya-ms.html">עברית</option><option value="../../ur/programs/ya-ms.html">اردو</option><option value="../../bn/programs/ya-ms.html">বাংলা</option><option value="../../th/programs/ya-ms.html">ไทย</option><option value="../../ko/programs/ya-ms.html" selected>한국어</option><option value="../../tl/programs/ya-ms.html">Tagalog</option><option value="../../af/programs/ya-ms.html">Afrikaans</option></select>
 </div></header>
 <main class="wrap">
@@ -69,6 +71,7 @@
     <a class="btn pri" href="../?p=YA-MS#download">⬇️ 내 시스템용 다운로드</a>
     <a class="btn" href="https://github.com/ic8tem/YA-MS/releases/latest">모든 파일(GitHub Releases)</a>
     <a class="btn" href="https://github.com/ic8tem/YA-MS">GitHub</a>
+    <a class="btn" href="../../wiki/ya-ms/Home-ko.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
   <p class="note">이 페이지는 GitHub에 있는 프로그램 README의 번역입니다. 이 번역 이후 GitHub의 README가 바뀌었습니다: 영어 페이지가 최신입니다.</p>
@@ -103,7 +106,7 @@
 - <strong>Linux ARM</strong> (예: Slackware ARM64, armv7l 보드): <code>...-linux-arm64.tar.gz</code> 또는 <code>...-linux-armv7l.tar.gz</code>;
 - <strong>Mac</strong>: <code>...-mac-apple-silicon.dmg</code> 또는 <code>...-mac-intel.dmg</code> (또는 app.zip). macOS가 첫 실행을 차단하면: 시스템 설정 &gt; 개인정보 보호 및 보안 &gt; <strong>그래도 열기</strong>. macOS 11-13에서는: <code>...-mac-legacy-...</code> 패키지(.NET 8).
 - <strong>Homebrew를 사용하는 Mac</strong>: <code>brew tap ic8tem/tap</code>, <code>brew trust --cask ic8tem/tap/ya-ms</code>, <code>brew install --cask ic8tem/tap/ya-ms</code> (Applications/YA-MS에 설치됨);</p>
-<p>데이터는 프로그램 옆의 <code>data</code> 폴더에 저장됩니다. 전체 설명은 <code>LEGGIMI.txt</code> 및 <strong><a href="https://github.com/ic8tem/YA-MS/wiki">위키</a></strong> 에 있습니다.</p>
+<p>데이터는 프로그램 옆의 <code>data</code> 폴더에 저장됩니다. 전체 설명은 <code>LEGGIMI.txt</code> 및 <strong><a href="../../wiki/ya-ms/Home-ko.html">위키</a></strong> 에 있습니다.</p>
 <p>1.8.0부터 YA-MS는 GitHub에서 새 버전을 스스로 확인하고 클릭 한 번으로 업데이트합니다(하단의 <strong>Updates</strong> 버튼). 이때 <code>data</code> 폴더는 유지되며, 프로그램 파일이 없으면 다시 다운로드하도록 제안합니다.</p>
 <h2>주요 출처</h2>
 <p>C. Cerrotta IC8TEM, G. Sartori IV3GTH, «METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese» – Radio Rivista 12/2026 (Meteor scatter: 큰 장비 없이 일 년 내내 VHF로 유럽 전역과 교신하는 방법). 그 밖의 출처는 프로그램과 위키에 나와 있습니다.</p>

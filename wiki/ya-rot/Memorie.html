@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memorie, parcheggio, taratura, tasti – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Memorie, parcheggio, taratura, tasti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Memorie.html">
+<meta property="og:title" content="Memorie, parcheggio, taratura, tasti – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Memorie.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Memorie-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Memorie-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Memorie-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Memorie-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Memorie.html" selected>Italiano</option><option value="Memorie-en.html">English</option><option value="Memorie-fr.html">Français</option><option value="Memorie-de.html">Deutsch</option><option value="Memorie-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ya-rot.html">YA-ROT</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="memorie-parcheggio-taratura-tasti">Memorie, parcheggio, taratura, tasti</h1>
+<p><img loading="lazy" src="immagini/22-taratura.png" alt="Taratura guidata"></p>
+<h2 id="memorie-di-puntamento">Memorie di puntamento</h2>
+<p>In <strong>Impostazioni › Memorie e altro</strong> scrivi una memoria per riga, <code>nome ; azimut o locatore</code>, per esempio <code>Ponte M. Faito ; 95</code> oppure <code>IK0ABC ; JN61FW</code>. Compaiono come pulsanti <strong>★</strong> nella mappa e nelle strisce, prima delle zone. I tasti <strong>1…9</strong> richiamano le prime nove.</p>
+<h2 id="parcheggio-automatico">Parcheggio automatico</h2>
+<ul>
+<li><strong>Dopo N minuti di fermo</strong> l'antenna va nella posizione di parcheggio (non durante l'inseguimento). 0 = mai.</li>
+<li><strong>Parcheggia alla chiusura di YA-ROT</strong>.</li>
+</ul>
+<h2 id="taratura-guidata">Taratura guidata</h2>
+<p>Si apre con <strong>Taratura…</strong> o con il tasto <strong>T</strong>.</p>
+<ol>
+<li><strong>Nord vero</strong>: punta l'antenna su un riferimento noto (Sole, Luna, un locatore o un azimut scritto) e premi <strong>Calcola</strong>: la correzione è azimut vero − azimut letto. <strong>Applica</strong> la salva.</li>
+<li><strong>Fondi corsa</strong>: controlla l'escursione vera e, se serve, scrivila nei limiti.</li>
+<li><strong>Parcheggio</strong>: «Usa la posizione attuale».</li>
+</ol>
+<h2 id="n1mm-logger-in-tutte-e-due-le-direzioni">N1MM Logger+ in tutte e due le direzioni</h2>
+<p>N1MM comanda YA-ROT sulla porta di Impostazioni › UDP e FT8. Con <strong>Invia la posizione dell'antenna a N1MM Logger+</strong> YA-ROT rimanda ogni secondo l'azimut, come il server di rotori di N1MM (di serie 127.0.0.1, porta 13010).</p>
+<h2 id="scorciatoie-da-tastiera">Scorciatoie da tastiera</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Tasto</th>
+<th>Azione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Esc o Spazio</td>
+<td>STOP</td>
+</tr>
+<tr>
+<td>← / →</td>
+<td>−10° / +10° (con Maiusc ±1°; ci sono anche i pulsanti −1 e +1)</td>
+</tr>
+<tr>
+<td>P</td>
+<td>parcheggio</td>
+</tr>
+<tr>
+<td>A</td>
+<td>antenna successiva sul rotore</td>
+</tr>
+<tr>
+<td>1…9</td>
+<td>memorie (senza memorie: le zone)</td>
+</tr>
+<tr>
+<td>B</td>
+<td>beacon</td>
+</tr>
+<tr>
+<td>T</td>
+<td>taratura</td>
+</tr>
+<tr>
+<td>M</td>
+<td>mappa / striscia</td>
+</tr>
+<tr>
+<td>F1</td>
+<td>aiuto</td>
+</tr>
+<tr>
+<td>F</td>
+<td>segue FT8 / manuale</td>
+</tr>
+<tr>
+<td>Ctrl+,</td>
+<td>impostazioni</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mentre scrivi in un campo valgono solo Esc e F1.</p>
+<h2 id="temi-notturni-e-monitor-4k">Temi notturni e monitor 4K</h2>
+<ul>
+<li>In <strong>Impostazioni › Stazione › Tema</strong> ci sono <strong>Notte rossa (shack)</strong>, con rossi e ambra scuri su nero, e <strong>Notte attenuata</strong>, con grigi caldi a basso contrasto.</li>
+<li>Sulla mappa grande le scritte crescono da sole con la finestra; in <strong>Memorie e altro</strong> si aggiunge un fattore da 0,7 a 2,5.</li>
+<li>La <strong>striscia verticale</strong> si regola come quella orizzontale: larghezza dal bordo interno, altezza dal bordo basso, posizione trascinando la testata (si aggancia vicino ai bordi destro e sinistro).</li>
+</ul>
+<h2 id="memorie-dalla-finestra">Memorie dalla finestra</h2>
+<p>Il pulsante «★ +» (nella mappa e nelle strisce) aggiunge una memoria con il punto scelto sulla mappa o, se non c'è, l'azimut attuale. Tasto destro su una memoria: «Togli la memoria».</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Memorie">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="index.html">YA-ROT</a></li><li><a href="Installazione.html">Installazione</a></li><li><a href="Primo-avvio.html">Primo avvio</a></li><li><a href="Strisce.html">Strisce e moduli</a></li><li><a href="Mappa.html">La mappa</a></li><li><a href="Zone.html">Zone di puntamento</a></li><li><a href="Antenne.html">Antenne sul rotore</a></li><li><a href="Rotori.html">Rotori</a></li><li><a href="Limiti-e-overlap.html">Limiti, overlap e orizzonte</a></li><li><a href="Inseguimento.html">Inseguimento: Luna, Sole, satelliti, radiosorgenti</a></li><li><a href="Propagazione.html">Propagazione</a></li><li><a href="Altri-programmi.html">Altri programmi: AirScout, FT8, log</a></li><li><a href="Server-e-Raspberry.html">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele.html">Scheda relè</a></li><li><a href="Beacon.html">Beacon</a></li><li><a href="Memorie.html" aria-current=page>Memorie, parcheggio, taratura, tasti</a></li><li><a href="Aiuto.html">Aiuto e manuale PDF</a></li><li><a href="CALL3.TXT.html">CALL3.TXT</a></li><li><a href="Dati-e-file.html">Dati e file</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

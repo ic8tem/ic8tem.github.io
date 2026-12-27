@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sky view – YAEC Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YAEC Wiki: Sky view">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/yaec/Sky-View.html">
+<meta property="og:title" content="Sky view – YAEC Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/yaec/Sky-View.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../en/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../en/#news">News</a>
+    <a href="../../en/#programmi">Programs</a>
+    <a href="../../en/#download">Download</a>
+    <a href="../../en/#video">Videos</a>
+    <a href="../../en/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colours" title="Colours"><option value="notte">Night</option><option value="nero">Black</option><option value="blu">Blue</option><option value="verde">Green</option><option value="viola">Purple</option><option value="chiaro">Light</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Sky-View.html" selected>English</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../en/">Home</a> › <a href="../../en/#programmi">Programs</a> › <a href="../../en/programs/yaec.html">YAEC</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="sky-view">Sky view</h1>
+<p><em>Group: Live.</em></p>
+<p>The sky seen from your QTH: <strong>azimuth horizontally</strong> (N-E-S-W-N), <strong>elevation vertically</strong>, and the horizon as a flat line at 0°. The background colours show the <strong>sky noise at your working frequency</strong>, so you can see at a glance when the Moon will be in front of the hot regions of the Milky Way.</p>
+<h2 id="what-is-drawn">What is drawn</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Drawing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sky noise</td>
+<td>Background colours, from the Global Sky Model (blue = minimum, red = maximum with the rainbow scale)</td>
+</tr>
+<tr>
+<td>Galactic plane</td>
+<td>White dots; the galactic centre (Sgr A) is labelled</td>
+</tr>
+<tr>
+<td>Ecliptic</td>
+<td>Light dots</td>
+</tr>
+<tr>
+<td>Moon</td>
+<td>Current position and <strong>path over the next 24 hours</strong> with UTC times</td>
+</tr>
+<tr>
+<td>Sun</td>
+<td>Its position and distance from the Moon</td>
+</tr>
+<tr>
+<td>Radio sources</td>
+<td>Main sources (3C and other catalogues), with indicative fluxes</td>
+</tr>
+<tr>
+<td>DX horizon</td>
+<td>Violet line</td>
+</tr>
+<tr>
+<td>Your antenna limits</td>
+<td>Yellow dashed lines; the zones outside are covered with light grey diagonal lines</td>
+</tr>
+<tr>
+<td>Pointable area</td>
+<td>Dashed purple boxes around the area your antenna can point at</td>
+</tr>
+</tbody>
+</table></div>
+<p>A caption above the chart gives the instant, the Moon azimuth, elevation and declination, Tsky behind the Moon, and the Sun position and its distance from the Moon.</p>
+<h2 id="controls">Controls</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Follow the current time (every minute)</strong></td>
+<td>Updates the sky every minute; untick to choose the instant.</td>
+</tr>
+<tr>
+<td><strong>Moon path over the next 24 hours</strong></td>
+<td>Draws the Moon path with UTC times.</td>
+</tr>
+<tr>
+<td><strong>My antenna limits</strong></td>
+<td>Draws the limits and covers the zones outside them with grey diagonal lines.</td>
+</tr>
+<tr>
+<td><strong>Background colours</strong></td>
+<td>Rainbow, black to white, or yellow to red. All labels have a dark outline to stay readable.</td>
+</tr>
+<tr>
+<td><strong>Grey tone</strong></td>
+<td>Tone of the grey over the zones outside the limits, from white to black; it applies to all the maps. Used with the <strong>My antenna limits</strong> box.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The <strong>GO TO SKY VIEW</strong> button in the <em>Sky and geometry</em> card of the main screen opens this tab.</p>
+<h2 id="reading-it">Reading it</h2>
+<ul>
+<li>Every month the Moon crosses the Milky Way twice. Near <strong>Sagittarius</strong> (galactic centre) the sky behind the Moon at 144 MHz reaches a few thousand K against about 200 K in the cold regions; there the Moon is also at its lowest declination. It is the worst period of the month for northern stations.</li>
+<li>On the opposite side (<strong>Taurus and Gemini</strong>) the sky is colder, but in Taurus lies the <strong>Crab Nebula</strong> (Taurus A), a strong radio source.</li>
+<li>Sky noise grows as frequency goes down: it weighs much more at 50 MHz than at 144 MHz, much less at 432 MHz (YAEC scales it with spectral index 2.6).</li>
+</ul>
+<blockquote>
+<p>Sky temperatures and radio-source fluxes are model-based estimates, meant to compare situations, not measurements.</p>
+</blockquote>
+<p>Source: A. de Oliveira-Costa et al., "A model of diffuse Galactic radio emission from 10 MHz to 100 GHz", MNRAS 388, 247 (2008) (Global Sky Model, 408 MHz-locked version from the LWA Software Library, resampled to 2°).</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YAEC/wiki/Sky-View">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YAEC Wiki"><strong>YAEC Wiki</strong><ul><li><a href="index.html">YAEC – Yet Another EME Calc</a></li><li><a href="Installation.html">Installation</a></li><li><a href="Getting-Started.html">Getting started</a></li><li><a href="Live-Position.html">Live position and +- 24h</a></li><li><a href="Reconnaissance-of-My-Obstacles.html">Reconnaissance of my obstacles</a></li><li><a href="Sky-View.html" aria-current=page>Sky view</a></li><li><a href="Distance-and-Dgrd.html">Distance and Dgrd</a></li><li><a href="DGRD-by-Frequency.html">DGRD by frequency</a></li><li><a href="Moon-Position.html">Moon position</a></li><li><a href="Moon-over-the-World.html">Moon over the world</a></li><li><a href="Sky-Noise.html">Sky noise (Skynoise)</a></li><li><a href="EME-Budget.html">EME budget Yagi</a></li><li><a href="EME-Budget-Dishes.html">EME budget dishes</a></li><li><a href="GRAVES-Radar.html">GRAVES radar</a></li><li><a href="Solar-Noise.html">Solar noise</a></li><li><a href="Excel-Export-and-Calculation-Check.html">Export calculations to Excel and Calculation check</a></li><li><a href="WWL-Map-and-ADIF.html">WWL map and ADIF</a></li><li><a href="Manuals.html">Manuals: USER MANUAL and THEORY AND TIPS ON EME</a></li><li><a href="Coaxial-Cables.html">COAXIAL CABLES</a></li><li><a href="CALL3-TXT.html">CALL3.TXT</a></li><li><a href="Warnings.html">Warnings: polar and auroral absorption, polarization, Sun near the Moon</a></li><li><a href="Settings-and-Data-Folder.html">Settings and data folder</a></li><li><a href="Troubleshooting-FAQ.html">Troubleshooting and FAQ</a></li><li><a href="Credits-and-Thanks.html">Credits and thanks</a></li><li><a href="Licence.html">Licence</a></li><li><a href="Contributing-and-Contacts.html">Contributing and contacts</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook group</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../en/privacy.html">Privacy and cookies</a><button type="button" class="cambia-consenso">Change your cookie choice</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">May I count the visits?</strong><p>With Google Analytics cookies I can see which countries visits come from and which programs are downloaded. I only turn them on if you accept. If you decline, the site and the downloads work just the same. <a href="../../en/privacy.html">Privacy and cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Decline</button><button type="button" id="consenso-si">Accept</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

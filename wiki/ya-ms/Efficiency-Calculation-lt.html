@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="lt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efektyvumo skaičiavimas – YA-MS Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-MS Wiki: Efektyvumo skaičiavimas">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<meta property="og:title" content="Efektyvumo skaičiavimas – YA-MS Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-it.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-es.html">
+<link rel="alternate" hreflang="pt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt.html">
+<link rel="alternate" hreflang="pt-br" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pt-br.html">
+<link rel="alternate" hreflang="hi" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hi.html">
+<link rel="alternate" hreflang="ja" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ja.html">
+<link rel="alternate" hreflang="zh" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh.html">
+<link rel="alternate" hreflang="zh-tw" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-zh-tw.html">
+<link rel="alternate" hreflang="id" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-id.html">
+<link rel="alternate" hreflang="ru" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ru.html">
+<link rel="alternate" hreflang="uk" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-uk.html">
+<link rel="alternate" hreflang="pl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-pl.html">
+<link rel="alternate" hreflang="cs" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-cs.html">
+<link rel="alternate" hreflang="hu" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-hu.html">
+<link rel="alternate" hreflang="ro" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ro.html">
+<link rel="alternate" hreflang="el" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-el.html">
+<link rel="alternate" hreflang="nl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nl.html">
+<link rel="alternate" hreflang="sv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-sv.html">
+<link rel="alternate" hreflang="da" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-da.html">
+<link rel="alternate" hreflang="nb" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-nb.html">
+<link rel="alternate" hreflang="is" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-is.html">
+<link rel="alternate" hreflang="et" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-et.html">
+<link rel="alternate" hreflang="lv" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lv.html">
+<link rel="alternate" hreflang="lt" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-lt.html">
+<link rel="alternate" hreflang="tr" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tr.html">
+<link rel="alternate" hreflang="ar" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ar.html">
+<link rel="alternate" hreflang="he" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-he.html">
+<link rel="alternate" hreflang="ur" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ur.html">
+<link rel="alternate" hreflang="bn" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-bn.html">
+<link rel="alternate" hreflang="th" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-th.html">
+<link rel="alternate" hreflang="ko" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-ko.html">
+<link rel="alternate" hreflang="tl" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-tl.html">
+<link rel="alternate" hreflang="af" href="https://ic8tem.github.io/wiki/ya-ms/Efficiency-Calculation-af.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../lt/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../lt/#news">Naujienos</a>
+    <a href="../../lt/#programmi">Programos</a>
+    <a href="../../lt/#download">Download</a>
+    <a href="../../lt/#video">Vaizdo įrašai</a>
+    <a href="../../lt/#contatti">Kontaktai</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Spalvos" title="Spalvos"><option value="notte">Naktis</option><option value="nero">Juoda</option><option value="blu">Mėlyna</option><option value="verde">Žalia</option><option value="viola">Violetinė</option><option value="chiaro">Šviesi</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Efficiency-Calculation-it.html">Italiano</option><option value="Efficiency-Calculation.html">English</option><option value="Efficiency-Calculation-fr.html">Français</option><option value="Efficiency-Calculation-de.html">Deutsch</option><option value="Efficiency-Calculation-es.html">Español</option><option value="Efficiency-Calculation-pt.html">Português</option><option value="Efficiency-Calculation-pt-br.html">Português (Brasil)</option><option value="Efficiency-Calculation-hi.html">हिन्दी</option><option value="Efficiency-Calculation-ja.html">日本語</option><option value="Efficiency-Calculation-zh.html">中文</option><option value="Efficiency-Calculation-zh-tw.html">繁體中文</option><option value="Efficiency-Calculation-id.html">Bahasa Indonesia</option><option value="Efficiency-Calculation-ru.html">Русский</option><option value="Efficiency-Calculation-uk.html">Українська</option><option value="Efficiency-Calculation-pl.html">Polski</option><option value="Efficiency-Calculation-cs.html">Čeština</option><option value="Efficiency-Calculation-hu.html">Magyar</option><option value="Efficiency-Calculation-ro.html">Română</option><option value="Efficiency-Calculation-el.html">Ελληνικά</option><option value="Efficiency-Calculation-nl.html">Nederlands</option><option value="Efficiency-Calculation-sv.html">Svenska</option><option value="Efficiency-Calculation-da.html">Dansk</option><option value="Efficiency-Calculation-nb.html">Norsk bokmål</option><option value="Efficiency-Calculation-is.html">Íslenska</option><option value="Efficiency-Calculation-et.html">Eesti</option><option value="Efficiency-Calculation-lv.html">Latviešu</option><option value="Efficiency-Calculation-lt.html" selected>Lietuvių</option><option value="Efficiency-Calculation-tr.html">Türkçe</option><option value="Efficiency-Calculation-ar.html">العربية</option><option value="Efficiency-Calculation-he.html">עברית</option><option value="Efficiency-Calculation-ur.html">اردو</option><option value="Efficiency-Calculation-bn.html">বাংলা</option><option value="Efficiency-Calculation-th.html">ไทย</option><option value="Efficiency-Calculation-ko.html">한국어</option><option value="Efficiency-Calculation-tl.html">Tagalog</option><option value="Efficiency-Calculation-af.html">Afrikaans</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../lt/">Pradžia</a> › <a href="../../lt/#programmi">Programos</a> › <a href="../../lt/programs/ya-ms.html">YA-MS</a> › <a href="Home-lt.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="efektyvumo-skaičiavimas">Efektyvumo skaičiavimas</h1>
+<p><em>Kortelė: Prognozės skaičiavimas › Efektyvumo skaičiavimas.</em></p>
+<p><strong>Nustatymai › Efektyvumo parinktys</strong>: Šie pasirinkimai galioja visiems programos efektyvumo skaičiavimams: 24 valandų lentelei ir grafikui, apžvalgos langeliams, prognozėms ir patikrai pagal spotus.</p>
+<p><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png"><img loading="lazy" src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png" alt="Efektyvumo skaičiavimas"></a></p>
+<p>Srauto <strong>efektyvumas</strong> procentais nurodo, kiek jo radianto padėtis leidžia atspindžius <strong>jūsų</strong> trasoje. Sąvoką sukūrė Ilkka <strong>OH5IY</strong> (MS-Soft), ją perėmė Cerrotta–Sartori straipsnis: efektyvumo maksimumas nesutampa su vizualiuoju maksimumu (ZHR), nes jis priklauso nuo radianto padėties dviejų stočių atžvilgiu. DL5MCG MCG_MS taiko tą pačią idėją keturioms fiksuotoms kryptims; YA-MS jį skaičiuoja <strong>realiai trasai</strong> tarp dviejų lokatorių.</p>
+<p>Ši kortelė rodo jį kas valandą dienai, pasirinktai lauke <em>Skaičiavimo data (UTC)</em> (vertės kiekvienos valandos viduryje).</p>
+<h2 id="apžvalgos-skydeliai">Apžvalgos skydeliai</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Skydelis</th>
+<th>Turinys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>GERIAUSIAS DIENOS LAIKAS</strong></td>
+<td>Valanda su didžiausiu trasos indeksu, indeksas ir vyraujanti pusė (A/B su %)</td>
+</tr>
+<tr>
+<td><strong>PALANKIAUSIAS SRAUTAS</strong></td>
+<td>Dienos srautas su didžiausiu ZHR × efektyvumas, jo efektyvumas, valanda ir pusė bei <strong>geriausias nukreipimas</strong> (radianto azimutas +90° / −90°)</td>
+</tr>
+<tr>
+<td><strong>DABAR · PO 1, 3, 6, 12 IR 24 VALANDŲ</strong></td>
+<td>kiekvienam horizontui ten prasidedančios valandos vidurkis (keturi mėginiai): trasos indeksas, vyraujanti pusė, daugiausia prisidedantis srautas ir, kai yra radaro duomenų, eksperimentinės prognozės atspindžiai per valandą. Langelyje DABAR, kai nėra radaro duomenų, rodomas rekomenduojamas Hot. Atnaujinama kas minutę.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Šie langeliai yra juostoje po laiko eilute, virš kortelių, visada matomi net su suskleistomis komandų eilutėmis: kairėje du pasirinktos dienos langeliai, tada šeši prognozės horizontai, prasidedantys nuo dabar.</p>
+<p>Po skydeliais juostelė paaiškina raides A ir B (žr. toliau).</p>
+<h2 id="grafikas">Grafikas</h2>
+<p><em>Valandinis efektyvumas: …, … (UTC, vertės valandos viduryje).</em> Iki penkių srautų: efektyvumas % ištisine linija ir DH9GCD formulė tos pačios spalvos taškine linija; <strong>trasos indeksas</strong> mėlynais stulpeliais dešinėje skalėje.</p>
+<h2 id="valandinė-lentelė">Valandinė lentelė</h2>
+<p>Po vieną eilutę kiekvienam tą dieną aktyviam srautui (surikiuota pagal ZHR), 24 stulpeliai valandoms (UTC):</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Langelis</th>
+<th>Reikšmė</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>63A</code></td>
+<td>efektyvumas 63 %, dauguma atspindžių iš pusės <strong>A</strong></td>
+</tr>
+<tr>
+<td><code>41B</code></td>
+<td>efektyvumas 41 %, pusė <strong>B</strong></td>
+</tr>
+<tr>
+<td>tuščias</td>
+<td>efektyvumas mažesnis nei 1 %</td>
+</tr>
+<tr>
+<td><code>…↑</code></td>
+<td>radiantas tą valandą yra <strong>aukščiau nei 70°</strong> iš jūsų stoties (per aukštai)</td>
+</tr>
+<tr>
+<td>geltonas tekstas</td>
+<td>efektyvumas ≥ 50 %</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A</strong> = <strong>kairėje</strong>, žiūrint iš jūsų stoties į korespondentą (Hot A zona); <strong>B</strong> = <strong>dešinėje</strong> (Hot B zona). Verta pasukti anteną <strong>10–30° į tą pusę</strong> (šoninė sklaida, Cerrotta–Sartori straipsnis).</li>
+<li><strong>Žydros eilutės</strong> (<em>DH9GCD %</em>, po kiekvienu srautu): DH9GCD formulė palyginimui.</li>
+<li><strong>Eilutė Σ</strong>: <em>Trasos indeksas (ZHR×efekt.)</em>.</li>
+<li><strong>Oranžinė eilutė</strong> (<em>Prognozė … MHz (atsp./val.)</em>): eksperimentinė prognozė valandoms, kurioms ji yra (šiandien ir dalis rytojaus).</li>
+</ul>
+<h2 id="modelis">Modelis</h2>
+<p>Visi žingsniai pateikti <a href="Efficiency-Explanation-lt.html">skaičiavimų vadove</a> (<code>doc/YA-MS_manuale_calcoli.docx</code>, 5 skyrius). Trumpai:</p>
+<p><strong>1. Veidrodinis atspindys.</strong> Pėdsakas siunčia signalą iš A į B tik tada, jei jis liečia elipsoidą, kurio židiniuose yra A ir B (McKinley 1961). Srauto pėdsakai lygiagretūs radianto krypčiai ŝ (straipsnis; McKinley). Kiekvienam E sluoksnio taškui P, su vienetiniais vektoriais stočių kryptimi:</p>
+<pre><code>\hat{e}_A = \frac{A-P}{|A-P|},\qquad \hat{e}_B = \frac{B-P}{|B-P|},\qquad \hat{n} = \frac{\hat{e}_A+\hat{e}_B}{|\hat{e}_A+\hat{e}_B|},\qquad \hat{s}\cdot\hat{n} = 0
+</code></pre>
+<p>Tas pats dėsnis yra DJ5HG QTFGUI ir jo teksto <em>"Die Geometrie von Meteorscatterverbindungen"</em> (2004) pagrindas: pėdsakas sklaido kūgiu, kurio ašis yra pats pėdsakas, ir jį girdi tik ant kūgio esantis imtuvas. Idealaus pėdsako kūgio sienelė labai plona (tūkstančių bangos ilgių ilgio spinduolis); programa priima sąlygą su Gauso tolerancija σ = 0,05 rad (apie 3°), kuri atspindi tai, ko idealus kūgis nemato: srautų radiantų sklaidą (0,3–1,4° pagal GMN matavimus), vėjo išlenktus pėdsakus ir jų baigtinį ilgį – <em>programos sprendimas</em>:</p>
+<pre><code>S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
+</code></pre>
+<p><strong>2. Kiekvieno taško svoris.</strong> Retojo pėdsako galia (McKinley; ITU-R P.843, 3 lygtis), φ = pusė sklaidos kampo (apribota 85°, <em>sprendimas</em>), β = kampas tarp pėdsako ir sklidimo plokštumos A-P-B, p̂ = tos plokštumos vienetinė normalė:</p>
+<pre><code>\varphi = \tfrac{1}{2}\arccos(\hat{e}_A\cdot\hat{e}_B),\qquad \hat{p} = \frac{\hat{e}_A\times\hat{e}_B}{|\hat{e}_A\times\hat{e}_B|},\qquad \sin\beta = |\hat{s}\cdot\hat{p}|,\qquad w_P(\hat{s}) = \frac{1}{R_1 R_2 (R_1+R_2)\,(1-\cos^2\beta\,\sin^2\varphi)}
+</code></pre>
+<p><strong>Parinktis „β kampas tarp pėdsako ir trasos (visa McKinley formulė)“</strong> (numatytai įjungta, atsargus nustatymas). Įjungta: sklidimo plokštumą kertantys pėdsakai yra 10–15 dB mažiau vertingi nei joje gulintys, todėl nė vienas pėdsakas nepervertinamas. Išjungta: kiekvienas pėdsakas sveriamas taip, lyg gulėtų plokštumoje (β = 0, svoris su cos²φ), kaip iki 1.6 versijos. <em>Patikra:</em> 1000 km trasoje be β geriausias radianto azimutas yra 15°–90° nuo trasos, priklausomai nuo radianto elevacijos (30°, kai radiantas 30° aukštyje, statmenai trasai, kai radiantas 60° aukštyje), o statmenas radiantas esant 30° elevacijai vertas 67 %; su β geriausias radiantas visada yra išilgai trasos, o statmenasis nukrinta iki 15 %. Su β prarandama SM6FHZ / DH9GCD geriausios krypties taisyklė; β lieka parinktis, numatytai įjungta, nes duoda atsargiausias vertes, o ją išjungus taisyklė grįžta.</p>
+<p>Į tašką patenkančių meteorų skaičius proporcingas radianto elevacijos ten sinusui (ŝ·û_P) – ta pati pataisa, kurią IMO taiko ZHR.</p>
+<p><strong>Parinktis „Ilgesni pėdsakai esant žemam radiantui (DJ5HG)“</strong> (žymimasis langelis virš diagramos, numatytai išjungtas, su paaiškinimu): DJ5HG pastebi, kad esant žemam radiantui į km² krenta mažiau meteorų, bet pėdsakai ilgesni (iki 100 km naudingo ilgio) ir dažniau tenkina atspindžio dėsnį. Įjungus parinktį, svoris tampa min(sin El, 15/100): naudingas sluoksnio storis, 15 km, padalytas iš elevacijos sinuso, duoda pėdsako ilgį, apribotą iki 100 km. Virš maždaug 9° abu efektai vienas kitą kompensuoja. Išjungus skaičiavimas lieka atsargus.</p>
+<p>Prognozės stilius, toje pačioje eilutėje: „Atsargi“ (numatytoji: kiekvienas pasirinkimas laiko lūkesčius žemus), „Drąsi“ (kiekvienas pasirinkimas krypsta į palankų atvejį, visada su paskelbtais šaltiniais) ir „Mišrus…“, atveriantis langą rinktis pagal reiškinių grupes ir pažymintis mažai nuoseklius mišinius. Procentai yra santykiniai su geriausia trasos kryptimi pasirinktu stiliumi: tarp skirtingų stilių lyginami dB.</p>
+<p><strong>3. Suma ir procentas.</strong> Taškai kas 15 km pėdsakų aukštyje, kuriuos abi stotys mato virš horizonto ir kurie sveriami abiejų antenų vertikaliąja diagrama (langelis <em>antenos diagrama</em>, numatytasis įjungtas; išjungus tik taškai virš skilties pakilimo) (<em>pasirinkimas</em>). 100 % yra palankiausia radianto padėtis tai trasai:</p>
+<pre><code>F(\hat{s}) = \sum_P w_P\, S_P\, \max(0,\ \hat{s}\cdot\hat{u}_P),\qquad \eta(\hat{s}) = 100\,\frac{F(\hat{s})}{\max F}\ \%
+</code></pre>
+<p>F apskaičiuojama vieną kartą kiekvienai trasai krypčių tinkle (azimutas kas 5°, elevacija kas 2,5°) ir interpoliuojama.</p>
+<p><strong>Efektyvumas dB (DJ5HG atskaita).</strong> Procentai yra santykiniai tik su geriausia radianto padėtimi tai trasai. Kad būtų galima palyginti skirtingas trasas, programa pateikia ir efektyvumą dB, palyginti su fiksuota DJ5HG atskaita: 0 dB yra 1000 km šiaurės–pietų trasos, kertančios pusiaujį, maksimumas, kai radiantas lygiadienio metu yra dangaus pusiaujyje, apskaičiuotas su tuo pačiu aukščiu ir tais pačiais svoriais. DJ5HG nurodo, kad jo vertės tikslesnės nei 6 dB.</p>
+<p><strong>4. Pusė ir indeksas.</strong></p>
+<pre><code>f_A = \frac{\sum_{P\in A} w_P S_P\,(\hat{s}\cdot\hat{u}_P)}{\sum_P w_P S_P\,(\hat{s}\cdot\hat{u}_P)},\qquad I(t) = \sum \frac{ZHR(t)\,\eta(t)}{100}
+</code></pre>
+<p>Lentelės raidė – pusė su didesne dalimi. <em>Programos sprendimai (vadovo 32–33 lygtys).</em></p>
+<h2 id="dh9gcd-palyginimas">DH9GCD palyginimas</h2>
+<p>Pirminiai geriausios krypties šaltiniai yra Eshleman &amp; Mlodnosky ir Meeks &amp; James (Proc. IRE, 1957), Hines (1955) bei jo eksperimentinė patikra, atlikta Forsyth, Hines &amp; Vogan (1955): naudingi tik radiantai, esantys dangaus pusapskritimyje, statmename sklaidos kampo pusiaukampinei, pėdsakų skaičius auga su sin El, o netoli vidurio taško naudingi pėdsakai krenta maždaug H·tan El į šoną, priešingoje radiantui pusėje. DJ5HG daro išlygą: kai <strong>žemas</strong> radiantas yra tiksliai išilgai trasos, McKinley formulė duoda stiprius signalus (Hamburgas–Narvikas, Kvadrantidai, apie 19 UTC), todėl „radiantas išilgai trasos = beveik nulis“ galioja tik aukštam radiantui; programa lieka atsargi ir rodo įspėjimą <em>ŽEMAS RADIANTAS IŠILGAI TRASOS</em>.</p>
+<p>Nepriklausoma patikra: <strong>DH9GCD</strong> geriausios krypties formulė, pateikta <strong>DF5HC</strong> (DARC konferencija, 2018 m. sausis) – paskelbto pirminio šaltinio ji neturi – kur El ir Az – iš jūsų stoties matomo radianto elevacija ir azimutas, o P – korespondento azimutas:</p>
+<pre><code>E = \sin El\,\cos El\,\sin(P-Az),\qquad E\% = 200\,\sin El\,\cos El\,|\sin(P-Az)|
+</code></pre>
+<p>Ji didžiausia, kai radiantas yra 45° aukštyje ir statmenai trasai. DF5HC laiko radiantą per žemu žemiau 20° ir <strong>per aukštu virš 70°</strong>: šios valandos lentelėje gauna ↑, o <a href="Sky-View-lt.html#%c4%afsp%c4%97jimai">Dangaus skliaute</a> – įspėjimą. Formulė neatsižvelgia į atstumą ir aukščius, bet yra geras atskaitos taškas.</p>
+<h2 id="patikros">Patikros</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Patikra</th>
+<th>Rezultatas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SM6FHZ taisyklė (VUSHF 2025): geriausia trasa statmena radianto azimutui, nukreipimas = radianto az ±90°, tolerancija ±40–50°</td>
+<td>Modelis ją atkuria; kai radiantas sutampa su trasos kryptimi ir yra aukštai danguje, efektyvumas beveik nulinis</td>
+</tr>
+<tr>
+<td>DJ5HG QTFGUI, Hamburgas JO53IM – Barselona, Kvadrantidai, sausio 4 d. (jo vadovo pavyzdys)</td>
+<td>QTFGUI: 07:00 nukreipimas 252°, −8 dB; 08:00 nėra atspindžio zonos; 09:00 nukreipimas 168°, −4 dB. YA-MS (aukštis 102 km kaip QTFGUI): 07:00 241°, −5,4 dB; 08:00 0,6 % (−22 dB); 09:00 161°, −4,0 dB. DH9GCD: 26 %, 2 %, 32 %. Visi trys metodai mato 08:00 „skylę“, kai radiantas beveik zenite</td>
+</tr>
+<tr>
+<td>DJ5HG kreivės (<em>Die Geometrie…</em>, Bild 8–9: iš Hamburgo ir Miuncheno, Kvadrantidai, sausio 4 d.; nuskaitytos iš grafiko, maždaug ±0,5 dB ir ±15 min) palyginti su automatiniu testu <code>--prova-dj5hg</code> (viena vertė per valandą)</td>
+<td>Laikas: duobė, kai radiantas arti zenito, išpuola tomis pačiomis valandomis (Barselona 07:30–08:30 prieš 07–09; Sofija 06:36–07:48 prieš 07–08; Narvikas 07–08:30 prieš 07–09); Maskva abiem atvejais uždara 03–10, atvira iš Hamburgo iki maždaug 02:30 ir iš Miuncheno iki maždaug 00:30, kaip rašo DJ5HG. Kryptys: 2–10° skirtumas. Lygiai ir forma esant 102 km (vidutinis ir RMS skirtumas nuo kreivių): be β, be ilgesnių pėdsakų −1,6 / 4,0 dB; ilgesni pėdsakai +1,1 / 4,6 dB; β −5,4 / 6,2 dB, bet su geriausia forma (3,0 dB atėmus vidurkį, palyginti su 3,6): atsiranda gilūs minimumai esant žemam radiantui (Barselona −15,6 dB 17 val. prieš −16 dB 19:36; Sofija −18,5 dB 20 val. prieš −14 dB). β ir ilgesni pėdsakai (<em>Kaip DJ5HG</em>) −2,2 / 4,7 dB; atsargus nustatymas (radaro aukštis 89,5 km, β įjungta, be ilgesnių pėdsakų) −6,9 / 7,6 dB, forma 3,3 dB. Be β YA-MS vos parodo minimumą, kai radiantas žemas ir beveik išilgai trasos (−8,6 ir −10,4 dB): tai paties DJ5HG išlyga, todėl ir įspėjimas</td>
+</tr>
+<tr>
+<td>Diskretizavimas kas 5 km vietoj 15 km</td>
+<td>procentai pasikeičia mažiau nei 0,3 punkto</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>MS-Soft 5.2 dokumentacija apibrėžia OH5IY efektyvumą kaip santykinį indeksą tik retiesiems pėdsakams, su dviem veiksniais (radianto elevacija, geriausia apie 45°, ir kampas su trasa, geriausias 90°) ir minimumu, ranka pakeltu iki 20 % tankiesiems pėdsakams; formulė nepaskelbta. MCG_MS jį skaičiuoja keturioms fiksuotoms kryptims ir, nurodžius DX lokatorių, tikrajai trasai. Modelis vertina tik retuosius pėdsakus su izotropinėmis antenomis; tankiųjų pėdsakų žybsniai ir sporadinis fonas į efektyvumą neįtraukti (sporadinį foną atspindi radaro srautas). Nuo 1.8.1, kai langelis «antenos diagrama» įjungtas, taikoma vertikalioji antenų diagrama; azimute antenos lieka izotropinės.</p>
+</blockquote>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-MS/wiki/Efficiency-Calculation-lt">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-MS Wiki"><strong>YA-MS Wiki</strong><ul><li><a href="Home-lt.html">YA-MS – meteor scatter prognozės ir srautų efektyvumas realiuoju laiku</a></li><li><a href="Installation-lt.html">Diegimas</a></li><li><a href="Getting-Started-lt.html">Pradžia</a></li><li><a href="Video-lt.html">Pristatymo vaizdo įrašas</a></li><li><a href="Live-Traffic-lt.html">Eismas realiuoju laiku</a></li><li><a href="Radar-Flux-lt.html">Radaro srautas</a></li><li><a href="GRAVES-Radar-lt.html">GRAVES radaras</a></li><li><a href="Data-Collection-lt.html">Duomenų rinkimas</a></li><li><a href="Sky-View-lt.html">Dangaus skliautas</a></li><li><a href="Geometry-and-Path-Loss-lt.html">Geometrija ir slopinimas</a></li><li><a href="Efficiency-Calculation-lt.html" aria-current=page>Efektyvumo skaičiavimas</a></li><li><a href="Experimental-Forecasts-lt.html">Eksperimentinės prognozės</a></li><li><a href="Live-Showers-lt.html">Srautai realiuoju laiku</a></li><li><a href="Showers-lt.html">Srautai</a></li><li><a href="Grid-Square-Map-lt.html">Kvadratų žemėlapis</a></li><li><a href="Sources-lt.html">Šaltiniai</a></li><li><a href="European-Radar-Map-lt.html">Europos radarų žemėlapis</a></li><li><a href="Efficiency-Explanation-lt.html">Efektyvumo skaičiavimo paaiškinimas</a></li><li><a href="Settings-and-Data-Folder-lt.html">Nustatymai ir duomenų aplankas</a></li><li><a href="Troubleshooting-FAQ-lt.html">Trikčių šalinimas ir DUK</a></li><li><a href="Operating-Links-lt.html">Praktinės nuorodos</a></li><li><a href="Credits-and-Thanks-lt.html">Autorystė ir padėkos</a></li><li><a href="Contributing-and-Contacts-lt.html">Prisidėjimas ir kontaktai</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook grupė</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../lt/privacy.html">Privatumas ir slapukai</a><button type="button" class="cambia-consenso">Keisti slapukų pasirinkimą</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Ar galiu skaičiuoti apsilankymus?</strong><p>Naudodamas „Google Analytics“ slapukus matau, iš kurių šalių ateina lankytojai ir kokios programos atsisiunčiamos. Juos įjungiu tik jei sutinkate. Jei atsisakysite, svetainė ir atsisiuntimai veiks taip pat. <a href="../../lt/privacy.html">Privatumas ir slapukai</a></p></div><div class="scelte"><button type="button" id="consenso-no">Atmesti</button><button type="button" id="consenso-si">Sutikti</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

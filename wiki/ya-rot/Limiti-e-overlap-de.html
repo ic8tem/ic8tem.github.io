@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grenzen, Overlap und Horizont – YA-ROT Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="YA-ROT Wiki: Grenzen, Overlap und Horizont">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-de.html">
+<meta property="og:title" content="Grenzen, Overlap und Horizont – YA-ROT Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-en.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-fr.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-de.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ya-rot/Limiti-e-overlap-es.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../de/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../de/#news">Neuigkeiten</a>
+    <a href="../../de/#programmi">Programme</a>
+    <a href="../../de/#download">Download</a>
+    <a href="../../de/#video">Videos</a>
+    <a href="../../de/#contatti">Kontakt</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Farben" title="Farben"><option value="notte">Nacht</option><option value="nero">Schwarz</option><option value="blu">Blau</option><option value="verde">Grün</option><option value="viola">Violett</option><option value="chiaro">Hell</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="Limiti-e-overlap.html">Italiano</option><option value="Limiti-e-overlap-en.html">English</option><option value="Limiti-e-overlap-fr.html">Français</option><option value="Limiti-e-overlap-de.html" selected>Deutsch</option><option value="Limiti-e-overlap-es.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../de/">Startseite</a> › <a href="../../de/#programmi">Programme</a> › <a href="../../de/programs/ya-rot.html">YA-ROT</a> › <a href="Home-de.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="grenzen-overlap-und-horizont">Grenzen, Overlap und Horizont</h1>
+<p><img loading="lazy" src="immagini/16-impostazioni-limiti-orizzonte.png" alt="Impostazioni, limiti e orizzonte"></p>
+<h2 id="drehbereich">Drehbereich</h2>
+<p>Mit <strong>«Drehbereich aus dem Treiber»</strong> gelten die Grenzen des Protokolls, wie in Hamlib. Dreht dein Rotor mehr oder weniger (450, 500, 540°…), Haken entfernen und Werte von Hand eintragen.</p>
+<h2 id="overlap">Overlap</h2>
+<p>Dreht der Rotor über 360° hinaus, lässt sich dieselbe Richtung auf zwei Wegen erreichen, z. B. 30° und 390°.</p>
+<ul>
+<li>Mit <strong>«Overlap nutzen»</strong> wählt das Programm den kürzesten Weg von der aktuellen Position, innerhalb des Drehbereichs und ohne gesperrte Sektoren zu durchqueren.</li>
+<li>Ist der Rotor über 360° (oder unter 0°), erscheint die Warnung <strong>OVERLAP</strong> auf der Karte und im Feld <em>Antenne</em>.</li>
+</ul>
+<h2 id="gesperrte-sektoren">Gesperrte Sektoren</h2>
+<p>Einer pro Zeile, z. B. <code>120-150 Dach des Nachbarn</code>, in geografischen Grad im Uhrzeigersinn. Die Antenne <strong>zeigt nicht dorthin und dreht nicht hindurch</strong>: der Befehl wird mit einer roten Warnung abgelehnt. Das gilt auch für Befehle von AirScout, Logs und FT8-Programmen.</p>
+<h2 id="horizont-aus-dem-gelände-optional-nur-zur-information">Horizont aus dem Gelände (optional, nur zur Information)</h2>
+<p><strong>Aus dem Gelände berechnen</strong> lädt Höhen aus dem <strong>Copernicus DEM GLO-90</strong> (ESA) über Open-Meteo im Umkreis von 50 km und berechnet die Horizonthöhe alle 2° Azimut, unter Berücksichtigung der Antennenhöhe und der Standardrefraktion. Wo der Horizont die Schwelle überschreitet, markiert die Karte den Rand <strong>orange</strong>. Das Programm warnt, <strong>hindert dich aber nicht am Drehen</strong>.</p>
+<p><img loading="lazy" src="immagini/04-overlap.png" alt="Overlap"></p>
+<p><a href="Home-de.html">Home</a> · 🇮🇹 <a href="Limiti-e-overlap.html">Italiano</a></p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Limiti-e-overlap-de">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="YA-ROT Wiki"><strong>YA-ROT Wiki</strong><ul><li><a href="Home-de.html">YA-ROT (Deutsch)</a></li><li><a href="Installazione-de.html">Installation</a></li><li><a href="Primo-avvio-de.html">Erster Start</a></li><li><a href="Strisce-de.html">Leisten und Module</a></li><li><a href="Mappa-de.html">Die Karte</a></li><li><a href="Zone-de.html">Richtungszonen</a></li><li><a href="Antenne-de.html">Antennen am Rotor</a></li><li><a href="Rotori-de.html">Rotoren</a></li><li><a href="Limiti-e-overlap-de.html" aria-current=page>Grenzen, Overlap und Horizont</a></li><li><a href="Inseguimento-de.html">Nachführung: Mond, Sonne, Satelliten, Radioquellen</a></li><li><a href="Propagazione-de.html">Ausbreitung</a></li><li><a href="Altri-programmi-de.html">Andere Programme: AirScout, FT8, Logs</a></li><li><a href="Server-e-Raspberry.html" lang="it">Server, Raspberry e controllo da altri PC</a></li><li><a href="Meteor-scatter.html" lang="it">Meteor scatter: puntamento sul punto caldo</a></li><li><a href="Rele-de.html">Relaiskarte</a></li><li><a href="Beacon-de.html">Baken</a></li><li><a href="Memorie-de.html">Speicher, Parken, Kalibrierung, Tasten</a></li><li><a href="Aiuto-de.html">Hilfe und PDF-Handbuch</a></li><li><a href="CALL3.TXT-de.html">CALL3.TXT</a></li><li><a href="Dati-e-file-de.html">Daten und Dateien</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebook-Gruppe</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../de/privacy.html">Datenschutz und Cookies</a><button type="button" class="cambia-consenso">Cookie-Auswahl ändern</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Darf ich die Besuche zählen?</strong><p>Mit den Cookies von Google Analytics sehe ich, aus welchen Ländern die Besuche kommen und welche Programme heruntergeladen werden. Ich aktiviere sie nur, wenn Sie zustimmen. Wenn Sie ablehnen, funktionieren Website und Downloads genauso. <a href="../../de/privacy.html">Datenschutz und Cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Ablehnen</button><button type="button" id="consenso-si">Zustimmen</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

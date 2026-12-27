@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio, split e potenza – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Radio, split e potenza">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Radio-split-e-potenza.html">
+<meta property="og:title" content="Radio, split e potenza – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Radio-split-e-potenza.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-Radio-split-and-power.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Radio-split-et-puissance.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Funkgerat-Split-und-Leistung.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Radio-split-y-potencia.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=17">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../#news">Novità</a>
+    <a href="../../#programmi">Programmi</a>
+    <a href="../../#download">Download</a>
+    <a href="../../#video">Video</a>
+    <a href="../../#contatti">Contatti</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Colori" title="Colori"><option value="notte">Notte</option><option value="nero">Nero</option><option value="blu">Blu</option><option value="verde">Verde</option><option value="viola">Viola</option><option value="chiaro">Chiaro</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Radio-split-e-potenza.html" selected>Italiano</option><option value="EN-Radio-split-and-power.html">English</option><option value="FR-Radio-split-et-puissance.html">Français</option><option value="DE-Funkgerat-Split-und-Leistung.html">Deutsch</option><option value="ES-Radio-split-y-potencia.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../">Home</a> › <a href="../../#programmi">Programmi</a> › <a href="../../programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="radio-split-e-potenza">Radio, split e potenza</h1>
+<p>Tutti i comandi verso la radio passano dal server, che usa <strong>Hamlib</strong> (<code>rigctld</code>) oppure, dalla 0.2.5, il <strong>TCI</strong> dei programmi SDR (vedi <em>Collegamento TCI</em>). All'avvio del collegamento il server riconosce sempre il modello di radio e quali comandi supporta.</p>
+<h2 id="vfo-a-vfo-b-e-split">VFO A, VFO B e split</h2>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Effetto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A/B</strong></td>
+<td>scambia i due VFO</td>
+</tr>
+<tr>
+<td><strong>A=B</strong></td>
+<td>copia il VFO A nel VFO B</td>
+</tr>
+<tr>
+<td><strong>SPLIT</strong></td>
+<td>ricezione su A, trasmissione su B</td>
+</tr>
+</tbody>
+</table></div>
+<p>Lo split si regola come <strong>scostamento</strong> del VFO B rispetto al VFO A:</p>
+<ul>
+<li>campo: da <strong>−50 kHz</strong> a <strong>+50 kHz</strong>;</li>
+<li>passo <strong>1 kHz</strong> nei modi fonia (SSB);</li>
+<li>passo <strong>0,1 kHz</strong> in CW;</li>
+<li>pulsanti − e +, casella del valore; la rotella del mouse sposta di un passo (dalla 0.3.0 non c'è più il cursore, per una finestra più piccola).</li>
+</ul>
+<h2 id="potenza-tx">Potenza TX</h2>
+<ul>
+<li>Cursore da <strong>1 a 100 W</strong>.</li>
+<li>Se la radio, o Hamlib per quel modello, non supporta la conversione in watt, il cursore passa in automatico a <strong>1–100 %</strong>.</li>
+<li>Il comando (livello <code>RFPOWER</code>) parte al rilascio del cursore; dopo ogni modifica il valore viene riletto dalla radio e mostrato accanto, insieme al modello e all'unità usata (es. "IC-7300 · watt").</li>
+</ul>
+<h2 id="protezione-ros">Protezione ROS</h2>
+<p>Dalla 0.2.4 il server controlla il <strong>ROS</strong> (SWR) letto dalla radio mentre trasmette. La protezione è <strong>attiva dall'installazione</strong>.</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>ROS</th>
+<th>Cosa succede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>da <strong>1,9</strong></td>
+<td>avviso: la barra del SWR lampeggia in rosso, sul server e sul client</td>
+</tr>
+<tr>
+<td>da <strong>2,5</strong> per due letture di fila (circa un secondo)</td>
+<td>blocco: il server toglie il PTT, ferma messaggi WAV, testo e tasto CW e l'audio verso la radio (anche col PTT a VOX); sul client compare una finestra</td>
+</tr>
+</tbody>
+</table></div>
+<p>La trasmissione resta bloccata finché l'operatore non preme <strong>«Sblocca la trasmissione»</strong> nella finestra. Se l'ha chiusa con «Lascia bloccata», un clic sulla barra del SWR la riapre. Dopo lo sblocco il PTT va premuto di nuovo: anche se il pedale o il pulsante erano rimasti premuti, la radio non torna in trasmissione da sola.</p>
+<p>Prima di sbloccare: controllare antenna, cavo e connettori, accordatore, e che la frequenza sia nella banda dell'antenna.</p>
+<p><strong>Impostazioni › Radio (server)</strong>:</p>
+<ul>
+<li>casella <strong>Protezione ROS</strong> per attivarla o disattivarla (alla disattivazione il programma chiede conferma);</li>
+<li><strong>Avviso da ROS</strong> (predefinito 1,9) e <strong>Blocco da ROS</strong> (predefinito 2,5); il blocco va da 1,2 a 10, l'avviso resta sotto il blocco.</li>
+</ul>
+<p>Le impostazioni valgono sul server, che misura il ROS. Dal client si possono cambiare quando è collegato a un server 0.2.4 o successivo: vengono mandate al server al salvataggio. Ogni blocco, sblocco e cambio di impostazione è scritto in <code>sessioni.log</code> con il prefisso <code>ROS</code>.</p>
+<p>La protezione funziona solo se la radio fornisce il ROS a Hamlib (livello <code>SWR</code>); se non lo fornisce, la barra resta su «—» e <code>sessioni.log</code> lo segnala una volta. Non sostituisce le protezioni interne della radio e dell'amplificatore.</p>
+<h2 id="sicurezza-in-trasmissione-dalla-030">Sicurezza in trasmissione (dalla 0.3.0)</h2>
+<p>Decide il server, per tutti i client. <strong>Impostazioni › Sicurezza in trasmissione (server)</strong>:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Opzione</th>
+<th>Predefinita</th>
+<th>Cosa fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tempo massimo di una trasmissione</strong></td>
+<td>attiva, 180 s</td>
+<td>conta le trasmissioni comandate dal programma (PTT, messaggi WAV, tasto CW su linea seriale, programmi digitali). 15 secondi prima della fine la riga sotto il PTT diventa rossa; allo scadere il PTT si toglie e <strong>resta tolto finché l'operatore non lo rilascia</strong>. Da 30 a 600 s</td>
+</tr>
+<tr>
+<td><strong>Niente cambi di frequenza in trasmissione</strong></td>
+<td>attiva</td>
+<td>mentre la radio trasmette il server rifiuta i cambi di frequenza, modo, filtro, VFO B, split e A/B; sul client compare l'avviso</td>
+</tr>
+<tr>
+<td><strong>Precedenza a chi è alla radio</strong></td>
+<td>attiva, 3 minuti</td>
+<td>se la radio trasmette senza che il programma l'abbia comandata (microfono o PTT della radio), oppure se si preme il PTT del programma sul server, il client non può trasmettere per i minuti scelti (da 1 a 30). Il blocco si allunga finché la trasmissione locale continua; sul server un clic sulla riga sotto il PTT lo toglie prima</td>
+</tr>
+<tr>
+<td><strong>Codice fisso in solo ascolto</strong></td>
+<td>attiva</td>
+<td>chi si abbina con il codice fisso del server entra in <strong>solo ascolto</strong>; lo abilita il server</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Solo ascolto</strong>: in <strong>Impostazioni › Abbinamento e registri</strong> il server sceglie per ogni client <strong>«Può trasmettere»</strong> oppure no. Un client in solo ascolto sente la radio, cambia frequenza e usa il panadapter, ma non trasmette (PTT, messaggi, CW, programmi digitali), non sblocca la protezione ROS, non cambia le memorie del server e non chiede lo scambio dei ruoli.</p>
+<p>Note:</p>
+<ul>
+<li>La precedenza funziona con le radio che dicono via CAT quando sono in trasmissione (comando Hamlib <code>t</code>). Il CW mandato al keyer della radio conta come trasmissione del programma per la durata stimata del testo.</li>
+<li>Con il PTT a VOX il tempo massimo toglie il PTT del programma, ma è la radio a decidere quando smettere di trasmettere.</li>
+<li>Il tempo massimo non tocca le trasmissioni fatte dalla radio stessa (operatore alla radio).</li>
+<li>Ogni evento è scritto in <code>sessioni.log</code> (righe <code>TEMPO MASSIMO</code>, <code>QSY rifiutato</code>, <code>PRECEDENZA</code>, <code>TRASMISSIONE remota rifiutata</code>).</li>
+</ul>
+<h2 id="comandi-della-radio-dalla-030">Comandi della radio (dalla 0.3.0)</h2>
+<p>Riga di pulsanti sotto la potenza (si nasconde da <em>Impostazioni › Finestra principale</em>). Sono i comandi standard di Hamlib, quindi funzionano con le radio per cui Hamlib li supporta:</p>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Pulsante</th>
+<th>Comando Hamlib</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NR</strong></td>
+<td>funzione <code>NR</code></td>
+<td>riduzione del rumore</td>
+</tr>
+<tr>
+<td><strong>NB</strong></td>
+<td>funzione <code>NB</code></td>
+<td>noise blanker</td>
+</tr>
+<tr>
+<td><strong>NOTCH</strong></td>
+<td>funzione <code>ANF</code></td>
+<td>notch automatico</td>
+</tr>
+<tr>
+<td><strong>COMP</strong></td>
+<td>funzione <code>COMP</code></td>
+<td>compressore del microfono della radio</td>
+</tr>
+<tr>
+<td><strong>ATT</strong></td>
+<td>livello <code>ATT</code></td>
+<td>attenuatore: ogni clic passa al valore successivo che la radio accetta, poi spento</td>
+</tr>
+<tr>
+<td><strong>PRE</strong></td>
+<td>livello <code>PREAMP</code></td>
+<td>preamplificatore, come l'attenuatore</td>
+</tr>
+<tr>
+<td><strong>AGC</strong></td>
+<td>livello <code>AGC</code></td>
+<td>veloce, medio, lento</td>
+</tr>
+<tr>
+<td><strong>SQL</strong></td>
+<td>livello <code>SQL</code></td>
+<td>squelch, 0–100 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un pulsante grigio vuol dire che la radio (o Hamlib per quel modello) non fornisce quel comando. Il server legge questi valori ogni 4 secondi e subito dopo ogni comando. Con il <strong>CAT via TCI</strong> funzionano NR, NB, NOTCH e SQL (comandi TCI <code>rx_nr_enable</code>, <code>rx_nb_enable</code>, <code>rx_anf_enable</code>, <code>sql_enable</code> e <code>sql_level</code>).</p>
+<h2 id="bande-passo-e-memorie-dalla-030">Bande, passo e memorie (dalla 0.3.0)</h2>
+<ul>
+<li><strong>Bande</strong> da 160 m a 70 cm: un clic porta all'ultima frequenza e all'ultimo modo usati su quella banda, la prima volta a una frequenza tipica (es. 14,200 MHz USB). Le ultime frequenze sono salvate in questo PC.</li>
+<li><strong>Passo di sintonia</strong> da 1 Hz a 25 kHz con i pulsanti ◀ ▶ e la rotella sopra i pulsanti; vale anche per la rotella sul panadapter.</li>
+<li><strong>Memorie</strong>: «Salva…» chiede il nome e dove salvarla: <strong>in questo PC</strong> (solo per te) o <strong>sul server</strong>, comune a tutti i client. Nell'elenco le memorie sono marcate «PC» o «Server»; <strong>Vai</strong> (o doppio clic) le richiama, <strong>Elimina</strong> le toglie. Sul server le memorie del server si gestiscono direttamente. Solo un client che può trasmettere cambia le memorie del server.</li>
+</ul>
+<p>Fonte dei nomi dei comandi Hamlib: manuale di <code>rigctl</code>/<code>rigctld</code> (funzioni <code>NR</code>, <code>NB</code>, <code>ANF</code>, <code>COMP</code>; livelli <code>ATT</code>, <code>PREAMP</code>, <code>AGC</code>, <code>SQL</code>, <code>ALC</code>), <a href="https://hamlib.sourceforge.net/html/rigctl.1.html">https://hamlib.sourceforge.net/html/rigctl.1.html</a></p>
+<hr>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/IT-Radio-split-e-potenza">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Italiano.html">IP-TRX-CTRL</a></li><li><a href="IT-Video-corso.html">Video corso</a></li><li><a href="IT-Programmi-digitali-e-pedale.html">Programmi digitali, pedale PTT e tasto CW</a></li><li><a href="IT-Porte-e-collegamento.html">Porte e collegamento</a></li><li><a href="IT-Panadapter.html">Panadapter della radio</a></li><li><a href="IT-Radio-split-e-potenza.html" aria-current=page>Radio, split e potenza</a></li><li><a href="IT-Finestra-principale.html">Finestra principale</a></li><li><a href="IT-Accesso-dal-browser.html">Accesso dal browser</a></li><li><a href="IT-Registri-e-risoluzione-dei-problemi.html">Registri e risoluzione dei problemi</a></li><li><a href="IT-Funzioni-nuove-della-0.3.7.html">Funzioni nuove della 0.3.7</a></li><li><a href="IT-Funzioni-nuove-della-0.3.6.html">Funzioni nuove della 0.3.6</a></li><li><a href="IT-Temi-di-colore.html">Temi di colore</a></li><li><a href="IT-Versioni-compatibili.html">Versioni compatibili</a></li><li><a href="IT-Funzioni-nuove-della-0.4.0.html">Funzioni nuove della 0.4.0</a></li><li><a href="IT-Funzioni-nuove-della-0.3.9.html">Funzioni nuove della 0.3.9</a></li><li><a href="IT-Abbinamento-e-MQTT.html">Abbinamento e ritrovo tramite MQTT</a></li><li><a href="IT-Audio-e-schede-audio-del-server.html">Audio e schede audio del server</a></li><li><a href="IT-Keyer-messaggi-WAV-e-macro-CW.html">Keyer: messaggi WAV e macro CW</a></li><li><a href="IT-Modo-CW.html">Modo CW</a></li><li><a href="IT-Collegamento-TCI.html">Collegamento TCI</a></li><li><a href="IT-Piattaforme-e-compilazione.html">Piattaforme e compilazione</a></li><li><a href="IT-Licenze.html">Licenze dei componenti di terze parti</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Gruppo Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../privacy.html">Privacy e cookie</a><button type="button" class="cambia-consenso">Cambia la scelta sui cookie</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="../../privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>
