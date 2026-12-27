@@ -33,6 +33,18 @@
     <article class="md">
 <h1 id="storia-delle-versioni">Storia delle versioni</h1>
 <p>Le versioni con protocollo diverso non si collegano tra loro: aggiorna tutti i dispositivi alla stessa versione principale (la 0.4.1 si collega con la 0.4.0; la 0.5 si collega con la 0.4).</p>
+<h2 id="075--27-dicembre-2026">0.7.5 — 27 dicembre 2026</h2>
+<ul>
+<li><strong>«Collegati» su un PC con la finestra già aperta</strong>: la finestra torna davanti anche se era ridotta a icona o su un monitor che non c'è più e, se il collegamento era finito, si ricollega subito. Prima il clic non faceva nulla e il PC sembrava irraggiungibile.</li>
+<li><strong>PC comandato che si spegne o si riavvia</strong>: avvisa chi lo comanda, che aspetta e rientra da solo appena il PC torna (per 10 minuti senza conferma, con il permesso di prima). Serve la 0.7.5 su tutti e due i PC.</li>
+<li><strong>PC remoto spento o bloccato</strong>: dopo una caduta, se il PC remoto non si fa sentire sui server MQTT da più di 7 minuti, il visore smette i tentativi completi e aspetta che torni in linea, fino a 24 ore (pulsante «Riprova ora»). Anche dopo un riavvio che dura più di 10 minuti si continua ad aspettare. Il messaggio dice «spento, bloccato o senza internet» invece di consigliare UPnP.</li>
+<li><strong>Desktop remoto di Windows (RDP)</strong>: con il servizio, la sessione lasciata scollegata da Desktop remoto si riporta sullo schermo del PC appena entra chi può comandarlo (il desktop torna visibile anche sul monitor del PC). Senza servizio compare un avviso chiaro con la proposta di installarlo, invece di «PC bloccato».</li>
+<li><strong>Router senza UPnP</strong>: la ricerca del router e la prova esterna della porta non si ripetono più a ogni tentativo; l'esito vale 15 minuti.</li>
+<li><strong>Appunti</strong>: il testo mandato appena collegati non va più perso mentre parte il processo di sistema.</li>
+<li><strong>Monitor virtuali</strong>: quelli finiti sopra o sotto gli altri si mettono in fila a destra; con «Tutti gli schermi» il mouse nelle zone senza monitor va sul monitor più vicino (niente più falso «puntatore fermo»).</li>
+<li><strong>Video più fluido</strong>: molte meno ripartenze del codificatore quando il Wi-Fi ha brevi rallentamenti.</li>
+<li><strong>Registro</strong>: niente più avviso falso «scegli un solo schermo» all'inizio della sessione; con il servizio, dopo uno spegnimento improvviso, si legge cosa ha segnalato Windows (blocco, mancanza di corrente, schermata blu); tolte le righe innocue che sembravano errori.</li>
+</ul>
 <h2 id="074--25-dicembre-2026">0.7.4 — 25 dicembre 2026</h2>
 <ul>
 <li><strong>Pulsante «Appunti» nella plancia</strong>: acceso di serie. Spento, testo, immagini e file copiati non passano più da soli in nessuno dei due versi; la scelta si ricorda per ogni PC. Riaccendendo non parte niente di quello copiato nel frattempo; i file si possono sempre mandare con «File» o trascinandoli.</li>
