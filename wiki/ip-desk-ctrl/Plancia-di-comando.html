@@ -54,6 +54,10 @@
 <td>Se il PC remoto ha più schermi, scegli quale vedere oppure <strong>tutti insieme</strong>.</td>
 </tr>
 <tr>
+<td><strong>⧉</strong></td>
+<td>Apre un altro schermo dello stesso PC remoto in una finestra separata (vedi sotto).</td>
+</tr>
+<tr>
 <td><strong>Qualità</strong></td>
 <td><em>Automatica</em> (si adatta alla velocità della connessione; in rete locale passa a 50 fotogrammi al secondo), <em>Rete locale (bassa latenza)</em> a 60 fotogrammi al secondo, oppure fissa.</td>
 </tr>
@@ -83,11 +87,15 @@
 </tr>
 <tr>
 <td><strong>Tasti ▾</strong></td>
-<td>Ctrl+Alt+Canc, Alt+Tab, Tasto Windows / Cmd, Alt+F4, Ctrl+C, Ctrl+V, Stamp, Esc, <strong>Volume del PC remoto +, −, muto</strong>, <em>Pannello scorciatoie</em>, <em>Installa il servizio sul PC remoto</em>, <em>Avvia come amministratore</em> (vedi <a href="Servizio-di-Windows.html">Servizio di Windows</a>), <em>Riavvia il PC remoto…</em></td>
+<td>Ctrl+Alt+Canc, Alt+Tab, Tasto Windows / Cmd, Alt+F4, Ctrl+C, Ctrl+V, Stamp, Esc, <strong>Volume del PC remoto +, −, muto</strong>, <em>Apri un altro schermo del PC remoto in una nuova finestra</em>, <em>Aggiungi / Togli un monitor virtuale</em>, <em>Sposta un programma su un nuovo monitor virtuale…</em> (vedi sotto), <em>Pannello scorciatoie</em>, <em>Installa il servizio sul PC remoto</em>, <em>Avvia come amministratore</em> (vedi <a href="Servizio-di-Windows.html">Servizio di Windows</a>), <em>Riavvia il PC remoto…</em></td>
 </tr>
 <tr>
 <td><strong>File ▾</strong></td>
-<td>Prendi i file copiati sul PC remoto, manda quelli copiati qui, scegli file da mandare (vedi <a href="File-e-appunti.html">File e appunti</a>).</td>
+<td>Prendi i file copiati sul PC remoto, manda quelli copiati qui, scegli file da mandare (vedi <a href="File-e-appunti.html">File e appunti</a>); stampa remota nei due versi (vedi sotto).</td>
+</tr>
+<tr>
+<td><strong>Appunti</strong></td>
+<td>Acceso di serie: testo, immagini e file copiati passano da soli tra i due PC. Spento, non passa niente da solo; la scelta si ricorda per ogni PC (vedi <a href="File-e-appunti.html#copia-e-incolla">File e appunti</a>).</td>
 </tr>
 <tr>
 <td><strong>Chat</strong></td>
@@ -137,10 +145,26 @@
 <p>Con <strong>Risoluzione adatta</strong> il PC remoto passa, tra le risoluzioni che il suo monitor supporta, a quella con le proporzioni più vicine alla tua finestra (o al telefono, anche in verticale). Ridimensionando la finestra si riadatta. A fine collegamento, o spegnendo il pulsante, torna com'era. Funziona su <strong>Windows</strong> (anche con il servizio, dalla 0.5.22) e <strong>Linux con X11</strong>; serve un solo schermo scelto (non «Tutti gli schermi»). Chi è al PC remoto può impedirlo (Impostazioni).</p>
 <h2 id="schermo-intero">Schermo intero</h2>
 <p>Anche a schermo intero la plancia ricompare portando il mouse sul bordo dove l'hai messa.</p>
+<h2 id="schermi-grandi-4k">Schermi grandi (4K)</h2>
+<p>Quando lo schermo del PC remoto è grande (2560 punti di larghezza o più, come un 4K) e qui arriva molto rimpicciolito, un avviso con <strong>Come vederlo…</strong> propone tre modi: più nitido, a grandezza naturale (100 %) scorrendo l'immagine; testi più grandi, con il PC remoto che passa a una risoluzione adatta alla finestra (a fine collegamento torna com'era); oppure tutto lo schermo adattato alla finestra.</p>
+<h2 id="più-monitor-e-monitor-virtuali">Più monitor e monitor virtuali</h2>
+<ul>
+<li><strong>⧉</strong> (o <em>Tasti ▾ › Apri un altro schermo del PC remoto in una nuova finestra</em>) apre un altro monitor dello stesso PC remoto in una finestra separata: si possono avere più finestre, una per monitor, anche su monitor diversi di qui.</li>
+<li><strong>Monitor virtuali</strong> (Windows 10 e 11): <em>Tasti ▾ › Aggiungi un monitor virtuale</em> crea sul PC remoto un monitor che non c'è (fino a 8), anche su un mini PC senza schermi; <em>Togli un monitor virtuale</em> lo toglie. Lo schermo di là si riorganizza per qualche secondo. Serve il driver open source <strong>Virtual Display Driver</strong>, che l'installatore di IP-DESK-CTRL a 64 bit porta con sé.</li>
+<li><strong>Sposta un programma su un nuovo monitor virtuale…</strong> (dalla 0.6.4): scegli un programma aperto sul PC remoto; IP-DESK-CTRL crea un monitor virtuale, ci porta la finestra a tutto schermo e lo apre qui in una nuova finestra del visore.</li>
+<li>Dalla 0.7.5 i monitor virtuali finiti sopra o sotto gli altri si mettono in fila a destra (nel registro «SCHERMO monitor virtuali messi in fila…»), e con «Tutti gli schermi» il mouse portato in una zona senza monitor va sul monitor più vicino.</li>
+</ul>
+<h2 id="stampa-remota">Stampa remota</h2>
+<p>Dal menu <strong>File ▾</strong>, nei due versi:</p>
+<ul>
+<li><strong>Stampa un documento sul PC remoto…</strong>: scegli un documento qualsiasi di qui; arriva di là e lo stampa la stampante predefinita (su Windows con il programma associato al file, su Mac e Linux con CUPS).</li>
+<li><strong>Fai arrivare qui le stampe del PC remoto</strong> (PC remoto Windows): di là compare la stampante <strong>«IP-DESK-CTRL»</strong>; quello che ci si stampa diventa un PDF, viaggia fin qui ed esce dalla stampante di qua. Se qui non si riesce a stampare, il PDF resta in una cartella e l'avviso dice dove. Ripremendo la voce la stampante «IP-DESK-CTRL» si toglie.</li>
+</ul>
 <h2 id="ctrlaltcanc">Ctrl+Alt+Canc</h2>
 <p>Il tasto vero Ctrl+Alt+Canc lo intercetta sempre il tuo PC: per mandarlo al PC remoto usa <strong>Tasti ▾ › Ctrl+Alt+Canc</strong>. Su Windows funziona solo se sul PC remoto è installato il <a href="Servizio-di-Windows.html">servizio di Windows</a>.</p>
 <h2 id="riavvio-del-pc-remoto">Riavvio del PC remoto</h2>
-<p><strong>Tasti ▾ › Riavvia il PC remoto…</strong> riavvia il PC remoto. La plancia aspetta che torni in linea e <strong>si ricollega da sola</strong> (controlla ogni 15 secondi per 10 minuti). Perché il PC sia raggiungibile prima dell'accesso a Windows serve il <a href="Servizio-di-Windows.html">servizio</a> e l'<a href="Accesso-senza-conferma.html">accesso senza conferma</a>.</p>
+<p><strong>Tasti ▾ › Riavvia il PC remoto…</strong> riavvia il PC remoto. La plancia aspetta che torni in linea e <strong>si ricollega da sola</strong> (controlla ogni 15 secondi per 10 minuti; dalla 0.7.5, se il PC ci mette di più, continua ad aspettare fino a 24 ore guardando solo i server MQTT). Perché il PC sia raggiungibile prima dell'accesso a Windows serve il <a href="Servizio-di-Windows.html">servizio</a> e l'<a href="Accesso-senza-conferma.html">accesso senza conferma</a>.</p>
+<p>Anche quando Windows si spegne o si riavvia per conto suo (menu Start, aggiornamenti), la finestra lo sa e rientra da sola: vedi <a href="Primo-collegamento.html#il-pc-remoto-si-spegne-o-si-riavvia">Primo collegamento</a>.</p>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Plancia-di-comando">GitHub Wiki ↗</a></p>
     </article>

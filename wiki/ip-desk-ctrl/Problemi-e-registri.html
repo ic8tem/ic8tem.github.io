@@ -50,6 +50,34 @@
 <td>Il PC è acceso ma nessuno ha fatto l'accesso. Entrano solo i numeri con <a href="Accesso-senza-conferma.html">accesso senza conferma</a>.</td>
 </tr>
 <tr>
+<td>Schermo <strong>nero</strong> e avviso «sessione … scollegata … (Desktop remoto di Windows, RDP)»</td>
+<td>Sul PC remoto è rimasta una sessione di Desktop remoto scollegata, che spegne lo schermo vero. Con il servizio torna sullo schermo da sola: vedi <a href="Servizio-di-Windows.html#sessione-lasciata-scollegata-da-desktop-remoto-rdp">Servizio di Windows</a>.</td>
+</tr>
+<tr>
+<td>«Il PC remoto non risponde (…): forse è spento, bloccato o senza internet»</td>
+<td>Il PC remoto non si fa sentire sui server MQTT da oltre 7 minuti. Il visore aspetta da solo che torni (fino a 24 ore) e si ricollega; <strong>Riprova ora</strong> prova subito. Vedi <a href="Primo-collegamento.html#se-il-collegamento-cade">Primo collegamento</a>.</td>
+</tr>
+<tr>
+<td>«Il PC remoto si spegne o si riavvia»</td>
+<td>Windows si sta spegnendo o riavviando di là: la finestra aspetta e rientra da sola appena il PC torna.</td>
+</tr>
+<tr>
+<td>Clic su <strong>Collegati</strong> e non succede niente</td>
+<td>Prima della 0.7.5 la finestra di quel PC era già aperta, magari ridotta a icona o su un altro monitor: chiudila e ricollegati. Dalla 0.7.5 la finestra torna davanti e si ricollega.</td>
+</tr>
+<tr>
+<td>Il mouse non comanda il PC remoto</td>
+<td>Il programma riprova da solo; se non basta, l'avviso dice il motivo: PC remoto bloccato, finestra UAC (serve il <a href="Servizio-di-Windows.html">servizio</a>), solo visione o comandi che non arrivano. Nel registro le righe «INGRESSO».</td>
+</tr>
+<tr>
+<td>«Collegato passando dai server MQTT (ultima strada): l'immagine arriva lenta»</td>
+<td>Nessuna strada diretta tra i due PC. Attiva l'UPnP sul router di almeno uno dei due, oppure collega il telefono al Wi-Fi. Vedi <a href="Rete-e-porte.html">Rete e porte</a>.</td>
+</tr>
+<tr>
+<td>Il collegamento si chiude da solo dopo un po'</td>
+<td>È il limite dei <a href="Primo-collegamento.html#collegamenti-inattivi">collegamenti inattivi</a>, che conta solo con la finestra nascosta; si cambia in Impostazioni.</td>
+</tr>
+<tr>
 <td>«Uscita audio non disponibile» / BadDeviceId</td>
 <td>Sul tuo PC non c'è un'uscita audio attiva (casse o cuffie scollegate o disattivate). L'audio riparte da solo appena ne colleghi una.</td>
 </tr>
@@ -118,7 +146,7 @@
 <h2 id="registri">Registri</h2>
 <p>Nella cartella dei dati (Impostazioni › <strong>Apri cartella dati</strong>):</p>
 <ul>
-<li><code>sessioni.log</code> — un solo registro: collegamenti, porte, broker, UDP, monitor, audio ed errori (righe «ERRORE»). Fino alla 0.5.14 gli errori stavano a parte in <code>errori.log</code>: dalla 0.5.15 sono fusi qui, in ordine di tempo.</li>
+<li><code>sessioni.log</code> — un solo registro: collegamenti, porte, broker, UDP, monitor, audio ed errori (righe «ERRORE»). Tiene gli ultimi 30 giorni (dalla 0.7.0). Fino alla 0.5.14 gli errori stavano a parte in <code>errori.log</code>: dalla 0.5.15 sono fusi qui, in ordine di tempo.</li>
 </ul>
 <div class="tab"><table>
 <thead>
@@ -152,6 +180,50 @@
 </table></div>
 <p>Dentro <code>dati</code>: <code>sessioni.log</code> e <code>storico.json</code> comuni; <code>utenti/&lt;nome&gt;</code> con impostazioni e chiave di ogni utente (leggibile solo da lui); <code>servizio</code> con la chiave del servizio di Windows (solo sistema e amministratori). Fino alla 0.5.14 i dati stavano in AppData / ProgramData / <code>~/.config</code>: al primo avvio della 0.5.15 si spostano da soli.</p>
 <p>Sul telefono: Impostazioni › <strong>Informazioni e licenze</strong> › <strong>Condividi il registro</strong> (dalla 0.5.2).</p>
+<p>Per sapere chi è entrato in questo PC, e chi è stato rifiutato, c'è anche il pulsante <strong>Accessi a questo PC</strong> nella finestra principale.</p>
+<h3 id="righe-utili-nel-registro">Righe utili nel registro</h3>
+<div class="tab"><table>
+<thead>
+<tr>
+<th>Riga</th>
+<th>Cosa vuol dire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«SESSIONE … non risponde: aspetto che torni in linea»</td>
+<td>Il visore è passato all'attesa del PC spento o senza internet</td>
+</tr>
+<tr>
+<td>«SERVIZIO la sessione … era scollegata (Desktop remoto di Windows)…»</td>
+<td>Il servizio ha riportato sullo schermo una sessione RDP rimasta scollegata</td>
+</tr>
+<tr>
+<td>«SERVIZIO la volta scorsa … non si è fermato regolarmente», poi «SERVIZIO Windows segnala …»</td>
+<td>Il PC si era spento di colpo o bloccato; segue quello che ha annotato Windows</td>
+</tr>
+<tr>
+<td>«SERVIZIO fermato: il PC si spegne o si riavvia»</td>
+<td>Spegnimento o riavvio regolare di Windows</td>
+</tr>
+<tr>
+<td>«SCHERMO monitor virtuali messi in fila…»</td>
+<td>I monitor virtuali sono stati risistemati a destra degli altri</td>
+</tr>
+<tr>
+<td>«VIDEO banda adattata alla linea: …»</td>
+<td>La qualità automatica ha cambiato la banda del video</td>
+</tr>
+<tr>
+<td>«SCHERMO ultimo minuto …»</td>
+<td>Ogni minuto: fotogrammi, dati mandati, processore e memoria del programma e di ffmpeg</td>
+</tr>
+<tr>
+<td>«INGRESSO …»</td>
+<td>Mouse e tastiera: comandi arrivati ma non eseguiti, puntatore fermo, solo visione</td>
+</tr>
+</tbody>
+</table></div>
 <p>Per segnalare un problema apri una <a href="https://github.com/ic8tem/IP-DESK-CTRL/issues">issue</a> allegando il <code>sessioni.log</code> di <strong>entrambi</strong> i PC.</p>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-DESK-CTRL/wiki/Problemi-e-registri">GitHub Wiki ↗</a></p>

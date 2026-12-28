@@ -41,17 +41,21 @@
 </ul>
 <p>Sul PC remoto si lavora con i permessi dell'utente collegato, anche quando il collegamento lo riceve il servizio di Windows. Serve la 0.5.22 su tutti e due i PC; funziona anche dove il trascinamento è bloccato da Windows.</p>
 <h2 id="copia-e-incolla">Copia e incolla</h2>
-<p>Testi <strong>e file</strong> copiati su un PC si incollano sull'altro, <strong>nei due versi</strong>, con i soliti Ctrl+C e Ctrl+V (Cmd sul Mac).</p>
+<p>Testi, <strong>immagini</strong> e <strong>file</strong> copiati su un PC si incollano sull'altro, <strong>nei due versi</strong>, con i soliti Ctrl+C e Ctrl+V (Cmd sul Mac). Il testo copiato prima di collegarsi arriva subito.</p>
+<p>Il pulsante <strong>Appunti</strong> della plancia (dalla 0.7.4) è acceso di serie. Spento, testo, immagini e file copiati non passano più da soli in nessuno dei due versi; la scelta si ricorda per ogni PC. Riaccendendolo non parte niente di quello copiato nel frattempo. I file si possono sempre mandare con <strong>File ▾</strong> o trascinandoli.</p>
 <h2 id="file-dal-tuo-pc-al-pc-remoto">File dal tuo PC al PC remoto</h2>
 <ul>
 <li>Copia file o cartelle <strong>da qualsiasi posizione</strong> di questo PC (Esplora file, desktop, Finder…) con Ctrl+C, poi clicca nella finestra del PC remoto dove vuoi incollarli e premi <strong>Ctrl+V</strong>: i file partono, e di là si incollano da soli appena arrivano.</li>
-<li>Oppure <strong>trascinali</strong> sulla finestra del PC remoto: vengono incollati lì dove li lasci.</li>
+<li>Oppure <strong>trascinali</strong> sulla finestra del PC remoto: vengono incollati lì dove li lasci. Su un PC remoto Windows, lasciati sopra l'icona di una cartella (in Esplora file o sulla Scrivania) finiscono dentro quella cartella; nello spazio vuoto di Esplora file vanno nella cartella aperta.</li>
 <li>Oppure <strong>File ▾ › Manda i file copiati su questo PC</strong> o <strong>File ▾ › Scegli file da mandare…</strong>.</li>
 </ul>
 <p>Un secondo Ctrl+V degli stessi file non li rimanda: incolla di là la copia già arrivata.</p>
 <h2 id="file-dal-pc-remoto-al-tuo-pc">File dal PC remoto al tuo PC</h2>
 <p>Sul PC remoto seleziona file o cartelle <strong>in qualsiasi posizione</strong> e premi <strong>Ctrl+C</strong>: arrivano da soli (fino a 2 GB) in <code>Scaricati/IP-DESK-CTRL</code> e finiscono negli appunti di questo PC. Poi incollali dove vuoi con <strong>Ctrl+V</strong>. La barra in basso nella finestra mostra l'avanzamento.</p>
 <p>Sopra i 2 GB, o per file che erano già copiati prima di collegarti, usa <strong>File ▾ › Prendi qui i file copiati sul PC remoto</strong>.</p>
+<p>Con il PC remoto Windows i file si possono anche <strong>trascinare fuori</strong> dalla finestra del visore. Su Windows arrivano proprio dove li lasci: sulla Scrivania, in una cartella aperta in Esplora file o sopra l'icona di una cartella. Su Mac e Linux arrivano sulla Scrivania. Lasciati su un'altra finestra restano in <code>Scaricati/IP-DESK-CTRL</code> e negli appunti.</p>
+<h2 id="ripresa-dopo-una-caduta">Ripresa dopo una caduta</h2>
+<p>Se il collegamento cade mentre si mandano file e torna entro 30 minuti, il trasferimento riparte da dove era rimasto invece che da capo (serve la 0.6.0 o successiva da tutte e due le parti).</p>
 <h2 id="cartella-condivisa-come-disco">Cartella condivisa come disco</h2>
 <p>Da <strong>File ▾ › Condividi una cartella come disco del PC remoto…</strong> scegli una cartella di qui: sul PC remoto compare come un <strong>disco</strong> e i programmi di là possono aprire, modificare e salvare i file direttamente lì. Con <strong>…in sola lettura</strong> di là si possono solo leggere. Si toglie da <strong>File ▾ › Togli la cartella condivisa</strong>, e comunque alla fine del collegamento.</p>
 <div class="tab"><table>
