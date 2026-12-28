@@ -74,7 +74,7 @@
     <a class="btn" href="../../wiki/ip-trx-ctrl/index.html">📖 Wiki</a>
     <a class="btn" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>
   </div>
-  <p class="note">本页是 GitHub 上该程序 README 的译文。</p>
+  <p class="note">本页是 GitHub 上该程序 README 的译文。 此译文之后 GitHub 上的 README 已有更改：英文页面为最新。</p>
   <article class="md">
 <h1>IP-TRX-CTRL</h1>
 <p>通过互联网远程控制 HF 电台：采用 AES-256 加密的双向音频（从 0.3.6 起使用 Opus，早期版本和浏览器使用 8 kHz PCM），通过 Hamlib 或 TCI 进行 CAT 控制（也可通过 TCI 传输电台音频，无需声卡或连接线），PTT（CAT、RTS、DTR、VOX、TCI），SSB 下播放 WAV 消息、CW 下发送文本宏的电子键，CW 瀑布图和解码器，带异频 (split) 的 VFO B，发射功率，也可在手机、平板或 PC 的浏览器中访问而无需安装任何软件（从 0.3.1 起），驻波比保护（警告和发射锁定），最长发射时间，电台旁操作者优先，仅收听客户端，电台控制（NR、NB、Notch、ATT、前置放大、AGC、压缩器、静噪、ALC），波段、步进和存储，电台的全景频谱 (panadapter)（Icom 通过 CI-V，SDR 通过 TCI），服务器声卡静音。客户端：数字模式程序（WSJT-X、JTDX、fldigi…）配合本地 rigctld 和虚拟音频线，串口上的 PTT 脚踏开关和机械 CW 电键，USB 和 MIDI CW 电键（VBand、Vail）配合 iambic 电子键，QSO 日志通过 UDP 发送到日志程序（GridTracker、JTAlert、Log4OM）以及 ADIF 导出。服务器端：一人操作时可多人同时收听，并像 wfview 一样支持无需 USB 线的联网 Icom 电台（IC-7610、IC-9700、IC-705…）（从 0.3.6 起）。从 0.3.9 起：使用 DeepCW 神经网络进行 CW 解码（也能解出噪声以下的信号，并自动微调），SkyRoof 风格的 CW 瀑布图（VE3NEA），带对比度和调色板，占用更少内存，不再浪费 CPU 搜索路由器。从 0.3.8 起：与 MQTT 代理之间的加密 (TLS) 连接、每次会话使用临时密钥以及对代码尝试次数的全局限制。从 0.3.7 起：用于语音和 CW 的神经网络降噪 (HamNoise)、PTT 旁的 VOX 按钮、语音静噪、操作者与收听者之间的留言、QSO 录音、通过 PCP 直接进行 IPv6 连接、无窗口服务器（无头 Raspberry Pi、systemd 服务）以及为日志程序提供 WinKeyer 仿真。通过 UPnP 打开端口并从外部检查，可能时使用反向连接和 UDP 音频。</p>
