@@ -1,10 +1,10 @@
 <h1>NBMODES più leggero: meno CPU, GPU e RAM</h1>
-<p><em>23 dicembre 2026</em></p>
-<p>NBMODES-IC8TEM deve girare bene anche su un PC con Windows 7, 4 GB di RAM e un processore a 2 core. Per questo a ogni versione cerco lavoro inutile da togliere, misurando prima e dopo. Qui racconto che cosa è cambiato dalla 1.9.0 alla 1.13.0.</p>
+<p><em>28 dicembre 2026</em></p>
+<p>NBMODES-IC8TEM deve girare bene anche su un PC con Windows 7, 4 GB di RAM e un processore a 2 core. Per questo a ogni versione cerco lavoro inutile da togliere, misurando prima e dopo. Qui racconto che cosa è cambiato dalla 1.9.0 alla 1.14.0.</p>
 <p>La regola è una: <strong>non perdere decodifiche per risparmiare</strong>. Dove qualche riga si perde, è scritto nella tabella.</p>
 <h2>CPU: fare i conti una volta sola</h2>
 <p>Il display del meteor scatter rifaceva a ogni passo conti già fatti e ridisegnava tutto il pannello. Ora calcola le colonne una volta e disegna solo la striscia nuova. In JT6M non gira più in sottofondo il decoder MSK144, che lì non serviva.</p>
-<p>Nella 1.13.0 ho tolto dal motore MSHV conti ripetuti e copie inutili: su 40 registrazioni FT8 trova le stesse 916 righe con il 31% di CPU in meno. Il motore Decodium, in Automatico, si spegne quando trova meno del 3% delle righe.</p>
+<p>Nella 1.13.0 ho tolto dal motore MSHV conti ripetuti e copie inutili: su 40 registrazioni FT8 trova le stesse 916 righe con il 31% di CPU in meno. Il motore Decodium, in Automatico, si spegne quando trova meno del 3% delle righe. Nella 1.14.0 il decoder FT8 lavora su due thread: trova le stesse righe nel 61% di tempo in meno.</p>
 <table>
 <tr><th>Versione</th><th>Cosa</th><th>Prima → dopo</th></tr>
 <tr><td>1.9.0</td><td>MSK144 a riposo col display MS</td><td>20,8 → 7,9% di un core</td></tr>
@@ -18,6 +18,7 @@
 <tr><td>1.13.0</td><td>Decodium spento da solo se non contribuisce</td><td>−95% del suo tempo, 0,2% di righe perse</td></tr>
 <tr><td>1.13.0</td><td>Riga nuova con Attività di banda piena</td><td>8,8 → 0,9 ms</td></tr>
 <tr><td>1.13.0</td><td>Avvio del programma</td><td>20,4 → 15,6 s di CPU</td></tr>
+<tr><td>1.14.0</td><td>Decoder FT8 con 2 thread, stesse righe trovate</td><td>4,78 → 1,88 s (−61%)</td></tr>
 </table>
 <h2>GPU: usarla solo quando aiuta</h2>
 <p>La scheda video serve per la cascata, non per decodificare. Sui PC con poca memoria costa più di quanto renda, quindi lì la cascata la disegna il processore. Anche questo disegno è diventato più leggero: quando muovi il mouse si rifanno solo le linee che cambiano.</p>
