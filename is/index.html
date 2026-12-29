@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
 <script src="../assets/tema.js?v=1"></script>
-<link rel="stylesheet" href="../assets/site.css?v=17">
+<link rel="stylesheet" href="../assets/site.css?v=18">
 </head>
 <body>
 
@@ -127,18 +127,20 @@
   <h2 class="big">Á hvaða bandi ertu?</h2>
   <p class="sub">Veldu band: forritin sem ná yfir það lýsast upp.</p>
   <div class="bandplan"><div class="bp-in">
-    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button><button type="button" class="bp-b" data-i="16">QO-100</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-ham-radar">HAM-RADAR</a><span class="bp-bar" style="grid-column:2/18;background:#1f8a7d">hugbúnaðarfréttir</span><span class="bp-bar bp-qo" style="grid-column:18;background:#1f8a7d" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">loftnet, öll bönd</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">stafrænir hættir</span></div>
-    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">meteor scatter</span></div>
-    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteor scatter</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">stafrænir hættir</span><span class="bp-bar bp-qo" style="grid-column:18;background:#c0392b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:3/10;background:#0e9f74">greining á meteor scatter</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">greining og notkun meteor scatter</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">E-lagið</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">fjarstöð (hærra með transverterum)</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="14"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/17;background:#4b5d78">fjarstöð (hærra með transverterum)</span></div>
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">veðrahvolf</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spot og kort</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8" data-qo="16"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spot og kort</span><span class="bp-bar bp-qo" style="grid-column:18;background:#b8456b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">loftnetssnúður</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">HF-útbreiðsla</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-contest">YA-CONTEST</a><span class="bp-bar" style="grid-column:2/18;background:#5a7d1f">keppnisdagbók</span></div>
     <div class="bp-hint">Smelltu á band til að auðkenna forritin; smelltu aftur til að hreinsa. · <span id="bp-state" data-none="ekkert band valið" data-sel="band">ekkert band valið</span></div>
   </div></div>
 </section>
@@ -147,6 +149,16 @@
   <h2>Forrit</h2>
   <p class="sub">Allt ókeypis. Fyrir önnur kerfi (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) notaðu skráaleitina fyrir kerfið þitt hér fyrir neðan.</p>
   <div class="shows">
+    <article class="show" id="p-ham-radar" data-b0="0" data-b1="15" data-qo="16">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ham-radar.jpg" alt="HAM-RADAR"></figure>
+      <div class="txt">
+        <h3 class="pname">HAM-RADAR</h3>
+        <div class="tag">Leit að nýjum hugbúnaði fyrir radíóamatöra <span class="ver">1.1.0</span> <span class="bbadge">0 MHz → µW + QO-100</span></div>
+        <p>Finnur sjálft nýjan hugbúnað fyrir radíóamatöra: leitar á GitHub, GitLab, Codeberg, Bing og DuckDuckGo, heldur safn og merkir með rauðu það sem þú hefur ekki séð enn. Stafrænir hættir, loftnetssnúarar, CAT, CW-afkóðarar, keppnisdagbækur: flokkunum má breyta. Viðmótið er á ítölsku.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/HAM-RADAR-1.1.0-windows-x64.zip">⬇️ Windows</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/ham-radar-1.1.0-linux-x64.tar.gz">⬇️ Linux</a><a class="all" href="?p=HAM-RADAR#download">Öll kerfi</a></div>
+        <div class="links"><a href="programs/ham-radar.html">Full lýsing</a><a href="?p=HAM-RADAR#download">Allar skrár</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -157,22 +169,22 @@
         <div class="links"><a href="programs/ya-nec.html">Full lýsing</a><a href="?p=YA-NEC#download">Allar skrár</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-is.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">Myndbandanámskeið (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">Myndbandanámskeið (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Notendahandbók (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Handbók um útreikninga og heimildir (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Tilvitnanir (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Stafrænir mótunarhættir á mjóu bandi (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <div class="tag">Stafrænir mótunarhættir á mjóu bandi (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW + QO-100</span></div>
         <p>Stafrænir mótunarhættir á mjóu bandi, breytt útgáfa af WSJT-X 3.3 (ekki opinbera WSJT-X): FT8/FT4 með síðbúinni afkóðunarumferð og léttum tauganetum, MSK144 með tveimur vélum, FSK441 með samlagningu veikra pinga, JT6M, ISCAT og JTMS; móttaka frá SDR (SDRplay, I/Q frá IC-7610, TCI, ExtIO). Keyrir líka á gömlum tölvum: Windows 7, 4 GB vinnsluminni, 2 kjarnar. GPLv3-leyfi.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Öll kerfi</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">Full lýsing</a><a href="?p=NBMODES-IC8TEM#download">Allar skrár</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 Notendahandbók (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Handbók um Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Hvernig hættirnir eru afkóðaðir (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Hvað Bessel-mælikvarðinn í Q65 er (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
+    <article class="show" id="p-ya-ms" data-b0="1" data-b1="7">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
-        <p>Meteor scatter 50–432 MHz: spár og núverandi virkni loftsteinadrífa á leiðinni þinni, hvaða drífa virkar núna, bestu stefnur (Hot A / Hot B), rúmfræði og töp leiðarinnar, rauntímagögn loftsteinaratsjáa, MS-spot frá PSKReporter, reitakort, tækniskjöl.</p>
+        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">28 → 432 MHz</span></div>
+        <p>Meteor scatter 28–432 MHz: spár og núverandi virkni loftsteinadrífa á leiðinni þinni, hvaða drífa virkar núna, bestu stefnur (Hot A / Hot B), rúmfræði og töp leiðarinnar, rauntímagögn loftsteinaratsjáa, MS-spot frá PSKReporter, reitakort, tækniskjöl.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Öll kerfi</a></div>
         <div class="links"><a href="programs/ya-ms.html">Full lýsing</a><a href="?p=YA-MS#download">Allar skrár</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-is.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -207,11 +219,11 @@
         <div class="links"><a href="programs/e-layer-analyzer.html">Full lýsing</a><a href="?p=E-LAYER-ANALYZER#download">Allar skrár</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-is.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="14">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">Fjarstýring á HF-stöðinni þinni <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
+        <div class="tag">Fjarstýring á HF-stöðinni þinni <span class="ver">0.5.4</span> <span class="bbadge">0 → 76 GHz</span></div>
         <p>Fjarstýring á HF-stöðinni þinni yfir netið: tvíátta hljóð dulkóðað með AES-256, CAT um Hamlib eða TCI, PTT, CW-lykill og -afkóðari, stafrænar sendingaraðferðir á biðlaranum, aðgangur einnig úr vafra símans. Eitt forrit fyrir báðar tölvurnar: þjónn (við stöðina) og biðlari (hjá stjórnandanum).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Öll kerfi</a></div>
         <div class="links"><a href="programs/ip-trx-ctrl.html">Full lýsing</a><a href="?p=IP-TRX-CTRL#download">Allar skrár</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -227,11 +239,11 @@
         <div class="links"><a href="programs/livetropovhf.html">Full lýsing</a><a href="?p=LIVETROPOVHF#download">Allar skrár</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Myndbandakennsla</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
+    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-gt.jpg" alt="YA-GT"></figure>
       <div class="txt">
         <h3 class="pname">YA-GT</h3>
-        <div class="tag">Spot, dagbækur og útbreiðsla á korti <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz</span></div>
+        <div class="tag">Spot, dagbækur og útbreiðsla á korti <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz + QO-100</span></div>
         <p>Hver heyrir kallmerkið þitt og hvern þú heyrir, á heimskorti (Mercator eða jafnfjarlægðarkort), með SNR-blöðru fyrir hverja stöð: PSKReporter, Reverse Beacon Network, DM4X og DXMAPS klasar, þínar WSJT-X/JTDX/MSHV afkóðanir um UDP. Hver aðgerð er lag: LoTW-reitir, QSO úr QLog og öðrum dagbókum, rökkurlína, KC2G-útbreiðsla, NOAA-norðurljós, VOACAP-dreifing og -spá með tilbúnum loftnetum. Einnig fyrir Windows 7.</p>
         <div class="dl"><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=ya-gt#download">Öll kerfi</a></div>
         <div class="links"><a href="programs/ya-gt.html">Full lýsing</a><a href="?p=ya-gt#download">Allar skrár</a><a href="https://github.com/ic8tem/ya-gt">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -257,6 +269,16 @@
         <div class="links"><a href="programs/ya-prop.html">Full lýsing</a><a href="?p=YA-PROP#download">Allar skrár</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-contest" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-contest.jpg" alt="YA-CONTEST"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-CONTEST</h3>
+        <div class="tag">Yet Another Contest logger <span class="ver">0.9.3</span> <span class="bbadge">1.8 MHz → 241 GHz</span></div>
+        <p>Keppnisdagbók fyrir HF, VHF og örbylgjur: öll bönd frá 1,8 MHz til 241 GHz, nema QO-100. Yfir 400 tilbúnar keppnir, stig í rauntíma, CAT, CW, RTTY, panadapter, snúningsmótorar og útflutningur í Cabrillo, ADIF og EDI. Gluggar og handbók á 38 tungumálum.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-CONTEST#download">Öll kerfi</a></div>
+        <div class="links"><a href="programs/ya-contest.html">Full lýsing</a><a href="?p=YA-CONTEST#download">Allar skrár</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -264,6 +286,18 @@
   <h2>Fréttir</h2>
   <p class="sub">Nýjustu fréttirnar, þær sömu og í Facebook-hópnum og á síðunni.</p>
   <div class="news">
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🔎 HAM-RADAR 1.1.0</h3>
+      <p>Nýtt forrit: HAM-RADAR 1.1.0 fyrir Windows, Mac, Linux og BSD. Finnur sjálft nýjan hugbúnað fyrir radíóamatöra: leitar á GitHub, GitLab, Codeberg, Bing og DuckDuckGo, heldur safn og merkir með rauðu það sem þú hefur ekki séð enn. Stafrænir hættir, loftnetssnúarar, CAT, CW-afkóðarar, keppnisdagbækur: flokkunum má breyta. Viðmótið er á ítölsku.</p>
+      <div class="links"><a href="programs/ham-radar.html">HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/latest">⬇️ HAM-RADAR</a></div>
+    </article>
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🏆 YA-CONTEST 0.9.3</h3>
+      <p>YA-CONTEST 0.9.3: frjálsa og ókeypis keppnisdagbókin er komin á vefinn. Hún virkar á öllum böndum, nema QO-100. Nýtt: pakkar fyrir mun fleiri kerfi, þar á meðal 32 bita Windows og Windows á ARM, Raspberry Pi, Fedora, Arch, Slackware, Alpine og AppImage; ítarleg skráning til að skilja vandamál. Ef þú hefur sent einhverjum greiningarskrá úr 0.9.2 og notar fjartengda talstöð skaltu para hana aftur.</p>
+      <div class="links"><a href="programs/ya-contest.html">YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/tag/v0.9.3">Nýjungar</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/latest">⬇️ YA-CONTEST</a></div>
+    </article>
     <article class="item">
       <time>29/12/2026</time>
       <h3>📡 NBMODES-IC8TEM 1.17.0</h3>
@@ -994,7 +1028,7 @@
 
 <script>window.T={"js": {"yes": "já", "no": "nei, varar við", "auto": "uppfærir sig sjálft: ", "na": "Ekki til fyrir þetta kerfi: sjá athugasemdir undir „Fyrir öll kerfi“.", "of": " skrár af "}, "sys": {"win64": "Windows 10/11 64-bit", "win32": "Windows 10/11 32-bit", "winarm": "Windows á ARM (Snapdragon-tölvur)", "win7_64": "Windows 7 SP1, 8, 8.1 64-bit", "win7_32": "Windows 7 SP1, 8, 8.1 32-bit", "mac_arm": "macOS Apple Silicon (M1-M4)", "mac_intel": "macOS Intel", "deb64": "Debian, Ubuntu, Mint (x86_64)", "rpm64": "Fedora, openSUSE (x86_64)", "arch64": "Arch, Manjaro, EndeavourOS (x86_64)", "slack64": "Slackware (x86_64)", "alpine64": "Alpine Linux (x86_64)", "lin64": "Hvaða Linux x86_64 sem er (AppImage, ferðaútgáfa)", "lin32": "32 bita PC-Linux (i686)", "rpi64": "Raspberry Pi OS 64-bit", "rpi32": "Raspberry Pi OS 32-bit", "linarm64": "Hvaða Linux ARM64 sem er (AppImage, ferðaútgáfa)", "rpmarm": "Fedora, openSUSE á ARM", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Linux armv7l borð (32 bita ARM)", "freebsd": "FreeBSD (tilraun)", "openbsd": "OpenBSD (óprófað)", "other": "Annað (frumkóði, pakkastjórar)"}, "kind": {"setup": "uppsetningarforrit", "portable": "ferðaútgáfa", "dmg": ".dmg diskmynd", "app": "aðeins app (.zip)", "appimage": "AppImage", "deb": ".deb pakki", "rpm": ".rpm pakki", "arch": "Arch pakki", "txz": "Slackware pakki", "zip": "zip safn", "src": "frumkóði", "mgr": "winget/scoop/chocolatey lýsingar", "flatpak": "Flatpak pakki"}};window.LANG="is";</script>
 <script src="../assets/downloads.js?v=5"></script>
-<script src="../assets/site.js?v=7"></script>
+<script src="../assets/site.js?v=8"></script>
 <section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Má ég telja heimsóknirnar?</strong><p>Með vafrakökum Google Analytics sé ég frá hvaða löndum heimsóknirnar koma og hvaða forrit eru sótt. Ég virkja þær aðeins ef þú samþykkir. Ef þú hafnar virka vefurinn og niðurhalið alveg eins. <a href="../is/privacy.html">Persónuvernd og vafrakökur</a></p></div><div class="scelte"><button type="button" id="consenso-no">Hafna</button><button type="button" id="consenso-si">Samþykkja</button></div></section>
 <script src="../assets/consenso.js?v=1"></script>
 </body>

@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
 <script src="../assets/tema.js?v=1"></script>
-<link rel="stylesheet" href="../assets/site.css?v=17">
+<link rel="stylesheet" href="../assets/site.css?v=18">
 </head>
 <body>
 
@@ -127,18 +127,20 @@
   <h2 class="big">你在哪个波段工作？</h2>
   <p class="sub">选择波段：覆盖该波段的程序会亮起。</p>
   <div class="bandplan"><div class="bp-in">
-    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button><button type="button" class="bp-b" data-i="16">QO-100</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-ham-radar">HAM-RADAR</a><span class="bp-bar" style="grid-column:2/18;background:#1f8a7d">软件资讯</span><span class="bp-bar bp-qo" style="grid-column:18;background:#1f8a7d" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">天线，全部波段</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">数字模式</span></div>
-    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">流星散射</span></div>
-    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">流星散射</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">数字模式</span><span class="bp-bar bp-qo" style="grid-column:18;background:#c0392b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:3/10;background:#0e9f74">流星散射分析</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">流星散射分析与操作</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">E 层</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">远程电台（更高频段用变频器）</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="14"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/17;background:#4b5d78">远程电台（更高频段用变频器）</span></div>
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">对流层</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">报告与地图</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8" data-qo="16"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">报告与地图</span><span class="bp-bar bp-qo" style="grid-column:18;background:#b8456b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">天线旋转器</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">短波传播</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-contest">YA-CONTEST</a><span class="bp-bar" style="grid-column:2/18;background:#5a7d1f">竞赛日志</span></div>
     <div class="bp-hint">点击一个波段即可突出显示覆盖它的程序；再次点击取消选择。 · <span id="bp-state" data-none="未选择波段" data-sel="波段">未选择波段</span></div>
   </div></div>
 </section>
@@ -147,6 +149,16 @@
   <h2>软件</h2>
   <p class="sub">全部免费。其他系统（Windows 7、ARM、树莓派、.deb、.rpm…）请使用下方的文件查找工具。</p>
   <div class="shows">
+    <article class="show" id="p-ham-radar" data-b0="0" data-b1="15" data-qo="16">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ham-radar.jpg" alt="HAM-RADAR"></figure>
+      <div class="txt">
+        <h3 class="pname">HAM-RADAR</h3>
+        <div class="tag">业余无线电新软件搜索工具 <span class="ver">1.1.0</span> <span class="bbadge">0 MHz → µW + QO-100</span></div>
+        <p>自动查找新的业余无线电软件：搜索 GitHub、GitLab、Codeberg、Bing 和 DuckDuckGo，保存存档，并用红色标出您还没看过的内容。数字模式、旋转器、CAT、CW 解码器、比赛日志：类别均可修改。界面为意大利语。</p>
+        <div class="dl"><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/HAM-RADAR-1.1.0-windows-x64.zip">⬇️ Windows</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/ham-radar-1.1.0-linux-x64.tar.gz">⬇️ Linux</a><a class="all" href="?p=HAM-RADAR#download">所有系统</a></div>
+        <div class="links"><a href="programs/ham-radar.html">完整介绍（英文）</a><a href="?p=HAM-RADAR#download">所有文件</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -157,22 +169,22 @@
         <div class="links"><a href="programs/ya-nec.html">完整介绍（英文）</a><a href="?p=YA-NEC#download">所有文件</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-zh.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">视频课程（IT）</a><a href="../wiki/ya-nec/Videocorso-en.html">视频课程（EN）</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 使用手册 (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 计算与资料来源手册 (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 引用文献 (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">窄带数字模式（FT8、FT4、MSK144、FSK441） <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <div class="tag">窄带数字模式（FT8、FT4、MSK144、FSK441） <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW + QO-100</span></div>
         <p>窄带数字模式，WSJT-X 3.3 的修改版（不是官方 WSJT-X）：带延迟解码轮次和轻量神经网络的 FT8/FT4、双引擎 MSK144、叠加弱流星脉冲的 FSK441、JT6M、ISCAT 和 JTMS；支持 SDR 接收（SDRplay、IC-7610 的 I/Q、TCI、ExtIO）。旧电脑也能运行：Windows 7、4 GB 内存、双核。GPLv3 许可。</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">所有系统</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">完整介绍（英文）</a><a href="?p=NBMODES-IC8TEM#download">所有文件</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-zh.pdf">📄 使用手册 (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce 手册 (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 各模式如何解码 (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Q65 中的贝塞尔度量是什么 (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
+    <article class="show" id="p-ya-ms" data-b0="1" data-b1="7">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
-        <p>50 至 432 MHz 流星余迹散射：你的路径上流星雨的预测和实时效率、当前可用的流星雨、最佳方位（Hot A / Hot B）、路径几何与损耗、流星雷达实时数据、PSKReporter 的 MS 报告、网格地图、技术文档。</p>
+        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">28 → 432 MHz</span></div>
+        <p>28 至 432 MHz 流星余迹散射：你的路径上流星雨的预测和实时效率、当前可用的流星雨、最佳方位（Hot A / Hot B）、路径几何与损耗、流星雷达实时数据、PSKReporter 的 MS 报告、网格地图、技术文档。</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">所有系统</a></div>
         <div class="links"><a href="programs/ya-ms.html">完整介绍（英文）</a><a href="?p=YA-MS#download">所有文件</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-zh.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -207,11 +219,11 @@
         <div class="links"><a href="programs/e-layer-analyzer.html">完整介绍（英文）</a><a href="?p=E-LAYER-ANALYZER#download">所有文件</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-zh.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="14">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">短波电台远程控制 <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
+        <div class="tag">短波电台远程控制 <span class="ver">0.5.4</span> <span class="bbadge">0 → 76 GHz</span></div>
         <p>通过互联网远程控制你的短波电台：AES-256 加密的双向音频、通过 Hamlib 或 TCI 的 CAT、PTT、CW 电键与解码器、客户端上的数字模式，也可通过手机浏览器访问。两台电脑使用同一个软件：服务器（电台端）和客户端（操作员）。</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">所有系统</a></div>
         <div class="links"><a href="programs/ip-trx-ctrl.html">完整介绍（英文）</a><a href="?p=IP-TRX-CTRL#download">所有文件</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -227,11 +239,11 @@
         <div class="links"><a href="programs/livetropovhf.html">完整介绍（英文）</a><a href="?p=LIVETROPOVHF#download">所有文件</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">视频课</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
+    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-gt.jpg" alt="YA-GT"></figure>
       <div class="txt">
         <h3 class="pname">YA-GT</h3>
-        <div class="tag">地图上的报告、日志与传播 <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz</span></div>
+        <div class="tag">地图上的报告、日志与传播 <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz + QO-100</span></div>
         <p>在世界地图（墨卡托或方位等距投影）上显示谁收到了你的呼号、你收到了谁，每个电台都有 SNR 气泡：PSKReporter、Reverse Beacon Network、DM4X 和 DXMAPS 集群，以及通过 UDP 接收的 WSJT-X/JTDX/MSHV 解码。每项功能都是一个图层：LoTW 网格、QLog 及其他日志的 QSO、晨昏线、KC2G 传播、NOAA 极光、带现成天线的 VOACAP 覆盖与预报。也支持 Windows 7。</p>
         <div class="dl"><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=ya-gt#download">所有系统</a></div>
         <div class="links"><a href="programs/ya-gt.html">完整介绍（英文）</a><a href="?p=ya-gt#download">所有文件</a><a href="https://github.com/ic8tem/ya-gt">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -257,6 +269,16 @@
         <div class="links"><a href="programs/ya-prop.html">完整介绍（英文）</a><a href="?p=YA-PROP#download">所有文件</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-contest" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-contest.jpg" alt="YA-CONTEST"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-CONTEST</h3>
+        <div class="tag">Yet Another Contest logger <span class="ver">0.9.3</span> <span class="bbadge">1.8 MHz → 241 GHz</span></div>
+        <p>HF、VHF 和微波竞赛日志软件：支持从 1.8 MHz 到 241 GHz 的所有波段，QO-100 除外。内置 400 多个竞赛，实时计分，CAT、CW、RTTY、全景接收、旋转器，可导出 Cabrillo、ADIF 和 EDI。界面和手册有 38 种语言。</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-CONTEST#download">所有系统</a></div>
+        <div class="links"><a href="programs/ya-contest.html">完整介绍（英文）</a><a href="?p=YA-CONTEST#download">所有文件</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -264,6 +286,18 @@
   <h2>动态</h2>
   <p class="sub">最新动态，与 Facebook 群组和主页相同。</p>
   <div class="news">
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🔎 HAM-RADAR 1.1.0</h3>
+      <p>新程序：HAM-RADAR 1.1.0，适用于 Windows、Mac、Linux 和 BSD。 自动查找新的业余无线电软件：搜索 GitHub、GitLab、Codeberg、Bing 和 DuckDuckGo，保存存档，并用红色标出您还没看过的内容。数字模式、旋转器、CAT、CW 解码器、比赛日志：类别均可修改。界面为意大利语。</p>
+      <div class="links"><a href="programs/ham-radar.html">HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/latest">⬇️ HAM-RADAR</a></div>
+    </article>
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🏆 YA-CONTEST 0.9.3</h3>
+      <p>YA-CONTEST 0.9.3：免费开源的竞赛日志软件登陆本站。除 QO-100 外，所有波段都能用。新内容：支持更多系统的安装包，包括 32 位和 ARM 版 Windows、Raspberry Pi、Fedora、Arch、Slackware、Alpine 和 AppImage；用于查明问题的详细记录。如果你曾把 0.9.2 的诊断文件发给别人，并且使用远程电台，请重新配对。</p>
+      <div class="links"><a href="programs/ya-contest.html">YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/tag/v0.9.3">新内容</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/latest">⬇️ YA-CONTEST</a></div>
+    </article>
     <article class="item">
       <time>29/12/2026</time>
       <h3>📡 NBMODES-IC8TEM 1.17.0</h3>
@@ -994,7 +1028,7 @@
 
 <script>window.T={"js": {"yes": "是", "no": "否，会提示", "auto": "自动更新：", "na": "此系统暂无版本：请参阅「适用于所有系统」下的说明。", "of": " 个文件 / 共 "}, "sys": {"win64": "Windows 10/11 64 位", "win32": "Windows 10/11 32 位", "winarm": "ARM 版 Windows（骁龙电脑）", "win7_64": "Windows 7 SP1、8、8.1 64 位", "win7_32": "Windows 7 SP1、8、8.1 32 位", "mac_arm": "macOS Apple Silicon（M1-M4）", "mac_intel": "macOS Intel", "deb64": "Debian、Ubuntu、Mint（x86_64）", "rpm64": "Fedora、openSUSE（x86_64）", "arch64": "Arch、Manjaro、EndeavourOS（x86_64）", "slack64": "Slackware（x86_64）", "alpine64": "Alpine Linux（x86_64）", "lin64": "任意 Linux x86_64（AppImage、便携版）", "lin32": "32 位电脑 Linux（i686）", "rpi64": "树莓派系统 64 位", "rpi32": "树莓派系统 32 位", "linarm64": "任意 Linux ARM64（AppImage、便携版）", "rpmarm": "ARM 版 Fedora、openSUSE", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Linux armv7l 开发板（32 位 ARM）", "freebsd": "FreeBSD（实验性）", "openbsd": "OpenBSD（未测试）", "other": "其他（源代码、软件包管理器）"}, "kind": {"setup": "安装程序", "portable": "便携版", "dmg": ".dmg 磁盘映像", "app": "仅应用（.zip）", "appimage": "AppImage", "deb": ".deb 软件包", "rpm": ".rpm 软件包", "arch": "Arch 软件包", "txz": "Slackware 软件包", "zip": "zip 压缩包", "src": "源代码", "mgr": "winget/scoop/chocolatey 清单", "flatpak": "Flatpak 软件包"}};window.LANG="zh";</script>
 <script src="../assets/downloads.js?v=5"></script>
-<script src="../assets/site.js?v=7"></script>
+<script src="../assets/site.js?v=8"></script>
 <section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">可以统计访问量吗?</strong><p>通过 Google Analytics 的 Cookie,我可以了解访问来自哪些国家,以及哪些程序被下载。只有在您同意后才会启用。如果拒绝,网站和下载同样正常使用。 <a href="../zh/privacy.html">隐私与 Cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">拒绝</button><button type="button" id="consenso-si">同意</button></div></section>
 <script src="../assets/consenso.js?v=1"></script>
 </body>

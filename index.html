@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/fonts/plex.css?v=1">
 <script src="assets/tema.js?v=1"></script>
-<link rel="stylesheet" href="assets/site.css?v=17">
+<link rel="stylesheet" href="assets/site.css?v=18">
 </head>
 <body>
 
@@ -127,18 +127,20 @@
   <h2 class="big">Su che banda lavori?</h2>
   <p class="sub">Scegli la banda: si accendono i programmi che la coprono.</p>
   <div class="bandplan"><div class="bp-in">
-    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button><button type="button" class="bp-b" data-i="16">QO-100</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-ham-radar">HAM-RADAR</a><span class="bp-bar" style="grid-column:2/18;background:#1f8a7d">notizie sul software</span><span class="bp-bar bp-qo" style="grid-column:18;background:#1f8a7d" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">antenne, tutte le bande</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">modi digitali</span></div>
-    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">meteor scatter</span></div>
-    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteor scatter</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">modi digitali</span><span class="bp-bar bp-qo" style="grid-column:18;background:#c0392b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:3/10;background:#0e9f74">analisi sul meteor scatter</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">analisi e operatività meteor scatter</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">strato E</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">radio a distanza (oltre con transverter)</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="14"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/17;background:#4b5d78">radio a distanza (oltre con transverter)</span></div>
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">troposferica</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spot e mappa</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8" data-qo="16"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spot e mappa</span><span class="bp-bar bp-qo" style="grid-column:18;background:#b8456b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">rotore d'antenna</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">propagazione HF</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-contest">YA-CONTEST</a><span class="bp-bar" style="grid-column:2/18;background:#5a7d1f">log per contest</span></div>
     <div class="bp-hint">Clic su una banda per evidenziare i programmi che la coprono; un secondo clic toglie la scelta. · <span id="bp-state" data-none="nessuna banda scelta" data-sel="banda">nessuna banda scelta</span></div>
   </div></div>
 </section>
@@ -147,6 +149,16 @@
   <h2>Programmi</h2>
   <p class="sub">Tutti gratuiti. Per gli altri sistemi (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) usa la ricerca del file per il tuo sistema qui sotto.</p>
   <div class="shows">
+    <article class="show" id="p-ham-radar" data-b0="0" data-b1="15" data-qo="16">
+      <figure class="screen"><img loading="lazy" src="assets/shots/ham-radar.jpg" alt="HAM-RADAR"></figure>
+      <div class="txt">
+        <h3 class="pname">HAM-RADAR</h3>
+        <div class="tag">Cercatore di nuovo software per radioamatori <span class="ver">1.1.0</span> <span class="bbadge">0 MHz → µW + QO-100</span></div>
+        <p>Trova da solo il nuovo software per radioamatori: cerca su GitHub, GitLab, Codeberg, Bing e DuckDuckGo, tiene un archivio e segna in rosso quello che non hai ancora visto. Modi digitali, rotori, CAT, decoder CW, log per contest: le categorie si possono modificare.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/HAM-RADAR-1.1.0-windows-x64.zip">⬇️ Windows</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/ham-radar-1.1.0-linux-x64.tar.gz">⬇️ Linux</a><a class="all" href="?p=HAM-RADAR#download">Tutti i sistemi</a></div>
+        <div class="links"><a href="programs/ham-radar.html">Scheda completa (inglese)</a><a href="?p=HAM-RADAR#download">Tutti i file</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -157,22 +169,22 @@
         <div class="links"><a href="programs/ya-nec.html">Scheda completa (inglese)</a><a href="?p=YA-NEC#download">Tutti i file</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="wiki/ya-nec/index.html">📖 Wiki</a><a href="wiki/ya-nec/Videocorso.html">Videocorso (IT)</a><a href="wiki/ya-nec/Videocorso-en.html">Videocorso (EN)</a><a class="pdf" href="assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Manuale d'uso (PDF)</a><a class="pdf" href="assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Manuale di calcolo e delle fonti (PDF)</a><a class="pdf" href="assets/manuali/ya-nec/Citazioni.pdf">📄 Citazioni (PDF)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15" data-qo="16">
       <figure class="screen"><img loading="lazy" src="assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Modi digitali a banda stretta (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <div class="tag">Modi digitali a banda stretta (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW + QO-100</span></div>
         <p>Modi digitali a banda stretta, versione modificata di WSJT-X 3.3 (non è il WSJT-X ufficiale): FT8/FT4 con una fase di decodifica tardiva e reti neurali leggere, MSK144 a doppio motore, FSK441 con somma dei ping deboli, JT6M, ISCAT e JTMS; ricezione da SDR (SDRplay, I/Q dell'IC-7610, TCI, ExtIO). Funziona anche su PC vecchi: Windows 7, 4 GB di RAM, 2 core. Licenza GPLv3.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Tutti i sistemi</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">Scheda completa (inglese)</a><a href="?p=NBMODES-IC8TEM#download">Tutti i file</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="assets/manuali/nbmodes-ic8tem/NBMODES-manuale-it.pdf">📄 Manuale d'uso (PDF)</a><a class="pdf" href="assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-it.pdf">📄 Manuale Wait and Pounce (PDF)</a><a class="pdf" href="assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Come decodifica i modi (PDF)</a><a class="pdf" href="assets/manuali/nbmodes-ic8tem/Q65-BESSEL-it.pdf">📄 Che cos'è la metrica di Bessel nel Q65</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
+    <article class="show" id="p-ya-ms" data-b0="1" data-b1="7">
       <figure class="screen"><img loading="lazy" src="assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
-        <p>Meteor scatter da 50 a 432 MHz: previsione ed efficienza in diretta degli sciami meteorici sulla tua tratta, quale sciame funziona adesso, puntamenti migliori (Hot A / Hot B), geometria e perdite di tratta, dati in diretta dei radar meteorici, spot MS da PSKReporter, mappa dei quadrati, documenti tecnici.</p>
+        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">28 → 432 MHz</span></div>
+        <p>Meteor scatter da 28 a 432 MHz: previsione ed efficienza in diretta degli sciami meteorici sulla tua tratta, quale sciame funziona adesso, puntamenti migliori (Hot A / Hot B), geometria e perdite di tratta, dati in diretta dei radar meteorici, spot MS da PSKReporter, mappa dei quadrati, documenti tecnici.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Tutti i sistemi</a></div>
         <div class="links"><a href="programs/ya-ms.html">Scheda completa (inglese)</a><a href="?p=YA-MS#download">Tutti i file</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="wiki/ya-ms/Home-it.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -207,11 +219,11 @@
         <div class="links"><a href="programs/e-layer-analyzer.html">Scheda completa (inglese)</a><a href="?p=E-LAYER-ANALYZER#download">Tutti i file</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="wiki/e-layer-analyzer/Home-it.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="14">
       <figure class="screen"><img loading="lazy" src="assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">Comando a distanza della radio HF <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
+        <div class="tag">Comando a distanza della radio HF <span class="ver">0.5.4</span> <span class="bbadge">0 → 76 GHz</span></div>
         <p>Comando della radio HF via internet: audio bidirezionale cifrato AES-256, CAT con Hamlib o TCI, PTT, keyer e decodificatore CW, programmi digitali sul client, accesso anche dal browser del telefono. Un solo programma per i due PC: server (alla radio) e client (l'operatore).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Tutti i sistemi</a></div>
         <div class="links"><a href="programs/ip-trx-ctrl.html">Scheda completa (inglese)</a><a href="?p=IP-TRX-CTRL#download">Tutti i file</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -227,11 +239,11 @@
         <div class="links"><a href="programs/livetropovhf.html">Scheda completa (inglese)</a><a href="?p=LIVETROPOVHF#download">Tutti i file</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videolezioni</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
+    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8" data-qo="16">
       <figure class="screen"><img loading="lazy" src="assets/shots/ya-gt.jpg" alt="YA-GT"></figure>
       <div class="txt">
         <h3 class="pname">YA-GT</h3>
-        <div class="tag">Spot, log e propagazione sulla mappa <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz</span></div>
+        <div class="tag">Spot, log e propagazione sulla mappa <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz + QO-100</span></div>
         <p>Chi sente il tuo nominativo e chi senti tu su una mappa del mondo (Mercatore o azimutale), con il fumetto dell'SNR per ogni stazione: PSKReporter, Reverse Beacon Network, cluster DM4X e DXMAPS, le tue decodifiche WSJT-X/JTDX/MSHV via UDP. Ogni funzione è un livello: quadrati LoTW, QSO di QLog e degli altri log, greyline, propagazione KC2G, aurora NOAA, copertura e previsione VOACAP con antenne pronte. Anche per Windows 7.</p>
         <div class="dl"><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=ya-gt#download">Tutti i sistemi</a></div>
         <div class="links"><a href="programs/ya-gt.html">Scheda completa (inglese)</a><a href="?p=ya-gt#download">Tutti i file</a><a href="https://github.com/ic8tem/ya-gt">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -257,6 +269,16 @@
         <div class="links"><a href="programs/ya-prop.html">Scheda completa (inglese)</a><a href="?p=YA-PROP#download">Tutti i file</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-contest" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="assets/shots/ya-contest.jpg" alt="YA-CONTEST"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-CONTEST</h3>
+        <div class="tag">Yet Another Contest logger <span class="ver">0.9.3</span> <span class="bbadge">1.8 MHz → 241 GHz</span></div>
+        <p>Logger per contest HF, VHF e microonde: tutte le bande da 1,8 MHz a 241 GHz, tranne QO-100. Oltre 400 contest pronti, punteggio in diretta, CAT, CW, RTTY, panadapter, rotori ed esportazione Cabrillo, ADIF ed EDI. Finestre e manuale in 38 lingue.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-CONTEST#download">Tutti i sistemi</a></div>
+        <div class="links"><a href="programs/ya-contest.html">Scheda completa (inglese)</a><a href="?p=YA-CONTEST#download">Tutti i file</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -264,6 +286,18 @@
   <h2>Novità</h2>
   <p class="sub">Le ultime notizie, le stesse del gruppo e della Pagina Facebook.</p>
   <div class="news">
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🔎 HAM-RADAR 1.1.0</h3>
+      <p>Nuovo programma: HAM-RADAR 1.1.0, per Windows, Mac, Linux e BSD. Trova da solo il nuovo software per radioamatori: cerca su GitHub, GitLab, Codeberg, Bing e DuckDuckGo, tiene un archivio e segna in rosso quello che non hai ancora visto. Modi digitali, rotori, CAT, decoder CW, log per contest: le categorie si possono modificare.</p>
+      <div class="links"><a href="programs/ham-radar.html">HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/latest">⬇️ HAM-RADAR</a></div>
+    </article>
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🏆 YA-CONTEST 0.9.3</h3>
+      <p>YA-CONTEST 0.9.3: il logger per contest, libero e gratuito, arriva sul sito. Si usa su tutte le bande, tranne QO-100. Novità: pacchetti per molti più sistemi, tra cui Windows a 32 bit e ARM, Raspberry Pi, Fedora, Arch, Slackware, Alpine e AppImage; registro dettagliato per capire i problemi. Se hai mandato a qualcuno un file di diagnosi della 0.9.2 e usi la radio a distanza, rifai l'abbinamento.</p>
+      <div class="links"><a href="programs/ya-contest.html">YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/tag/v0.9.3">Novità</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/latest">⬇️ YA-CONTEST</a></div>
+    </article>
     <article class="item">
       <time>29/12/2026</time>
       <h3>📡 NBMODES-IC8TEM 1.17.0</h3>
@@ -994,7 +1028,7 @@
 
 <script>window.T={"js": {"yes": "sì", "no": "no, avvisa", "auto": "si aggiorna da solo: ", "na": "Non disponibile per questo sistema: vedi le note sotto «Per tutti i sistemi».", "of": " file su "}, "sys": {"win64": "Windows 10/11 a 64 bit", "win32": "Windows 10/11 a 32 bit", "winarm": "Windows su ARM (PC Snapdragon)", "win7_64": "Windows 7 SP1, 8, 8.1 a 64 bit", "win7_32": "Windows 7 SP1, 8, 8.1 a 32 bit", "mac_arm": "macOS Apple Silicon (M1-M4)", "mac_intel": "macOS Intel", "deb64": "Debian, Ubuntu, Mint (x86_64)", "rpm64": "Fedora, openSUSE (x86_64)", "arch64": "Arch, Manjaro, EndeavourOS (x86_64)", "slack64": "Slackware (x86_64)", "alpine64": "Alpine Linux (x86_64)", "lin64": "Qualsiasi Linux x86_64 (AppImage, portatile)", "lin32": "Linux a 32 bit su PC (i686)", "rpi64": "Raspberry Pi OS a 64 bit", "rpi32": "Raspberry Pi OS a 32 bit", "linarm64": "Qualsiasi Linux ARM64 (AppImage, portatile)", "rpmarm": "Fedora, openSUSE su ARM", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Schede Linux armv7l (ARM a 32 bit)", "freebsd": "FreeBSD (sperimentale)", "openbsd": "OpenBSD (non provato)", "other": "Altro (sorgenti, gestori di pacchetti)"}, "kind": {"setup": "installatore", "portable": "portatile", "dmg": "immagine disco .dmg", "app": "solo l'app (.zip)", "appimage": "AppImage", "deb": "pacchetto .deb", "rpm": "pacchetto .rpm", "arch": "pacchetto Arch", "txz": "pacchetto Slackware", "zip": "archivio zip", "src": "sorgenti", "mgr": "manifesti winget/scoop/chocolatey", "flatpak": "pacchetto Flatpak"}};window.LANG="it";</script>
 <script src="assets/downloads.js?v=5"></script>
-<script src="assets/site.js?v=7"></script>
+<script src="assets/site.js?v=8"></script>
 <section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Posso contare le visite?</strong><p>Con i cookie di Google Analytics vedo da quali paesi arrivano le visite e quali programmi vengono scaricati. Li attivo solo se accetti. Se rifiuti, sito e download funzionano allo stesso modo. <a href="privacy.html">Privacy e cookie</a></p></div><div class="scelte"><button type="button" id="consenso-no">Rifiuta</button><button type="button" id="consenso-si">Accetta</button></div></section>
 <script src="assets/consenso.js?v=1"></script>
 </body>

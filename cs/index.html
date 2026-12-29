@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
 <script src="../assets/tema.js?v=1"></script>
-<link rel="stylesheet" href="../assets/site.css?v=17">
+<link rel="stylesheet" href="../assets/site.css?v=18">
 </head>
 <body>
 
@@ -127,18 +127,20 @@
   <h2 class="big">Na kterém pásmu pracujete?</h2>
   <p class="sub">Vyberte pásmo: rozsvítí se programy, které ho pokrývají.</p>
   <div class="bandplan"><div class="bp-in">
-    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button><button type="button" class="bp-b" data-i="16">QO-100</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-ham-radar">HAM-RADAR</a><span class="bp-bar" style="grid-column:2/18;background:#1f8a7d">novinky v softwaru</span><span class="bp-bar bp-qo" style="grid-column:18;background:#1f8a7d" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">antény, všechna pásma</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">digitální provozy</span></div>
-    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">meteor scatter</span></div>
-    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteor scatter</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">digitální provozy</span><span class="bp-bar bp-qo" style="grid-column:18;background:#c0392b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:3/10;background:#0e9f74">analýza meteor scatteru</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">analýza a provoz meteor scatter</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">vrstva E</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">vzdálené rádio (výš s transvertory)</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="14"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/17;background:#4b5d78">vzdálené rádio (výš s transvertory)</span></div>
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">troposféra</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spoty a mapa</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8" data-qo="16"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spoty a mapa</span><span class="bp-bar bp-qo" style="grid-column:18;background:#b8456b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">rotátor antény</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">šíření KV</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-contest">YA-CONTEST</a><span class="bp-bar" style="grid-column:2/18;background:#5a7d1f">závodní deník</span></div>
     <div class="bp-hint">Kliknutím na pásmo zvýrazníte programy; dalším kliknutím volbu zrušíte. · <span id="bp-state" data-none="žádné pásmo nevybráno" data-sel="pásmo">žádné pásmo nevybráno</span></div>
   </div></div>
 </section>
@@ -147,6 +149,16 @@
   <h2>Programy</h2>
   <p class="sub">Vše zdarma. Pro jiné systémy (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) použijte níže hledání souboru pro váš systém.</p>
   <div class="shows">
+    <article class="show" id="p-ham-radar" data-b0="0" data-b1="15" data-qo="16">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ham-radar.jpg" alt="HAM-RADAR"></figure>
+      <div class="txt">
+        <h3 class="pname">HAM-RADAR</h3>
+        <div class="tag">Vyhledávač nového softwaru pro radioamatéry <span class="ver">1.1.0</span> <span class="bbadge">0 MHz → µW + QO-100</span></div>
+        <p>Sám najde nový software pro radioamatéry: hledá na GitHubu, GitLabu, Codebergu, Bingu a DuckDuckGo, vede archiv a červeně označí, co jste ještě neviděli. Digitální módy, rotátory, CAT, dekodéry CW, závodní deníky: kategorie lze upravit. Rozhraní je v italštině.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/HAM-RADAR-1.1.0-windows-x64.zip">⬇️ Windows</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/ham-radar-1.1.0-linux-x64.tar.gz">⬇️ Linux</a><a class="all" href="?p=HAM-RADAR#download">Všechny systémy</a></div>
+        <div class="links"><a href="programs/ham-radar.html">Úplný popis</a><a href="?p=HAM-RADAR#download">Všechny soubory</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -157,22 +169,22 @@
         <div class="links"><a href="programs/ya-nec.html">Úplný popis</a><a href="?p=YA-NEC#download">Všechny soubory</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-cs.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">Videokurz (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">Videokurz (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Uživatelská příručka (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Příručka výpočtů a zdrojů (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Citace (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Úzkopásmové digitální druhy provozu (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <div class="tag">Úzkopásmové digitální druhy provozu (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW + QO-100</span></div>
         <p>Úzkopásmové digitální druhy provozu, upravená verze WSJT-X 3.3 (není to oficiální WSJT-X): FT8/FT4 s pozdním průchodem dekódování a lehkými neuronovými sítěmi, MSK144 se dvěma jádry, FSK441 se sčítáním slabých pingů, JT6M, ISCAT a JTMS; příjem ze SDR (SDRplay, I/Q z IC-7610, TCI, ExtIO). Běží i na starých počítačích: Windows 7, 4 GB RAM, 2 jádra. Licence GPLv3.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Všechny systémy</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">Úplný popis</a><a href="?p=NBMODES-IC8TEM#download">Všechny soubory</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-en.pdf">📄 Uživatelská příručka (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Příručka Wait and Pounce (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Jak se dekódují druhy provozu (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Co je Besselova metrika v Q65 (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
+    <article class="show" id="p-ya-ms" data-b0="1" data-b1="7">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
-        <p>Meteor scatter 50–432 MHz: předpovědi a aktuální účinnost meteorických rojů na vaší trase, který roj právě funguje, nejlepší směry (Hot A / Hot B), geometrie a ztráty trasy, živá data meteorických radarů, MS spoty z PSKReporteru, mapa čtverců, technické dokumenty.</p>
+        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">28 → 432 MHz</span></div>
+        <p>Meteor scatter 28–432 MHz: předpovědi a aktuální účinnost meteorických rojů na vaší trase, který roj právě funguje, nejlepší směry (Hot A / Hot B), geometrie a ztráty trasy, živá data meteorických radarů, MS spoty z PSKReporteru, mapa čtverců, technické dokumenty.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Všechny systémy</a></div>
         <div class="links"><a href="programs/ya-ms.html">Úplný popis</a><a href="?p=YA-MS#download">Všechny soubory</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-cs.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -207,11 +219,11 @@
         <div class="links"><a href="programs/e-layer-analyzer.html">Úplný popis</a><a href="?p=E-LAYER-ANALYZER#download">Všechny soubory</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-cs.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="14">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">Dálkové ovládání KV rádia <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
+        <div class="tag">Dálkové ovládání KV rádia <span class="ver">0.5.4</span> <span class="bbadge">0 → 76 GHz</span></div>
         <p>Dálkové ovládání KV rádia přes internet: obousměrný zvuk šifrovaný AES-256, CAT přes Hamlib nebo TCI, PTT, CW klíč a dekodér, digitální provozy na klientu, přístup i z prohlížeče telefonu. Jeden program pro oba počítače: server (u rádia) a klient (u operátora).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Všechny systémy</a></div>
         <div class="links"><a href="programs/ip-trx-ctrl.html">Úplný popis</a><a href="?p=IP-TRX-CTRL#download">Všechny soubory</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -227,11 +239,11 @@
         <div class="links"><a href="programs/livetropovhf.html">Úplný popis</a><a href="?p=LIVETROPOVHF#download">Všechny soubory</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videolekce</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
+    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-gt.jpg" alt="YA-GT"></figure>
       <div class="txt">
         <h3 class="pname">YA-GT</h3>
-        <div class="tag">Spoty, deníky a šíření na mapě <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz</span></div>
+        <div class="tag">Spoty, deníky a šíření na mapě <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz + QO-100</span></div>
         <p>Kdo slyší vaši značku a koho slyšíte vy, na mapě světa (Mercator nebo azimutální), s bublinou SNR u každé stanice: PSKReporter, Reverse Beacon Network, clustery DM4X a DXMAPS, vaše dekódy WSJT-X/JTDX/MSHV přes UDP. Každá funkce je vrstva: čtverce LoTW, QSO z QLogu a dalších deníků, šedá linie, šíření KC2G, polární záře NOAA, pokrytí a předpověď VOACAP s hotovými anténami. I pro Windows 7.</p>
         <div class="dl"><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=ya-gt#download">Všechny systémy</a></div>
         <div class="links"><a href="programs/ya-gt.html">Úplný popis</a><a href="?p=ya-gt#download">Všechny soubory</a><a href="https://github.com/ic8tem/ya-gt">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -257,6 +269,16 @@
         <div class="links"><a href="programs/ya-prop.html">Úplný popis</a><a href="?p=YA-PROP#download">Všechny soubory</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-contest" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-contest.jpg" alt="YA-CONTEST"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-CONTEST</h3>
+        <div class="tag">Yet Another Contest logger <span class="ver">0.9.3</span> <span class="bbadge">1.8 MHz → 241 GHz</span></div>
+        <p>Závodní deník pro KV, VKV a mikrovlny: všechna pásma od 1,8 MHz do 241 GHz, kromě QO-100. Přes 400 připravených závodů, průběžné skóre, CAT, CW, RTTY, panadaptér, rotátory a export Cabrillo, ADIF a EDI. Okna i příručka ve 38 jazycích.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-CONTEST#download">Všechny systémy</a></div>
+        <div class="links"><a href="programs/ya-contest.html">Úplný popis</a><a href="?p=YA-CONTEST#download">Všechny soubory</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -264,6 +286,18 @@
   <h2>Novinky</h2>
   <p class="sub">Nejnovější zprávy, stejné jako ve skupině a na stránce na Facebooku.</p>
   <div class="news">
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🔎 HAM-RADAR 1.1.0</h3>
+      <p>Nový program: HAM-RADAR 1.1.0 pro Windows, Mac, Linux a BSD. Sám najde nový software pro radioamatéry: hledá na GitHubu, GitLabu, Codebergu, Bingu a DuckDuckGo, vede archiv a červeně označí, co jste ještě neviděli. Digitální módy, rotátory, CAT, dekodéry CW, závodní deníky: kategorie lze upravit. Rozhraní je v italštině.</p>
+      <div class="links"><a href="programs/ham-radar.html">HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/latest">⬇️ HAM-RADAR</a></div>
+    </article>
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🏆 YA-CONTEST 0.9.3</h3>
+      <p>YA-CONTEST 0.9.3: svobodný a bezplatný závodní deník je nově na webu. Funguje na všech pásmech, kromě QO-100. Novinky: balíčky pro mnohem více systémů, včetně 32bitových Windows a Windows na ARM, Raspberry Pi, Fedory, Arche, Slackwaru, Alpine a AppImage; podrobný protokol k pochopení problémů. Pokud jste někomu poslali diagnostický soubor z verze 0.9.2 a používáte vzdálené rádio, spárujte ho znovu.</p>
+      <div class="links"><a href="programs/ya-contest.html">YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/tag/v0.9.3">Co je nového</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/latest">⬇️ YA-CONTEST</a></div>
+    </article>
     <article class="item">
       <time>29/12/2026</time>
       <h3>📡 NBMODES-IC8TEM 1.17.0</h3>
@@ -994,7 +1028,7 @@
 
 <script>window.T={"js": {"yes": "ano", "no": "ne, upozorní", "auto": "aktualizuje se sám: ", "na": "Pro tento systém není k dispozici: viz poznámky v části „Pro každý systém“.", "of": " souborů z "}, "sys": {"win64": "Windows 10/11 64 bit", "win32": "Windows 10/11 32 bit", "winarm": "Windows na ARM (počítače se Snapdragonem)", "win7_64": "Windows 7 SP1, 8, 8.1 64 bit", "win7_32": "Windows 7 SP1, 8, 8.1 32 bit", "mac_arm": "macOS Apple Silicon (M1-M4)", "mac_intel": "macOS Intel", "deb64": "Debian, Ubuntu, Mint (x86_64)", "rpm64": "Fedora, openSUSE (x86_64)", "arch64": "Arch, Manjaro, EndeavourOS (x86_64)", "slack64": "Slackware (x86_64)", "alpine64": "Alpine Linux (x86_64)", "lin64": "Jakýkoli Linux x86_64 (AppImage, přenosná)", "lin32": "32bitový Linux na PC (i686)", "rpi64": "Raspberry Pi OS 64 bit", "rpi32": "Raspberry Pi OS 32 bit", "linarm64": "Jakýkoli Linux ARM64 (AppImage, přenosná)", "rpmarm": "Fedora, openSUSE na ARM", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Desky Linux armv7l (32bitový ARM)", "freebsd": "FreeBSD (experimentálně)", "openbsd": "OpenBSD (nevyzkoušeno)", "other": "Ostatní (zdrojové kódy, správci balíčků)"}, "kind": {"setup": "instalátor", "portable": "přenosná", "dmg": "obraz disku .dmg", "app": "jen aplikace (.zip)", "appimage": "AppImage", "deb": "balíček .deb", "rpm": "balíček .rpm", "arch": "balíček Arch", "txz": "balíček Slackware", "zip": "archiv zip", "src": "zdrojové kódy", "mgr": "manifesty winget/scoop/chocolatey", "flatpak": "balíček Flatpak"}};window.LANG="cs";</script>
 <script src="../assets/downloads.js?v=5"></script>
-<script src="../assets/site.js?v=7"></script>
+<script src="../assets/site.js?v=8"></script>
 <section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Mohu počítat návštěvy?</strong><p>Díky cookies Google Analytics vidím, ze kterých zemí návštěvy přicházejí a které programy se stahují. Zapnu je jen s vaším souhlasem. Pokud odmítnete, web i stahování fungují stejně. <a href="../cs/privacy.html">Soukromí a cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Odmítnout</button><button type="button" id="consenso-si">Přijmout</button></div></section>
 <script src="../assets/consenso.js?v=1"></script>
 </body>

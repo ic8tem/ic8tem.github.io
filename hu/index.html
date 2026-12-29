@@ -52,7 +52,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101a3a'/%3E%3Cpath d='M12 48 L32 14 L52 48' fill='none' stroke='%23f2b233' stroke-width='5'/%3E%3Ccircle cx='32' cy='14' r='5' fill='%23f2b233'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/fonts/plex.css?v=1">
 <script src="../assets/tema.js?v=1"></script>
-<link rel="stylesheet" href="../assets/site.css?v=17">
+<link rel="stylesheet" href="../assets/site.css?v=18">
 </head>
 <body>
 
@@ -127,18 +127,20 @@
   <h2 class="big">Melyik sávon dolgozik?</h2>
   <p class="sub">Válasszon sávot: kigyulladnak az azt lefedő programok.</p>
   <div class="bandplan"><div class="bp-in">
-    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button></div>
+    <div class="bp-row bp-head"><span class="bp-lab">MHz / GHz →</span><button type="button" class="bp-b" data-i="0">0-24</button><button type="button" class="bp-b" data-i="1">28</button><button type="button" class="bp-b" data-i="2">40</button><button type="button" class="bp-b" data-i="3">50</button><button type="button" class="bp-b" data-i="4">70</button><button type="button" class="bp-b" data-i="5">144</button><button type="button" class="bp-b" data-i="6">222</button><button type="button" class="bp-b" data-i="7">432</button><button type="button" class="bp-b" data-i="8">1296</button><button type="button" class="bp-b" data-i="9">2.3G</button><button type="button" class="bp-b" data-i="10">5.7G</button><button type="button" class="bp-b" data-i="11">10G</button><button type="button" class="bp-b" data-i="12">24G</button><button type="button" class="bp-b" data-i="13">47G</button><button type="button" class="bp-b" data-i="14">76G</button><button type="button" class="bp-b" data-i="15">µW</button><button type="button" class="bp-b" data-i="16">QO-100</button></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-ham-radar">HAM-RADAR</a><span class="bp-bar" style="grid-column:2/18;background:#1f8a7d">szoftverhírek</span><span class="bp-bar bp-qo" style="grid-column:18;background:#1f8a7d" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-nec">YA-NEC</a><span class="bp-bar" style="grid-column:2/18;background:#2f6fe0">antennák, minden sáv</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">digitális üzemmódok</span></div>
-    <div class="bp-row bp-prog" data-b0="3" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:5/10;background:#0e9f74">meteorszórás</span></div>
-    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteorszórás</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15" data-qo="16"><a class="bp-lab" href="#p-nbmodes-ic8tem">NBMODES-IC8TEM</a><span class="bp-bar" style="grid-column:2/18;background:#c0392b">digitális üzemmódok</span><span class="bp-bar bp-qo" style="grid-column:18;background:#c0392b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ms">YA-MS</a><span class="bp-bar" style="grid-column:3/10;background:#0e9f74">meteorszórás elemzése</span></div>
+    <div class="bp-row bp-prog" data-b0="1" data-b1="7"><a class="bp-lab" href="#p-ya-ping">YA-PING</a><span class="bp-bar" style="grid-column:3/10;background:#c08a12">meteorszórás: elemzés és forgalmazás</span></div>
     <div class="bp-row bp-prog" data-b0="3" data-b1="12"><a class="bp-lab" href="#p-yaec">YAEC</a><span class="bp-bar" style="grid-column:5/15;background:#7b52e0">EME</span></div>
     <div class="bp-row bp-prog" data-b0="1" data-b1="5"><a class="bp-lab" href="#p-e-layer-analyzer">E-LAYER ANALYZER</a><span class="bp-bar" style="grid-column:3/8;background:#d4601c">E-réteg</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/11;background:#4b5d78">távoli rádió (feljebb transzverterrel)</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="14"><a class="bp-lab" href="#p-ip-trx-ctrl">IP-TRX-CTRL</a><span class="bp-bar" style="grid-column:2/17;background:#4b5d78">távoli rádió (feljebb transzverterrel)</span></div>
     <div class="bp-row bp-prog" data-b0="5" data-b1="11"><a class="bp-lab" href="#p-livetropovhf">LIVETROPOVHF</a><span class="bp-bar" style="grid-column:7/14;background:#0a8aa8">troposzferikus</span></div>
-    <div class="bp-row bp-prog" data-b0="0" data-b1="8"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spotok és térkép</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="8" data-qo="16"><a class="bp-lab" href="#p-ya-gt">YA-GT</a><span class="bp-bar" style="grid-column:2/11;background:#b8456b">spotok és térkép</span><span class="bp-bar bp-qo" style="grid-column:18;background:#b8456b" role="img" aria-label="QO-100" title="QO-100">✓</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-rot">YA-ROT</a><span class="bp-bar" style="grid-column:2/18;background:#8a6d2f">antennaforgató</span></div>
     <div class="bp-row bp-prog" data-b0="0" data-b1="3"><a class="bp-lab" href="#p-ya-prop">YA-PROP</a><span class="bp-bar" style="grid-column:2/6;background:#2f7d6d">RH terjedés</span></div>
+    <div class="bp-row bp-prog" data-b0="0" data-b1="15"><a class="bp-lab" href="#p-ya-contest">YA-CONTEST</a><span class="bp-bar" style="grid-column:2/18;background:#5a7d1f">versenynapló</span></div>
     <div class="bp-hint">Kattintson egy sávra a programok kiemeléséhez; újabb kattintás törli. · <span id="bp-state" data-none="nincs kiválasztott sáv" data-sel="sáv">nincs kiválasztott sáv</span></div>
   </div></div>
 </section>
@@ -147,6 +149,16 @@
   <h2>Programok</h2>
   <p class="sub">Minden ingyenes. Más rendszerekhez (Windows 7, ARM, Raspberry Pi, .deb, .rpm…) használja lent a rendszeréhez illő fájlkeresőt.</p>
   <div class="shows">
+    <article class="show" id="p-ham-radar" data-b0="0" data-b1="15" data-qo="16">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ham-radar.jpg" alt="HAM-RADAR"></figure>
+      <div class="txt">
+        <h3 class="pname">HAM-RADAR</h3>
+        <div class="tag">Új rádióamatőr szoftverek keresője <span class="ver">1.1.0</span> <span class="bbadge">0 MHz → µW + QO-100</span></div>
+        <p>Magától megtalálja az új rádióamatőr szoftvereket: keres a GitHubon, a GitLabon, a Codebergen, a Bingen és a DuckDuckGón, archívumot vezet, és pirossal jelöli, amit még nem látott. Digitális üzemmódok, forgatók, CAT, CW-dekóderek, versenynaplók: a kategóriák módosíthatók. A felület olasz nyelvű.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/HAM-RADAR-1.1.0-windows-x64.zip">⬇️ Windows</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/download/v1.1.0/ham-radar-1.1.0-linux-x64.tar.gz">⬇️ Linux</a><a class="all" href="?p=HAM-RADAR#download">Minden rendszer</a></div>
+        <div class="links"><a href="programs/ham-radar.html">Teljes leírás</a><a href="?p=HAM-RADAR#download">Minden fájl</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
     <article class="show" id="p-ya-nec" data-b0="0" data-b1="15">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-nec.jpg" alt="YA-NEC"></figure>
       <div class="txt">
@@ -157,22 +169,22 @@
         <div class="links"><a href="programs/ya-nec.html">Teljes leírás</a><a href="?p=YA-NEC#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-NEC">GitHub</a><a href="../wiki/ya-nec/Home-hu.html">📖 Wiki</a><a href="../wiki/ya-nec/Videocorso.html">Videótanfolyam (IT)</a><a href="../wiki/ya-nec/Videocorso-en.html">Videótanfolyam (EN)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_d_uso.pdf">📄 Felhasználói kézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Manuale_di_calcolo_e_delle_fonti.pdf">📄 Számítási és forráskézikönyv (PDF) (IT)</a><a class="pdf" href="../assets/manuali/ya-nec/Citazioni.pdf">📄 Hivatkozások (PDF) (IT)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15">
+    <article class="show" id="p-nbmodes-ic8tem" data-b0="0" data-b1="15" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/nbmodes-ic8tem.jpg" alt="NBMODES-IC8TEM"></figure>
       <div class="txt">
         <h3 class="pname">NBMODES-IC8TEM</h3>
-        <div class="tag">Keskenysávú digitális üzemmódok (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW</span></div>
+        <div class="tag">Keskenysávú digitális üzemmódok (FT8, FT4, MSK144, FSK441) <span class="ver">1.17.0</span> <span class="bbadge">1.8 MHz → µW + QO-100</span></div>
         <p>Keskenysávú digitális üzemmódok, a WSJT-X 3.3 módosított változata (nem a hivatalos WSJT-X): FT8/FT4 késői dekódolási menettel és könnyű neurális hálókkal, kétmotoros MSK144, FSK441 a gyenge pingek összegzésével, JT6M, ISCAT és JTMS; vétel SDR-ről (SDRplay, IC-7610 I/Q, TCI, ExtIO). Régi gépeken is fut: Windows 7, 4 GB RAM, 2 mag. GPLv3 licenc.</p>
         <div class="dl"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases/download/v1.17.0/NBMODES-IC8TEM-1.17.0-macos-x86_64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=NBMODES-IC8TEM#download">Minden rendszer</a></div>
         <div class="links"><a href="programs/nbmodes-ic8tem.html">Teljes leírás</a><a href="?p=NBMODES-IC8TEM#download">Minden fájl</a><a href="https://github.com/ic8tem/NBMODES-IC8TEM">GitHub</a><a href="../wiki/nbmodes-ic8tem/index.html">📖 Wiki</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-hu.pdf">📄 Felhasználói kézikönyv (PDF)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/NBMODES-manuale-wp-en.pdf">📄 Wait and Pounce kézikönyv (PDF) (EN)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/DECODIFICA-MODI.pdf">📄 Hogyan dekódolja az üzemmódokat (PDF) (IT)</a><a class="pdf" href="../assets/manuali/nbmodes-ic8tem/Q65-BESSEL-en.pdf">📄 Mi a Bessel-metrika a Q65-ben (EN)</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-ms" data-b0="3" data-b1="7">
+    <article class="show" id="p-ya-ms" data-b0="1" data-b1="7">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-ms.jpg" alt="YA-MS"></figure>
       <div class="txt">
         <h3 class="pname">YA-MS</h3>
-        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">50 → 432 MHz</span></div>
-        <p>Meteorszórás 50–432 MHz: előrejelzések és a meteorrajok élő hatékonysága az ön útvonalán, melyik raj működik épp, legjobb irányok (Hot A / Hot B), útvonal-geometria és veszteségek, élő meteorradar-adatok, MS spotok a PSKReporterből, négyzettérkép, műszaki dokumentumok.</p>
+        <div class="tag">Yet Another MS <span class="ver">1.9.3</span> <span class="bbadge">28 → 432 MHz</span></div>
+        <p>Meteorszórás 28–432 MHz: előrejelzések és a meteorrajok élő hatékonysága az ön útvonalán, melyik raj működik épp, legjobb irányok (Hot A / Hot B), útvonal-geometria és veszteségek, élő meteorradar-adatok, MS spotok a PSKReporterből, négyzettérkép, műszaki dokumentumok.</p>
         <div class="dl"><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-MS/releases/download/v1.9.3/YA-MS-1.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-MS#download">Minden rendszer</a></div>
         <div class="links"><a href="programs/ya-ms.html">Teljes leírás</a><a href="?p=YA-MS#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-MS">GitHub</a><a href="../wiki/ya-ms/Home-hu.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
@@ -207,11 +219,11 @@
         <div class="links"><a href="programs/e-layer-analyzer.html">Teljes leírás</a><a href="?p=E-LAYER-ANALYZER#download">Minden fájl</a><a href="https://github.com/ic8tem/E-LAYER-ANALYZER">GitHub</a><a href="../wiki/e-layer-analyzer/Home-hu.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="8">
+    <article class="show" id="p-ip-trx-ctrl" data-b0="0" data-b1="14">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ip-trx-ctrl.jpg" alt="IP-TRX-CTRL"></figure>
       <div class="txt">
         <h3 class="pname">IP-TRX-CTRL</h3>
-        <div class="tag">Rövidhullámú rádió távvezérlése <span class="ver">0.5.4</span> <span class="bbadge">0 → 1296 MHz</span></div>
+        <div class="tag">Rövidhullámú rádió távvezérlése <span class="ver">0.5.4</span> <span class="bbadge">0 → 76 GHz</span></div>
         <p>Rövidhullámú rádió távvezérlése interneten: kétirányú, AES-256-tal titkosított hang, CAT Hamlibbel vagy TCI-vel, PTT, CW-billentyűző és -dekóder, digitális üzemmódok a kliensen, elérés telefonos böngészőből is. Egy program mindkét gépre: szerver (a rádiónál) és kliens (az operátornál).</p>
         <div class="dl"><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-arm64.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/IP-TRX-CTRL/releases/download/v0.5.4/IP-TRX-CTRL-0.5.4-osx-x64.dmg">⬇️ macOS Intel</a><a class="all" href="?p=IP-TRX-CTRL#download">Minden rendszer</a></div>
         <div class="links"><a href="programs/ip-trx-ctrl.html">Teljes leírás</a><a href="?p=IP-TRX-CTRL#download">Minden fájl</a><a href="https://github.com/ic8tem/IP-TRX-CTRL">GitHub</a><a href="../wiki/ip-trx-ctrl/index.html">📖 Wiki</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -227,11 +239,11 @@
         <div class="links"><a href="programs/livetropovhf.html">Teljes leírás</a><a href="?p=LIVETROPOVHF#download">Minden fájl</a><a href="https://github.com/ic8tem/LIVETROPOVHF">GitHub</a><a href="../wiki/livetropovhf/index.html">📖 Wiki</a><a href="https://www.youtube.com/playlist?list=PLbNitGQIwVXQ">Videóleckék</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
-    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8">
+    <article class="show" id="p-ya-gt" data-b0="0" data-b1="8" data-qo="16">
       <figure class="screen"><img loading="lazy" src="../assets/shots/ya-gt.jpg" alt="YA-GT"></figure>
       <div class="txt">
         <h3 class="pname">YA-GT</h3>
-        <div class="tag">Spotok, naplók és terjedés a térképen <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz</span></div>
+        <div class="tag">Spotok, naplók és terjedés a térképen <span class="ver">1.5.0</span> <span class="bbadge">HF → 1296 MHz + QO-100</span></div>
         <p>Ki hallja a hívójelét és kit hall ön, világtérképen (Mercator vagy azimutális), minden állomásnál SNR-buborékkal: PSKReporter, Reverse Beacon Network, DM4X és DXMAPS clusterek, WSJT-X/JTDX/MSHV dekódjai UDP-n. Minden funkció egy réteg: LoTW-négyzetek, QSO-k a QLogból és más naplókból, szürkevonal, KC2G-terjedés, NOAA sarki fény, VOACAP-lefedettség és -előrejelzés kész antennákkal. Windows 7-re is.</p>
         <div class="dl"><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-windows-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/ya-gt/releases/download/v1.5.0/YA-GT-1.5.0-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=ya-gt#download">Minden rendszer</a></div>
         <div class="links"><a href="programs/ya-gt.html">Teljes leírás</a><a href="?p=ya-gt#download">Minden fájl</a><a href="https://github.com/ic8tem/ya-gt">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
@@ -257,6 +269,16 @@
         <div class="links"><a href="programs/ya-prop.html">Teljes leírás</a><a href="?p=YA-PROP#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-PROP">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
       </div>
     </article>
+    <article class="show" id="p-ya-contest" data-b0="0" data-b1="15">
+      <figure class="screen"><img loading="lazy" src="../assets/shots/ya-contest.jpg" alt="YA-CONTEST"></figure>
+      <div class="txt">
+        <h3 class="pname">YA-CONTEST</h3>
+        <div class="tag">Yet Another Contest logger <span class="ver">0.9.3</span> <span class="bbadge">1.8 MHz → 241 GHz</span></div>
+        <p>Versenynapló RH, URH és mikrohullámú versenyekhez: minden sáv 1,8 MHz-től 241 GHz-ig, a QO-100 kivételével. Több mint 400 kész verseny, élő pontszám, CAT, CW, RTTY, panadapter, rotorok, valamint Cabrillo, ADIF és EDI export. Ablakok és kézikönyv 38 nyelven.</p>
+        <div class="dl"><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-win-x64-setup.exe">⬇️ Windows</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-x86_64.AppImage">⬇️ Linux</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-apple-silicon.dmg">⬇️ macOS Apple Silicon</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/download/v0.9.3/YA-CONTEST-0.9.3-mac-intel.dmg">⬇️ macOS Intel</a><a class="all" href="?p=YA-CONTEST#download">Minden rendszer</a></div>
+        <div class="links"><a href="programs/ya-contest.html">Teljes leírás</a><a href="?p=YA-CONTEST#download">Minden fájl</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub</a><a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a></div>
+      </div>
+    </article>
   </div>
 </section>
 
@@ -264,6 +286,18 @@
   <h2>Hírek</h2>
   <p class="sub">A legfrissebb hírek, ugyanazok, mint a Facebook-csoportban és -oldalon.</p>
   <div class="news">
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🔎 HAM-RADAR 1.1.0</h3>
+      <p>Új program: HAM-RADAR 1.1.0 Windowsra, Macre, Linuxra és BSD-re. Magától megtalálja az új rádióamatőr szoftvereket: keres a GitHubon, a GitLabon, a Codebergen, a Bingen és a DuckDuckGón, archívumot vezet, és pirossal jelöli, amit még nem látott. Digitális üzemmódok, forgatók, CAT, CW-dekóderek, versenynaplók: a kategóriák módosíthatók. A felület olasz nyelvű.</p>
+      <div class="links"><a href="programs/ham-radar.html">HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR">GitHub HAM-RADAR</a><a href="https://github.com/ic8tem/HAM-RADAR/releases/latest">⬇️ HAM-RADAR</a></div>
+    </article>
+    <article class="item">
+      <time>29/12/2026</time>
+      <h3>🏆 YA-CONTEST 0.9.3</h3>
+      <p>YA-CONTEST 0.9.3: a szabad és ingyenes versenynapló megérkezett az oldalra. A QO-100 kivételével minden sávon használható. Újdonságok: csomagok sokkal több rendszerhez, köztük 32 bites és ARM-os Windowshoz, Raspberry Pihez, Fedorához, Archhoz, Slackware-hez, Alpine-hoz és AppImage-ként; részletes napló a hibák megértéséhez. Ha elküldted valakinek a 0.9.2 diagnosztikai fájlját, és távoli rádiót használsz, végezd el újra a párosítást.</p>
+      <div class="links"><a href="programs/ya-contest.html">YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST">GitHub YA-CONTEST</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/tag/v0.9.3">Újdonságok</a><a href="https://github.com/ic8tem/YA-CONTEST/releases/latest">⬇️ YA-CONTEST</a></div>
+    </article>
     <article class="item">
       <time>29/12/2026</time>
       <h3>📡 NBMODES-IC8TEM 1.17.0</h3>
@@ -994,7 +1028,7 @@
 
 <script>window.T={"js": {"yes": "igen", "no": "nem, figyelmeztet", "auto": "magától frissül: ", "na": "Ehhez a rendszerhez nem elérhető: lásd a „Minden rendszerre” rész megjegyzéseit.", "of": " fájl, összesen "}, "sys": {"win64": "Windows 10/11 64 bites", "win32": "Windows 10/11 32 bites", "winarm": "Windows ARM-on (Snapdragon gépek)", "win7_64": "Windows 7 SP1, 8, 8.1 64 bites", "win7_32": "Windows 7 SP1, 8, 8.1 32 bites", "mac_arm": "macOS Apple Silicon (M1-M4)", "mac_intel": "macOS Intel", "deb64": "Debian, Ubuntu, Mint (x86_64)", "rpm64": "Fedora, openSUSE (x86_64)", "arch64": "Arch, Manjaro, EndeavourOS (x86_64)", "slack64": "Slackware (x86_64)", "alpine64": "Alpine Linux (x86_64)", "lin64": "Bármely Linux x86_64 (AppImage, hordozható)", "lin32": "32 bites PC-s Linux (i686)", "rpi64": "Raspberry Pi OS 64 bites", "rpi32": "Raspberry Pi OS 32 bites", "linarm64": "Bármely Linux ARM64 (AppImage, hordozható)", "rpmarm": "Fedora, openSUSE ARM-on", "archarm": "Arch Linux ARM", "slackarm": "Slackware ARM64", "alpinearm": "Alpine Linux ARM64", "armv7": "Linux armv7l lapok (32 bites ARM)", "freebsd": "FreeBSD (kísérleti)", "openbsd": "OpenBSD (nem tesztelt)", "other": "Egyéb (forráskód, csomagkezelők)"}, "kind": {"setup": "telepítő", "portable": "hordozható", "dmg": ".dmg lemezkép", "app": "csak alkalmazás (.zip)", "appimage": "AppImage", "deb": ".deb csomag", "rpm": ".rpm csomag", "arch": "Arch csomag", "txz": "Slackware csomag", "zip": "zip archívum", "src": "forráskód", "mgr": "winget/scoop/chocolatey jegyzékek", "flatpak": "Flatpak csomag"}};window.LANG="hu";</script>
 <script src="../assets/downloads.js?v=5"></script>
-<script src="../assets/site.js?v=7"></script>
+<script src="../assets/site.js?v=8"></script>
 <section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Megszámolhatom a látogatásokat?</strong><p>A Google Analytics sütijeivel látom, mely országokból érkeznek a látogatások, és mely programokat töltik le. Csak akkor kapcsolom be őket, ha elfogadod. Ha elutasítod, az oldal és a letöltések ugyanúgy működnek. <a href="../hu/privacy.html">Adatvédelem és sütik</a></p></div><div class="scelte"><button type="button" id="consenso-no">Elutasítom</button><button type="button" id="consenso-si">Elfogadom</button></div></section>
 <script src="../assets/consenso.js?v=1"></script>
 </body>

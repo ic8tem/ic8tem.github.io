@@ -1,6 +1,8 @@
 <!-- orig -->
 # HAM-RADAR
 
+**Italiano** · [English](#english)
+
 ![HAM-RADAR](docs/schermata.png)
 
 Trova da solo il nuovo software per radioamatori: cerca su GitHub, GitLab, Codeberg, Bing e DuckDuckGo, tiene un archivio e segna in rosso quello che non hai ancora visto. Modi digitali, rotori, CAT, decoder CW, log per contest: le categorie si possono modificare.
