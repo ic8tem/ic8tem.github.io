@@ -1,4 +1,8 @@
 {
+ "nhamradar110_p": "Program baru: HAM-RADAR 1.1.0, untuk Windows, Mac, Linux dan BSD. Menemukan sendiri perangkat lunak baru untuk radio amatir: mencari di GitHub, GitLab, Codeberg, Bing dan DuckDuckGo, menyimpan arsip dan menandai dengan warna merah yang belum Anda lihat. Mode digital, rotator, CAT, dekoder CW, log kontes: kategorinya dapat diubah. Antarmukanya berbahasa Italia.",
+ "d_hamradar": "Menemukan sendiri perangkat lunak baru untuk radio amatir: mencari di GitHub, GitLab, Codeberg, Bing dan DuckDuckGo, menyimpan arsip dan menandai dengan warna merah yang belum Anda lihat. Mode digital, rotator, CAT, dekoder CW, log kontes: kategorinya dapat diubah. Antarmukanya berbahasa Italia.",
+ "w_hamradar": "berita perangkat lunak",
+ "tag_ham-radar": "Pencari perangkat lunak baru untuk radio amatir",
  "nyacontest093_p": "YA-CONTEST 0.9.3: logger kontes gratis dan sumber terbuka kini hadir di situs. Bisa dipakai di semua band, kecuali QO-100. Yang baru: paket untuk jauh lebih banyak sistem, termasuk Windows 32-bit dan ARM, Raspberry Pi, Fedora, Arch, Slackware, Alpine, dan AppImage; catatan terperinci untuk memahami masalah. Jika Anda pernah mengirim berkas diagnostik 0.9.2 kepada seseorang dan memakai radio jarak jauh, lakukan pemasangan ulang.",
  "w_yacontest": "log kontes",
  "d_yacontest": "Logger kontes untuk HF, VHF, dan gelombang mikro: semua band dari 1,8 MHz sampai 241 GHz, kecuali QO-100. Lebih dari 400 kontes siap pakai, skor langsung, CAT, CW, RTTY, panadapter, rotator, dan ekspor Cabrillo, ADIF, dan EDI. Jendela dan manual dalam 38 bahasa.",

@@ -1,4 +1,8 @@
 {
+ "nhamradar110_p": "新程序：HAM-RADAR 1.1.0，适用于 Windows、Mac、Linux 和 BSD。 自动查找新的业余无线电软件：搜索 GitHub、GitLab、Codeberg、Bing 和 DuckDuckGo，保存存档，并用红色标出您还没看过的内容。数字模式、旋转器、CAT、CW 解码器、比赛日志：类别均可修改。界面为意大利语。",
+ "d_hamradar": "自动查找新的业余无线电软件：搜索 GitHub、GitLab、Codeberg、Bing 和 DuckDuckGo，保存存档，并用红色标出您还没看过的内容。数字模式、旋转器、CAT、CW 解码器、比赛日志：类别均可修改。界面为意大利语。",
+ "w_hamradar": "软件资讯",
+ "tag_ham-radar": "业余无线电新软件搜索工具",
  "nyacontest093_p": "YA-CONTEST 0.9.3：免费开源的竞赛日志软件登陆本站。除 QO-100 外，所有波段都能用。新内容：支持更多系统的安装包，包括 32 位和 ARM 版 Windows、Raspberry Pi、Fedora、Arch、Slackware、Alpine 和 AppImage；用于查明问题的详细记录。如果你曾把 0.9.2 的诊断文件发给别人，并且使用远程电台，请重新配对。",
  "w_yacontest": "竞赛日志",
  "d_yacontest": "HF、VHF 和微波竞赛日志软件：支持从 1.8 MHz 到 241 GHz 的所有波段，QO-100 除外。内置 400 多个竞赛，实时计分，CAT、CW、RTTY、全景接收、旋转器，可导出 Cabrillo、ADIF 和 EDI。界面和手册有 38 种语言。",

@@ -1,4 +1,8 @@
 {
+ "nhamradar110_p": "新しいプログラム:HAM-RADAR 1.1.0(Windows、Mac、Linux、BSD用)。 アマチュア無線の新しいソフトを自動で見つけます。GitHub、GitLab、Codeberg、Bing、DuckDuckGoを検索し、結果を保存して、まだ見ていないものを赤で表示します。デジタルモード、ローテーター、CAT、CWデコーダー、コンテストログなどの分類は変更できます。画面はイタリア語です。",
+ "d_hamradar": "アマチュア無線の新しいソフトを自動で見つけます。GitHub、GitLab、Codeberg、Bing、DuckDuckGoを検索し、結果を保存して、まだ見ていないものを赤で表示します。デジタルモード、ローテーター、CAT、CWデコーダー、コンテストログなどの分類は変更できます。画面はイタリア語です。",
+ "w_hamradar": "ソフトウェア情報",
+ "tag_ham-radar": "アマチュア無線の新着ソフト検索",
  "nyacontest093_p": "YA-CONTEST 0.9.3：無料でオープンソースのコンテストロガーがサイトに登場しました。QO-100 を除く全バンドで使えます。新機能：32 ビット版・ARM 版 Windows、Raspberry Pi、Fedora、Arch、Slackware、Alpine、AppImage など対応システムが大幅に増加。問題を調べるための詳細ログも追加。0.9.2 の診断ファイルを誰かに送り、リモート無線機を使っている方は、ペアリングをやり直してください。",
  "w_yacontest": "コンテストログ",
  "d_yacontest": "HF・VHF・マイクロ波コンテスト用ロガー：1.8 MHz から 241 GHz まで、QO-100 を除く全バンドに対応。400 以上のコンテスト定義、リアルタイム得点、CAT、CW、RTTY、パナダプター、ローテーター、Cabrillo・ADIF・EDI 出力。画面とマニュアルは 38 言語。",

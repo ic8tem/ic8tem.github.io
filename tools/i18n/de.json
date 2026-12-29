@@ -1,4 +1,8 @@
 {
+ "nhamradar110_p": "Neues Programm: HAM-RADAR 1.1.0 für Windows, Mac, Linux und BSD. Findet selbstständig neue Software für Funkamateure: durchsucht GitHub, GitLab, Codeberg, Bing und DuckDuckGo, führt ein Archiv und markiert rot, was Sie noch nicht gesehen haben. Digitale Betriebsarten, Rotoren, CAT, CW-Decoder, Contest-Logs: Die Kategorien lassen sich ändern. Die Oberfläche ist auf Italienisch.",
+ "d_hamradar": "Findet selbstständig neue Software für Funkamateure: durchsucht GitHub, GitLab, Codeberg, Bing und DuckDuckGo, führt ein Archiv und markiert rot, was Sie noch nicht gesehen haben. Digitale Betriebsarten, Rotoren, CAT, CW-Decoder, Contest-Logs: Die Kategorien lassen sich ändern. Die Oberfläche ist auf Italienisch.",
+ "w_hamradar": "Software-Neuheiten",
+ "tag_ham-radar": "Findet neue Amateurfunk-Software",
  "nyacontest093_p": "YA-CONTEST 0.9.3: Der freie und kostenlose Contest-Logger ist jetzt auf der Website. Er läuft auf allen Bändern, außer QO-100. Neu: Pakete für viele weitere Systeme, darunter Windows 32 Bit und ARM, Raspberry Pi, Fedora, Arch, Slackware, Alpine und AppImage; ein ausführliches Protokoll, um Probleme zu verstehen. Wer jemandem eine Diagnosedatei der 0.9.2 geschickt hat und das Funkgerät aus der Ferne nutzt, sollte die Kopplung neu durchführen.",
  "w_yacontest": "Contest-Log",
  "d_yacontest": "Contest-Logger für KW, UKW und Mikrowellen: alle Bänder von 1,8 MHz bis 241 GHz, außer QO-100. Über 400 fertige Conteste, Live-Punktestand, CAT, CW, RTTY, Panadapter, Rotoren und Export nach Cabrillo, ADIF und EDI. Fenster und Handbuch in 38 Sprachen.",

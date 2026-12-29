@@ -139,6 +139,24 @@
    "readmes": {
     "it": "README.md#^english"
    }
+  },
+  "HAM-RADAR": {
+   "readme": "README.md#english",
+   "main": [
+    "-windows-x64\\.zip$",
+    "-linux-x64\\.tar\\.gz$",
+    "mac-apple-silicon\\.zip$",
+    "-mac-intel\\.zip$"
+   ],
+   "optional": [
+    "mac-apple-silicon\\.zip$",
+    "-mac-intel\\.zip$"
+   ],
+   "exclude": "^SHA256SUMS",
+   "readme_head": "# HAM-RADAR\n\n![HAM-RADAR](docs/schermata.png)\n\n",
+   "readmes": {
+    "it": "README.md#^english"
+   }
   }
  },
  "youtube": {

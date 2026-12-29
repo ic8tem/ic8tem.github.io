@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 PROGS = [  # file, repo, slug, title, tagline
+    ("HAM-RADAR", "HAM-RADAR", "ham-radar", "HAM-RADAR", "Finder of new amateur radio software"),
     ("NBMODES-IC8TEM", "NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "Narrow-band digital modes – modified WSJT-X"),
     ("YA-NEC", "YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC – NEC-2 antenna simulator"),
     ("YA-MS", "YA-MS", "ya-ms", "YA-MS", "Yet Another MS – meteor scatter"),
@@ -78,7 +79,8 @@ def classify(n):
     kind = ("setup" if s.endswith("setup.exe") else "dmg" if s.endswith(".dmg") else "app" if s.endswith("-app.zip")
             else "appimage" if s.endswith(".appimage") else "deb" if s.endswith(".deb") else "rpm" if s.endswith(".rpm")
             else "arch" if s.endswith(".pkg.tar.zst") else "txz" if s.endswith(".txz")
-            else "portable" if ("portatile" in s or "raspberry-pi" in s or re.search(r"-(linux|alpine|freebsd|openbsd)-[\w]+\.tar\.gz$", s)) else "zip")
+            else "portable" if ("portatile" in s or "raspberry-pi" in s or re.search(r"-(linux|alpine|freebsd|openbsd|netbsd)-[\w]+\.tar\.gz$", s)) else "zip")
+    if "legacy" in s and "ham-radar" in s: return ["mac_intel"], kind  # Mac Intel vecchi: niente tasto principale
     if re.search(r"-win(dows)?7-x64", s): return ["win7_64"], kind
     if re.search(r"-win(dows)?7-x86", s): return ["win7_32"], kind
     if re.search(r"-win(dows)?-x64", s): return ["win64"], kind
@@ -87,6 +89,8 @@ def classify(n):
     if "apple-silicon" in s or "osx-arm64" in s or "macos-arm64" in s: return ["mac_arm"], kind
     if "mac-intel" in s or "osx-x64" in s or "macos-x86_64" in s: return ["mac_intel"], kind
     if re.search(r"-x86_64-portatile\.tar\.gz$", s): return ["lin64"], kind  # NBMODES-IC8TEM
+    if s.endswith(("_i386.deb", ".i686.rpm", "-i586-1_ic8tem.txz")): return ["lin32"], kind  # HAM-RADAR
+    if s.endswith("-arm-1_ic8tem.txz"): return ["rpi32", "armv7"], kind
     if s.endswith("_amd64.deb"): return ["deb64"], kind
     if s.endswith("_arm64.deb"): return ["rpi64"], kind
     if s.endswith("_armhf.deb"): return ["rpi32", "armv7"], kind
@@ -263,6 +267,7 @@ def manual_links(slug, l, root, e):
     return "".join(out)
 
 CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra links
+    ("HAM-RADAR", "ham-radar", "HAM-RADAR", "@tag_ham-radar", "d_hamradar", []),  # primo in alto (richiesta utente 29/12/2026)
     ("YA-NEC", "ya-nec", "YA-NEC", "Yet Another NEC", "d_yanec", [("https://github.com/ic8tem/YA-NEC/wiki/Videocorso", "course_link_it"), ("https://github.com/ic8tem/YA-NEC/wiki/Videocorso-en", "course_link_en")]),
     ("NBMODES-IC8TEM", "nbmodes-ic8tem", "NBMODES-IC8TEM", "@tag_nbm", "d_nbm", []),
     ("YA-MS", "ya-ms", "YA-MS", "Yet Another MS", "d_yams", []),
@@ -279,8 +284,9 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
 BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW", "QO-100"]
 QO = len(BANDS) - 1  # QO-100: colonna a parte, dopo le microonde
-QO100 = {"NBMODES-IC8TEM", "ya-gt"}  # programmi usabili su QO-100 (gli altri no, nemmeno quelli con «µW»)
+QO100 = {"HAM-RADAR", "NBMODES-IC8TEM", "ya-gt"}  # programmi usabili su QO-100 (gli altri no, nemmeno quelli con «µW»)
 BANDPLAN = {  # repo: (from, to, colour, label key, badge)
+    "HAM-RADAR": (0, 15, "#1f8a7d", "w_hamradar", "0 MHz → µW + QO-100"),  # tutte le bande (richiesta utente)
     "NBMODES-IC8TEM": (0, 15, "#c0392b", "w_nbm", "1.8 MHz → µW + QO-100"),  # tutte le bande (richiesta utente)
     "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
     "YA-MS": (1, 7, "#0e9f74", "w_yams", "28 → 432 MHz"),

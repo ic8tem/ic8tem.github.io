@@ -1,4 +1,8 @@
 {
+ "nhamradar110_p": "New program: HAM-RADAR 1.1.0, for Windows, Mac, Linux and BSD. Finds new amateur radio software for you: it searches GitHub, GitLab, Codeberg, Bing and DuckDuckGo, keeps an archive and marks in red what you have not seen yet. Digital modes, rotators, CAT, CW decoders, contest loggers: the categories can be edited. The interface is in Italian.",
+ "d_hamradar": "Finds new amateur radio software for you: it searches GitHub, GitLab, Codeberg, Bing and DuckDuckGo, keeps an archive and marks in red what you have not seen yet. Digital modes, rotators, CAT, CW decoders, contest loggers: the categories can be edited. The interface is in Italian.",
+ "w_hamradar": "software news",
+ "tag_ham-radar": "Finder of new amateur radio software",
  "nyacontest093_p": "YA-CONTEST 0.9.3: the free, open-source contest logger arrives on the site. It works on every band, except QO-100. New: packages for many more systems, including 32-bit and ARM Windows, Raspberry Pi, Fedora, Arch, Slackware, Alpine and AppImage; a detailed log to understand problems. If you sent someone a diagnostic file from 0.9.2 and you use the remote radio, pair it again.",
  "w_yacontest": "contest logging",
  "d_yacontest": "Contest logger for HF, VHF and microwaves: every band from 1.8 MHz to 241 GHz, except QO-100. Over 400 contests ready, live score, CAT, CW, RTTY, panadapter, rotators and Cabrillo, ADIF and EDI export. Windows and manual in 38 languages.",
