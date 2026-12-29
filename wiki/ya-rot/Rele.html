@@ -102,6 +102,8 @@
 <p>I pulsanti numerati accendono e spengono i relè a mano (verde = acceso). Sotto compare lo stato della scheda: pallino pieno se risponde, vuoto se non risponde. Quando il rotore gira e un relè TX è acceso compare in rosso <strong>TX bloccata: il rotore gira</strong>.</p>
 <h2 id="comandi-usati">Comandi usati</h2>
 <p>KMTronic WEB: <code>http://IP/FF0101</code> accende il relè 1, <code>FF0100</code> lo spegne, <code>FF0000</code> legge lo stato. KMTronic UDP usa le stesse stringhe sulla porta 12345. KMTronic USB usa i byte <code>FF 01 01</code> / <code>FF 01 00</code>. Modbus: funzione 05 (scrivi bobina) e 01 (leggi bobine), CRC16 per RTU.</p>
+<h2 id="relè-sulla-striscia">Relè sulla striscia</h2>
+<p>Nella striscia (orizzontale o verticale) la scelta <strong>Relè</strong> nella tendina della pillola <strong>Zone ▾</strong> mette i pulsanti dei relè al posto delle pillole di puntamento: un pulsante per relè con numero e nome, verde quando è acceso. Un clic lo accende o lo spegne, come i pulsantini piccoli della colonna Relè. Si torna alle zone scegliendo <strong>Zone</strong> nella stessa tendina.</p>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rele">GitHub Wiki ↗</a></p>
     </article>

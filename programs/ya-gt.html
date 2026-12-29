@@ -123,6 +123,10 @@
 <td>Campi e, ingrandendo, quadrati</td>
 </tr>
 <tr>
+<td>Call area dei prefissi</td>
+<td>Zone numerate di tutti i paesi che le hanno (USA W1…W0, Canada VE1…VY2, Giappone JA1…JA0, Australia VK1…VK8, Italia I0…I9, IS0, IT9, IX1, IN3, IV3, Spagna EA1…EA9, Brasile PY1…PY9, Russia UA1…UA0, Cina BY1…BY0, Messico XE1…XE3, Nuova Zelanda ZL1…ZL4, Regno Unito G, GM, GW, GI) con i confini tratteggiati, e il prefisso principale di tutti gli altri paesi DXCC. Idea di IC8FAX</td>
+</tr>
+<tr>
 <td>Quadrati nuovi</td>
 <td>Con i quadrati colorati accesi, i fumetti (chi mi sente, chi sento, le mie decodifiche) di stazioni in un quadrato non ancora lavorato nella banda scelta <strong>lampeggiano</strong>, finché restano nuovi e comunque almeno 2 minuti. <strong>Doppio clic su un fumetto</strong>: YA-GT chiede via UDP al programma digitale di chiamare quella stazione ("Reply" come il doppio clic in WSJT-X se c'è una sua decodifica, altrimenti DX Call e DX Grid con i messaggi pronti). Nel programma digitale va acceso "Accept UDP requests".</td>
 </tr>
@@ -141,6 +145,10 @@
 <tr>
 <td>Copertura VOACAP</td>
 <td>SNR previsto dal motore VOACAP dalla tua stazione a tutto il mondo (o verso di te, se nella linguetta Propagazione ricevi tu) per la banda scelta in alto (20 m se sono tutte) e l'ora attuale, con modo, potenza, antenna e rumore della linguetta Propagazione e la correzione con gli spot: stessi colori dei fumetti, niente colore dove non si arriva all'SNR richiesto. Griglia di 4 gradi, ricalcolata ogni ora e a ogni cambio; opacità regolabile</td>
+</tr>
+<tr>
+<td>Tropo VHF/UHF (da LIVETROPOVHF)</td>
+<td><strong>Previsione tropo propria</strong> dai profili verticali GFS (guadagno stimato in dB, scala fissa da 7 dB, come in LIVETROPOVHF) in una zona di circa 2000×3000 km attorno alla tua stazione, aggiornata a ogni nuova corsa GFS; <strong>mappe Hepburn e F5LEN</strong> (indice 0–10, media delle due); <strong>spot da 144 MHz in su</strong> di tutte le stazioni viste nei cluster accesi, colorati per banda. Bande 144, 222, 432, 1296 e 2320 MHz, ora della previsione fino a 3 giorni avanti, opacità regolabile. Idea di IC8FAX</td>
 </tr>
 <tr>
 <td>Quadrati LoTW</td>
@@ -296,6 +304,8 @@
 <li><strong>Esporta per voacapl</strong>: scrive <code>voacapx.dat</code> (schede di VOACAP, da mettere in <code>itshfbc/run</code> e lanciare con <code>voacapl ~/itshfbc</code>) e lo stesso circuito in formato <code>.voa</code> di VOACAP per Windows, per confrontare le previsioni.</li>
 <li><strong>Limiti</strong>: è la mediana mensile del modello; non prevede Es, scatter, aurora, TEP, il miglioramento in greyline né le tempeste del momento.</li>
 </ul>
+<h2>Tropo</h2>
+<p>Linguetta accanto alla Propagazione, con il motore della linguetta Previsioni di <a href="https://github.com/ic8tem/LIVETROPOVHF">LIVETROPOVHF</a>: si scrive il locatore del corrispondente (o si prende dalla stazione cliccata sulla mappa), la banda e le due stazioni (altezza dell'antenna dal suolo, boom della yagi DL6WU, cavo, potenza, cifra di rumore) e YA-GT calcola il segnale all'ora scelta col cursore «Ora» degli strati tropo: profili verticali GFS lungo il percorso, terreno Copernicus GLO-30, diffrazione, troposcatter (P.617, TN101), condotti, P.452 e rumore (P.372), con l'SNR in SSB, CW e FT8. I dati scaricati stanno in <code>Dati/Tropo</code>. Le previsioni sono indicazioni, non garanzie. Idea di IC8FAX.</p>
 <h2>Base comune dei programmi IC8TEM</h2>
 <ul>
 <li><strong>Impostazioni</strong>: <code>YA-GT.ini</code> conserva le voci che YA-GT non conosce; al salvataggio si rilegge il file e si scrivono solo le chiavi cambiate, così due copie aperte insieme non si cancellano a vicenda; la scrittura passa da un file temporaneo.</li>
@@ -328,7 +338,7 @@
 <h2>Licenza</h2>
 <p>GNU GPL versione 3 (come LIVETROPOVHF e YA-NEC, da cui riprende codice). Copyright © 2026 Costantino Cerrotta IC8TEM.</p>
 <h2>Riconoscimenti</h2>
-<p>PSKReporter (Philip Gladstone N1DQ) · Reverse Beacon Network · cluster DM4X · DXMAPS (EA6VQ) · prop.kc2g.com (Andrew Rodland KC2G) · NOAA SWPC (OVATION Prime, SSN, Kp) · DVOACAP (Alex Shovkoplyas VE3NEA, MIT, licenza in <code>licenses/DVOACAP-MIT.txt</code>) · VOACAP (NTIA/ITS) e voacapl (Jim Watson M0DNS) · ARRL LoTW · QLog (Ladislav Foldyna OK1MLG) · Log4OM (Daniele Pistollato IW3HMH) · protocollo UDP di WSJT-X (K1JT e WSJT Development Group), JTDX, MSHV (LZ2HV) · CALL3.TXT: WSJT-X Improved (DG2YCB), W7GJ, JTDX, MSHV-IC8TEM, LIVETROPOVHF · G7VRD · cty.dat (AD1C) · Natural Earth · carattere Inter (SIL OFL 1.1) · Avalonia UI, MQTTnet, Microsoft.Data.Sqlite. Codice ripreso da LIVETROPOVHF e LoTW Grid Map v2 (IC8TEM). Idee della base comune dei programmi IC8TEM (impostazioni, aggiornamenti, errori di rete, riconnessione, schermi piccoli) da <a href="https://github.com/vu2cpl/jtdx-vu">JTDX-VU</a> e <a href="https://github.com/vu2cpl/mshv-macos-port">MSHV per macOS</a> di Manoj Kumar R <strong>VU2CPL</strong> (GPLv3): sono idee, il codice è scritto da capo.</p>
+<p>PSKReporter (Philip Gladstone N1DQ) · Reverse Beacon Network · cluster DM4X · DXMAPS (EA6VQ) · prop.kc2g.com (Andrew Rodland KC2G) · NOAA SWPC (OVATION Prime, SSN, Kp) · DVOACAP (Alex Shovkoplyas VE3NEA, MIT, licenza in <code>licenses/DVOACAP-MIT.txt</code>) · VOACAP (NTIA/ITS) e voacapl (Jim Watson M0DNS) · ARRL LoTW · QLog (Ladislav Foldyna OK1MLG) · Log4OM (Daniele Pistollato IW3HMH) · protocollo UDP di WSJT-X (K1JT e WSJT Development Group), JTDX, MSHV (LZ2HV) · CALL3.TXT: WSJT-X Improved (DG2YCB), W7GJ, JTDX, MSHV-IC8TEM, LIVETROPOVHF · G7VRD · cty.dat (AD1C) · Natural Earth · carattere Inter (SIL OFL 1.1) · Avalonia UI, MQTTnet, Microsoft.Data.Sqlite. Codice ripreso da LIVETROPOVHF e LoTW Grid Map v2 (IC8TEM). Strati tropo e linguetta Tropo: motore di LIVETROPOVHF, mappe tropo di W. R. Hepburn e F5LEN, NOAA GFS e Open-Meteo, ECMWF ERA5 (Copernicus, CC BY 4.0), NTIA/ITS ITM, ITU-R P.452, P.617, P.453, NBS TN101. Call area: Natural Earth admin-1. <strong>Grazie a IC8FAX</strong> (idee degli strati tropo e delle call area) e <strong>a Paolo IK6BFH</strong> (banda «Auto» e colore della banda sui fumetti). Idee della base comune dei programmi IC8TEM (impostazioni, aggiornamenti, errori di rete, riconnessione, schermi piccoli) da <a href="https://github.com/vu2cpl/jtdx-vu">JTDX-VU</a> e <a href="https://github.com/vu2cpl/mshv-macos-port">MSHV per macOS</a> di Manoj Kumar R <strong>VU2CPL</strong> (GPLv3): sono idee, il codice è scritto da capo.</p>
 <hr />
   </article>
 </main>
