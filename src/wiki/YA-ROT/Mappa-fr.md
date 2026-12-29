@@ -24,6 +24,7 @@ Les deux se règlent dans **Paramètres › Cartes** : rayon, cercles de distanc
 - **Double clic** : l'antenne tourne vers ce point.
 
 
+![Mappa eccentrica](immagini/35-mappa-eccentrica.png)
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
 ![Rosa grande](immagini/33-rosa-grande.png)
 ![Tema notte](immagini/32-tema-notte.png)

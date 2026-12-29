@@ -24,6 +24,7 @@ Both configurations are set in **Settings › Maps**: radius, distance circles, 
 - **Double click**: the antenna turns towards that point.
 
 
+![Mappa eccentrica](immagini/35-mappa-eccentrica.png)
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
 ![Rosa grande](immagini/33-rosa-grande.png)
 ![Tema notte](immagini/32-tema-notte.png)

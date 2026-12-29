@@ -24,6 +24,7 @@ Beide werden in **Einstellungen › Karten** eingestellt: Radius, Entfernungskre
 - **Doppelklick**: die Antenne dreht zu diesem Punkt.
 
 
+![Mappa eccentrica](immagini/35-mappa-eccentrica.png)
 ![Impostazioni, mappe](immagini/15-impostazioni-mappe.png)
 ![Rosa grande](immagini/33-rosa-grande.png)
 ![Tema notte](immagini/32-tema-notte.png)
