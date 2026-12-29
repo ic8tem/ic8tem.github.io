@@ -19,8 +19,9 @@ PROGS = [  # file, repo, slug, title, tagline
     ("ya-gt", "ya-gt", "ya-gt", "YA-GT", "Spots of your callsign, LoTW and logs on a layered map"),
     ("YA-ROT", "YA-ROT", "ya-rot", "YA-ROT", "Antenna rotator control with an azimuthal map"),
     ("YA-PROP", "YA-PROP", "ya-prop", "YA-PROP", "HF propagation from your station with VOACAP on a layered map"),
+    ("YA-CONTEST", "YA-CONTEST", "ya-contest", "YA-CONTEST", "Yet Another Contest logger – HF, VHF and microwaves"),
 ]
-TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT", "YA-PING"}
+TRANSLATED = {"E-LAYER-ANALYZER", "IP-TRX-CTRL", "YA-ROT", "YA-PING", "YA-CONTEST"}
 
 def fix_links(md, repo):
     blob = f"https://github.com/ic8tem/{repo}/blob/main/"
@@ -273,21 +274,25 @@ CARDS = [  # repo, slug, name, tag key or fixed tag, description key, extra link
     ("ya-gt", "ya-gt", "YA-GT", "@tag_yagt", "d_yagt", []),
     ("YA-ROT", "ya-rot", "YA-ROT", "@tag_yarot", "d_yarot", []),
     ("YA-PROP", "ya-prop", "YA-PROP", "@tag_yaprop", "d_yaprop", []),
+    ("YA-CONTEST", "ya-contest", "YA-CONTEST", "Yet Another Contest logger", "d_yacontest", []),
 ]
 # band plan: columns and, for every program card, first and last column, colour, label key and badge
-BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW"]
+BANDS = ["0-24", "28", "40", "50", "70", "144", "222", "432", "1296", "2.3G", "5.7G", "10G", "24G", "47G", "76G", "µW", "QO-100"]
+QO = len(BANDS) - 1  # QO-100: colonna a parte, dopo le microonde
+QO100 = {"NBMODES-IC8TEM", "ya-gt"}  # programmi usabili su QO-100 (gli altri no, nemmeno quelli con «µW»)
 BANDPLAN = {  # repo: (from, to, colour, label key, badge)
-    "NBMODES-IC8TEM": (0, 15, "#c0392b", "w_nbm", "1.8 MHz → µW"),  # tutte le bande (richiesta utente)
+    "NBMODES-IC8TEM": (0, 15, "#c0392b", "w_nbm", "1.8 MHz → µW + QO-100"),  # tutte le bande (richiesta utente)
     "YA-NEC": (0, 15, "#2f6fe0", "w_yanec", "0 MHz → µW"),
-    "YA-MS": (3, 7, "#0e9f74", "w_yams", "50 → 432 MHz"),
+    "YA-MS": (1, 7, "#0e9f74", "w_yams", "28 → 432 MHz"),
     "YA-PING": (1, 7, "#c08a12", "w_yaping", "28 → 432 MHz"),
     "YAEC": (3, 12, "#7b52e0", "w_yaec", "50 MHz → 24 GHz"),
     "E-LAYER-ANALYZER": (1, 5, "#d4601c", "w_ela", "28 → 144 MHz"),
     "LIVETROPOVHF": (5, 11, "#0a8aa8", "w_ltv", "144 MHz → 10 GHz"),
-    "IP-TRX-CTRL": (0, 8, "#4b5d78", "w_ip", "0 → 1296 MHz"),
-    "ya-gt": (0, 8, "#b8456b", "w_yagt", "HF → 1296 MHz"),
+    "IP-TRX-CTRL": (0, 14, "#4b5d78", "w_ip", "0 → 76 GHz"),
+    "ya-gt": (0, 8, "#b8456b", "w_yagt", "HF → 1296 MHz + QO-100"),
     "YA-ROT": (0, 15, "#8a6d2f", "w_yarot", "0 MHz → µW"),
     "YA-PROP": (0, 3, "#2f7d6d", "w_yaprop", "1.8 → 50 MHz"),
+    "YA-CONTEST": (0, 15, "#5a7d1f", "w_yacontest", "1.8 MHz → 241 GHz"),
 }
 VID = json.load(open("src/videos.json", encoding="utf-8"))
 VIDS = ([(f"https://youtu.be/{v['id']}", v["id"], v["title"].replace("{", "{{").replace("}", "}}"), v.get("sub", "").replace("{", "{{").replace("}", "}}"))
@@ -308,15 +313,18 @@ for l in LANGS:
                  + "".join(f'<a href="{u}">{e(k)}</a>' for u, k in extra) + manual_links(slug, l, root, e) + '<a class="kofi" href="https://ko-fi.com/ic8tem">☕ Ko-fi</a>')
         img = f'<img loading="lazy" src="{root}assets/shots/{slug}.jpg" alt="{name}">'
         b0, b1, _, _, badge = BANDPLAN[repo]
-        cards.append(f'    <article class="show" id="p-{slug}" data-b0="{b0}" data-b1="{b1}">\n      <figure class="screen">{img}</figure>\n      <div class="txt">\n'
+        qo = f' data-qo="{QO}"' if repo in QO100 else ""
+        cards.append(f'    <article class="show" id="p-{slug}" data-b0="{b0}" data-b1="{b1}"{qo}>\n      <figure class="screen">{img}</figure>\n      <div class="txt">\n'
                      f'        <h3 class="pname">{name}</h3>\n        <div class="tag">{tg} <span class="ver">{rtag.lstrip("v")}</span> <span class="bbadge">{badge}</span></div>\n'
                      f'        <p>{e(dk)}</p>\n        <div class="dl">{dl}<a class="all" href="?p={repo}#download">{allsys}</a></div>\n        <div class="links">{links}</div>\n      </div>\n    </article>')
     bandbtns = "".join(f'<button type="button" class="bp-b" data-i="{i}">{b}</button>' for i, b in enumerate(BANDS))
     rows = []
     for repo, slug, name, *_ in CARDS:
         b0, b1, col, wk, _ = BANDPLAN[repo]
-        rows.append(f'    <div class="bp-row bp-prog" data-b0="{b0}" data-b1="{b1}"><a class="bp-lab" href="#p-{slug}">{name}</a>'
-                    f'<span class="bp-bar" style="grid-column:{b0 + 2}/{b1 + 3};background:{col}">{e(wk)}</span></div>')
+        qo = f' data-qo="{QO}"' if repo in QO100 else ""
+        qobar = f'<span class="bp-bar bp-qo" style="grid-column:{QO + 2};background:{col}" role="img" aria-label="QO-100" title="QO-100">✓</span>' if qo else ""
+        rows.append(f'    <div class="bp-row bp-prog" data-b0="{b0}" data-b1="{b1}"{qo}><a class="bp-lab" href="#p-{slug}">{name}</a>'
+                    f'<span class="bp-bar" style="grid-column:{b0 + 2}/{b1 + 3};background:{col}">{e(wk)}</span>{qobar}</div>')
     vids = "\n".join(f'    <a class="vid" href="{u}"><img loading="lazy" src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt=""><div>{html.escape(a.format(**t))}<small>{html.escape(b.format(**t))}</small></div></a>' for u, vid, a, b in VIDS)
     opts = "".join(f'<option value="{x}"{" selected" if x == l else ""}>{I[x]["name"]}</option>' for x in LANGS)
     alts = "\n".join(f'<link rel="alternate" hreflang="{x}" href="https://ic8tem.github.io/{"" if x == "it" else x + "/"}">' for x in LANGS)

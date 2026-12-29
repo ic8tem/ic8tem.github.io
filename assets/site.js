@@ -59,7 +59,7 @@ function pickLang(l){ try{ localStorage.setItem('lang', l); }catch(e){} location
   function apply(){
     btns.forEach(function(b){ b.classList.toggle('on', +b.dataset.i === cur); b.setAttribute('aria-pressed', +b.dataset.i === cur); });
     document.querySelectorAll('.bp-prog, .show[data-b0]').forEach(function(el){
-      var on = cur < 0 || (cur >= +el.dataset.b0 && cur <= +el.dataset.b1);
+      var on = cur < 0 || (cur >= +el.dataset.b0 && cur <= +el.dataset.b1) || +el.dataset.qo === cur;
       el.classList.toggle('dim', !on);
     });
     if (st) st.textContent = cur < 0 ? st.dataset.none : st.dataset.sel + ' ' + btns[cur].textContent;
