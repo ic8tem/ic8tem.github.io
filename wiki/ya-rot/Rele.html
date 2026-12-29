@@ -104,6 +104,8 @@
 <p>KMTronic WEB: <code>http://IP/FF0101</code> accende il relè 1, <code>FF0100</code> lo spegne, <code>FF0000</code> legge lo stato. KMTronic UDP usa le stesse stringhe sulla porta 12345. KMTronic USB usa i byte <code>FF 01 01</code> / <code>FF 01 00</code>. Modbus: funzione 05 (scrivi bobina) e 01 (leggi bobine), CRC16 per RTU.</p>
 <h2 id="relè-sulla-striscia">Relè sulla striscia</h2>
 <p>Nella striscia (orizzontale o verticale) la scelta <strong>Relè</strong> nella tendina della pillola <strong>Zone ▾</strong> mette i pulsanti dei relè al posto delle pillole di puntamento: un pulsante per relè con numero e nome, verde quando è acceso. Un clic lo accende o lo spegne, come i pulsantini piccoli della colonna Relè. Si torna alle zone scegliendo <strong>Zone</strong> nella stessa tendina.</p>
+<h2 id="un-relè-alla-volta">Un relè alla volta</h2>
+<p>Con <strong>Un relè alla volta</strong> (Impostazioni › Relè, attivo di serie) la scheda fa da commutatore d'antenna: un clic su un relè accende quello e spegne il precedente, un clic sul relè già acceso lo lascia acceso. All'avvio YA-ROT legge la scheda e lascia acceso il relè che trova acceso, finché non ne scegli un altro. Il relè di blocco TX non segue questa regola. Togliendo la spunta ogni relè si accende e si spegne per conto suo (resta l'interblocco dei relè d'antenna e di settore).</p>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rele">GitHub Wiki ↗</a></p>
     </article>
