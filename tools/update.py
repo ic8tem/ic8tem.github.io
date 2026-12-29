@@ -70,7 +70,8 @@ for repo, pc in cfg["programs"].items():
         # "exclude" in auto.json: file da non mettere nella tabella dei download (per YA-GT impronte, firme e copie senza versione)
         skip = re.compile(pc["exclude"]) if pc.get("exclude") else None
         tag, names = r["tag_name"], [a["name"] for a in r.get("assets", []) if not (skip and skip.search(a["name"]))]
-        missing = [p for p in pc.get("main", MAIN) if not any(re.search(p, n) for n in names)]
+        # "optional" in auto.json: file di "main" che può arrivare dopo (Mac Apple Silicon di NBMODES 1.17.0, 29/12/2026): non blocca i link
+        missing = [p for p in pc.get("main", MAIN) if p not in pc.get("optional", []) and not any(re.search(p, n) for n in names)]
         if missing:  # release ancora in caricamento o incompleta: si tiene la precedente
             print(f"{repo} {tag}: mancano i file principali {missing}, resta {rel.get(repo, ['?'])[0]}")
         elif rel.get(repo) != [tag, names]:

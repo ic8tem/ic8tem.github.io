@@ -9,6 +9,9 @@
     "macos-arm64\\.dmg$",
     "macos-x86_64\\.dmg$"
    ],
+   "optional": [
+    "macos-arm64\\.dmg$"
+   ],
    "exclude": "\\.(sha256|sig|nbmpkg)$",
    "readme_head": "# NBMODES-IC8TEM\n\n",
    "readmes": {
