@@ -1,4 +1,4 @@
-<!-- src: 35a27c5857ce -->
+<!-- src: e50a99a9e592 -->
 # HAM-RADAR
 
 ![HAM-RADAR](docs/schermata.png)
@@ -23,7 +23,8 @@
 | Raspberry Pi OS (32 / 64 bit) | `armhf.deb` / `arm64.deb` |
 | Fedora, openSUSE | `x86_64.rpm`, `i686.rpm`, `aarch64.rpm`, `armv7hl.rpm` |
 | Slackware | `x86_64-1_ic8tem.txz`, `i586…`, `aarch64…`, `arm…` |
-| Arch, Alpine, Linux | `linux-*.tar.gz` + `./installa.sh` |
+| Arch, Manjaro | `x86_64.pkg.tar.zst`, `aarch64.pkg.tar.zst` |
+| Alpine, Linux | `linux-*.tar.gz` + `./installa.sh` |
 | FreeBSD, OpenBSD, NetBSD (экспериментально) | `freebsd-*.tar.gz`, `openbsd-*.tar.gz`, `netbsd-*.tar.gz` |
 
-Costantino Cerrotta IC8TEM · ic8tem@gmail.com · [QRZ](https://www.qrz.com/db/ic8tem) · [Ko-fi](https://ko-fi.com/ic8tem)
+GNU GPL v3 · Costantino Cerrotta IC8TEM · ic8tem@gmail.com · [QRZ](https://www.qrz.com/db/ic8tem) · [Ko-fi](https://ko-fi.com/ic8tem)

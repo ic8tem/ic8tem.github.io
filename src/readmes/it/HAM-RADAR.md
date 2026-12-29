@@ -1,8 +1,6 @@
 <!-- orig -->
 # HAM-RADAR
 
-**Italiano** · [English](#english)
-
 ![HAM-RADAR](docs/schermata.png)
 
 Trova da solo il nuovo software per radioamatori: cerca su GitHub, GitLab, Codeberg, Bing e DuckDuckGo, tiene un archivio e segna in rosso quello che non hai ancora visto. Modi digitali, rotori, CAT, decoder CW, log per contest: le categorie si possono modificare.
@@ -25,7 +23,8 @@ Trova da solo il nuovo software per radioamatori: cerca su GitHub, GitLab, Codeb
 | Raspberry Pi OS (32 / 64 bit) | `armhf.deb` / `arm64.deb` |
 | Fedora, openSUSE | `x86_64.rpm`, `i686.rpm`, `aarch64.rpm`, `armv7hl.rpm` |
 | Slackware | `x86_64-1_ic8tem.txz`, `i586…`, `aarch64…`, `arm…` |
-| Arch, Alpine, Linux | `linux-*.tar.gz` + `./installa.sh` |
+| Arch, Manjaro | `x86_64.pkg.tar.zst`, `aarch64.pkg.tar.zst` |
+| Alpine, Linux | `linux-*.tar.gz` + `./installa.sh` |
 | FreeBSD, OpenBSD, NetBSD (sperimentali) | `freebsd-*.tar.gz`, `openbsd-*.tar.gz`, `netbsd-*.tar.gz` |
 
-Costantino Cerrotta IC8TEM · ic8tem@gmail.com · [QRZ](https://www.qrz.com/db/ic8tem) · [Ko-fi](https://ko-fi.com/ic8tem)
+GNU GPL v3 · Costantino Cerrotta IC8TEM · ic8tem@gmail.com · [QRZ](https://www.qrz.com/db/ic8tem) · [Ko-fi](https://ko-fi.com/ic8tem)
