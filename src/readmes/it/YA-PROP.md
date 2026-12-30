@@ -13,13 +13,16 @@ A cura di **Costantino Cerrotta • IC8TEM** — ccerrotta@gmail.com · ic8tem@g
 
 - **Mappa della previsione**: qualità della propagazione per banda (stazione di riferimento, 100 W e antenna isotropa), «Dove arrivo io» con la propria antenna, altezza, potenza e modo, SNR, affidabilità, banda migliore, MUF per zona del mondo. Ora UTC a scelta e animazione delle 24 ore. Linguetta «Mappe per banda» con tutte le bande insieme.
 - **Strato Es**: foEs, MUF Es e probabilità a 50 MHz, dalle statistiche del mese corrette con le ionosonde GIRO.
-- **Previsione verso una destinazione**: si clicca un punto della mappa o si scrive un locatore o un nominativo; tabella di 24 ore UTC per le bande da 160 a 10 m con affidabilità, SNR, MUF e banda migliore, via corta e via lunga, e a parte lo strato Es.
-- **La mia antenna**: antenne pronte, una per banda, file d'antenna VOACAP, le 71 antenne di VOACAP, lobi importati da YA-NEC; sul suolo piatto o sul terreno reale (calcolo alla HFTA di YA-NEC su Copernicus GLO-30), con la quota del sito anche scritta a mano.
+- **Previsione verso una destinazione**: si clicca un punto della mappa o si scrive un locatore o un nominativo; tabella di 24 ore UTC per le bande da 160 a 10 m con affidabilità, SNR, MUF e banda migliore, via corta, via lunga o le due a confronto, e a parte lo strato Es. Ora UTC e ora locale.
+- **La mia antenna**: antenne pronte, una per banda (anche fissa o rotativa), file d'antenna VOACAP, le 71 antenne di VOACAP, lobi importati da YA-NEC; sul suolo piatto o sul terreno reale (calcolo alla HFTA di YA-NEC su Copernicus GLO-30), con la quota del sito anche scritta a mano.
 - **Attività FT8**: coppie di stazioni sentite nei dintorni, per banda e zona del mondo, con la tendenza e accanto la previsione. Fonti: PSKReporter, RBN, DM4X e un cluster scelto fra i 58 dell'elenco, DXMAPS e due indirizzi propri ([docs/CLUSTER.md](docs/CLUSTER.md)).
+- **Attività CW**: la stessa tabella con gli spot della Reverse Beacon Network.
+- **Chi mi sente**: elenco delle stazioni che ti hanno ricevuto nell'ultima ora, con frequenza, SNR ricevuto e previsto, distanza, azimut e fonte; a scelta, anche sulla mappa.
+- **Banda e modo dalla radio**: con «Auto» il programma segue NBMODES, WSJT-X, JTDX o MSHV (UDP), OmniRig o rigctld. Legge soltanto.
 - **Orizzonte a 360°**: ostacoli del terreno in ogni direzione, con i monti fino a 100 km, e la perdita verso ogni zona del mondo.
 - **Indici del giorno e confronto con gli spot**: eSSN di KC2G o, se manca, delle ionosonde GIRO; Kp del NOAA; correzione con gli spot dell'ultima ora, i miei e quelli FT8 delle stazioni dei dintorni (media pesata, zona per zona).
 - **Altri livelli**: MUF e foF2 di KC2G, ionosonde GIRO, greyline, aurora NOAA, quadrati LoTW e dei log, le proprie decodifiche UDP.
-- **Mappa**: Mercatore o azimutale, confini sempre visibili, quadrati WWL a scelta, etichette dei paesi DXCC, delle call area e dei gruppi IOTA (l'elenco IOTA si scarica a parte da iota-world.org). Fascione delle opzioni ridimensionabile.
+- **Mappa**: Mercatore, un solo mondo centrato sulla stazione, o azimutale; confini sempre visibili, quadrati WWL a scelta, etichette dei paesi DXCC, delle call area e dei gruppi IOTA (l'elenco IOTA si scarica a parte da iota-world.org). Fascione delle opzioni ridimensionabile.
 
 Il programma riguarda l'HF e si ferma ai 50 MHz. Che cosa vuol dire ogni mappa, con le soglie e i limiti: **[guida alle mappe della propagazione](docs/PROPAGAZIONE.md)**.
 
