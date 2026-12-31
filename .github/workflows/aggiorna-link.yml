@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install markdown markdown-it-py linkify-it-py nh3
+      - run: pip install markdown markdown-it-py "linkify-it-py<3" nh3  # la 3.0.0 non funziona con markdown-it-py
 
       - name: Legge release, README, videocorsi e canale YouTube
         id: upd
