@@ -82,21 +82,24 @@ It covers every band from 1.8 MHz to 241 GHz, except QO-100.
 A single window that adapts to the screen: compact up to 1200 px (1024×768), medium up to 1700 px (1366×768),
 wide above that (1920×1080, with a fixed band map).</p>
 <blockquote>
-<p>Contest rules marked “da verificare” (to be checked) in <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/docs/CONTEST.md">docs/CONTEST.md</a>
+<p>Contest rules marked “da verificare” (to be checked) in <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/docs/CONTEST.md">docs/CONTEST.md</a>
 must be compared with the official rules before the contest.</p>
 </blockquote>
 <h2>What it does</h2>
 <ul>
 <li><strong>Contests</strong>: over 400 ready definitions (CQ WW, WPX, ARRL DX, IARU HF, ARI DX, IOTA, WAE with QTC, RTTY contests,
-  IARU and ARI VHF, IAC…), listed with their Cabrillo codes in <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/docs/CONTEST.md">docs/CONTEST.md</a>.
+  IARU and ARI VHF, IAC…), listed with their Cabrillo codes in <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/docs/CONTEST.md">docs/CONTEST.md</a>.
   The definitions are JSON files in <code>data/contests/</code>; N1MM UDC files can be imported too.</li>
 <li><strong>Live score</strong>: dupes, multipliers, status of every band for the callsign being typed,
   distances and azimuths (IARU method and ARI/QARTest method), rate, ODX.</li>
-<li><strong>Entry</strong>: Enter key in ESM style like N1MM or in CT/QARTest style, check partial (Master.dta, MASTER.SCP),
+<li><strong>Entry</strong>: Enter key in ESM style like N1MM (with a button next to RUN) or in CT/QARTest style, check partial (Master.dta, MASTER.SCP),
   N+1 sorted by the typical error of the mode, call history, locators (CALL3, VHF files).</li>
 <li><strong>Skimmer and panadapter</strong>: CW and RTTY across the whole received band shown in the band map, from SDRplay, IC-7610 (USB 3), TCI
   or ExtIO DLLs; every skimmer has its own switch.
   The panadapter opens from the menu when you need it, also from the scope of Icom, Kenwood and Yaesu radios or with an SDR on the IF output.</li>
+<li><strong>Log statistics and checking</strong>: web pages with scores, charts, a map and a replay of the contest; cross-check of the logs
+  of several stations and comparison of 2–4 logs.</li>
+<li><strong>QSO recorder</strong>: listen again to every contact from the log (off by default).</li>
 <li><strong>Languages</strong>: windows and manual in 38 languages.</li>
 <li><strong>Radio</strong>: CAT with Hamlib. YA-CONTEST opens the COM port and Hamlib goes through an internal bridge, so CAT, PTT,
   CW and FSK can share the same port (IC-7300). Alternatively rigctld.</li>
@@ -104,7 +107,8 @@ must be compared with the official rules before the contest.</p>
   DeepRTTY), transmission in AFSK or FSK (DTR/RTS or UART); clickable text. <strong>SSB</strong>: WAV messages with labels,
   callsign assembled from your own voice.</li>
 <li><strong>Network</strong>: telnet cluster / RBN, N1MM-compatible UDP, WSJT-X / JTDX / MSHV / NBMODES (port 2237),
-  online score reporting (contestonlinescore and others).</li>
+  online score reporting (contestonlinescore and others).
+  Band openings, who hears you on the RBN and an alert when you are spotted.</li>
 <li><strong>Rotators</strong>: Hamlib, GS-232, SPID, EasyComm, Prosistel, DCU-1, PstRotator / YA-ROT / N1MM UDP.</li>
 <li><strong>Exports</strong>: Cabrillo 3, ADIF, EDI (REG1TEST, one file per band), CSV, summary. Cabrillo and ADIF import.</li>
 <li><strong>Log safety</strong>: every QSO is written to disk at once (append-only <code>.yalog</code> file), undo, backup
@@ -179,7 +183,7 @@ There is no need to install .NET.</p>
 <li>Inspiration: QARTest (IK3QAR), N1MM Logger+, CT (K1EA).</li>
 </ul>
 <h2>License</h2>
-<p>GPL-3.0-or-later: see <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/LICENSE">LICENSE</a>.</p>
+<p>GPL-3.0-or-later: see <a href="https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/LICENSE">LICENSE</a>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Grupo no Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../pt-br/privacy.html">Privacidade e cookies</a><button type="button" class="cambia-consenso">Mudar a escolha sobre cookies</button></p>
