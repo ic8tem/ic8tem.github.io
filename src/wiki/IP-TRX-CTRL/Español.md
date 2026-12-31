@@ -7,7 +7,7 @@ IP-TRX-CTRL sirve para usar una radio HF a distancia, por internet, como si estu
 
 Los papeles se eligen en el primer arranque y se pueden invertir en cualquier momento.
 
-> **Versión actual: 0.4.0.** Las imágenes son capturas reales del programa (un cliente conectado a un servidor con una radio simulada por Hamlib). La interfaz del programa está en italiano: estas páginas dan el significado de cada etiqueta.
+> **Versión actual: 0.6.5** (pre-release; última versión normal 0.5.4). Las imágenes son capturas reales del programa (un cliente conectado a un servidor con una radio simulada por Hamlib). Desde la 0.6.0 la interfaz del programa también está en español (38 idiomas en total); algunas imágenes todavía muestran las etiquetas en italiano.
 
 ## En resumen
 
@@ -22,6 +22,7 @@ Los papeles se eligen en el primer arranque y se pueden invertir en cualquier mo
 - Desde la 0.3.0: seguridad en transmisión (tiempo máximo, sin cambios de frecuencia en transmisión, prioridad a quien está en la radio, clientes solo en escucha), mandos de la radio (NR, NB, Notch, ATT, preamplificador, AGC, compresor, squelch, ALC), bandas, paso y memorias, el [panadaptador de la radio](ES-Panadaptador), informe de problemas y aviso de versión nueva. Ver [Radio, split y potencia](ES-Radio-split-y-potencia) y [Ventana principal](ES-Ventana-principal).
 - Desde la 0.3.1: [acceso desde el navegador](ES-Acceso-desde-el-navegador) de teléfonos, tabletas y PC, con la página «Trova il server» (encontrar el servidor).
 - Desde la 0.3.2: actualizaciones automáticas (no para los paquetes .deb, .rpm, Arch y Slackware) y paquetes para Windows ARM, Fedora/openSUSE, Arch, Slackware, AppImage y Alpine: ver [Registros y solución de problemas](ES-Registros-y-solución-de-problemas).
+- Desde la 0.6: interfaz en 38 idiomas, concursos desde el cliente con N1MM+ (CAT Kenwood y WinKeyer emulados), banda ancha opcional, QSO en la base de datos de QLog, acoplador de antena y filtro desde el cliente, **rotores de antena de la estación remota**: ver [Novedades de la 0.6](ES-Novedades-de-la-0.6).
 - Desde la 0.4.0: .NET 10, actualizaciones firmadas por el autor, Flatpak para Linux, Homebrew (Mac) y winget (Windows).
 - Desde la 0.3.9: decodificación CW con la red neuronal DeepCW, cascada CW al estilo SkyRoof (VE3NEA) con contraste y paletas, menos RAM y sin CPU desperdiciada en la búsqueda del router.
 - Desde la 0.3.8: conexión cifrada (TLS) con los brokers MQTT con vuelta automática al puerto 1883, claves efímeras en cada sesión (secreto futuro) y límite a todos los intentos de código.
@@ -40,6 +41,7 @@ Antes de actualizar uno de los dos PC, mira las [Versiones compatibles](ES-Versi
 ## Páginas
 
 - [Videocurso](ES-Videocurso)
+- [Novedades de la 0.6](ES-Novedades-de-la-0.6)
 - [Novedades de la 0.4.0](ES-Novedades-de-la-0.4.0)
 - [Novedades de la 0.3.9](ES-Novedades-de-la-0.3.9)
 - [Novedades de la 0.3.7](ES-Novedades-de-la-0.3.7)

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nouveautés de la 0.6 (0.6.0 – 0.6.5) – IP-TRX-CTRL Wiki · IC8TEM'S SOFTWARE FARM</title>
+<meta name="description" content="IP-TRX-CTRL Wiki: Nouveautés de la 0.6 (0.6.0 – 0.6.5)">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.6.html">
+<meta property="og:title" content="Nouveautés de la 0.6 (0.6.0 – 0.6.5) – IP-TRX-CTRL Wiki">
+<meta property="og:image" content="https://ic8tem.github.io/assets/og.jpg">
+<link rel="alternate" hreflang="it" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/IT-Funzioni-nuove-della-0.6.html">
+<link rel="alternate" hreflang="en" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/EN-New-in-0.6.html">
+<link rel="alternate" hreflang="fr" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/FR-Nouveautes-de-la-0.6.html">
+<link rel="alternate" hreflang="de" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/DE-Neu-in-0.6.html">
+<link rel="alternate" hreflang="es" href="https://ic8tem.github.io/wiki/ip-trx-ctrl/ES-Novedades-de-la-0.6.html">
+<script src="../../assets/tema.js?v=1"></script>
+<link rel="stylesheet" href="../../assets/fonts/plex.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=18">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../fr/">IC8TEM'S <span>SOFTWARE FARM</span></a>
+  <nav>
+    <a href="../../fr/#news">Nouveautés</a>
+    <a href="../../fr/#programmi">Logiciels</a>
+    <a href="../../fr/#download">Download</a>
+    <a href="../../fr/#video">Vidéos</a>
+    <a href="../../fr/#contatti">Contacts</a>
+  </nav>
+  <select class="langsel temasel" aria-label="Couleurs" title="Couleurs"><option value="notte">Nuit</option><option value="nero">Noir</option><option value="blu">Bleu</option><option value="verde">Vert</option><option value="viola">Violet</option><option value="chiaro">Clair</option></select>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value"><option value="IT-Funzioni-nuove-della-0.6.html">Italiano</option><option value="EN-New-in-0.6.html">English</option><option value="FR-Nouveautes-de-la-0.6.html" selected>Français</option><option value="DE-Neu-in-0.6.html">Deutsch</option><option value="ES-Novedades-de-la-0.6.html">Español</option></select>
+</div></header>
+<main class="wrap">
+  <div class="crumbs"><a href="../../fr/">Accueil</a> › <a href="../../fr/#programmi">Logiciels</a> › <a href="../../fr/programs/ip-trx-ctrl.html">IP-TRX-CTRL</a> › <a href="index.html">Wiki</a></div>
+  <div class="wiki">
+    <article class="md">
+<h1 id="nouveautés-de-la-06-060--065">Nouveautés de la 0.6 (0.6.0 – 0.6.5)</h1>
+<p>Les 0.6.x sont des <strong>pré-versions</strong> : on les télécharge depuis la <a href="https://github.com/ic8tem/IP-TRX-CTRL/releases">page des versions</a>, mais la mise à jour automatique ne les installe pas tant qu'elles ne deviennent pas des versions normales. Le protocole reste le 3 : elles fonctionnent avec les 0.3.x, 0.4.x et 0.5.x.</p>
+<h2 id="langues-060-061">Langues (0.6.0, 0.6.1)</h2>
+<p>L'interface est en <strong>38 langues</strong>, slovène compris ; on la choisit dans les Réglages. Merci à KR4RLU Robert pour la relecture de l'anglais.</p>
+<h2 id="concours-depuis-le-client-avec-n1mm-060">Concours depuis le client avec N1MM+ (0.6.0)</h2>
+<ul>
+<li><strong>CAT Kenwood pour les logiciels de log.</strong> Le client montre un poste Kenwood (TS-2000, TS-480 ou TS-590SG) sur un port virtuel (com0com sous Windows, « virtuel » sous Linux et Mac).
+<ul>
+<li>Fréquence, mode, split, PTT et CW vont au poste distant.</li>
+<li>Le changement de VFO est refusé pendant l'émission.</li>
+</ul>
+</li>
+<li><strong>WinKeyer émulé.</strong> La CW de N1MM+, DXLog ou Win-Test sort du poste distant.</li>
+<li>S55OO Goran l'a essayé : cela fonctionne.</li>
+</ul>
+<h2 id="large-bande-facultative-qso-dans-qlog-060">Large bande facultative, QSO dans QLog (0.6.0)</h2>
+<ul>
+<li>Avec une liaison stable, le panadapter arrive aussi ; sur une ligne instable, il ne reste que les commandes et l'audio dans le casque.</li>
+<li>Chaque QSO peut aller directement dans <code>qlog.db</code>.</li>
+</ul>
+<h2 id="boîte-daccord-et-filtre-063-064">Boîte d'accord et filtre (0.6.3, 0.6.4)</h2>
+<ul>
+<li><strong>ATU</strong>, <strong>TUNE</strong> (avec les mêmes règles que le PTT) et <strong>FIL</strong> (filtre de 50 Hz à 9 kHz).</li>
+<li>Depuis la 0.6.4, l'accord ne bloque plus l'émission distante et ne déclenche plus la protection ROS.</li>
+<li>Essayé avec un IC-7600.</li>
+</ul>
+<h2 id="rotors-dantenne-de-la-station-distante-065">Rotors d'antenne de la station distante (0.6.5)</h2>
+<p>IP-TRX-CTRL parle au logiciel du rotor sur le PC du poste (<strong>YA-ROT</strong>, PstRotator, Node-RED…), qui garde les secteurs interdits et l'arrêt de sécurité.</p>
+<p><strong>Sur le serveur</strong>, jusqu'à 4 rotors, un par ligne, au format <code>nom; type; hôte:port; décalage; couleur</code> :</p>
+<ul>
+<li><code>rotctld</code> : YA-ROT serveur (4533, 4534, 4535, 4536) ou rotctld de Hamlib ;</li>
+<li><code>pst</code> : UDP compatible PstRotator.</li>
+</ul>
+<p><strong>Sur le client :</strong></p>
+<ul>
+<li><strong>Onglet « Rotors »</strong>, avec « Tourner » et « STOP » pour chaque rotor et « Tourner tous ».</li>
+<li><strong>Émulation PstRotator</strong> (UDP 12000/12001) et <strong>N1MM</strong> (UDP 12040), pour que N1MM+, YA-CONTEST ou Win-Test tournent l'antenne distante.</li>
+</ul>
+<p>Remerciements : IV3FSG Elvira, KR4RLU Robert, S55OO Goran.</p>
+
+      <p class="wiki-gh"><a href="https://github.com/ic8tem/IP-TRX-CTRL/wiki/FR-Nouveaut%C3%A9s-de-la-0.6">GitHub Wiki ↗</a></p>
+    </article>
+    <aside class="wiki-nav" aria-label="IP-TRX-CTRL Wiki"><strong>IP-TRX-CTRL Wiki</strong><ul><li><a href="index.html" lang="en">IP-TRX-CTRL</a></li><li><a href="Francais.html">IP-TRX-CTRL</a></li><li><a href="FR-Cours-video.html">Cours vidéo</a></li><li><a href="FR-Modes-numeriques-et-pedale.html">Modes numériques, pédale PTT et manipulateur CW</a></li><li><a href="FR-Ports-et-liaison.html">Ports et liaison</a></li><li><a href="FR-Panadapter.html">Panadapter de la radio</a></li><li><a href="FR-Radio-split-et-puissance.html">Radio, split et puissance</a></li><li><a href="FR-Fenetre-principale.html">Fenêtre principale</a></li><li><a href="FR-Acces-depuis-le-navigateur.html">Accès depuis le navigateur</a></li><li><a href="FR-Journaux-et-resolution-des-problemes.html">Journaux et résolution des problèmes</a></li><li><a href="FR-Nouveautes-de-la-0.6.html" aria-current=page>Nouveautés de la 0.6 (0.6.0 – 0.6.5)</a></li><li><a href="FR-Nouveautes-de-la-0.3.7.html">Nouveautés de la 0.3.7</a></li><li><a href="FR-Nouveautes-de-la-0.3.6.html">Nouveautés de la 0.3.6</a></li><li><a href="FR-Themes-de-couleur.html">Thèmes de couleur</a></li><li><a href="FR-Versions-compatibles.html">Versions compatibles</a></li><li><a href="FR-Nouveautes-de-la-0.4.0.html">Nouveautés de la 0.4.0</a></li><li><a href="FR-Nouveautes-de-la-0.3.9.html">Nouveautés de la 0.3.9</a></li><li><a href="FR-Appairage-et-MQTT.html">Appairage et rendez-vous via MQTT</a></li><li><a href="FR-Audio-et-cartes-son-du-serveur.html">Audio et cartes son du serveur</a></li><li><a href="FR-Keyer-messages-WAV-et-macros-CW.html">Keyer : messages WAV et macros CW</a></li><li><a href="FR-Mode-CW.html">Mode CW</a></li><li><a href="FR-Connexion-TCI.html">Connexion TCI</a></li><li><a href="FR-Plateformes-et-compilation.html">Plateformes et compilation</a></li><li><a href="FR-Licences.html">Licences des composants tiers</a></li></ul></aside>
+  </div>
+</main>
+<footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Groupe Facebook</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../fr/privacy.html">Confidentialité et cookies</a><button type="button" class="cambia-consenso">Modifier votre choix sur les cookies</button></p>
+<section class="consenso" id="consenso" aria-labelledby="consenso-t" tabindex="-1" hidden><div class="testo"><strong id="consenso-t">Puis-je compter les visites ?</strong><p>Avec les cookies de Google Analytics, je vois de quels pays viennent les visites et quels programmes sont téléchargés. Je ne les active que si vous acceptez. Si vous refusez, le site et les téléchargements fonctionnent de la même façon. <a href="../../fr/privacy.html">Confidentialité et cookies</a></p></div><div class="scelte"><button type="button" id="consenso-no">Refuser</button><button type="button" id="consenso-si">Accepter</button></div></section>
+<script src="../../assets/consenso.js?v=1"></script></div></footer>
+</body>
+</html>

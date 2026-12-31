@@ -78,6 +78,14 @@
 <td>È il limite dei <a href="Primo-collegamento.html#collegamenti-inattivi">collegamenti inattivi</a>, che conta solo con la finestra nascosta; si cambia in Impostazioni.</td>
 </tr>
 <tr>
+<td><strong>Disconnetti</strong> non chiude e il riquadro «comandato da» resta</td>
+<td>Dalla 0.7.6 la sessione si chiude al massimo in 8 s e, con il servizio, il riquadro rimasto senza collegamento sparisce dopo il controllo con il servizio: vedi <a href="Servizio-di-Windows.html#disconnetti-con-il-servizio">Servizio di Windows</a>. Prima bisognava riavviare il servizio o il PC.</td>
+</tr>
+<tr>
+<td>«l'altro PC non risponde più da 90 s»</td>
+<td>Dall'altro PC non arrivava più niente, nemmeno i controlli ogni 2 s: il collegamento è stato chiuso come caduto (dalla 0.7.6); il visore si ricollega da solo.</td>
+</tr>
+<tr>
 <td>«Uscita audio non disponibile» / BadDeviceId</td>
 <td>Sul tuo PC non c'è un'uscita audio attiva (casse o cuffie scollegate o disattivate). L'audio riparte da solo appena ne colleghi una.</td>
 </tr>
@@ -221,6 +229,26 @@
 <tr>
 <td>«INGRESSO …»</td>
 <td>Mouse e tastiera: comandi arrivati ma non eseguiti, puntatore fermo, solo visione</td>
+</tr>
+<tr>
+<td>«SESSIONE «Disconnetti» premuto su questo PC: lo chiedo al servizio di Windows» e «SERVIZIO «Disconnetti» premuto nel programma dell'utente…»</td>
+<td><strong>Disconnetti</strong> premuto con il servizio, e il servizio che lo riceve (dalla 0.7.6)</td>
+</tr>
+<tr>
+<td>«SESSIONE chiusura con …: la pulizia non è finita in 8 s, chiudo lo stesso»</td>
+<td>Alla chiusura qualcosa si era bloccato (spesso il processo di sistema): la sessione è chiusa lo stesso</td>
+</tr>
+<tr>
+<td>«SESSIONE … non manda più niente da … s: la chiudo come caduta»</td>
+<td>Dall'altro PC non arrivava più niente da 90 s</td>
+</tr>
+<tr>
+<td>«AIUTO il processo di sistema non risponde (…)», «AIUTO processo di sistema appeso (pid …) chiuso…»</td>
+<td>Il processo che cattura lo schermo e muove il mouse si era bloccato; riparte da solo</td>
+</tr>
+<tr>
+<td>«SERVIZIO nessun collegamento in arrivo in corso: tolgo il riquadro «comandato da» rimasto aperto»</td>
+<td>Riquadro rimasto senza sessione, tolto dopo il controllo con il servizio</td>
 </tr>
 </tbody>
 </table></div>
