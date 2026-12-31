@@ -33,7 +33,7 @@
   <div class="wiki">
     <article class="md">
 <p><strong>Italiano</strong> · <a href="Optimizations.html">English</a></p>
-<p>NBMODES-IC8TEM è pensato anche per PC vecchi: Windows 7, 4 GB di RAM, 2 core. Queste sono le ottimizzazioni misurate dalla 1.9.0 alla 1.14.0.</p>
+<p>NBMODES-IC8TEM è pensato anche per PC vecchi: Windows 7, 4 GB di RAM, 2 core. Queste sono le ottimizzazioni misurate dalla 1.9.0 alla 1.18.0.</p>
 <h2 id="cpu">CPU</h2>
 <div class="tab"><table>
 <thead>
@@ -86,7 +86,7 @@
 </tr>
 <tr>
 <td>1.13.0</td>
-<td>Decodium spento da solo se non contribuisce</td>
+<td>Decodium spento da solo se non contribuisce (tolto nella 1.14.0)</td>
 <td>−95% del suo tempo, 0,2% di righe perse</td>
 </tr>
 <tr>
@@ -103,6 +103,31 @@
 <td>1.14.0</td>
 <td>Decoder FT8 con 2 thread, stesse righe trovate</td>
 <td>4,78 → 1,88 s (−61%)</td>
+</tr>
+<tr>
+<td>1.17.0</td>
+<td>Preparazione del motore MSHV, con la finestra ferma</td>
+<td>405 → 9 ms</td>
+</tr>
+<tr>
+<td>1.17.0</td>
+<td>Motore MSHV in FT8, stesse righe trovate</td>
+<td>−3,7% di CPU</td>
+</tr>
+<tr>
+<td>1.17.0</td>
+<td>Decoder FT8 a un thread, stesse righe trovate</td>
+<td>−1,4% di CPU</td>
+</tr>
+<tr>
+<td>1.18.0</td>
+<td>Salvataggio di CALL3.TXT ogni ora (1,3 milioni di righe)</td>
+<td>3,5-3,9 → 0,28 s</td>
+</tr>
+<tr>
+<td>1.18.0</td>
+<td>Misure della scheda comandi, prima rifatte a ogni inizio e fine TX</td>
+<td>circa 93 ms → fatte una volta e ricordate</td>
 </tr>
 </tbody>
 </table></div>
@@ -140,6 +165,11 @@
 <td>1.13.0</td>
 <td>Ridisegno intero della cascata</td>
 <td>440-960 → 63 ms</td>
+</tr>
+<tr>
+<td>1.17.0</td>
+<td>Riga nuova della cascata disegnata dal processore</td>
+<td>1,00 → 0,48 ms (−52%)</td>
 </tr>
 </tbody>
 </table></div>
@@ -198,16 +228,33 @@
 <td>Aggiornamento di CALL3.TXT, picco</td>
 <td>611 → 187 MB</td>
 </tr>
+<tr>
+<td>1.17.0</td>
+<td>Decoder della fase tardiva in FT8 (impegnata)</td>
+<td>101 → 60 MB</td>
+</tr>
+<tr>
+<td>1.17.0</td>
+<td>Motore MSHV in FT8 (impegnata)</td>
+<td>166 → 158 MB</td>
+</tr>
+<tr>
+<td>1.18.0</td>
+<td>Fase tardiva, 5 minuti dopo aver lasciato FT8 e FT4 (impegnata)</td>
+<td>243 → 190 MB</td>
+</tr>
 </tbody>
 </table></div>
 <p><strong>Caso studio.</strong> PC Windows con processore a 4 core, 8 GB di RAM e grafica integrata Intel UHD Graphics, in FT8. Con la cascata disegnata dalla scheda video il driver perdeva circa 35 MB di memoria a periodo, fino a 5,8 GB impegnati. Lo stesso disegno, su un PC con Intel HD 630, resta stabile. Dalla 1.11.0 NBMODES misura quanto in fretta cresce la memoria: se cresce troppo passa la cascata al processore e, in Automatico, se lo ricorda per 7 giorni.</p>
 <p><strong>Come leggere la tabella</strong></p>
 <ul>
 <li><strong>Le righe non si sommano.</strong> Ognuna è una prova a sé, in condizioni diverse.</li>
+<li><strong>Nella 1.17.0 conta il pezzo, non il totale.</strong> Il programma intero, su 20 periodi FT8 da file, va come prima: 33 s di decodifica e 139 MB impegnati dalla finestra, con le stesse 479 righe. I guadagni della tabella riguardano la cascata e la fase tardiva, misurate da sole.</li>
+<li><strong>Nella 1.18.0 la finestra a riposo va come nella 1.17.0</strong>: 3,8 s di CPU per l'avvio e circa 123 MB impegnati, su due processori. Il decoder FT8, su 70 periodi, usa la stessa CPU (86 s) e trova 2013 righe invece di 2003, senza perderne nessuna.</li>
 <li><strong>Memoria impegnata</strong> è quella che il sistema riserva al programma. Dove è scritto «impegnata», la RAM davvero in uso è rimasta quasi uguale.</li>
 <li><strong>PC di prova.</strong> Le misure sono fatte su un Intel i7-7700, spesso limitato a 2 core e carico di altri lavori: conta il rapporto fra prima e dopo, non il numero in sé. Su un vero PC con Windows 7 e 4 GB non sono ancora state fatte.</li>
 <li><strong>Un costo in più.</strong> Dalla 1.11.0 si decodifica fino a 4000 Hz, con circa l'11% di CPU in più in FT8. Se il PC non ce la fa, NBMODES torna da solo a 3000 Hz.</li>
-<li><strong>Decodium</strong> è solo nei pacchetti per Windows.</li>
+<li><strong>Decodium</strong>: dalla 1.14.0 non è più usato in FT8 e FT4.</li>
 </ul>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/NBMODES-IC8TEM/wiki/Ottimizzazioni">GitHub Wiki ↗</a></p>
