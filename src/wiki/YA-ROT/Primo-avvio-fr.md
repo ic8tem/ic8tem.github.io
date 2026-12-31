@@ -4,7 +4,7 @@
 
 À la première ouverture, YA-ROT demande les données de la station :
 
-1. Saisissez votre **locator** : 6 caractères suffisent, mais vous pouvez en saisir jusqu'à 10 (par exemple `JN70CN83CL`, précision d'environ 20 m). Avec 10 caractères, les directions sont assez précises pour pointer une parabole ; azimut et distance s'affichent au dixième.
+1. Saisissez votre **locator** : 6 caractères suffisent (par exemple `JN70CN`), mais vous pouvez en saisir jusqu'à 10 (précision d'environ 20 m). Avec 10 caractères, les directions sont assez précises pour pointer une parabole ; azimut et distance s'affichent au dixième.
 2. Le programme lit aussitôt l'**altitude du sol** à votre QTH dans le **Copernicus DEM GLO-90** et l'affiche, par exemple «23 m au-dessus du niveau de la mer».
 3. Saisissez la **hauteur de l'antenne au-dessus du sol**. La hauteur au-dessus de la mer (sol plus antenne) sert pour la Lune et les satellites ; la hauteur au-dessus du sol sert pour l'horizon du terrain.
 4. Appuyez sur **Terminé**. Tout se modifie ensuite dans **Paramètres › Station**, où se trouvent aussi le thème et la langue.

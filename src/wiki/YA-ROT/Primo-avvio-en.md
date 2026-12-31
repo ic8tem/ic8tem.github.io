@@ -4,7 +4,7 @@
 
 On first launch YA-ROT asks for your station data:
 
-1. Type your **locator**: 6 characters are enough, but you can type up to 10 (for example `JN70CN83CL`, about 20 m precision). With 10 characters the directions are precise enough to point a dish; azimuth and distance are shown to a tenth.
+1. Type your **locator**: 6 characters are enough (for example `JN70CN`), but you can type up to 10 (about 20 m precision). With 10 characters the directions are precise enough to point a dish; azimuth and distance are shown to a tenth.
 2. The program immediately reads the **ground elevation** at your QTH from the **Copernicus DEM GLO-90** and shows it, for example "23 m above sea level".
 3. Type the antenna **height above ground**. The antenna height above sea level (ground plus antenna) is used for the Moon and satellites; the height above ground is used for the terrain horizon.
 4. Press **Done**. You can change everything later in **Settings › Station**, where you also find the colour theme and the language.

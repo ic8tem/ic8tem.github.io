@@ -9,7 +9,7 @@ La mappa è **azimutale equidistante** e centrata sul tuo locatore. Ogni retta c
 ![Mappa mondiale con la Luna](immagini/02-mappa-mondiale-luna.png)
 
 ## Eccentrica (1.2)
-Con **Eccentrica** il centro della mappa non è più il tuo QTH ma un punto a scelta: per esempio da JN70CN83CL puoi mettere il centro in **JO70CL83CL** e vedere insieme il Mediterraneo, l'Europa centrale e la Scandinavia. Il centro si sceglie:
+Con **Eccentrica** il centro della mappa non è più il tuo QTH ma un punto a scelta: per esempio da JN70CN puoi mettere il centro in **JO70CL** e vedere insieme il Mediterraneo, l'Europa centrale e la Scandinavia. Il centro si sceglie:
 - scrivendo un **locatore** (o un nominativo, cercato nel file dei locatori) e premendo **Vai** o Invio;
 - **trascinando** la mappa con il mouse;
 - con **Su di me** (torna sul QTH) o **Centra sul lobo** (sposta il centro lungo la direzione dell'antenna).

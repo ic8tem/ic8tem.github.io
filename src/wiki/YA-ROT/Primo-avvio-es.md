@@ -4,7 +4,7 @@
 
 La primera vez, YA-ROT pide los datos de la estación:
 
-1. Escribe tu **localizador**: bastan 6 caracteres, pero puedes escribir hasta 10 (por ejemplo `JN70CN83CL`, unos 20 m de precisión). Con 10 caracteres las direcciones son lo bastante precisas para apuntar una parábola; azimut y distancia se muestran a la décima.
+1. Escribe tu **localizador**: bastan 6 caracteres (por ejemplo `JN70CN`), pero puedes escribir hasta 10 (unos 20 m de precisión). Con 10 caracteres las direcciones son lo bastante precisas para apuntar una parábola; azimut y distancia se muestran a la décima.
 2. El programa lee enseguida la **cota del suelo** en tu QTH del **Copernicus DEM GLO-90** y la muestra, por ejemplo «23 m sobre el nivel del mar».
 3. Escribe la **altura de la antena sobre el suelo**. La altura sobre el mar (suelo más antena) sirve para la Luna y los satélites; la altura sobre el suelo, para el horizonte del terreno.
 4. Pulsa **Hecho**. Todo se cambia después en **Ajustes › Estación**, donde también están el tema y el idioma.
