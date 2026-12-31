@@ -59,6 +59,7 @@ Kļūdas, labāki dati, tulkojumi: ccerrotta@gmail.com · ic8tem@gmail.com · ww
 
 Versijas pirms 1.0 sauc par beta versijām.
 
+- 1.9.24 - EME budžets: reālā efektivitāte pēc izmērītā Saules trokšņa. Ievadi Saules Y (un, ja ir, Zemes Y), un YAEC ar dienas NOAA plūsmu aprēķina G/T, Tsys, pastiprinājumu un šķīvja reālo efektivitāti.
 - 1.9.23 - Rokasgrāmatas arī slovēņu valodā (38 pilnas valodas); logs atceras izmēru, novietojumu, maksimizēto stāvokli un monitoru un, ja neietilpst ekrānā, samazinās un atgriežas tajā; lodziņš PASLIKTINĀJUMS ar vienmēr redzamu min un max un atjauninātu nosaukumu palīdzībā; tehniskā rokasgrāmata atjaunināta par programmā iebūvētajām rokasgrāmatām.
 - 1.9.22 - GitHub un Ko-fi pogas augšējā joslā.
 - 1.9.21 - Jauna valoda – slovēņu (kopā 38).

@@ -37,5 +37,6 @@ Prosistel-Steuergeräte lesen und akzeptieren immer 0…359° und wählen die Um
 
 ![Parametri del controllore Prosistel](immagini/34-parametri-prosistel.png)
 ![Più rotori](immagini/30-piu-rotori.png)
+![Avviso di vento forte](immagini/36-vento-forte.png)
 
 [[Home|Home-de]] · 🇮🇹 [[Italiano|Rotori]]

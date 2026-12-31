@@ -59,6 +59,7 @@ Erros, dados melhores, traduções: ccerrotta@gmail.com · ic8tem@gmail.com · w
 
 As versões anteriores à 1.0 chamam-se beta.
 
+- 1.9.24 - Balanço EME: eficiência real a partir do ruído solar medido. Introduza Y Sol (e, se tiver, Y terra) e o YAEC obtém G/T, Tsys, ganho e eficiência real da parabólica com o fluxo NOAA do dia.
 - 1.9.23 - Manuais também em esloveno (38 línguas completas); a janela lembra tamanho, posição, estado maximizado e monitor e, se não couber no ecrã, reduz-se e volta para dentro; quadro DEGRADAÇÃO com mín. e máx. sempre visíveis e nome atualizado na Ajuda; manual técnico atualizado sobre os manuais dentro do programa.
 - 1.9.22 - Botões GitHub e Ko-fi na barra superior.
 - 1.9.21 - Nova língua: esloveno (38 no total).

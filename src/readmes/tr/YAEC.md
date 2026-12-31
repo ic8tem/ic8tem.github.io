@@ -59,6 +59,7 @@ Hatalar, daha iyi veriler, çeviriler: ccerrotta@gmail.com · ic8tem@gmail.com �
 
 1.0'dan önceki sürümlere beta denir.
 
+- 1.9.24 - EME bütçesi: ölçülen Güneş gürültüsünden gerçek verim. Güneş Y (varsa Yer Y) girin, YAEC günün NOAA akısıyla G/T, Tsys, kazanç ve çanağın gerçek verimini hesaplar.
 - 1.9.23 - Kılavuzlar artık Slovence de (38 dil eksiksiz); pencere boyutunu, konumunu, ekranı kaplama durumunu ve monitörü hatırlar, ekrana sığmazsa küçülüp ekranın içine döner; BOZULMA kutusunda min ve maks her zaman görünür, Yardım'daki adı güncellendi; teknik kılavuz, program içindeki kılavuzlar konusunda güncellendi.
 - 1.9.22 - Üst çubukta GitHub ve Ko-fi düğmeleri.
 - 1.9.21 - Yeni dil: Slovence (toplam 38).

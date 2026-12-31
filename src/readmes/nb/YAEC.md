@@ -59,6 +59,7 @@ Feil, bedre data, oversettelser: ccerrotta@gmail.com · ic8tem@gmail.com · www.
 
 Versjoner før 1.0 kalles beta.
 
+- 1.9.24 - EME-budsjett: reell virkningsgrad fra målt solstøy. Skriv inn Sol-Y (og, om du har den, Bakke-Y), så finner YAEC G/T, Tsys, forsterkning og parabolens reelle virkningsgrad med dagens NOAA-fluks.
 - 1.9.23 - Håndbøker også på slovensk (38 komplette språk); vinduet husker størrelse, posisjon, maksimert tilstand og skjerm og krymper og flyttes tilbake hvis det ikke får plass; feltet DEGRADERING med min og maks alltid synlig og navnet oppdatert i hjelpen; teknisk håndbok oppdatert om håndbøkene i programmet.
 - 1.9.22 - Knapper for GitHub og Ko-fi i den øverste linjen.
 - 1.9.21 - Nytt språk: slovensk (38 i alt).

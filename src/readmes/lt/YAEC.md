@@ -59,6 +59,7 @@ Klaidos, geresni duomenys, vertimai: ccerrotta@gmail.com · ic8tem@gmail.com · 
 
 Versijos iki 1.0 vadinamos beta.
 
+- 1.9.24 - EME biudžetas: tikrasis naudingumas iš išmatuoto Saulės triukšmo. Įveskite Saulės Y (ir, jei turite, Žemės Y), o YAEC pagal dienos NOAA srautą apskaičiuos G/T, Tsys, stiprinimą ir tikrąjį lėkštės naudingumą.
 - 1.9.23 - Vadovai ir slovėnų kalba (38 pilnos kalbos); langas įsimena dydį, padėtį, išdidintą būseną ir monitorių, o netilpdamas ekrane sumažėja ir grįžta į jį; langelyje PABLOGĖJIMAS min ir maks visada matomi, pavadinimas pagalboje atnaujintas; techninis vadovas atnaujintas apie programoje esančius vadovus.
 - 1.9.22 - GitHub ir Ko-fi mygtukai viršutinėje juostoje.
 - 1.9.21 - Nauja kalba – slovėnų (iš viso 38).

@@ -59,6 +59,7 @@ Vead, paremad andmed, tõlked: ccerrotta@gmail.com · ic8tem@gmail.com · www.qr
 
 Versioone enne 1.0 nimetatakse beetaks.
 
+- 1.9.24 - EME eelarve: tegelik kasutegur mõõdetud päikesemürast. Sisesta Päikese Y (ja olemasolul Maa Y) ning YAEC leiab päeva NOAA voo abil G/T, Tsys, võimenduse ja peegli tegeliku kasuteguri.
 - 1.9.23 - Juhendid ka sloveeni keeles (38 täielikku keelt); aken jätab meelde suuruse, asukoha, maksimeeritud oleku ja monitori ning kui see ekraanile ei mahu, väheneb ja naaseb ekraanile; kast HALVENEMINE, kus min ja max on alati nähtaval ning nimi abis uuendatud; tehniline juhend uuendatud programmi sisseehitatud juhendite osas.
 - 1.9.22 - GitHubi ja Ko-fi nupud ülemisel ribal.
 - 1.9.21 - Uus keel: sloveeni (kokku 38).

@@ -59,6 +59,7 @@ Fel, bättre data, översättningar: ccerrotta@gmail.com · ic8tem@gmail.com · 
 
 Versioner före 1.0 kallas beta.
 
+- 1.9.24 - EME-budget: verklig verkningsgrad ur uppmätt solbrus. Ange Sol-Y (och, om du har den, Mark-Y) så räknar YAEC fram G/T, Tsys, förstärkning och parabolens verkliga verkningsgrad med dagens NOAA-flöde.
 - 1.9.23 - Handböcker även på slovenska (38 kompletta språk); fönstret minns storlek, position, maximerat läge och skärm och krymper och flyttas tillbaka om det inte får plats; rutan FÖRSÄMRING med min och max alltid synliga och namnet uppdaterat i hjälpen; teknisk handbok uppdaterad om handböckerna i programmet.
 - 1.9.22 - Knappar för GitHub och Ko-fi i det övre fältet.
 - 1.9.21 - Nytt språk: slovenska (38 totalt).

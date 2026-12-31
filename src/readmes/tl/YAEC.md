@@ -59,6 +59,7 @@ Mga mali, mas mahusay na datos, mga salin: ccerrotta@gmail.com · ic8tem@gmail.c
 
 Beta ang tawag sa mga bersyon bago ang 1.0.
 
+- 1.9.24 - EME budget: tunay na efficiency mula sa nasukat na ingay ng Araw. Ilagay ang Y Araw (at, kung mayroon, Y lupa) at kinukuwenta ng YAEC ang G/T, Tsys, gain at tunay na efficiency ng dish gamit ang NOAA flux ng araw na iyon.
 - 1.9.23 - Mga manwal na rin sa Slovenian (38 kumpletong wika); naaalala ng window ang laki, posisyon, naka-maximize na estado at monitor, at kung hindi kasya sa screen, lumiliit at bumabalik sa loob; kahon ng PAGHINA na laging kita ang min at max at na-update ang pangalan sa Tulong; na-update ang teknikal na manwal tungkol sa mga manwal sa loob ng programa.
 - 1.9.22 - Mga button ng GitHub at Ko-fi sa itaas na bar.
 - 1.9.21 - Bagong wika: Slovenian (38 lahat).

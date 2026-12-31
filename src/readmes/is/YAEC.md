@@ -59,6 +59,7 @@ Villur, betri gögn, þýðingar: ccerrotta@gmail.com · ic8tem@gmail.com · www
 
 Útgáfur á undan 1.0 kallast beta.
 
+- 1.9.24 - EME-áætlun: raunnýtni út frá mældu sólarsuði. Sláðu inn Sólar-Y (og Jarðar-Y ef til er) og YAEC reiknar G/T, Tsys, mögnun og raunnýtni disksins með NOAA-flæði dagsins.
 - 1.9.23 - Handbækur einnig á slóvensku (38 fullbúin tungumál); glugginn man stærð, staðsetningu, hámörkun og skjá og minnkar og færist aftur inn ef hann kemst ekki fyrir á skjánum; reiturinn RÝRNUN með lágmark og hámark alltaf sýnileg og heitið uppfært í hjálpinni; tæknihandbók uppfærð um handbækurnar í forritinu.
 - 1.9.22 - Hnappar fyrir GitHub og Ko-fi í efstu stikunni.
 - 1.9.21 - Nýtt tungumál: slóvenska (38 alls).

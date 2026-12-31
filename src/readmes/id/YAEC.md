@@ -59,6 +59,7 @@ Kesalahan, data yang lebih baik, terjemahan: ccerrotta@gmail.com · ic8tem@gmail
 
 Versi sebelum 1.0 disebut beta.
 
+- 1.9.24 - Anggaran EME: efisiensi nyata dari derau Matahari terukur. Masukkan Y Matahari (dan, bila ada, Y tanah) dan YAEC menghitung G/T, Tsys, gain dan efisiensi nyata parabola dengan fluks NOAA hari itu.
 - 1.9.23 - Manual kini juga dalam bahasa Slovenia (38 bahasa lengkap); jendela mengingat ukuran, posisi, status maksimal, dan monitor, dan jika tidak muat di layar akan mengecil dan kembali ke dalam; kotak DEGRADASI dengan min dan maks selalu terlihat serta nama yang diperbarui di Bantuan; manual teknis diperbarui tentang manual di dalam program.
 - 1.9.22 - Tombol GitHub dan Ko-fi di bilah atas.
 - 1.9.21 - Bahasa baru: Slovenia (total 38).

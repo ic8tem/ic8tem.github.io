@@ -192,6 +192,7 @@
 <h2 id="velocità">Velocità</h2>
 <p>Con il GS-232B YA-ROT sceglie da sé la velocità: lenta (X1) per gli spostamenti sotto i 20°, veloce (X4) per i grandi giri. Per tutti i rotori che leggono la posizione mostra la velocità misurata e il tempo d'arrivo.</p>
 <h2 id="rampa-a-tratti-dalla-11">Rampa a tratti (dalla 1.1)</h2>
+<p>Grazie a Matteo IW5DHN per la richiesta della rampa con valori personalizzabili alla partenza e all'arrivo.</p>
 <p>In Impostazioni › Rotore, <strong>«Rampa: partenza e arrivo dolci»</strong>: fermo → partenza 1 → partenza 2 → scorrimento al 100% → arrivo 2 → arrivo 1 → stop. Per ogni tratto si scrivono i secondi e la velocità in percentuale (per esempio partenza 1: 1 s al 50%, partenza 2: 1 s al 75%, arrivo 2: 2 s al 75%, arrivo 1: 1 s al 50%). I secondi dell'arrivo si contano sulla velocità piena, che YA-ROT misura e ricorda.</p>
 <div class="tab"><table>
 <thead>
@@ -230,6 +231,26 @@
 <li>Con più rotori, i comandi «a tutti» muovono solo quelli della banda in uso.</li>
 </ul>
 <p>È diverso da «Solo su queste bande» dei programmi FT8 (Altri programmi), che decide se seguire o no un programma: queste sono le bande di ciascun rotore.</p>
+<h2 id="rotore-fermo-lontano-dal-bersaglio-dalla-14">Rotore fermo lontano dal bersaglio (dalla 1.4)</h2>
+<p>In Impostazioni › Memorie e altro › <strong>Sicurezza della rotazione</strong>, «Prima dello STOP ripeti il comando (volte)», di serie 2: se dopo un comando il rotore resta fermo per i secondi indicati a più di 5° dal bersaglio (oppure è andato oltre), YA-ROT rimanda il comando; solo dopo l'ultimo tentativo arrivano lo STOP di sicurezza e l'allarme. Se si ferma a 5° o meno, YA-ROT lo considera arrivato: molti controllori hanno una loro tolleranza di qualche grado.</p>
+<h2 id="parcheggio-e-vento-forte-dalla-14">Parcheggio e vento forte (dalla 1.4)</h2>
+<p><strong>Parcheggio</strong>: in Impostazioni › Rotore, «Posizione di parcheggio» è un azimut qualsiasi; il pulsante <strong>Dove punta ora</strong> mette quello attuale. Vale per i pulsanti Park, il parcheggio automatico, la chiusura di YA-ROT e l'avviso di vento.</p>
+<p><strong>Vento forte</strong>: in Impostazioni › Memorie e altro › <strong>Vento forte</strong>, «Controlla il vento». Dal locatore della stazione YA-ROT chiede a Open-Meteo (gratuito, senza chiave) il vento attuale e quello delle prossime ore, ogni tanti minuti.</p>
+<ul>
+<li><strong>Avvisa e proponi il parcheggio sopra</strong>: la velocità minima, in km/h, mi/h o nodi; si contano le raffiche o il vento medio.</li>
+<li>Sopra la soglia si apre l'avviso: bussola con la freccia del vento (la direzione <strong>da cui</strong> arriva) e tre scelte, ognuna con la direzione d'arrivo e i gradi che il rotore deve girare:
+<ul>
+<li><strong>Boom allineato al vento</strong>: antenna verso il vento o 180° oltre;</li>
+<li><strong>Boom al vento</strong>: antenna a 90° o 270° dal vento;</li>
+<li><strong>Parcheggio</strong>: l'azimut scelto.
+Per le prime due YA-ROT prende sempre la direzione con meno gradi da girare, fine corsa e overlap compresi.</li>
+</ul>
+</li>
+<li><strong>Tolleranza della direzione</strong>: dopo una risposta, se il vento cambia direzione entro questi gradi non si muove nulla; oltre, l'avviso si ripete. Con «Avvisa di nuovo se il vento sale ancora di…» si ripete anche se il vento rinforza. Sotto l'85% della soglia si ricomincia da capo.</li>
+<li><strong>Ricordamelo tra 30 min</strong>, <strong>Non ora</strong> (non chiede più finché il vento non cambia), <strong>Gira sulla scelta</strong>; con l'opzione apposita, se nessuno risponde entro 5 minuti YA-ROT gira da solo sulla proposta di serie.</li>
+<li><strong>Prova l'avviso</strong> apre l'avviso subito, con l'ultima lettura o con dati di prova.</li>
+</ul>
+<p><img loading="lazy" src="immagini/36-vento-forte.png" alt="Avviso di vento forte"></p>
 
       <p class="wiki-gh"><a href="https://github.com/ic8tem/YA-ROT/wiki/Rotori">GitHub Wiki ↗</a></p>
     </article>

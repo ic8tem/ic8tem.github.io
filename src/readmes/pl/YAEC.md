@@ -59,6 +59,7 @@ Błędy, lepsze dane, tłumaczenia: ccerrotta@gmail.com · ic8tem@gmail.com · w
 
 Wersje wcześniejsze niż 1.0 nazywają się beta.
 
+- 1.9.24 - Bilans EME: rzeczywista sprawność z zmierzonego szumu Słońca. Wpisz Y Słońca (i, jeśli masz, Y ziemi), a YAEC wyznaczy G/T, Tsys, zysk i rzeczywistą sprawność czaszy na podstawie dziennego strumienia NOAA.
 - 1.9.23 - Podręczniki także po słoweńsku (38 kompletnych języków); okno pamięta rozmiar, położenie, stan maksymalizacji i monitor, a gdy nie mieści się na ekranie, zmniejsza się i wraca na ekran; ramka DEGRADACJA z zawsze widocznym min i maks oraz zaktualizowaną nazwą w Pomocy; podręcznik techniczny zaktualizowany w części o podręcznikach w programie.
 - 1.9.22 - Przyciski GitHub i Ko-fi na górnym pasku.
 - 1.9.21 - Nowy język: słoweński (łącznie 38).

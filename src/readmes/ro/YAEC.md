@@ -59,6 +59,7 @@ Erori, date mai bune, traduceri: ccerrotta@gmail.com · ic8tem@gmail.com · www.
 
 Versiunile anterioare lui 1.0 se numesc beta.
 
+- 1.9.24 - Buget EME: eficiența reală din zgomotul solar măsurat. Introdu Y Soare (și, dacă îl ai, Y sol) iar YAEC calculează G/T, Tsys, câștigul și eficiența reală a parabolei cu fluxul NOAA al zilei.
 - 1.9.23 - Manuale și în slovenă (38 de limbi complete); fereastra își amintește dimensiunea, poziția, starea maximizată și monitorul și, dacă nu încape pe ecran, se micșorează și revine în interior; caseta DEGRADARE cu min și max mereu vizibile și numele actualizat în Ajutor; manualul tehnic actualizat privind manualele din program.
 - 1.9.22 - Butoane GitHub și Ko-fi în bara de sus.
 - 1.9.21 - Limbă nouă: slovena (38 în total).

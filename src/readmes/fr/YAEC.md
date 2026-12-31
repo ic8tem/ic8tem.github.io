@@ -59,6 +59,7 @@ Erreurs, meilleures données, traductions : ccerrotta@gmail.com · ic8tem@gmail.
 
 Les versions antérieures à la 1.0 sont appelées bêta.
 
+- 1.9.24 - Bilan EME : efficacité réelle d'après le bruit solaire mesuré. Saisissez Y Soleil (et, si vous l'avez, Y sol) et YAEC en déduit G/T, Tsys, gain et efficacité réelle de la parabole avec le flux NOAA du jour.
 - 1.9.23 - Manuels aussi en slovène (38 langues complètes) ; la fenêtre mémorise sa taille, sa position, l'état agrandi et l'écran et, si elle ne tient pas à l'écran, se réduit et y revient ; cadre DÉGRADATION avec min et max toujours visibles et nom mis à jour dans l'Aide ; manuel technique mis à jour sur les manuels intégrés au programme.
 - 1.9.22 - Boutons GitHub et Ko-fi dans la barre du haut.
 - 1.9.21 - Nouvelle langue : slovène (38 au total).

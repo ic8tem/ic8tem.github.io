@@ -59,6 +59,7 @@ Chyby, lepšie údaje, preklady: ccerrotta@gmail.com · ic8tem@gmail.com · www.
 
 Verzie pred 1.0 sa nazývajú beta.
 
+- 1.9.24 - Rozpočet EME: skutočná účinnosť zo zmeraného slnečného šumu. Zadajte Y Slnka (a ak máte, Y zeme) a YAEC z denného toku NOAA určí G/T, Tsys, zisk a skutočnú účinnosť paraboly.
 - 1.9.23 - Príručky aj v slovinčine (38 úplných jazykov); okno si pamätá veľkosť, polohu, maximalizáciu a monitor, a keď sa nezmestí na obrazovku, zmenší sa a vráti sa na ňu; rámček DEGRADÁCIA so stále viditeľným min a max a aktualizovaným názvom v nápovede; technická príručka aktualizovaná o príručkách v programe.
 - 1.9.22 - Tlačidlá GitHub a Ko-fi v hornej lište.
 - 1.9.21 - Nový jazyk: slovinčina (spolu 38).

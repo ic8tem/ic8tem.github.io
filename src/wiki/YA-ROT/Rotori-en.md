@@ -43,5 +43,6 @@ Prosistel controllers always read and accept 0…359° and choose the turn in th
 
 ![Parametri del controllore Prosistel](immagini/34-parametri-prosistel.png)
 ![Più rotori](immagini/30-piu-rotori.png)
+![Avviso di vento forte](immagini/36-vento-forte.png)
 
 [[Home|Home-en]] · 🇮🇹 [[Italiano|Rotori]]
