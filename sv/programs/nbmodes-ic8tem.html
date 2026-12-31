@@ -79,10 +79,114 @@
 <h1>NBMODES-IC8TEM</h1>
 <p>NBMODES-IC8TEM is a program for narrow-band amateur radio digital modes (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR and more), by <strong>Costantino Cerrotta • IC8TEM</strong>.</p>
 <blockquote>
-<p><strong>Version 1.17.0.</strong> Download it from the <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> page: Windows 64-bit (Windows 7 SP1 too), Windows 32-bit, macOS (Apple Silicon and Intel) and Linux (deb, AppImage, Arch). The packages other than Windows 64-bit are added as soon as they are built and still need testing.</p>
+<p><strong>Version 1.18.0.</strong> Download it from the <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> page: Windows 64-bit (Windows 7 SP1 too), Windows 32-bit, macOS (Apple Silicon and Intel) and Linux (deb, AppImage, Arch). The packages other than Windows 64-bit are added as soon as they are built and still need testing.</p>
 <p><strong>Q65 and JT65</strong> are always enabled since 1.15.0, like the other modes. On-air reports are welcome: write to ic8tem@gmail.com or support the project on <a href="https://ko-fi.com/ic8tem">Ko-fi</a>.</p>
 <p><strong>News (25 December 2026): what the Bessel metric is in Q65.</strong> A document with pictures explains how NBMODES reads weak, narrow signals, what you gain and what it costs: PDF in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-it.pdf">Italian</a>, <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-en.pdf">English</a> and <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-de.pdf">German</a>. The numbers come from simulated signals: on-air tests are still to come.</p>
 </blockquote>
+<h3>Download the version for your system</h3>
+<p>Since 1.18.0 every version comes out for these systems. The files are on the <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> page (<code>x.y.z</code> stands for the version number); if a package is missing, the release notes say so.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Installer</th>
+<th>Archive (no installation)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10 and 11, 64-bit</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 10, 32-bit</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 11 on ARM (Snapdragon): the 64-bit one, emulated</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1, 64-bit: the same file</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1, 32-bit: the same file</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>macOS Apple Silicon (M1 and later)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-arm64.dmg</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-arm64-app.zip</code></td>
+</tr>
+<tr>
+<td>macOS Intel</td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-x86_64.dmg</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-x86_64-app.zip</code></td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint (x86_64)</td>
+<td><code>nbmodes-ic8tem_x.y.z_amd64.deb</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Fedora, openSUSE (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1.x86_64.rpm</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Arch, Manjaro, EndeavourOS (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1-x86_64.pkg.tar.zst</code></td>
+<td><code>nbmodes-ic8tem-x.y.z-x86_64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Slackware-current (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-x86_64-1_ic8tem.txz</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Any x86_64 Linux (AppImage)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-x86_64.AppImage</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi OS 64-bit and other ARM64 Debian</td>
+<td><code>nbmodes-ic8tem_x.y.z_arm64.deb</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Fedora and openSUSE ARM64</td>
+<td><code>nbmodes-ic8tem-x.y.z-1.aarch64.rpm</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Arch Linux ARM (aarch64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1-aarch64.pkg.tar.zst</code></td>
+<td><code>nbmodes-ic8tem-x.y.z-aarch64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Slackware ARM64 (current)</td>
+<td><code>nbmodes-ic8tem-x.y.z-aarch64-1_ic8tem.txz</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Any ARM64 Linux (AppImage)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-aarch64.AppImage</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Archive, no installation:</strong> extract it into a folder and open <code>NBMODES.cmd</code> (Windows), the app (Mac) or <code>nbmodes.sh</code> (Linux). Settings and log stay in your user folder, the same ones as the installed version.</li>
+<li><strong>Windows 7 SP1 64-bit</strong> needs Microsoft update KB2999226.</li>
+<li><strong>Linux:</strong> glibc 2.35 or later is required (Ubuntu 22.04, Debian 12, Fedora 36). Slackware 15.0 is too old: use -current.</li>
+<li><strong>Automatic updates:</strong> Windows only. On Mac and Linux download the new package; the APT repository is for x86_64 only.</li>
+</ul>
 <h3>A modified version of WSJT-X</h3>
 <p>NBMODES-IC8TEM is <strong>based on WSJT-X 3.3.0-beta8</strong> (Joe Taylor K1JT and the WSJT Development Group) and is a <strong>modified version</strong> of it, developed by IC8TEM <strong>since 26 November 2026</strong>.</p>
 <ul>
@@ -274,13 +378,13 @@
 <p>The same text on its own page: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/OPTIMIZATIONS.md">docs/OPTIMIZATIONS.md</a>.</p>
 <h3>Thanks</h3>
 <p>Special thanks to the testers IK0NHT (Pierluigi, ex IU0DHV) · IK7FPV (Giuseppe) · IW2DNI (Johan) · IZ7NLJ (Fabio).</p>
-<p>Thanks also to IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, tests and programs on Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Ermanno) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni) · IK2JUG (Stefano) · IT9SVJ (Salvo) · IZ8EDJ (Oreste) · IZ5MMT (Luca) · I2SVA · DV6YDG (Rick) · IZ1KGY (Carlo) · I5MZY (Massimo) · CE3SX (Felipe) · IK6BFH (Paolino) · IK4ICZ · DD0VF (Steffen) · IZ8ESX (Davide), and to all the radio amateurs who try the test versions and send their logs.</p>
+<p>Thanks also to IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, tests and programs on Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Emiliano) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni) · IK2JUG (Stefano) · IT9SVJ (Salvo) · IZ8EDJ (Oreste) · IZ5MMT (Luca) · I2SVA · DV6YDG (Rick) · IZ1KGY (Carlo) · I5MZY (Massimo) · CE3SX (Felipe) · IK6BFH (Paolino) · IK4ICZ · DD0VF (Steffen) · IZ8ESX (Davide) · IK0XBX (Francesco) · IW0QOX (Andrea) · IC8AIK (Mario), and to all the radio amateurs who try the test versions and send their logs.</p>
 <p>Filters of the «Signal» row (item 467; ideas only, code written for NBMODES): <strong>NB2</strong>, the blanker that zeroes impulses, follows the NB2 noise blanker of WDSP by Warren Pratt, NR0V (GPLv2 or later), with the «with and without» second pass from MSHV-IC8TEM (IC8TEM, on MSHV by LZ2HV) and the optional linear prediction repair as in the UHSDR blanker by Michael Wild, DL2FW (GPLv3); <strong>ZAP</strong>, which removes steady carriers, follows the ZAP of the old WSJT by Joe Taylor, K1JT, and the WSJT Development Group.</p>
-<p>Ideas for single items (ideas only, code written from scratch): Signal DX by K9CJS (Club Log token, automatic LoTW upload, full copy, callsign behind <code>&lt;...&gt;</code>, asterisks in the ignore list), Hristo, LZ2HV (Multi Answer with simultaneous slots: the same idea as MSHV), F5UKW (Hunt W&amp;P+, with the WSJT-Z ideas), VU3EXH (TX in the free gap, fixed-carrier mask), F4NJU (open path, unconfirmed DXCC), SQ5WBW (band rotation listening), KF0OZX (station check), WA1HCO (TX interlock between instances), KK7GWY (support bundle, POTA spots), JK1VUZ (FTX-1 with two NBMODES, manual only), PA1HD (QO-100: exact RX frequency in the log, TX frequency in the Log QSO window), OZ9AAR (Carsten, from Q65Live, a program of his: Q65-120F with the widths of wide signals). Details in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>.</p>
+<p>Ideas for single items (ideas only, code written from scratch): Signal DX by K9CJS (Club Log token, automatic LoTW upload, full copy, callsign behind <code>&lt;...&gt;</code>, asterisks in the ignore list), Hristo, LZ2HV (Multi Answer with simultaneous slots: the same idea as MSHV), F5UKW (Hunt W&amp;P+, with the WSJT-Z ideas), VU3EXH (TX in the free gap, fixed-carrier mask), F4NJU (open path, unconfirmed DXCC), SQ5WBW (band rotation listening), KF0OZX (station check), WA1HCO (TX interlock between instances), KK7GWY (support bundle, POTA spots), JK1VUZ (FTX-1 with two NBMODES, manual only), PA1HD (QO-100: exact RX frequency in the log, TX frequency in the Log QSO window; QSO and grid counter by mode), OZ9AAR (Carsten, from Q65Live, a program of his: Q65-120F with the widths of wide signals). Details in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>.</p>
 <p>Online services and data (not included): DXpedition calendar DXCAL by KK7DS (from the NG3K ADXO announcements). Read from the LIVETROPOVHF files, if present: Copernicus GLO-30 terrain heights (« produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved ») and GFS profiles (NOAA, public domain) in the Open-Meteo format (« Weather data by Open-Meteo.com », CC BY 4.0).</p>
 <p>Who tests, reports or proposes, with role and items: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/COLLABORATORI.md">docs/COLLABORATORI.md</a>.</p>
 <h3>SDR receivers</h3>
-<p>NBMODES-IC8TEM can receive from an SDR instead of the sound card (TX stays on the radio). <strong>SDRs controlled directly by NBMODES-IC8TEM:</strong> SDRplay RSP family, Icom IC-7610 [USB 2] I/Q port, TCI I/Q (ExpertSDR, SunSDR), <strong>32-bit and 64-bit</strong> ExtIO DLLs (the 64-bit version opens the 32-bit ones with a small bridge program of its own, <code>nbm-extio32.exe</code>; the 32-bit version only the 32-bit ones), I/Q WAV files. <strong>MAP65 and QMAP from these receivers</strong>: <em>Tools › MAP65 / QMAP from the SDR…</em>, without Linrad. <strong>All other SDRs through SDRangel</strong> (F4EXB, GPLv3), a separate program that is <strong>not included</strong> and that NBMODES-IC8TEM controls through its API (in preparation); SDRangel does not load ExtIO DLLs. Vendor libraries and drivers are <strong>not included</strong> and are loaded only if installed: SDRplay API (SDRplay licence), classic 64-bit FTDI FTD3XX.dll, ExtIO DLLs. Included since 1.12.0 for the IC-7610, under their own licences: Icom USB I/Q package and FTD3XXWU.dll (Windows), libftd3xx.so (Linux x86). Device list: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/CENSIMENTO-RICEVITORI.md">docs/CENSIMENTO-RICEVITORI.md</a>.</p>
+<p>NBMODES-IC8TEM can receive from an SDR instead of the sound card (TX stays on the radio). <strong>SDRs controlled directly by NBMODES-IC8TEM:</strong> SDRplay RSP family, Icom IC-7610 [USB 2] I/Q port, TCI I/Q (ExpertSDR, SunSDR), <strong>32-bit and 64-bit</strong> ExtIO DLLs (each in a small bridge program, <code>nbm-extio32.exe</code> or <code>nbm-extio64.exe</code>, so that a DLL that fails does not close NBMODES; the 32-bit version opens only the 32-bit ones), I/Q WAV files. <strong>MAP65 and QMAP from these receivers</strong>: <em>Tools › MAP65 / QMAP from the SDR…</em>, without Linrad. <strong>All other SDRs through SDRangel</strong> (F4EXB, GPLv3), a separate program that is <strong>not included</strong> and that NBMODES-IC8TEM controls through its API (in preparation); SDRangel does not load ExtIO DLLs. Vendor libraries and drivers are <strong>not included</strong> and are loaded only if installed: SDRplay API (SDRplay licence), classic 64-bit FTDI FTD3XX.dll, ExtIO DLLs. Included since 1.12.0 for the IC-7610, under their own licences: Icom USB I/Q package and FTD3XXWU.dll (Windows), libftd3xx.so (Linux x86). Device list: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/CENSIMENTO-RICEVITORI.md">docs/CENSIMENTO-RICEVITORI.md</a>.</p>
   </article>
 </main>
 <footer><div class="wrap"><p>Costantino Cerrotta IC8TEM · Capri, JN70CN · <a href="https://www.facebook.com/groups/1675310160982493">Facebookgrupp</a> · <a href="https://www.youtube.com/channel/UCja9zUYk73P9ylNqtt8h73Q">YouTube</a> · <a href="https://ko-fi.com/ic8tem">Ko-fi</a> · 73!</p><p class="pie"><a href="../../sv/privacy.html">Integritet och cookies</a><button type="button" class="cambia-consenso">Ändra ditt cookieval</button></p>

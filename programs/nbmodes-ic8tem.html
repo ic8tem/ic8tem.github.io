@@ -80,10 +80,114 @@
 <p><strong>Italiano</strong> · <a href="#english">English</a></p>
 <p>NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di <strong>Costantino Cerrotta • IC8TEM</strong>.</p>
 <blockquote>
-<p><strong>Versione 1.17.0.</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.</p>
+<p><strong>Versione 1.18.0.</strong> Si scarica dalla pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a>: Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.</p>
 <p><strong>Q65 e JT65</strong> sono sempre abilitati dalla 1.15.0, come gli altri modi. I riscontri dall'aria sono benvenuti: scrivi a ic8tem@gmail.com o sostieni il progetto su <a href="https://ko-fi.com/ic8tem">Ko-fi</a>.</p>
 <p><strong>Novità (25/12/2026): che cos'è la metrica di Bessel nel Q65.</strong> Un documento con figure spiega come NBMODES legge i segnali deboli e stretti, quanto si guadagna e quanto costa: PDF in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-it.pdf">italiano</a>, <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-en.pdf">inglese</a> e <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/Q65-BESSEL-de.pdf">tedesco</a>. I numeri vengono da segnali simulati: mancano ancora le prove in aria.</p>
 </blockquote>
+<h2>Scarica la versione per il tuo sistema</h2>
+<p>Dalla 1.18.0 ogni versione esce per questi sistemi. I file sono nella pagina <a href="https://github.com/ic8tem/NBMODES-IC8TEM/releases">Releases</a> (al posto di <code>x.y.z</code> c'è il numero della versione); se un pacchetto manca, le note della versione lo dicono.</p>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Installatore</th>
+<th>Archivio (senza installare)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows 10 e 11, 64 bit</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 10, 32 bit</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 11 su ARM (Snapdragon): il 64 bit, emulato</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1, 64 bit: lo stesso file</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x64-portatile.zip</code></td>
+</tr>
+<tr>
+<td>Windows 7 SP1, 8, 8.1, 32 bit: lo stesso file</td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-setup.exe</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-windows-x86-portatile.zip</code></td>
+</tr>
+<tr>
+<td>macOS Apple Silicon (M1 e successivi)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-arm64.dmg</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-arm64-app.zip</code></td>
+</tr>
+<tr>
+<td>macOS Intel</td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-x86_64.dmg</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-macos-x86_64-app.zip</code></td>
+</tr>
+<tr>
+<td>Debian, Ubuntu, Mint (x86_64)</td>
+<td><code>nbmodes-ic8tem_x.y.z_amd64.deb</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Fedora, openSUSE (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1.x86_64.rpm</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Arch, Manjaro, EndeavourOS (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1-x86_64.pkg.tar.zst</code></td>
+<td><code>nbmodes-ic8tem-x.y.z-x86_64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Slackware-current (x86_64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-x86_64-1_ic8tem.txz</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Qualsiasi Linux x86_64 (AppImage)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-x86_64.AppImage</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-x64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Raspberry Pi OS 64 bit e altri Debian ARM64</td>
+<td><code>nbmodes-ic8tem_x.y.z_arm64.deb</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Fedora e openSUSE ARM64</td>
+<td><code>nbmodes-ic8tem-x.y.z-1.aarch64.rpm</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Arch Linux ARM (aarch64)</td>
+<td><code>nbmodes-ic8tem-x.y.z-1-aarch64.pkg.tar.zst</code></td>
+<td><code>nbmodes-ic8tem-x.y.z-aarch64-portatile.tar.gz</code></td>
+</tr>
+<tr>
+<td>Slackware ARM64 (current)</td>
+<td><code>nbmodes-ic8tem-x.y.z-aarch64-1_ic8tem.txz</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+<tr>
+<td>Qualsiasi Linux ARM64 (AppImage)</td>
+<td><code>NBMODES-IC8TEM-x.y.z-aarch64.AppImage</code></td>
+<td><code>NBMODES-IC8TEM-x.y.z-linux-arm64.tar.gz</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Archivio senza installare:</strong> si estrae in una cartella e si apre <code>NBMODES.cmd</code> (Windows), l'app (Mac) o <code>nbmodes.sh</code> (Linux). Impostazioni e log restano nella cartella dell'utente, gli stessi della versione installata.</li>
+<li><strong>Windows 7 SP1 a 64 bit</strong> vuole l'aggiornamento Microsoft KB2999226.</li>
+<li><strong>Linux:</strong> serve glibc 2.35 o successiva (Ubuntu 22.04, Debian 12, Fedora 36). Slackware 15.0 è troppo vecchia: va la -current.</li>
+<li><strong>Aggiornamenti automatici:</strong> solo su Windows. Su Mac e Linux si scarica il pacchetto nuovo; il repository APT c'è solo per x86_64.</li>
+</ul>
 <h2>Versione modificata di WSJT-X</h2>
 <p>NBMODES-IC8TEM è <strong>basato su WSJT-X 3.3.0-beta8</strong> (Joe Taylor K1JT e WSJT Development Group) ed è una sua <strong>versione modificata</strong>, sviluppata da IC8TEM <strong>dal 26 novembre 2026</strong>.</p>
 <ul>
@@ -265,7 +369,7 @@
 <h2>Ricevitori SDR</h2>
 <p>NBMODES-IC8TEM può ricevere da un SDR al posto della scheda audio (la trasmissione resta sulla radio). Due strade:</p>
 <ul>
-<li><strong>SDR comandati direttamente da NBMODES-IC8TEM</strong>: SDRplay RSP (tutta la famiglia), Icom IC-7610 dalla porta I/Q [USB 2], SDR con flusso I/Q via TCI (ExpertSDR, SunSDR), DLL ExtIO <strong>a 32 e a 64 bit</strong> (la versione a 64 bit apre quelle a 32 bit con un suo piccolo programma ponte, <code>nbm-extio32.exe</code>; la versione a 32 bit solo quelle a 32 bit), file WAV I/Q.</li>
+<li><strong>SDR comandati direttamente da NBMODES-IC8TEM</strong>: SDRplay RSP (tutta la famiglia), Icom IC-7610 dalla porta I/Q [USB 2], SDR con flusso I/Q via TCI (ExpertSDR, SunSDR), DLL ExtIO <strong>a 32 e a 64 bit</strong> (ognuna in un suo piccolo programma ponte, <code>nbm-extio32.exe</code> o <code>nbm-extio64.exe</code>, così una DLL che va in errore non chiude NBMODES; la versione a 32 bit apre solo quelle a 32 bit), file WAV I/Q.</li>
 <li><strong>MAP65 e QMAP da questi ricevitori</strong>: <em>Strumenti › MAP65 / QMAP dall'SDR…</em>, senza Linrad (tabella in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/MAP65-QMAP-DA-SDR.md">docs/MAP65-QMAP-DA-SDR.md</a>).</li>
 <li><strong>Tutti gli altri SDR tramite SDRangel</strong> (F4EXB, <a href="https://github.com/f4exb/sdrangel">https://github.com/f4exb/sdrangel</a>, GPLv3): programma separato, <strong>non incluso</strong>, che NBMODES-IC8TEM comanda con la sua API e da cui riceve il segnale (in preparazione). SDRangel non carica le DLL ExtIO.</li>
 </ul>
@@ -453,9 +557,9 @@
 <p>Lo stesso testo da solo: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/OTTIMIZZAZIONI.md">docs/OTTIMIZZAZIONI.md</a>.</p>
 <h2>Ringraziamenti</h2>
 <p>Un grazie speciale ai tester IK0NHT (Pierluigi, ex IU0DHV) · IK7FPV (Giuseppe) · IW2DNI (Johan) · IZ7NLJ (Fabio).</p>
-<p>Grazie anche a IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, prove e programmi su Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Ermanno) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni) · IK2JUG (Stefano) · IT9SVJ (Salvo) · IZ8EDJ (Oreste) · IZ5MMT (Luca) · I2SVA · DV6YDG (Rick) · IZ1KGY (Carlo) · I5MZY (Massimo) · CE3SX (Felipe) · IK6BFH (Paolino) · IK4ICZ · DD0VF (Steffen) · IZ8ESX (Davide), e a tutti i radioamatori che provano le versioni di prova e mandano i loro registri.</p>
+<p>Grazie anche a IU2SLB (Davide) · DK5EW (Erwin) · IW1DQS (Davide) · IU1TKT (Tamara) · IZ0JNY (Ivan) · IU6PPX (Cristian) · IT9FTP (Giuseppe) · IZ8DSX (Luigi) · IU5HIU (Simona, prove e programmi su Linux) · IC8FAX (Giacobbe) · IU8RYQ (Claudio) · IU1DOF (Mario) · IK0CHU (Mauro) · IK3BNO (Emiliano) · IK5AEQ (Luca) · IZ0BTV (Simone) · IK3JLT (Angelo) · IZ7AUH (Francesco) · IT9RWB (Carmelo) · IU1MJS (Maurizio) · IV3DXW (Claudio) · IW1ACL (Paolo) · IZ1DNQ (Fabrizio) · IK0LYL (Gaetano) · IU8MHG (Gianni) · IK2JUG (Stefano) · IT9SVJ (Salvo) · IZ8EDJ (Oreste) · IZ5MMT (Luca) · I2SVA · DV6YDG (Rick) · IZ1KGY (Carlo) · I5MZY (Massimo) · CE3SX (Felipe) · IK6BFH (Paolino) · IK4ICZ · DD0VF (Steffen) · IZ8ESX (Davide) · IK0XBX (Francesco) · IW0QOX (Andrea) · IC8AIK (Mario), e a tutti i radioamatori che provano le versioni di prova e mandano i loro registri.</p>
 <p>Filtri della riga «Segnale» (voce 467; solo idee, codice scritto per NBMODES): <strong>NB2</strong>, il blanker che azzera gli impulsi, segue il noise blanker NB2 di WDSP di Warren Pratt, NR0V (GPLv2 o successiva), con il secondo passaggio «con e senza» di MSHV-IC8TEM (IC8TEM, su MSHV di LZ2HV) e la riparazione a predizione lineare, facoltativa, come nel blanker di UHSDR di Michael Wild, DL2FW (GPLv3); <strong>ZAP</strong>, che toglie le portanti fisse, segue lo ZAP del vecchio WSJT di Joe Taylor, K1JT, e del WSJT Development Group.</p>
-<p>Idee per singole voci (solo idee, codice scritto da capo): Signal DX di K9CJS (token di Club Log, invio automatico a LoTW, copia completa, nominativo dietro <code>&lt;...&gt;</code>, asterischi negli ignorati), Hristo, LZ2HV (Multi Answer a slot simultanei: idea uguale a quella di MSHV), F5UKW (Caccia W&amp;P+, con le idee di WSJT-Z), VU3EXH (TX nel buco libero, maschera delle portanti fisse), F4NJU (tratta aperta, DXCC non confermati), SQ5WBW (ascolto a rotazione delle bande), KF0OZX (controllo della stazione), WA1HCO (blocco della TX fra istanze), KK7GWY (pacchetto per l'assistenza, spot POTA), JK1VUZ (FTX-1 con due NBMODES, solo manuale), PA1HD (QO-100: frequenza RX esatta nel log, frequenza TX nella finestra Log QSO), OZ9AAR (Carsten, dal suo programma Q65Live: Q65-120F con le larghezze dei segnali larghi). Dettagli in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>. Chi prova, segnala o propone, con ruolo e voci: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/COLLABORATORI.md">docs/COLLABORATORI.md</a>.</p>
+<p>Idee per singole voci (solo idee, codice scritto da capo): Signal DX di K9CJS (token di Club Log, invio automatico a LoTW, copia completa, nominativo dietro <code>&lt;...&gt;</code>, asterischi negli ignorati), Hristo, LZ2HV (Multi Answer a slot simultanei: idea uguale a quella di MSHV), F5UKW (Caccia W&amp;P+, con le idee di WSJT-Z), VU3EXH (TX nel buco libero, maschera delle portanti fisse), F4NJU (tratta aperta, DXCC non confermati), SQ5WBW (ascolto a rotazione delle bande), KF0OZX (controllo della stazione), WA1HCO (blocco della TX fra istanze), KK7GWY (pacchetto per l'assistenza, spot POTA), JK1VUZ (FTX-1 con due NBMODES, solo manuale), PA1HD (QO-100: frequenza RX esatta nel log, frequenza TX nella finestra Log QSO; contatore dei QSO e dei quadrati per modo), OZ9AAR (Carsten, dal suo programma Q65Live: Q65-120F con le larghezze dei segnali larghi). Dettagli in <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/PROVENIENZA.md">docs/PROVENIENZA.md</a>. Chi prova, segnala o propone, con ruolo e voci: <a href="https://github.com/ic8tem/NBMODES-IC8TEM/blob/main/docs/COLLABORATORI.md">docs/COLLABORATORI.md</a>.</p>
 <h2>Contatti</h2>
 <p>ccerrotta@gmail.com · ic8tem@gmail.com · <a href="https://www.qrz.com/db/ic8tem">qrz.com/db/ic8tem</a> · <a href="https://ko-fi.com/ic8tem">ko-fi.com/ic8tem</a></p>
 <hr />
