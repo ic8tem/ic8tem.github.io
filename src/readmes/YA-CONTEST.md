@@ -5,21 +5,24 @@ It covers every band from 1.8 MHz to 241 GHz, except QO-100.
 A single window that adapts to the screen: compact up to 1200 px (1024×768), medium up to 1700 px (1366×768),
 wide above that (1920×1080, with a fixed band map).
 
-> Contest rules marked “da verificare” (to be checked) in [docs/CONTEST.md](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/docs/CONTEST.md)
+> Contest rules marked “da verificare” (to be checked) in [docs/CONTEST.md](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/docs/CONTEST.md)
 > must be compared with the official rules before the contest.
 
 ## What it does
 
 - **Contests**: over 400 ready definitions (CQ WW, WPX, ARRL DX, IARU HF, ARI DX, IOTA, WAE with QTC, RTTY contests,
-  IARU and ARI VHF, IAC…), listed with their Cabrillo codes in [docs/CONTEST.md](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/docs/CONTEST.md).
+  IARU and ARI VHF, IAC…), listed with their Cabrillo codes in [docs/CONTEST.md](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/docs/CONTEST.md).
   The definitions are JSON files in `data/contests/`; N1MM UDC files can be imported too.
 - **Live score**: dupes, multipliers, status of every band for the callsign being typed,
   distances and azimuths (IARU method and ARI/QARTest method), rate, ODX.
-- **Entry**: Enter key in ESM style like N1MM or in CT/QARTest style, check partial (Master.dta, MASTER.SCP),
+- **Entry**: Enter key in ESM style like N1MM (with a button next to RUN) or in CT/QARTest style, check partial (Master.dta, MASTER.SCP),
   N+1 sorted by the typical error of the mode, call history, locators (CALL3, VHF files).
 - **Skimmer and panadapter**: CW and RTTY across the whole received band shown in the band map, from SDRplay, IC-7610 (USB 3), TCI
   or ExtIO DLLs; every skimmer has its own switch.
   The panadapter opens from the menu when you need it, also from the scope of Icom, Kenwood and Yaesu radios or with an SDR on the IF output.
+- **Log statistics and checking**: web pages with scores, charts, a map and a replay of the contest; cross-check of the logs
+  of several stations and comparison of 2–4 logs.
+- **QSO recorder**: listen again to every contact from the log (off by default).
 - **Languages**: windows and manual in 38 languages.
 - **Radio**: CAT with Hamlib. YA-CONTEST opens the COM port and Hamlib goes through an internal bridge, so CAT, PTT,
   CW and FSK can share the same port (IC-7300). Alternatively rigctld.
@@ -28,6 +31,7 @@ wide above that (1920×1080, with a fixed band map).
   callsign assembled from your own voice.
 - **Network**: telnet cluster / RBN, N1MM-compatible UDP, WSJT-X / JTDX / MSHV / NBMODES (port 2237),
   online score reporting (contestonlinescore and others).
+  Band openings, who hears you on the RBN and an alert when you are spotted.
 - **Rotators**: Hamlib, GS-232, SPID, EasyComm, Prosistel, DCU-1, PstRotator / YA-ROT / N1MM UDP.
 - **Exports**: Cabrillo 3, ADIF, EDI (REG1TEST, one file per band), CSV, summary. Cabrillo and ADIF import.
 - **Log safety**: every QSO is written to disk at once (append-only `.yalog` file), undo, backup
@@ -67,4 +71,4 @@ On Windows Hamlib is included; on Linux it comes from the system (`libhamlib4` o
 
 ## License
 
-GPL-3.0-or-later: see [LICENSE](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.3/LICENSE).
+GPL-3.0-or-later: see [LICENSE](https://github.com/ic8tem/YA-CONTEST/blob/v0.9.4/LICENSE).
