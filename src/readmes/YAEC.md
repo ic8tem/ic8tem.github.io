@@ -125,14 +125,14 @@ Other languages: the README of each language in the [`lingue`](lingue) folder (l
 ## Latest versions
 
 **English**
+- **1.9.25** – macOS: YAEC stopped at start-up with «ControlCollection does not have that many controls» (Sky dome timer); the selected tab is now read safely. Thanks to Selwyn ZL2BJO for the report.
 - **1.9.24** – EME Budget: real efficiency from measured Sun noise. Enter Sun Y (and, if you have it, ground Y) and YAEC derives G/T, Tsys, gain and real dish efficiency using the day's NOAA flux.
 - **1.9.23** – Manuals also in Slovenian (38 complete languages); the window remembers its size, position, maximised state and monitor and, if it does not fit the screen, shrinks and moves back inside; DEGRADATION box with min and max always visible and its name updated in the Help; technical manual updated on the manuals inside the program.
-- **1.9.22** – GitHub and Ko-fi buttons in the top bar.
 
 **Italiano**
+- **1.9.25** – macOS: YAEC si fermava all'avvio con «ControlCollection does not have that many controls» (timer della Volta celeste); lettura protetta della linguetta selezionata. Grazie a Selwyn ZL2BJO per la segnalazione.
 - **1.9.24** – Budget EME: efficienza reale dal rumore solare misurato. Inserisci Y Sole (e, se l'hai, Y terra) e YAEC ricava G/T, Tsys, guadagno ed efficienza reale della parabola con il flusso NOAA del giorno.
 - **1.9.23** – Manuali anche in sloveno (38 lingue complete); la finestra ricorda dimensione, posizione, stato massimizzato e monitor e, se non entra nello schermo, si riduce e torna dentro; riquadro DEGRADAZIONE con min e max sempre visibili e con il nome aggiornato nell'Aiuto; manuale tecnico aggiornato sui manuali dentro il programma.
-- **1.9.22** – Pulsanti GitHub e Ko-fi nella barra in alto.
 
 Full history in every README language: [CHANGELOG.md](CHANGELOG.md); in the program: *Help and tools*.
 

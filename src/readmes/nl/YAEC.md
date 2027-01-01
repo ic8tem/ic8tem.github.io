@@ -59,6 +59,7 @@ Fouten, betere gegevens, vertalingen: ccerrotta@gmail.com · ic8tem@gmail.com ·
 
 Versies vóór 1.0 heten bèta.
 
+- 1.9.25 - macOS: YAEC stopte bij het opstarten met «ControlCollection does not have that many controls» (timer van de hemelkoepel); het gekozen tabblad wordt nu veilig gelezen. Dank aan Selwyn ZL2BJO voor de melding.
 - 1.9.24 - EME-budget: werkelijke efficiëntie uit gemeten zonneruis. Vul Zon-Y in (en, indien beschikbaar, Grond-Y) en YAEC berekent G/T, Tsys, winst en werkelijke schotelefficiëntie met de NOAA-flux van de dag.
 - 1.9.23 - Handleidingen ook in het Sloveens (38 volledige talen); het venster onthoudt grootte, positie, gemaximaliseerde stand en monitor en wordt, als het niet op het scherm past, kleiner en teruggezet; vak DEGRADATIE met min en max altijd zichtbaar en de naam bijgewerkt in de Help; technische handleiding bijgewerkt over de handleidingen in het programma.
 - 1.9.22 - Knoppen voor GitHub en Ko-fi in de bovenste balk.

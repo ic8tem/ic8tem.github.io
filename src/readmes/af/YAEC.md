@@ -59,6 +59,7 @@ Foute, beter data, vertalings: ccerrotta@gmail.com · ic8tem@gmail.com · www.qr
 
 Weergawes voor 1.0 word beta genoem.
 
+- 1.9.25 - macOS: YAEC het by die begin gestop met «ControlCollection does not have that many controls» (hemelkoepel-tydhouer); die gekose oortjie word nou veilig gelees. Dankie aan Selwyn ZL2BJO vir die verslag.
 - 1.9.24 - EME-begroting: ware doeltreffendheid uit gemete sonruis. Voer Son-Y (en, indien beskikbaar, grond-Y) in en YAEC bereken G/T, Tsys, wins en ware skotteldoeltreffendheid met die dag se NOAA-vloed.
 - 1.9.23 - Handleidings ook in Sloweens (38 volledige tale); die venster onthou sy grootte, posisie, gemaksimeerde toestand en monitor en, as dit nie op die skerm pas nie, krimp dit en skuif terug na binne; DEGRADASIE-blok met min en maks altyd sigbaar en die naam bygewerk in die Hulp; tegniese handleiding bygewerk oor die handleidings in die program.
 - 1.9.22 - GitHub- en Ko-fi-knoppies in die boonste balk.

@@ -59,6 +59,7 @@ Fehler, bessere Daten, Übersetzungen: ccerrotta@gmail.com · ic8tem@gmail.com �
 
 Die Versionen vor 1.0 heißen Beta.
 
+- 1.9.25 - macOS: YAEC stoppte beim Start mit «ControlCollection does not have that many controls» (Timer des Himmelsgewölbes); der gewählte Reiter wird jetzt sicher gelesen. Danke an Selwyn ZL2BJO für die Meldung.
 - 1.9.24 - EME-Budget: reale Effizienz aus gemessenem Sonnenrauschen. Y Sonne (und, falls vorhanden, Y Boden) eingeben, YAEC ermittelt G/T, Tsys, Gewinn und reale Spiegeleffizienz mit dem NOAA-Fluss des Tages.
 - 1.9.23 - Handbücher auch auf Slowenisch (38 vollständige Sprachen); das Fenster merkt sich Größe, Position, Maximierung und Monitor und wird, wenn es nicht auf den Bildschirm passt, verkleinert und zurückgeholt; Feld DEGRADATION mit stets sichtbarem Min und Max und aktualisiertem Namen in der Hilfe; technisches Handbuch zu den Handbüchern im Programm aktualisiert.
 - 1.9.22 - Schaltflächen für GitHub und Ko-fi in der oberen Leiste.

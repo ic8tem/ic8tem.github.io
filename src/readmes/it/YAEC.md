@@ -59,6 +59,7 @@ Errori, dati migliori, traduzioni: ccerrotta@gmail.com · ic8tem@gmail.com · ww
 
 Le versioni precedenti alla 1.0 si chiamano beta.
 
+- 1.9.25 - macOS: YAEC si fermava all'avvio con «ControlCollection does not have that many controls» (timer della Volta celeste); lettura protetta della linguetta selezionata. Grazie a Selwyn ZL2BJO per la segnalazione.
 - 1.9.24 - Budget EME: efficienza reale dal rumore solare misurato. Inserisci Y Sole (e, se l'hai, Y terra) e YAEC ricava G/T, Tsys, guadagno ed efficienza reale della parabola con il flusso NOAA del giorno.
 - 1.9.23 - Manuali anche in sloveno (38 lingue complete); la finestra ricorda dimensione, posizione, stato massimizzato e monitor e, se non entra nello schermo, si riduce e torna dentro; riquadro DEGRADAZIONE con min e max sempre visibili e con il nome aggiornato nell'Aiuto; manuale tecnico aggiornato sui manuali dentro il programma.
 - 1.9.22 - Pulsanti GitHub e Ko-fi nella barra in alto.
