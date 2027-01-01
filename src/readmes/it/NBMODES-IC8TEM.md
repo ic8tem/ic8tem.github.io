@@ -5,7 +5,9 @@
 
 NBMODES-IC8TEM è un programma per i modi digitali a banda stretta del radioamatore (FT8, FT4, Q65, MSK144, FSK441, JT65, WSPR e altri), a cura di **Costantino Cerrotta • IC8TEM**.
 
-> **Versione 1.18.0.** Si scarica dalla pagina [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases): Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.
+**Novità · What's new:** [Italiano](docs/changelog/it.md) · [English](docs/changelog/en.md) · [العربية](docs/changelog/ar.md) · [Català](docs/changelog/ca.md) · [Čeština](docs/changelog/cs.md) · [Dansk](docs/changelog/da.md) · [Deutsch](docs/changelog/de.md) · [Ελληνικά](docs/changelog/el.md) · [Español](docs/changelog/es.md) · [Eesti](docs/changelog/et.md) · [Français](docs/changelog/fr.md) · [עברית](docs/changelog/he.md) · [हिन्दी](docs/changelog/hi.md) · [Hrvatski](docs/changelog/hr.md) · [Magyar](docs/changelog/hu.md) · [Bahasa Indonesia](docs/changelog/id.md) · [Íslenska](docs/changelog/is.md) · [日本語](docs/changelog/ja.md) · [한국어](docs/changelog/ko.md) · [Lietuvių](docs/changelog/lt.md) · [Latviešu](docs/changelog/lv.md) · [Norsk bokmål](docs/changelog/nb.md) · [Nederlands](docs/changelog/nl.md) · [Polski](docs/changelog/pl.md) · [Português](docs/changelog/pt.md) · [Português (Brasil)](docs/changelog/pt_BR.md) · [Română](docs/changelog/ro.md) · [Русский](docs/changelog/ru.md) · [Slovenčina](docs/changelog/sk.md) · [Slovenščina](docs/changelog/sl.md) · [Svenska](docs/changelog/sv.md) · [ไทย](docs/changelog/th.md) · [Türkçe](docs/changelog/tr.md) · [Українська](docs/changelog/uk.md) · [اردو](docs/changelog/ur.md) · [简体中文](docs/changelog/zh.md) · [繁體中文](docs/changelog/zh_TW.md)
+
+> **Versione 1.19.0.** Si scarica dalla pagina [Releases](https://github.com/ic8tem/NBMODES-IC8TEM/releases): Windows 64 bit (anche Windows 7 SP1), Windows 32 bit, macOS (Apple Silicon e Intel) e Linux (deb, AppImage, Arch). I pacchetti diversi da Windows 64 bit arrivano appena compilati e vanno ancora provati.
 >
 > **Q65 e JT65** sono sempre abilitati dalla 1.15.0, come gli altri modi. I riscontri dall'aria sono benvenuti: scrivi a ic8tem@gmail.com o sostieni il progetto su [Ko-fi](https://ko-fi.com/ic8tem).
 >
@@ -121,7 +123,6 @@ NBMODES-IC8TEM è pensato anche per PC vecchi: Windows 7, 4 GB di RAM, 2 core. Q
 | 1.12.0 | File per il decoder, riscritti solo se cambiano | −88% del tempo |
 | 1.12.0 | Timer del decoder | −93% a chiamata |
 | 1.13.0 | Motore MSHV in FT8, stesse righe trovate | 55,0 → 38,2 s (−31%) |
-| 1.13.0 | Decodium spento da solo se non contribuisce | −95% del suo tempo, 0,2% di righe perse |
 | 1.13.0 | Riga nuova con Attività di banda piena | 8,8 → 0,9 ms |
 | 1.13.0 | Avvio del programma | 20,4 → 15,6 s di CPU |
 | 1.14.0 | Decoder FT8 con 2 thread, stesse righe trovate | 4,78 → 1,88 s (−61%) |
